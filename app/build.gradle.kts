@@ -23,8 +23,8 @@ android {
         // -PupdateTest=true lets a debug build exercise the full update flow (testing only).
         buildConfigField("boolean", "UPDATE_TEST", "${project.findProperty("updateTest") == "true"}")
         buildConfigField("String", "UPDATE_REPO", "\"${project.findProperty("updateRepo") ?: "JellyGlance/Companion-App"}\"")
-        versionCode = 30
-        versionName = "1.0.0"
+        versionCode = 31
+        versionName = "1.0.5"
     }
 
     signingConfigs {

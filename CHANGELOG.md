@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v1.0.5
 
 - Play on another device: start any movie, episode or season on your TV, a browser or another phone (needs the Jellyfin link), and remote controls for streams: back/forward 30s and previous/next episode.
 - "Ready to watch" notifications when something you requested lands in Jellyfin; tap to open it.
