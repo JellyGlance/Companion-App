@@ -20,7 +20,8 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
     fun start() {
         val s = settings()
         if (!s.signedIn || s.baseUrl.isBlank()) { stop(); return }
-        val key = s.baseUrl + "|" + s.sessionToken
+        // Any change to the server, session or certificate trust rebuilds the connection.
+        val key = s.baseUrl + "|" + s.sessionToken + "|" + s.insecure
         if (socket != null && connectedTo == key) return
         stop()
         runCatching {
@@ -52,13 +53,16 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
             lateinit var created: Socket
             created = IO.socket(URI(origin), opts).apply {
                 on("sessions") { args ->
-                    // Ignore events from a connection that has since been replaced or stopped.
-                    if (socket !== created || connectedTo != key) return@on
                     val list = args.firstOrNull() as? JSONArray ?: return@on
                     // Same filter as the web: only sessions that are playing something.
                     val playing = JSONArray()
                     for (i in 0 until list.length()) list.optJSONObject(i)?.takeIf { it.has("NowPlayingItem") }?.let { playing.put(it) }
-                    repository.push(Catalogue.LIVE_SESSIONS, JellyGlanceApi.toKotlin(playing))
+                    val data = JellyGlanceApi.toKotlin(playing)
+                    // Check and publish together under stop()'s lock, so a replaced or stopped
+                    // connection can never write after sign-out or a server change.
+                    synchronized(this@LiveUpdates) {
+                        if (socket === created && connectedTo == key) repository.push(Catalogue.LIVE_SESSIONS, data)
+                    }
                 }
                 on(Socket.EVENT_CONNECT) { android.util.Log.i("JellyGlanceLive", "Live updates connected") }
                 on(Socket.EVENT_CONNECT_ERROR) { args ->
@@ -70,6 +74,12 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
             connectedTo = key
             created.connect()
         }.onFailure { android.util.Log.w("JellyGlanceLive", "Live updates failed", it); CrashReporter.note("live socket failed: ${it.message}") }
+    }
+
+    /** Re-checks the settings while connected (e.g. self-signed certificates turned off) and reconnects if needed. */
+    @Synchronized
+    fun refresh() {
+        if (socket != null) start()
     }
 
     @Synchronized

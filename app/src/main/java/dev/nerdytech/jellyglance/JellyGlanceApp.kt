@@ -7,6 +7,7 @@ import dev.nerdytech.jellyglance.data.JellyGlanceApi
 import dev.nerdytech.jellyglance.data.Repository
 import dev.nerdytech.jellyglance.data.SettingsStore
 import dev.nerdytech.jellyglance.work.SyncWorker
+import kotlinx.coroutines.launch
 
 class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
     /** Jellyfin's device icons are SVGs. */
@@ -68,6 +69,10 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         requestAdmin = dev.nerdytech.jellyglance.data.RequestAdmin(api)
         parity = dev.nerdytech.jellyglance.data.Parity(api) { settings.value.baseUrl + "|" + settings.value.sessionUser }
         live = dev.nerdytech.jellyglance.data.LiveUpdates({ settings.value }, repository)
+        // Settings changes (server, session, certificate trust) take effect on the live connection straight away.
+        kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.SupervisorJob() + kotlinx.coroutines.Dispatchers.Default).launch {
+            settings.flow.collect { live.refresh() }
+        }
         jellyfin = dev.nerdytech.jellyglance.data.JellyfinRemote({ settings.value }) {
             runCatching { android.provider.Settings.Global.getString(contentResolver, android.provider.Settings.Global.DEVICE_NAME) }.getOrNull()
         }

@@ -112,12 +112,14 @@ fun SearchScreen(
         if (q.length < 2) { titles = emptyList(); return@LaunchedEffect }
         delay(350)
         titles = null
-        runCatching { vm.discover.search(q) }
-            .onSuccess { titles = it }
-            .onFailure { e ->
-                titles = emptyList()
-                searchError = (e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: e.message ?: "Search failed"
-            }
+        try {
+            titles = vm.discover.search(q)
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e  // a newer query replaced this one; it reports its own result
+        } catch (e: Exception) {
+            titles = emptyList()
+            searchError = (e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: e.message ?: "Search failed"
+        }
     }
     people = if (q.length < 2) emptyList() else everyone.orEmpty().filter { it.name.contains(q, true) }.take(6)
     val places = if (q.isEmpty()) emptyList() else PLACES.filter { (isAdmin || !it.admin) && (it.title.contains(q, true) || it.about.contains(q, true)) }

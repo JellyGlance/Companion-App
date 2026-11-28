@@ -217,6 +217,8 @@ class AppViewModel : ViewModel() {
     fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false) } }
 
     fun signOut() {
+        app.live.stop()
+        clearCache()
         app.settings.clearServer()
         app.repository.clear()
     }
