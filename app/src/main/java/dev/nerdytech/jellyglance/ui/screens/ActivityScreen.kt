@@ -88,7 +88,7 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
 
     Scaffold(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
-        topBar = { LargeTopAppBar(title = { BrandTitle("Activity") }, scrollBehavior = scroll) },
+        topBar = { LargeTopAppBar(title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_activity)) }, scrollBehavior = scroll) },
     ) { pad ->
         PullToRefreshBox(
             isRefreshing = refreshing,

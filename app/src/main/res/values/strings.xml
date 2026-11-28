@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<!-- English-only strings: the translated labels shared with the web live in strings_web.xml. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_name">JellyGlance</string>
     <string name="widget_name">JellyGlance at a glance</string>
     <string name="widget_description">Streams, downloads, requests and server health.</string>

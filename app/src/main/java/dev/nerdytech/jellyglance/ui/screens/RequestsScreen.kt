@@ -121,7 +121,7 @@ fun RequestsScreen(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
             Column {
-                LargeTopAppBar(title = { BrandTitle("Requests") }, scrollBehavior = scroll)
+                LargeTopAppBar(title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_requests)) }, scrollBehavior = scroll)
                 if (settings.signedIn) androidx.compose.material3.PrimaryTabRow(selectedTabIndex = pane) {
                     listOf("Discover", "Requests").forEachIndexed { i, t ->
                         androidx.compose.material3.Tab(selected = pane == i, onClick = { pane = i }, text = { Text(t) })

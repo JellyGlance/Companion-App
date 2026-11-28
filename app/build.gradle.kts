@@ -23,8 +23,8 @@ android {
         // -PupdateTest=true lets a debug build exercise the full update flow (testing only).
         buildConfigField("boolean", "UPDATE_TEST", "${project.findProperty("updateTest") == "true"}")
         buildConfigField("String", "UPDATE_REPO", "\"${project.findProperty("updateRepo") ?: "JellyGlance/Companion-App"}\"")
-        versionCode = 30
-        versionName = "1.0.0"
+        versionCode = 31
+        versionName = "1.0.5"
     }
 
     signingConfigs {
@@ -58,12 +58,20 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+    // Lists the app's languages in Android 13+ Settings > Apps > JellyGlance > Language.
+    androidResources { generateLocaleConfig = true }
+
     buildFeatures {
         compose = true
         buildConfig = true
     }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }
+
+// Lock resolved versions in app/gradle.lockfile, so the security scans (Trivy, OSV) see every
+// Android dependency and Renovate updates them deliberately. Refresh with:
+//   ./gradlew :app:dependencies --write-locks
+dependencyLocking { lockAllConfigurations() }
 
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
@@ -79,6 +87,10 @@ dependencies {
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.core:core-splashscreen:1.0.1")
     implementation("androidx.biometric:biometric:1.1.0")
+    // Live session updates from JellyGlance's Socket.IO server (same feed the web dashboard uses).
+    implementation("io.socket:socket.io-client:2.1.1") {
+        exclude(group = "org.json", module = "json")
+    }
     implementation("androidx.work:work-runtime-ktx:2.10.0")
     implementation("androidx.glance:glance-appwidget:1.1.1")
     implementation("androidx.glance:glance-material3:1.1.1")

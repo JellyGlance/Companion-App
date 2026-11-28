@@ -1,6 +1,7 @@
 package dev.nerdytech.jellyglance.ui.screens
 
 import androidx.compose.foundation.Image
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -51,7 +52,7 @@ import kotlinx.coroutines.launch
 /** First run: find the JellyGlance server, then sign in with an account. */
 @Composable
 fun SetupScreen(vm: AppViewModel) {
-    val current = vm.settings.value
+    val current by vm.settings.collectAsStateWithLifecycle()
     // Coming back after a session ended: go straight to sign-in for the same server.
     var signIn by rememberSaveable { mutableStateOf(current.baseUrl.isNotBlank() && current.sessionExpired) }
     var url by rememberSaveable { mutableStateOf(current.baseUrl.ifBlank { "https://" }) }

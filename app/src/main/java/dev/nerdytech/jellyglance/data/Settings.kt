@@ -45,6 +45,14 @@ data class AppSettings(
     val requestAlerts: Boolean = true,
     /** Ask for fingerprint / face / screen lock when opening the app. */
     val appLock: Boolean = false,
+    /** Keep crash reports on the phone and offer to share them on the next launch. */
+    val crashReports: Boolean = false,
+    /** Tell me when something I requested is available. */
+    val readyAlerts: Boolean = true,
+    /** Home sections in order; a leading "-" hides one. Empty = default layout. */
+    val homeLayout: List<String> = emptyList(),
+    /** App language tag ("" = follow the phone). */
+    val language: String = "",
     /** A release version the user chose to skip. */
     val skippedUpdate: String = "",
 ) {
@@ -91,6 +99,10 @@ class SettingsStore(context: Context) {
             updateChecks = prefs.getBoolean("updateChecks", true),
             requestAlerts = prefs.getBoolean("requestAlerts", true),
             appLock = prefs.getBoolean("appLock", false),
+            crashReports = prefs.getBoolean("crashReports", false),
+            readyAlerts = prefs.getBoolean("readyAlerts", true),
+            homeLayout = prefs.getString("homeLayout", "")!!.split(',').filter { it.isNotBlank() },
+            language = prefs.getString("language", "") ?: "",
             skippedUpdate = prefs.getString("skippedUpdate", "") ?: "",
             jellyfinDeviceId = prefs.getString("jellyfinDeviceId", null) ?: java.util.UUID.randomUUID().toString().also { prefs.edit().putString("jellyfinDeviceId", it).apply() },
             dismissed = (prefs.getStringSet("dismissed", emptySet()) ?: emptySet()).mapNotNull {
@@ -128,6 +140,10 @@ class SettingsStore(context: Context) {
             .putBoolean("updateChecks", s.updateChecks)
             .putBoolean("requestAlerts", s.requestAlerts)
             .putBoolean("appLock", s.appLock)
+            .putBoolean("crashReports", s.crashReports)
+            .putBoolean("readyAlerts", s.readyAlerts)
+            .putString("homeLayout", s.homeLayout.joinToString(","))
+            .putString("language", s.language)
             .putString("skippedUpdate", s.skippedUpdate)
             .putStringSet("dismissed", s.dismissed.map { (k, v) -> "$k@$v" }.toSet())
             .apply()

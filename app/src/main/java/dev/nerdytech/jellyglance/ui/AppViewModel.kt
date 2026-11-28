@@ -78,7 +78,11 @@ class AppViewModel : ViewModel() {
         val before = settings.value
         app.settings.update(transform)
         val after = settings.value
-        if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.sessionToken != after.sessionToken) app.repository.clear()
+        if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.sessionToken != after.sessionToken) {
+            // Replace the live socket first, so the old one can't publish into the cleared cache.
+            app.live.refresh()
+            app.repository.clear()
+        }
         if (before.alertMinutes != after.alertMinutes) SyncWorker.schedule(app)
         if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.insecure != after.insecure) SyncWorker.runNow(app)
     }
@@ -153,8 +157,9 @@ class AppViewModel : ViewModel() {
     fun requestsChanged() = refreshAsync(listOf(route("requests"), Catalogue.FULL_REQUESTS))
 
     fun saveSession(baseUrl: String, s: dev.nerdytech.jellyglance.data.Auth.Session) = updateSettings {
+        dev.nerdytech.jellyglance.work.SessionWatch.signedIn(app)
         it.copy(baseUrl = baseUrl, sessionToken = s.token, sessionUser = s.user, sessionRole = s.role, sessionExp = s.exp, sessionExpired = false, sessionUserId = s.userId)
-    }.also { syncTheme() }
+    }.also { syncTheme(); app.live.start() }
 
     val me get() = app.me
     val insights get() = app.insights
@@ -163,6 +168,14 @@ class AppViewModel : ViewModel() {
     val jellyfin get() = app.jellyfin
     val requestAdmin get() = app.requestAdmin
     val parity get() = app.parity
+
+    /** Cached screen data (see JellyGlanceApp.memo); keyed per signed-in user. */
+    @Suppress("UNCHECKED_CAST")
+    fun <T> cached(key: String): T? = app.memo[cacheKey(key)] as? T
+    fun cache(key: String, value: Any?) { if (value != null) app.memo[cacheKey(key)] = value }
+    /** Per server and user, so another server or account never sees this one's data. */
+    private fun cacheKey(key: String) = settings.value.baseUrl + "|" + settings.value.sessionUser + "|" + key
+    fun clearCache() = app.memo.clear()
 
     /** Text another app shared to us (a title or link to request). */
     var sharedText: String? = null
@@ -205,9 +218,11 @@ class AppViewModel : ViewModel() {
         }
     }
 
-    fun signOutAccount() = updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false) }
+    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false) } }
 
     fun signOut() {
+        app.live.stop()
+        clearCache()
         app.settings.clearServer()
         app.repository.clear()
     }

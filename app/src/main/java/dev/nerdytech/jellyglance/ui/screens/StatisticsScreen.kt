@@ -74,14 +74,18 @@ fun StatisticsScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
     var stats by remember { mutableStateOf<Stats?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(days) {
-        stats = null
-        runCatching { vm.stats.load(days) }.onSuccess { stats = it; error = null }
+        val period = days
+        stats = vm.cached("stats-$period")
+        runCatching { vm.stats.load(period) }.onSuccess {
+            vm.cache("stats-$period", it)
+            if (period == days) { stats = it; error = null }
+        }
             .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
     }
     var tab by rememberSaveable { mutableIntStateOf(0) }
     Scaffold(topBar = {
         Column {
-            TopAppBar(title = { Text("Statistics") }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+            TopAppBar(title = { Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.statistics)) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
             androidx.compose.material3.PrimaryScrollableTabRow(selectedTabIndex = tab, edgePadding = 12.dp) {
                 STAT_TABS.forEachIndexed { i, t -> androidx.compose.material3.Tab(selected = tab == i, onClick = { tab = i }, text = { Text(t) }) }
             }

@@ -44,8 +44,9 @@ object RequestNotifier {
             prefs.edit().putBoolean("primed", true).putStringSet("seen", pending.map { it.key }.toSet()).apply()
             return
         }
-        pending.filter { it.key !in seen }.take(5).forEach { notify(context, it) }
-        prefs.edit().putStringSet("seen", (seen + pending.map { it.key }).toList().takeLast(300).toSet()).apply()
+        // A few at a time; the rest go out on the next checks. Only still-pending requests are remembered.
+        val sent = pending.filter { it.key !in seen }.take(5).filter { notify(context, it) }.map { it.key }
+        prefs.edit().putStringSet("seen", (seen intersect pending.map { it.key }.toSet()) + sent).apply()
     }
 
     private fun actionIntent(context: Context, r: ManagedRequest, action: String) = PendingIntent.getBroadcast(
@@ -56,7 +57,7 @@ object RequestNotifier {
         PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
     )
 
-    private fun notify(context: Context, r: ManagedRequest) {
+    private fun notify(context: Context, r: ManagedRequest): Boolean {
         val open = PendingIntent.getActivity(
             context, idFor(r.key),
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra(MainActivity.EXTRA_TAB, "requests"),
@@ -73,7 +74,7 @@ object RequestNotifier {
             .addAction(0, "Approve", actionIntent(context, r, "approve"))
             .addAction(0, "Decline", actionIntent(context, r, "decline"))
             .build()
-        try { NotificationManagerCompat.from(context).notify(idFor(r.key), n) } catch (_: SecurityException) {}
+        return try { NotificationManagerCompat.from(context).notify(idFor(r.key), n); true } catch (_: SecurityException) { false }
     }
 
     fun showResult(context: Context, key: String, text: String) {

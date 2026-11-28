@@ -54,11 +54,15 @@ keyPassword=...
 
 ## Releasing
 
-1. Bump `versionCode` and `versionName` in `app/build.gradle.kts`, and add the release to `CHANGELOG.md`.
-2. Tag and push: `git tag v1.0.1 && git push origin v1.0.1` (the tag must match `versionName`).
-3. `.github/workflows/release.yml` tests, builds the signed APK, and publishes a release with `JellyGlance-Companion-v1.0.1.apk` and its `.sha256`. Installed apps see it within a day.
+1. In a PR: bump `versionCode` and `versionName` in `app/build.gradle.kts`, and add a `## vX.Y.Z` section to `CHANGELOG.md` (rename `## Unreleased` if there is one). The release notes come from that section.
+2. After it merges: `git tag v1.0.1 && git push origin v1.0.1` (the tag must match `versionName`).
+3. **JellyGlance Release Bot** (`.github/workflows/release.yml`) tests, builds the signed APK and publishes a release with `JellyGlance-Companion-v1.0.1.apk` and its `.sha256`. **Notify / Discord Release** then announces it. Installed apps see it within a day.
 
 The repo needs the secrets `KEYSTORE_B64` (base64 of the .jks) and `KEYSTORE_PASSWORD`. Every release must be signed with that same key, or Android refuses the update.
+
+## Repo automation
+
+Same JellyGlance bots as the other projects (see `CONTRIBUTING.md`): Check Bot (lint, tests, build), Security Bot (secrets, dependency review, Renovate), Release Bot, CodeQL / Trivy / OSV / Scorecard, PR labels, welcome messages, stale handling, auto-delete of merged branches and Discord notifications. `main` is protected: PRs only, required checks, no force-push or deletion.
 
 To try the update flow from a debug build: `./gradlew assembleDebug -PupdateRepo=owner/repo -PupdateTest=true`.
 

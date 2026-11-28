@@ -1,0 +1,24 @@
+{
+  "name": "Require checks on main",
+  "target": "branch",
+  "enforcement": "active",
+  "conditions": { "ref_name": { "include": ["refs/heads/main"], "exclude": [] } },
+  "rules": [
+    {
+      "type": "required_status_checks",
+      "parameters": {
+        "strict_required_status_checks_policy": false,
+        "do_not_enforce_on_create": false,
+        "required_status_checks": [
+          { "context": "JellyGlance Check Bot · Quality" },
+          { "context": "JellyGlance Security Bot · Secrets" },
+          { "context": "JellyGlance Security Bot · Security" },
+          { "context": "Lint workflows" },
+          { "context": "CodeQL", "integration_id": 15368 },
+          { "context": "CodeQL (actions)", "integration_id": 15368 }
+        ]
+      }
+    }
+  ],
+  "bypass_actors": []
+}

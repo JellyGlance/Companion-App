@@ -117,6 +117,15 @@ class Library(private val api: JellyGlanceApi) {
      * stats view behind /stats/getLibraryItemsWithStats, which is a materialized view that can lag
      * far behind the library, so it only adds numbers to items it knows about.
      */
+    /** Finds a movie or series in the Jellyfin libraries by title (and year when given). */
+    suspend fun findInLibrary(title: String, year: Int, series: Boolean): LibraryEntry? {
+        val kind = if (series) "tvshows" else "movies"
+        for (lib in libraries().filter { it.type.equals(kind, true) }) {
+            all(lib.id).firstOrNull { it.name.equals(title, true) && (year == 0 || it.year == 0 || it.year == year) }?.let { return it }
+        }
+        return null
+    }
+
     private suspend fun all(libraryId: String): List<LibraryEntry> = cache[libraryId] ?: run {
         val body = JSONObject().put("libraryid", libraryId)
         val base = list(api.post("/api/getLibraryItems", body)).filter { Fields.getCI(it, "archived") != true }

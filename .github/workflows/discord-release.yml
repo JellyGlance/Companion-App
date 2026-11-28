@@ -1,0 +1,78 @@
+name: Notify / Discord Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to announce, for example v1.0.1
+        required: true
+  # Announce only after the Release Bot has built and published the APK, so nobody
+  # follows a link to a release that isn't there yet. A failed run never announces.
+  workflow_run:
+    workflows: ["JellyGlance Release Bot"]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    name: Post release update
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       startsWith(github.event.workflow_run.display_title, 'Release v'))
+    runs-on: ubuntu-latest
+    env:
+      # DISCORD_RELEASES_WEBHOOK is the org-wide name; RELEASE_WEBHOOK_URL is accepted too.
+      DISCORD_RELEASES_WEBHOOK: ${{ secrets.DISCORD_RELEASES_WEBHOOK || secrets.RELEASE_WEBHOOK_URL }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+
+      - name: Read release
+        id: release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_TITLE: ${{ github.event.workflow_run.display_title }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          # The Release Bot's run is named "Release vX.Y.Z" (tag push or a manual run from main).
+          RELEASE_TAG="${INPUT_TAG:-${RUN_TITLE#Release }}"
+          if ! [[ "$RELEASE_TAG" =~ ^v[0-9A-Za-z.+-]+$ ]]; then echo "::error::Not a release tag: $RELEASE_TAG"; exit 1; fi
+          gh api "repos/${REPO}/releases/tags/${RELEASE_TAG}" > release.json
+          jq -r '.body // ""' release.json > RELEASE_NOTES.txt
+          {
+            echo "tag=$(jq -r .tag_name release.json)"
+            echo "title=$(jq -r '.name // .tag_name' release.json)"
+            echo "url=$(jq -r .html_url release.json)"
+            echo "is_prerelease=$(jq -r .prerelease release.json)"
+          } >> "$GITHUB_OUTPUT"
+          # The checksum file the Release Bot attached, for the announcement.
+          if gh release download "$RELEASE_TAG" --repo "$REPO" --pattern '*.apk.sha256' --dir . 2>/dev/null; then
+            echo "sha256=$(cut -d' ' -f1 ./*.apk.sha256 | head -1)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Post Discord release update
+        if: ${{ env.DISCORD_RELEASES_WEBHOOK != '' }}
+        env:
+          DISCORD_EVENT_TYPE: release
+          DISCORD_WEBHOOK_URL: ${{ env.DISCORD_RELEASES_WEBHOOK }}
+          RELEASE_TAG: ${{ steps.release.outputs.tag }}
+          RELEASE_TITLE: ${{ steps.release.outputs.title }}
+          RELEASE_URL: ${{ steps.release.outputs.url }}
+          RELEASE_PRERELEASE: ${{ steps.release.outputs.is_prerelease }}
+          RELEASE_SHA256: ${{ steps.release.outputs.sha256 }}
+          DISCORD_CHANNEL: ${{ steps.release.outputs.is_prerelease == 'true' && 'beta' || 'stable' }}
+        run: |
+          RELEASE_NOTES="$(cat RELEASE_NOTES.txt)" node .github/scripts/discord-notify.mjs
+
+      - name: No webhook configured
+        if: ${{ env.DISCORD_RELEASES_WEBHOOK == '' }}
+        run: echo "::notice::DISCORD_RELEASES_WEBHOOK is not set; skipping the release announcement."

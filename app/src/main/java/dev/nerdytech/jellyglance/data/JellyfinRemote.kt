@@ -77,6 +77,24 @@ class JellyfinRemote(private val settings: () -> AppSettings, private val userDe
         return Linked(m["AccessToken"].toString(), user?.get("Id").toString(), user?.get("Name")?.toString().orEmpty())
     }
 
+    /** Sessions that can be told to play something: remote-controllable and taking media commands. */
+    suspend fun playTargets(): List<Session> = sessions().filter { it.controllable }
+        .filterNot { it.client.contains("Home Assistant", true) || it.client.contains("Server Manager", true) }
+        .distinctBy { it.id }
+
+    /** Starts [itemIds] on another device, like "Play on" in Jellyfin's own apps. */
+    suspend fun playOn(sessionId: String, itemIds: List<String>, startTicks: Long = 0) {
+        val s = settings()
+        val q = "playCommand=PlayNow&itemIds=" + URLEncoder.encode(itemIds.joinToString(","), "UTF-8") + if (startTicks > 0) "&startPositionTicks=$startTicks" else ""
+        call(s.jellyfinUrl, "POST", "/Sessions/${URLEncoder.encode(sessionId, "UTF-8")}/Playing?$q", token = s.jellyfinToken)
+    }
+
+    /** Seeks a session to [ticks] (100ns units). */
+    suspend fun seek(sessionId: String, ticks: Long) {
+        val s = settings()
+        call(s.jellyfinUrl, "POST", "/Sessions/${URLEncoder.encode(sessionId, "UTF-8")}/Playing/Seek?seekPositionTicks=${ticks.coerceAtLeast(0)}", token = s.jellyfinToken)
+    }
+
     /** Pause, Unpause or PlayPause a Jellyfin session (needs the Jellyfin link; admins can control anyone). */
     suspend fun playstate(sessionId: String, command: String) {
         val s = settings()

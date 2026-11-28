@@ -1,6 +1,7 @@
 package dev.nerdytech.jellyglance.ui.screens
 
 import android.content.Intent
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -128,7 +129,7 @@ private val SECTIONS = listOf(
 fun AdminScreen(vm: AppViewModel, open: (String) -> Unit, onBack: (() -> Unit)?, openRoute: (String) -> Unit = {}) {
     Scaffold(topBar = {
         TopAppBar(
-            title = { if (onBack == null) BrandTitle("Admin") else Text("Server admin") },
+            title = { if (onBack == null) BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_admin)) else Text("Server admin") },
             navigationIcon = { if (onBack != null) IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } },
         )
     }) { pad ->
@@ -795,7 +796,7 @@ private fun Monitor(c: Ctx, reload: Int) {
 @Composable
 private fun WebOnly(c: Ctx) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
-    val base = c.vm.settings.value.baseUrl
+    val base = c.vm.settings.collectAsStateWithLifecycle().value.baseUrl
     LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp), horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxSize()) {
         item {
             Text(

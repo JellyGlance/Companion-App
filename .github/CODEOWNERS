@@ -1,0 +1,8 @@
+# Default owner: auto-request review
+*                       @Nerdy-Technician
+
+# Hot paths
+/.github/               @Nerdy-Technician
+/app/src/main/java/     @Nerdy-Technician
+/app/build.gradle.kts   @Nerdy-Technician
+/app/src/main/AndroidManifest.xml  @Nerdy-Technician
