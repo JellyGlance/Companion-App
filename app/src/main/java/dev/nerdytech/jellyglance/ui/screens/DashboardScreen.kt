@@ -36,6 +36,7 @@ import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.WarningAmber
 import androidx.compose.material.icons.rounded.Widgets
+import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.ui.draw.clip
 import androidx.compose.material3.Card
@@ -95,7 +96,7 @@ import java.time.temporal.ChronoUnit
 fun DashboardScreen(
     vm: AppViewModel, openWidget: (String) -> Unit, onStreams: () -> Unit,
     openItem: (String, String) -> Unit, onRequests: () -> Unit, onBrowse: () -> Unit, onUpcoming: () -> Unit,
-    onIssues: () -> Unit, onSignIn: () -> Unit, onLibraries: () -> Unit = {}, onRecent: () -> Unit = {},
+    onIssues: () -> Unit, onSignIn: () -> Unit, onLibraries: () -> Unit = {}, onRecent: () -> Unit = {}, onSearch: () -> Unit = {},
 ) {
     val settings by vm.settings.collectAsStateWithLifecycle()
     val routes by vm.routes.collectAsStateWithLifecycle()
@@ -127,21 +128,21 @@ fun DashboardScreen(
     val attention = dev.nerdytech.jellyglance.data.Issues.visible(vm.issues(routes), settings.dismissed)
 
     // Web-dashboard extras (signed-in only), refreshed every few minutes while Home is open.
-    var dash by remember { mutableStateOf<dev.nerdytech.jellyglance.data.Dashboard?>(null) }
-    var peak by remember { mutableStateOf<dev.nerdytech.jellyglance.data.PeakHours?>(null) }
-    var runway by remember { mutableStateOf<dev.nerdytech.jellyglance.data.Runway?>(null) }
-    var lastPlay by remember { mutableStateOf<dev.nerdytech.jellyglance.data.LastPlay?>(null) }
-    var apps by remember { mutableStateOf<List<dev.nerdytech.jellyglance.data.AppHealth>>(emptyList()) }
+    var dash by remember { mutableStateOf<dev.nerdytech.jellyglance.data.Dashboard?>(vm.cached("home-dash")) }
+    var peak by remember { mutableStateOf<dev.nerdytech.jellyglance.data.PeakHours?>(vm.cached("home-peak")) }
+    var runway by remember { mutableStateOf<dev.nerdytech.jellyglance.data.Runway?>(vm.cached("home-runway")) }
+    var lastPlay by remember { mutableStateOf<dev.nerdytech.jellyglance.data.LastPlay?>(vm.cached("home-last")) }
+    var apps by remember { mutableStateOf<List<dev.nerdytech.jellyglance.data.AppHealth>>(vm.cached("home-apps") ?: emptyList()) }
     val signedIn = settings.signedIn
     val isAdmin = signedIn && settings.sessionRole in setOf("Owner", "Admin")
     androidx.compose.runtime.LaunchedEffect(signedIn) {
         if (!signedIn) return@LaunchedEffect
         while (true) {
-            launch { runCatching { vm.insights.dashboard() }.onSuccess { dash = it } }
-            launch { runCatching { vm.insights.peakHours() }.onSuccess { peak = it } }
-            launch { runCatching { vm.insights.runway() }.onSuccess { runway = it } }
-            launch { runCatching { vm.insights.lastPlayback() }.onSuccess { lastPlay = it } }
-            if (isAdmin) launch { runCatching { vm.insights.appHealth() }.onSuccess { apps = it } }
+            launch { runCatching { vm.insights.dashboard() }.onSuccess { dash = it; vm.cache("home-dash", it) } }
+            launch { runCatching { vm.insights.peakHours() }.onSuccess { peak = it; vm.cache("home-peak", it) } }
+            launch { runCatching { vm.insights.runway() }.onSuccess { runway = it; vm.cache("home-runway", it) } }
+            launch { runCatching { vm.insights.lastPlayback() }.onSuccess { lastPlay = it; vm.cache("home-last", it) } }
+            if (isAdmin) launch { runCatching { vm.insights.appHealth() }.onSuccess { apps = it; vm.cache("home-apps", it) } }
             kotlinx.coroutines.delay(5 * 60 * 1000L)
         }
     }
@@ -177,8 +178,24 @@ fun DashboardScreen(
                 modifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
             ) {
                 val col = Modifier.widthIn(max = 640.dp).fillMaxWidth()
-                item { Header(health, attention.size, firstError != null, android.net.Uri.parse(base).host ?: base, col, onIssues) }
+                item { Header(health, attention.size, firstError != null, android.net.Uri.parse(base).host ?: base, col, onIssues, onSearch) }
                 item { UpdateBanner(vm, col) }
+                // A Jellyfin-based session lasts 12 hours and can't be renewed, so say so before it ends.
+                val left = if (settings.sessionExp > 0 && settings.sessionToken.isNotBlank()) settings.sessionExp * 1000 - System.currentTimeMillis() else -1
+                if (left in 1..dev.nerdytech.jellyglance.work.SessionWatch.WARN_BEFORE_MS) item {
+                    Row(
+                        col.clip(RoundedCornerShape(16.dp)).background(Warn.copy(alpha = 0.14f)).padding(horizontal = 14.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Icon(Icons.Rounded.CloudOff, null, tint = Warn, modifier = Modifier.size(18.dp))
+                        Spacer(Modifier.width(10.dp))
+                        Text(
+                            "Your sign-in ends in ${maxOf(1, left / 60_000)} min. Sign in again to keep notifications and widgets working.",
+                            style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f),
+                        )
+                        TextButton(onClick = onSignIn) { Text("Sign in") }
+                    }
+                }
                 firstError?.let { e -> item { ErrorBanner(e, col) } }
                 // Can't reach the server but have the last good copy: say how old it is.
                 if (firstError == null && healthState?.error != null && healthState.flat != null) item {
@@ -207,8 +224,12 @@ fun DashboardScreen(
                     item { Attention(attention, col, onIssues) }
                 }
 
-                item { NowPlayingCard(now, base, col, onStreams, lastPlay) }
+                // Home sections, collected here and then shown in the order chosen in Settings > Home layout.
+                val blocks = LinkedHashMap<String, androidx.compose.foundation.lazy.LazyListScope.() -> Unit>()
+                fun section(id: String, content: androidx.compose.foundation.lazy.LazyListScope.() -> Unit) { blocks[id] = content }
+                section("nowplaying") { item { NowPlayingCard(now, base, col, onStreams, lastPlay) } }
 
+                section("today") {
                 item {
                     Section("Today", col) {
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -229,8 +250,10 @@ fun DashboardScreen(
                         }
                     }
                 }
+                }
 
                 if (signedIn) {
+                    section("actions") {
                     if (isAdmin) item {
                         QuickActionsCard(
                             col,
@@ -240,8 +263,10 @@ fun DashboardScreen(
                             onRequests = onRequests,
                         )
                     }
-                    peak?.let { p -> item { PeakHoursCard(p, col) } }
-                    runway?.let { r -> item { RunwayCard(r, col) } }
+                    }
+                    section("peak") { peak?.let { p -> item { PeakHoursCard(p, col) } } }
+                    section("runway") { runway?.let { r -> item { RunwayCard(r, col) } } }
+                    section("insights") {
                     dash?.let { d ->
                         item { WatchTonightRail(d, base, openItem, col) }
                         item { WeekCard(d, col) }
@@ -252,9 +277,11 @@ fun DashboardScreen(
                             MilestonesCard(dev.nerdytech.jellyglance.data.HomeInsights.milestones(d, wins, health?.jellyfinOk != false), col)
                         }
                     }
-                    if (apps.isNotEmpty()) item { AppHealthCard(apps, col) }
+                    }
+                    section("apphealth") { if (apps.isNotEmpty()) item { AppHealthCard(apps, col) } }
                 }
 
+                section("library") {
                 item {
                     Section("Library", col, onMore = if (settings.signedIn) onLibraries else ({ openWidget("catalog") })) {
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -294,7 +321,9 @@ fun DashboardScreen(
                         }
                     }
                 }
+                }
 
+                section("downloads") {
                 if (downloads != null) item {
                     Section(
                         "Downloads", col,
@@ -329,7 +358,9 @@ fun DashboardScreen(
                         }
                     }
                 }
+                }
 
+                section("requests") {
                 if (requests != null) item {
                     val full = routes[Catalogue.FULL_REQUESTS]?.data?.let(Models::fullRequests)?.takeIf { it.isNotEmpty() }
                     val rows = (full ?: requests.items.filter { it.hasTitle || it.pending || it.failed }).take(5)
@@ -387,7 +418,9 @@ fun DashboardScreen(
                         }
                     }
                 }
+                }
 
+                section("upcoming") {
                 if (calendar != null) item {
                     val full = routes[Catalogue.FULL_CALENDAR]?.data?.let(Models::fullCalendar)
                     val (upcoming, missed) = Models.splitReleases(full ?: calendar.items)
@@ -434,7 +467,9 @@ fun DashboardScreen(
                         }
                     }
                 }
+                }
 
+                section("widgets") {
                 if (extras.isNotEmpty()) {
                     item {
                         Text(
@@ -451,6 +486,8 @@ fun DashboardScreen(
                         }
                     }
                 }
+                }
+                dev.nerdytech.jellyglance.data.HomeLayout.visible(settings.homeLayout).forEach { id -> blocks[id]?.invoke(this) }
                 item {
                     TextButton(onClick = onBrowse, modifier = col) {
                         Icon(Icons.Rounded.Widgets, null)
@@ -466,7 +503,7 @@ fun DashboardScreen(
 }
 
 @Composable
-private fun Header(health: Models.Health?, issueCount: Int, offline: Boolean, host: String, modifier: Modifier, onHealth: () -> Unit) {
+private fun Header(health: Models.Health?, issueCount: Int, offline: Boolean, host: String, modifier: Modifier, onHealth: () -> Unit, onSearch: () -> Unit = {}) {
     val brand = LocalBrand.current
     val greeting = when (LocalTime.now().hour) { in 5..11 -> "Good morning"; in 12..17 -> "Good afternoon"; else -> "Good evening" }
     Column(modifier.padding(top = 8.dp)) {
@@ -474,6 +511,7 @@ private fun Header(health: Models.Health?, issueCount: Int, offline: Boolean, ho
             Image(painterResource(R.drawable.jelly_logo), contentDescription = null, modifier = Modifier.size(40.dp))
             Spacer(Modifier.width(8.dp))
             Box(Modifier.weight(1f)) { dev.nerdytech.jellyglance.ui.components.Wordmark(26.dp) }
+            androidx.compose.material3.IconButton(onClick = onSearch) { Icon(Icons.Rounded.Search, "Search everything") }
             val (color, label) = when {
                 offline -> MaterialTheme.colorScheme.outline to "Offline"
                 health == null -> MaterialTheme.colorScheme.outline to "Checking"

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "Europe/London",
+  "platformCommit": "enabled",
+  "dependencyDashboard": true,
+  "prConcurrentLimit": 10,
+  "prHourlyLimit": 0,
+  "semanticCommits": "enabled",
+  "enabledManagers": [
+    "gradle",
+    "gradle-wrapper",
+    "github-actions"
+  ],
+  "packageRules": [
+    {
+      "matchManagers": ["gradle", "gradle-wrapper"],
+      "addLabels": ["dependencies", "android"],
+      "semanticCommitType": "chore",
+      "semanticCommitScope": "deps"
+    },
+    {
+      "description": "Group AndroidX and Compose so their versions move together.",
+      "matchManagers": ["gradle"],
+      "matchPackageNames": ["androidx.**", "org.jetbrains.kotlin**", "com.android.**"],
+      "groupName": "android-toolchain"
+    },
+    {
+      "description": "AGP, Kotlin and Gradle majors need a real build check before merging.",
+      "matchManagers": ["gradle", "gradle-wrapper"],
+      "matchUpdateTypes": ["major"],
+      "addLabels": ["breaking"],
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "addLabels": ["dependencies", "github-actions"],
+      "pinDigests": true,
+      "semanticCommitType": "chore",
+      "semanticCommitScope": "ci"
+    },
+    {
+      "description": "Look up aquasecurity/trivy-action tags over plain Git. The aquasecurity org has a GitHub IP allow list that rejects GitHub App tokens on the API.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["aquasecurity/trivy-action"],
+      "overrideDatasource": "git-tags",
+      "overridePackageName": "https://github.com/aquasecurity/trivy-action"
+    },
+    {
+      "description": "Skip ossf/scorecard-action v2.6.0: its image manifest no longer exists.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["ossf/scorecard-action"],
+      "allowedVersions": "!/^v?2\\.6\\.0$/"
+    }
+  ]
+}

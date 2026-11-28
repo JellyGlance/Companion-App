@@ -43,11 +43,16 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         private set
     lateinit var parity: dev.nerdytech.jellyglance.data.Parity
         private set
+    /** Last result per screen section, so reopening a screen shows data at once while it refreshes. */
+    val memo = java.util.concurrent.ConcurrentHashMap<String, Any>()
+    lateinit var live: dev.nerdytech.jellyglance.data.LiveUpdates
+        private set
 
     override fun onCreate() {
         super.onCreate()
         instance = this
         settings = SettingsStore(this)
+        dev.nerdytech.jellyglance.data.CrashReporter.install(this) { settings.value }
         api = JellyGlanceApi({ settings.value }, onSessionRejected = {
             settings.update { it.copy(sessionToken = "", sessionExp = 0, sessionExpired = true) }
         })
@@ -62,6 +67,7 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         extras = dev.nerdytech.jellyglance.data.Extras(api)
         requestAdmin = dev.nerdytech.jellyglance.data.RequestAdmin(api)
         parity = dev.nerdytech.jellyglance.data.Parity(api)
+        live = dev.nerdytech.jellyglance.data.LiveUpdates({ settings.value }, repository)
         jellyfin = dev.nerdytech.jellyglance.data.JellyfinRemote({ settings.value }) {
             runCatching { android.provider.Settings.Global.getString(contentResolver, android.provider.Settings.Global.DEVICE_NAME) }.getOrNull()
         }

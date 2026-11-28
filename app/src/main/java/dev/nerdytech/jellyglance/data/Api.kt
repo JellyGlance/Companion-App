@@ -157,6 +157,7 @@ class JellyGlanceApi(
                 if (method == "GET") throw ApiException(ApiException.Kind.NOT_JSON) else null
             }
         } catch (e: ApiException) {
+            CrashReporter.note("$method ${route.substringBefore('?')} -> ${e.kind}${e.detail.takeIf { it.isNotBlank() }?.let { ": " + it.take(120) } ?: ""}")
             throw e
         } catch (e: SSLException) {
             throw ApiException(ApiException.Kind.TLS, e.message ?: "")

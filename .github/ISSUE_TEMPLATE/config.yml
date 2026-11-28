@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: JellyGlance documentation
+    url: https://docs.jellyglance.com/
+    about: Installation, integrations and operations guides for the JellyGlance server.
+  - name: JellyGlance server issues
+    url: https://github.com/JellyGlance/Server/issues/new/choose
+    about: Something wrong in JellyGlance itself (the web dashboard or its data), not this Android app.
+  - name: JellyGlance Discord
+    url: https://discord.gg/dMGhv8j2kx
+    about: Ask questions or talk through a setup before opening an issue.

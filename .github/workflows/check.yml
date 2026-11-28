@@ -1,0 +1,269 @@
+name: JellyGlance Check Bot
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  schedule:
+    # Mondays 06:00 UTC: catch bitrot / dependency / tooling drift
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  quality:
+    name: "JellyGlance Check Bot · Quality"
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Setup Java
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Validate Gradle wrapper
+        uses: gradle/actions/wrapper-validation@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+
+      - name: Android lint
+        run: ./gradlew lintDebug --console=plain
+
+      - name: Unit tests
+        run: ./gradlew testDebugUnitTest --console=plain
+
+      - name: Debug build
+        run: ./gradlew assembleDebug --console=plain
+
+      - name: Upload lint report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: lint-report
+          path: app/build/reports/lint-results-debug.html
+          if-no-files-found: ignore
+
+      - name: Quality summary
+        if: always()
+        run: |
+          {
+            echo "## Quality"
+            echo "- Gradle wrapper validation, Android lint, unit tests, debug build"
+            echo "- Result: **${{ job.status }}**"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  secrets:
+    name: "JellyGlance Security Bot · Secrets"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Scan for secrets (Gitleaks)
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          range="${HEAD_SHA}"
+          if [ -n "${BASE_SHA}" ]; then range="${BASE_SHA}..${HEAD_SHA}"; fi
+          docker run --rm -u "$(id -u):$(id -g)" -v "${PWD}:/repo" -w /repo \
+            ghcr.io/gitleaks/gitleaks:v8.30.1 \
+            git /repo --log-opts="${range}" --redact --no-banner --exit-code 1
+
+      - name: Block tracked signing keys and credential files
+        run: |
+          set -euo pipefail
+          # The release keystore and its passwords live only in repo secrets.
+          blocked="$(
+            git ls-files \
+              | grep -E '(^|/)\.env($|\.)|credentials\.json|(^|/)id_rsa$|(^|/)id_ed25519$|\.pem$|\.p12$|\.pfx$|\.jks$|\.keystore$|(^|/)keystore\.properties$|(^|/)local\.properties$|google-services\.json$' \
+              | grep -Ev '(^|/)\.env\.example$|(^|/)\.env\.sample$|(^|/)\.env\.template$' \
+              || true
+          )"
+          if [ -n "$blocked" ]; then
+            echo "::error::Tracked secret-like files are not allowed:"
+            echo "$blocked"
+            exit 1
+          fi
+          echo "No tracked keystores, env or credential files found."
+
+      - name: Secrets summary
+        if: always()
+        run: |
+          {
+            echo "## Secrets"
+            echo "- Gitleaks history/diff scan"
+            echo "- Tracked keystore / env / credential path guard"
+            echo "- Result: **${{ job.status }}**"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  security:
+    name: "JellyGlance Security Bot · Security"
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Mint JellyGlance Security Bot token
+        id: bot
+        uses: ./.github/actions/mint-bot-token
+        with:
+          bot-name: JellyGlance Security Bot
+          app-id: ${{ secrets.SECURITY_BOT_APP_ID }}
+          private-key: ${{ secrets.SECURITY_BOT_PRIVATE_KEY }}
+
+      - name: Dependency review
+        if: github.event_name == 'pull_request'
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          fail-on-severity: high
+          # Fork PRs get a read-only token, so posting the summary comment would 403.
+          comment-summary-in-pr: ${{ (github.event.pull_request.head.repo.full_name == github.repository) && 'always' || 'never' }}
+          repo-token: ${{ steps.bot.outputs.token }}
+
+      - name: Filesystem vulnerability scan (Trivy)
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          severity: CRITICAL,HIGH
+          exit-code: "1"
+          ignore-unfixed: true
+          scanners: vuln
+          skip-dirs: .git,build,app/build,dist,tools
+          format: table
+
+      - name: Security summary
+        if: always()
+        run: |
+          {
+            echo "## Security"
+            echo "- Dependency review (PRs), Trivy filesystem scan (HIGH/CRITICAL)"
+            echo "- Actor: JellyGlance Security Bot (app=${{ steps.bot.outputs.using-bot }})"
+            echo "- Result: **${{ job.status }}**"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  report:
+    name: "JellyGlance Check Bot · Report"
+    needs:
+      - quality
+      - secrets
+      - security
+    # Fork PRs get a read-only token and no secrets, so only same-repo PRs get the comment.
+    if: >-
+      always() && github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: ./.github/actions/mint-bot-token
+        with:
+          bot-name: JellyGlance Check Bot
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
+      - name: Post PR validation report
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        env:
+          QUALITY: ${{ needs.quality.result }}
+          SECRETS: ${{ needs.secrets.result }}
+          SECURITY: ${{ needs.security.result }}
+          USING_BOT: ${{ steps.bot.outputs.using-bot }}
+        with:
+          github-token: ${{ steps.bot.outputs.token }}
+          script: |
+            const needs = { Quality: process.env.QUALITY, Secrets: process.env.SECRETS, Security: process.env.SECURITY };
+            const icon = (r) => ({ success: '✅', failure: '❌', cancelled: '⏹️', skipped: '⏭️' }[r] || '❓');
+            const rows = Object.entries(needs).map(([n, r]) => `| ${n} | ${icon(r)} \`${r}\` |`).join('\n');
+            const failed = Object.values(needs).includes('failure');
+            const cancelled = Object.values(needs).includes('cancelled');
+            const overall = failed ? 'FAILED' : cancelled ? 'CANCELLED' : 'PASSED';
+            const overallIcon = failed ? '❌' : cancelled ? '⏹️' : '✅';
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const sha = context.payload.pull_request?.head?.sha || context.sha;
+            const body = [
+              '<!-- jellyglance-check-report -->',
+              `## ${overallIcon} JellyGlance checks · \`${overall}\``,
+              '',
+              '| Check | Result |',
+              '| --- | --- |',
+              rows,
+              '',
+              `- Commit: \`${sha.slice(0, 7)}\``,
+              `- Run: [View details](${runUrl})`,
+              '',
+              process.env.USING_BOT === 'true'
+                ? '_Posted by **JellyGlance Check Bot**._'
+                : '_Posted by github-actions[bot] (configure CHECK_BOT_APP_ID / CHECK_BOT_PRIVATE_KEY to use JellyGlance Check Bot)._',
+            ].join('\n');
+            await core.summary.addRaw(body).write();
+            const prNumber = context.payload.pull_request?.number;
+            if (prNumber) {
+              await github.rest.issues.createComment({ owner: context.repo.owner, repo: context.repo.repo, issue_number: prNumber, body });
+            }
+
+  notify-secrets:
+    name: "Discord · Secrets failure"
+    needs: [secrets]
+    if: always() && needs.secrets.result == 'failure'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+
+      - name: Notify Discord
+        env:
+          DISCORD_EVENT_TYPE: secrets
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_SECURITY_WEBHOOK || secrets.DISCORD_CI_WEBHOOK }}
+          WORKFLOW_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+          SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number || '' }}
+          PR_URL: ${{ github.event.pull_request.html_url || '' }}
+        run: |
+          if [ -z "${DISCORD_WEBHOOK_URL}" ]; then
+            echo "::warning::No Discord security webhook set. Skipping."
+            exit 0
+          fi
+          node .github/scripts/discord-notify.mjs || echo "::warning::Discord notification failed."

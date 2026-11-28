@@ -1,0 +1,53 @@
+# Path-based PR labels (actions/labeler v5+)
+docs:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+          - "README*"
+
+ui:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/src/main/java/**/ui/**"
+          - "app/src/main/res/drawable*/**"
+          - "app/src/main/res/font/**"
+
+data:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/src/main/java/**/data/**"
+
+android:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/src/main/AndroidManifest.xml"
+          - "app/src/main/res/xml/**"
+          - "app/src/main/res/values*/**"
+          - "app/src/main/java/**/widget/**"
+          - "app/src/main/java/**/work/**"
+          - "app/src/main/java/**/tile/**"
+          - "**/*.gradle.kts"
+          - "gradle/**"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.gradle.kts"
+          - "gradle/wrapper/**"
+          - "gradle/*.toml"
+
+security:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*Auth*"
+          - "**/*auth*"
+          - "**/Updater*"
+          - "**/network_security_config.xml"
+          - ".github/workflows/security.yml"
+          - ".github/workflows/scorecard.yml"
+          - "SECURITY.md"

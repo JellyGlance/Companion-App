@@ -101,9 +101,9 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
     val snackbar = remember { SnackbarHostState() }
     val brand = LocalBrand.current
     var userId by remember { mutableStateOf(settings.sessionUserId) }
-    var lists by remember { mutableStateOf<MyLists?>(null) }
-    var forYou by remember { mutableStateOf<ForYou?>(null) }
-    var achievements by remember { mutableStateOf<Achievements?>(null) }
+    var lists by remember { mutableStateOf<MyLists?>(vm.cached("me-lists")) }
+    var forYou by remember { mutableStateOf<ForYou?>(vm.cached("me-foryou")) }
+    var achievements by remember { mutableStateOf<Achievements?>(vm.cached("me-achievements")) }
     var error by remember { mutableStateOf<String?>(null) }
     var reload by remember { mutableIntStateOf(0) }
     var refreshing by remember { mutableStateOf(false) }
@@ -124,11 +124,11 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
     LaunchedEffect(userId, reload) {
         if (userId.isBlank()) return@LaunchedEffect
         launch {
-            runCatching { vm.me.lists(userId) }.onSuccess { lists = it; error = null }
+            runCatching { vm.me.lists(userId) }.onSuccess { lists = it; error = null; vm.cache("me-lists", it) }
                 .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
         }
-        launch { runCatching { vm.me.forYou(userId) }.onSuccess { forYou = it } }
-        launch { runCatching { vm.me.achievements(userId, year) }.onSuccess { achievements = it } }
+        launch { runCatching { vm.me.forYou(userId) }.onSuccess { forYou = it; vm.cache("me-foryou", it) } }
+        launch { runCatching { vm.me.achievements(userId, year) }.onSuccess { achievements = it; vm.cache("me-achievements", it) } }
         vm.refreshAsync(listOf(Catalogue.FULL_REQUESTS, Catalogue.FULL_CALENDAR, Catalogue.NOW_PLAYING, Catalogue.LIVE_SESSIONS))
     }
 

@@ -140,7 +140,7 @@ fun ActivityFeed(vm: AppViewModel, open: (String) -> Unit, openItem: (String, St
                 horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
             ) {
                 val col = Modifier.widthIn(max = 720.dp).fillMaxWidth()
-                item { Box(col.padding(top = 16.dp)) { androidx.compose.material3.ProvideTextStyle(MaterialTheme.typography.headlineMedium) { BrandTitle("Activity") } } }
+                item { Box(col.padding(top = 16.dp)) { androidx.compose.material3.ProvideTextStyle(MaterialTheme.typography.headlineMedium) { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_activity)) } } }
                 item {
                     Row(col, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                         Tile(watch?.let { Fields.fmtDuration(it.secondsToday) } ?: "–", "Watched today", Modifier.weight(1f))

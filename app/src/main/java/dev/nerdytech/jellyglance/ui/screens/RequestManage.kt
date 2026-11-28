@@ -146,7 +146,7 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
     val isAdmin = settings.sessionRole in setOf("Owner", "Admin")
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
-    var queue by remember { mutableStateOf<RequestQueue?>(null) }
+    var queue by remember { mutableStateOf<RequestQueue?>(vm.cached("requests-queue")) }
     var error by remember { mutableStateOf<String?>(null) }
     var refreshing by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
@@ -163,7 +163,7 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
     var confirm by remember { mutableStateOf<Pair<String, List<ManagedRequest>>?>(null) }
 
     suspend fun load() {
-        runCatching { vm.requestAdmin.queue() }.onSuccess { queue = it; error = null }.onFailure { error = it.friendly() }
+        runCatching { vm.requestAdmin.queue() }.onSuccess { queue = it; error = null; vm.cache("requests-queue", it) }.onFailure { error = it.friendly() }
     }
     LaunchedEffect(Unit) { while (true) { load(); delay(maxOf(settings.refreshSeconds, 60) * 1000L) } }
 
@@ -223,6 +223,7 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
     }
     val pendingAll = all.filter { it.pending }
     val pickedItems = all.filter { it.key in picked }
+    val wide = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp >= 840
 
     Scaffold(
         modifier = modifier,
@@ -258,10 +259,13 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
             }
         },
     ) { pad ->
+        // Tablets: list on the left, the selected request's details on the right.
+        Row(Modifier.fillMaxSize().padding(bottom = pad.calculateBottomPadding())) {
+        Box(Modifier.weight(1f)) {
         PullToRefreshBox(
             isRefreshing = refreshing,
             onRefresh = { scope.launch { refreshing = true; load(); refreshing = false } },
-            modifier = Modifier.fillMaxSize().padding(bottom = pad.calculateBottomPadding()),
+            modifier = Modifier.fillMaxSize(),
         ) {
             LazyColumn(
                 contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 24.dp),
@@ -277,7 +281,7 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
                                 Icon(Icons.Rounded.ErrorOutline, null, tint = Alert)
                                 Spacer(Modifier.width(10.dp))
                                 Text(e, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
-                                TextButton(onClick = { scope.launch { load() } }) { Text("Retry") }
+                                TextButton(onClick = { scope.launch { load() } }) { Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.retry)) }
                             }
                         }
                     }
@@ -362,9 +366,30 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
                 }
             }
         }
+        }
+        if (wide) {
+            androidx.compose.material3.VerticalDivider()
+            Box(Modifier.weight(1f).fillMaxSize()) {
+                val r = open
+                if (r == null) Text(
+                    "Select a request to see its details.", style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.align(Alignment.Center),
+                ) else androidx.compose.runtime.key(r.key) {
+                    RequestSheet(
+                        vm, r, isAdmin && queue?.readOnly != true, busy,
+                        onDismiss = { open = null },
+                        onAction = { a -> if (a == "decline") confirm = "decline" to listOf(r) else runOne(r, a) },
+                        onEdit = { editing = r },
+                        openItem = { id -> openItem(id, r.title) },
+                        asPane = true,
+                    )
+                }
+            }
+        }
+        }
     }
 
-    open?.let { r ->
+    if (!wide) open?.let { r ->
         RequestSheet(
             vm, r, isAdmin && queue?.readOnly != true, busy,
             onDismiss = { open = null },
@@ -496,13 +521,13 @@ private fun seasonLabel(status: Int) = when (status) { 1 -> "Pending"; 2 -> "App
 @Composable
 private fun RequestSheet(
     vm: AppViewModel, initial: ManagedRequest, canManage: Boolean, busy: Boolean,
-    onDismiss: () -> Unit, onAction: (String) -> Unit, onEdit: () -> Unit, openItem: (String) -> Unit,
+    onDismiss: () -> Unit, onAction: (String) -> Unit, onEdit: () -> Unit, openItem: (String) -> Unit, asPane: Boolean = false,
 ) {
     val settings by vm.settings.collectAsStateWithLifecycle()
     var r by remember(initial.key) { mutableStateOf(initial) }
     LaunchedEffect(initial.key) { runCatching { vm.requestAdmin.detail(initial) }.onSuccess { r = it } }
     val ctx = LocalContext.current
-    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
+    val content: @Composable () -> Unit = {
         Column(Modifier.verticalScroll(rememberScrollState()).padding(bottom = 24.dp)) {
             if (r.backdropUrl != null) {
                 Box(Modifier.fillMaxWidth().height(170.dp).padding(horizontal = 16.dp).clip(RoundedCornerShape(18.dp))) {
@@ -578,10 +603,10 @@ private fun RequestSheet(
                 if (canManage && (r.pending || r.failed)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (r.pending) {
-                            Button(onClick = { onAction("approve") }, enabled = !busy, modifier = Modifier.weight(1f)) { Icon(Icons.Rounded.Check, null); Spacer(Modifier.width(6.dp)); Text("Approve") }
-                            OutlinedButton(onClick = { onAction("decline") }, enabled = !busy, modifier = Modifier.weight(1f)) { Icon(Icons.Rounded.Close, null, tint = Alert); Spacer(Modifier.width(6.dp)); Text("Decline") }
+                            Button(onClick = { onAction("approve") }, enabled = !busy, modifier = Modifier.weight(1f)) { Icon(Icons.Rounded.Check, null); Spacer(Modifier.width(6.dp)); Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.approve)) }
+                            OutlinedButton(onClick = { onAction("decline") }, enabled = !busy, modifier = Modifier.weight(1f)) { Icon(Icons.Rounded.Close, null, tint = Alert); Spacer(Modifier.width(6.dp)); Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.decline)) }
                         }
-                        if (r.failed) Button(onClick = { onAction("retry") }, enabled = !busy, modifier = Modifier.weight(1f)) { Icon(Icons.Rounded.Refresh, null); Spacer(Modifier.width(6.dp)); Text("Retry") }
+                        if (r.failed) Button(onClick = { onAction("retry") }, enabled = !busy, modifier = Modifier.weight(1f)) { Icon(Icons.Rounded.Refresh, null); Spacer(Modifier.width(6.dp)); Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.retry)) }
                     }
                     Spacer(Modifier.height(8.dp))
                 }
@@ -595,6 +620,8 @@ private fun RequestSheet(
             }
         }
     }
+    // On a tablet the details sit beside the list; on a phone they slide up as a sheet.
+    if (asPane) content() else ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) { content() }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -723,6 +750,7 @@ fun RequestRulesScreen(vm: AppViewModel, onBack: () -> Unit) {
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
     var people by remember { mutableStateOf<List<Pair<String, String>>>(emptyList()) }
+    val baseUrl = vm.settings.collectAsStateWithLifecycle().value.baseUrl
     LaunchedEffect(Unit) {
         runCatching { vm.requestAdmin.rules() }.onSuccess { rules = it.first; usage = it.second }.onFailure { error = it.friendly() }
         runCatching { vm.parity.people() }.onSuccess { people = it }
@@ -797,7 +825,7 @@ fun RequestRulesScreen(vm: AppViewModel, onBack: () -> Unit) {
                                 fun put(n: RequestRules.UserRule) = set(r.copy(users = r.users + (id to n)))
                                 Column {
                                     Row(verticalAlignment = Alignment.CenterVertically) {
-                                        Avatar(name, 26.dp, Models.userImageUrl(vm.settings.value.baseUrl, id)); Spacer(Modifier.width(10.dp))
+                                        Avatar(name, 26.dp, Models.userImageUrl(baseUrl, id)); Spacer(Modifier.width(10.dp))
                                         Column(Modifier.weight(1f)) {
                                             Text(name, style = MaterialTheme.typography.bodyLarge)
                                             Text(used?.let { "${it.movies} movies, ${it.tv} series this period" } ?: "Nothing requested this period", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)

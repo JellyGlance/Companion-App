@@ -1,0 +1,25 @@
+name: Companion App Feature Request
+description: Suggest something the Android app should do.
+title: "feat: "
+labels: ["enhancement", "needs triage"]
+assignees: ["Nerdy-Technician"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe the problem or the moment you wanted this.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work?
+  - type: dropdown
+    id: web
+    attributes:
+      label: Is this on the JellyGlance web dashboard already?
+      options:
+        - "Yes, the app should match it"
+        - "No, it's new"
+        - "Not sure"

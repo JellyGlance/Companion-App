@@ -19,7 +19,42 @@ data class ApiKeyRow(val name: String, val key: String, val scope: String, val l
 data class TaskLog(val id: String, val name: String, val type: String, val trigger: String, val result: String, val seconds: Int, val ranAt: String?, val lines: List<Pair<String, String>>)
 data class TrackedLibrary(val id: String, val name: String, val type: String, val tracked: Boolean)
 
+data class SeasonGap(val season: Int, val have: Int, val expected: Int?, val missing: Int, val missingNumbers: List<Int>, val fromNumbering: Boolean)
+data class SeriesGaps(val title: String, val seasons: List<SeasonGap>, val sonarrUrl: String?, val sonarrSearchUrl: String?)
+
 class Parity(private val api: JellyGlanceApi) {
+    /** JellyGlance's incomplete-seasons report, loaded once per session (it scans every series). */
+    @Volatile private var gapReport: List<SeriesGaps>? = null
+
+    suspend fun gapsFor(title: String, year: Int): SeriesGaps? {
+        val report = gapReport ?: run {
+            val m = api.get("/incomplete-seasons/report") as? Map<*, *> ?: emptyMap<Any, Any>()
+            m.maps("items").map { it ->
+                val links = it.m("links")
+                SeriesGaps(
+                    it.s("title") + "|" + it.s("year"),
+                    it.maps("seasons").map { g ->
+                        SeasonGap(
+                            g.n("season").toInt(), g.n("have").toInt(), g["expected"]?.let { (it as? Double)?.toInt() }, g.n("missing").toInt(),
+                            (g["missingNumbers"] as? List<*>)?.mapNotNull { (it as? Double)?.toInt() }.orEmpty(), g.s("source") == "numbering",
+                        )
+                    },
+                    links.s("sonarr").ifBlank { null }, links.s("sonarrSearch").ifBlank { null },
+                )
+            }.also { gapReport = it }
+        }
+        val name = title.substringBefore(" (").trim()
+        return report.firstOrNull { it.title.equals("$name|$year", true) } ?: report.firstOrNull { it.title.substringBefore('|').equals(name, true) }
+    }
+
+    /** Ask Sonarr/Radarr to search again for a title (what the web's "Retry grab" does). */
+    suspend fun searchAgain(title: String, mediaType: String, tmdb: String?, tvdb: String?) {
+        val body = JSONObject().put("title", title).put("mediaType", mediaType)
+        tmdb?.toIntOrNull()?.let { body.put("tmdb", it) }
+        tvdb?.toIntOrNull()?.let { body.put("tvdb", it) }
+        api.post("/api/retry-grab", body)
+    }
+
     private fun Map<*, *>.s(k: String): String = when (val v = this[k]) {
         is String -> v; is Double -> if (v % 1.0 == 0.0) v.toLong().toString() else v.toString(); is Boolean -> v.toString(); else -> ""
     }

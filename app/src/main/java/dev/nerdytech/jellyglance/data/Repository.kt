@@ -56,6 +56,12 @@ class Repository(private val api: JellyGlanceApi, private val cacheDir: java.io.
         return next
     }
 
+    /** Data pushed by the live socket (no request needed); keeps the same shape as a fetched route. */
+    fun push(route: String, data: Any?) {
+        val prev = _routes.value[route]
+        _routes.update { it + (route to RouteState(data, Fields.flatten(data), null, System.currentTimeMillis(), false, prev?.history ?: emptyMap())) }
+    }
+
     fun clear() {
         blocked.clear()
         _routes.value = emptyMap()

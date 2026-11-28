@@ -24,6 +24,15 @@ class MainActivity : FragmentActivity() {
 
     private val lockOn get() = (application as JellyGlanceApp).settings.value.appLock
 
+    /** The language picked in Settings > Appearance (empty = follow the phone / Android's per-app setting). */
+    override fun attachBaseContext(newBase: android.content.Context) {
+        val tag = newBase.getSharedPreferences("settings", MODE_PRIVATE).getString("language", "").orEmpty()
+        if (tag.isBlank()) return super.attachBaseContext(newBase)
+        val config = android.content.res.Configuration(newBase.resources.configuration)
+        config.setLocales(android.os.LocaleList.forLanguageTags(tag))
+        super.attachBaseContext(newBase.createConfigurationContext(config))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
@@ -35,6 +44,8 @@ class MainActivity : FragmentActivity() {
 
     override fun onStart() {
         super.onStart()
+        dev.nerdytech.jellyglance.work.SessionWatch.expireIfNeeded(this)
+        (application as JellyGlanceApp).live.start()
         // Lock again after more than 30 seconds away.
         if (lockOn && leftAt > 0 && SystemClock.elapsedRealtime() - leftAt > 30_000) locked.value = true
         if (locked.value) unlock()
@@ -42,7 +53,10 @@ class MainActivity : FragmentActivity() {
 
     override fun onStop() {
         super.onStop()
-        if (!isChangingConfigurations) leftAt = SystemClock.elapsedRealtime()
+        if (!isChangingConfigurations) {
+            leftAt = SystemClock.elapsedRealtime()
+            (application as JellyGlanceApp).live.stop()
+        }
     }
 
     private fun unlock() {
@@ -70,10 +84,13 @@ class MainActivity : FragmentActivity() {
             val text = listOfNotNull(intent.getStringExtra(Intent.EXTRA_SUBJECT), intent.getStringExtra(Intent.EXTRA_TEXT)).joinToString("\n")
             if (text.isNotBlank()) return TabRequest("share", share = text)
         }
+        intent?.getStringExtra(EXTRA_ITEM)?.let { return TabRequest("item", item = it, itemTitle = intent.getStringExtra(EXTRA_ITEM_TITLE).orEmpty()) }
         return intent?.getStringExtra(EXTRA_TAB)?.let { TabRequest(it) }
     }
 
     companion object {
         const val EXTRA_TAB = "tab"
+        const val EXTRA_ITEM = "item"
+        const val EXTRA_ITEM_TITLE = "itemTitle"
     }
 }

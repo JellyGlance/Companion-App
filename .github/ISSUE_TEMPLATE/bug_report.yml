@@ -1,0 +1,90 @@
+name: Companion App Bug Report
+description: Report something broken in the JellyGlance Companion Android app.
+title: "bug: "
+labels: ["bug", "needs triage"]
+assignees: ["Nerdy-Technician"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <p align="center">
+          <img src="https://raw.githubusercontent.com/JellyGlance/Server/main/.github/assets/full-logo-transparent.png" alt="JellyGlance" width="220">
+        </p>
+
+        Thanks for helping improve JellyGlance Companion. If the app crashed, open it again: it offers to attach the crash report to a new issue for you.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight checks
+      options:
+        - label: I have searched existing issues and did not find a duplicate.
+          required: true
+        - label: I am on the latest Companion release (Settings > About > App updates > Check now).
+          required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Sign-in / account
+        - Home
+        - Streams
+        - Requests
+        - Activity / Statistics
+        - Admin
+        - Title pages / Open in Jellyfin
+        - Widgets / Quick Settings tile
+        - Notifications
+        - Updates
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Requests
+        2. Tap Approve on a pending request
+        3. ...
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Companion version
+      description: Settings > About > App updates
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: server-version
+    attributes:
+      label: JellyGlance server version
+      placeholder: "1.4.3"
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: "Pixel 8, Android 15"
+    validations:
+      required: true
+
+  - type: textarea
+    id: crash
+    attributes:
+      label: Crash report or screenshots
+      description: Paste the crash report if the app offered one. Remove anything private first.
+      render: text

@@ -86,7 +86,7 @@ fun StreamsScreen(vm: AppViewModel, openItem: (String, String) -> Unit) {
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
             LargeTopAppBar(
-                title = { BrandTitle(if (streams.isEmpty()) "Streams" else "${streams.size} streaming") },
+                title = { BrandTitle(if (streams.isEmpty()) androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_streams) else "${streams.size} streaming") },
                 scrollBehavior = scroll,
             )
         },

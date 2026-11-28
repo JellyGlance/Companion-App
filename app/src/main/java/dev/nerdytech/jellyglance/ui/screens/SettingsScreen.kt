@@ -17,6 +17,8 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material3.FilterChip
@@ -47,6 +49,11 @@ import androidx.compose.material.icons.rounded.Dashboard
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Link
 import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.rounded.Translate
+import androidx.compose.material.icons.rounded.ViewAgenda
+import androidx.compose.material.icons.rounded.KeyboardArrowUp
+import androidx.compose.material.icons.rounded.KeyboardArrowDown
+import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Notifications
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Person
@@ -127,6 +134,7 @@ fun SettingsScreen(
             "alerts" -> vm.updateSettings { it.copy(alerts = true) }
             "streams" -> vm.updateSettings { it.copy(streamAlerts = true) }
             "requests" -> vm.updateSettings { it.copy(requestAlerts = true) }
+            "ready" -> vm.updateSettings { it.copy(readyAlerts = true) }
         }
         pendingToggle = null
     }
@@ -140,7 +148,7 @@ fun SettingsScreen(
             return
         }
         vm.updateSettings {
-            when (which) { "alerts" -> it.copy(alerts = on); "requests" -> it.copy(requestAlerts = on); else -> it.copy(streamAlerts = on) }
+            when (which) { "alerts" -> it.copy(alerts = on); "requests" -> it.copy(requestAlerts = on); "ready" -> it.copy(readyAlerts = on); else -> it.copy(streamAlerts = on) }
         }
         if (on) SyncWorker.runNow(ctx)
     }
@@ -283,6 +291,7 @@ fun SettingsScreen(
                     if (settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")) {
                         Toggle("New requests", "Approve or decline right from the notification", settings.requestAlerts) { enableNotifications("requests", it) }
                     }
+                    if (settings.signedIn) Toggle("Ready to watch", "When something you requested is in Jellyfin", settings.readyAlerts) { enableNotifications("ready", it) }
                     Spacer(Modifier.height(8.dp))
                     Text("Check every", style = MaterialTheme.typography.bodyLarge)
                     Text("Android runs background checks at most every 15 minutes", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -297,6 +306,76 @@ fun SettingsScreen(
                         }
                     }
                 }
+            }
+
+            if (page == "appearance") item {
+                // Languages the app has translations for (shared with the web dashboard).
+                val languages = listOf("" to "Follow the phone") + listOf(
+                    "ar", "az", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu",
+                    "id", "it", "ja", "kn", "ko", "lt", "lv", "ml", "mr", "ms", "nb", "ne", "nl", "pa", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk",
+                    "sl", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh-CN", "zh-TW",
+                ).map { tag -> tag to java.util.Locale.forLanguageTag(tag).let { it.getDisplayName(it).replaceFirstChar { c -> c.uppercase() } } }
+                var picking by remember { mutableStateOf(false) }
+                SectionHeader(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.language), Modifier.padding(top = 12.dp))
+                Group {
+                    PageRow(Icons.Rounded.Translate, androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.language), languages.firstOrNull { it.first == settings.language }?.second ?: settings.language) { picking = true }
+                    Text(
+                        "Tabs, page titles and common buttons use the JellyGlance web translations; the rest of the app is English for now.",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp),
+                    )
+                }
+                if (picking) AlertDialog(
+                    onDismissRequest = { picking = false },
+                    title = { Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.language)) },
+                    text = {
+                        Column(Modifier.heightIn(max = 420.dp).verticalScroll(rememberScrollState())) {
+                            languages.forEach { (tag, name) ->
+                                Row(
+                                    Modifier.fillMaxWidth().clickable {
+                                        picking = false
+                                        vm.updateSettings { it.copy(language = tag) }
+                                        (ctx as? android.app.Activity)?.recreate()
+                                    }.padding(vertical = 10.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                ) {
+                                    androidx.compose.material3.RadioButton(selected = settings.language == tag, onClick = null)
+                                    Spacer(Modifier.width(10.dp))
+                                    Text(name)
+                                }
+                            }
+                        }
+                    },
+                    confirmButton = { TextButton(onClick = { picking = false }) { Text("Close") } },
+                )
+            }
+
+            if (page == "home") item {
+                val entries = dev.nerdytech.jellyglance.data.HomeLayout.entries(settings.homeLayout)
+                fun save(list: List<Pair<String, Boolean>>) = vm.updateSettings { it.copy(homeLayout = dev.nerdytech.jellyglance.data.HomeLayout.encode(list)) }
+                SectionHeader("Sections", Modifier.padding(top = 12.dp))
+                Text(
+                    "Turn sections on or off and move them up or down. Some only show when signed in as an admin.",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 4.dp, vertical = 4.dp),
+                )
+                Group {
+                    entries.forEachIndexed { i, (id, on) ->
+                        val info = dev.nerdytech.jellyglance.data.HomeLayout.title(id) ?: return@forEachIndexed
+                        Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Text(info.title, style = MaterialTheme.typography.bodyLarge, color = if (on) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text(info.about, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
+                            androidx.compose.material3.IconButton(onClick = { save(entries.toMutableList().apply { add(i - 1, removeAt(i)) }) }, enabled = i > 0) {
+                                Icon(Icons.Rounded.KeyboardArrowUp, "Move ${info.title} up")
+                            }
+                            androidx.compose.material3.IconButton(onClick = { save(entries.toMutableList().apply { add(i + 1, removeAt(i)) }) }, enabled = i < entries.lastIndex) {
+                                Icon(Icons.Rounded.KeyboardArrowDown, "Move ${info.title} down")
+                            }
+                            Switch(checked = on, onCheckedChange = { v -> save(entries.toMutableList().apply { this[i] = id to v }) })
+                        }
+                    }
+                }
+                TextButton(onClick = { vm.updateSettings { it.copy(homeLayout = emptyList()) } }, enabled = settings.homeLayout.isNotEmpty()) { Text("Reset to default") }
             }
 
             if (page == "security") item {
@@ -317,6 +396,21 @@ fun SettingsScreen(
                     "The app can stop streams and approve requests, so a lock is worth it on a shared phone or tablet.",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 4.dp, vertical = 8.dp),
                 )
+                SectionHeader("Crash reports", Modifier.padding(top = 12.dp))
+                Group {
+                    Toggle(
+                        "Offer to send crash reports",
+                        "If the app crashes, keep a report on this phone and ask next time whether to post it on GitHub. Nothing is sent automatically.",
+                        settings.crashReports,
+                    ) { on -> vm.updateSettings { it.copy(crashReports = on) } }
+                    val clip = androidx.compose.ui.platform.LocalClipboardManager.current
+                    Action(Icons.Rounded.ContentCopy, "Copy diagnostics") {
+                        val text = (listOf(dev.nerdytech.jellyglance.data.CrashReporter.deviceSummary(), "", "Recent errors:") +
+                            dev.nerdytech.jellyglance.data.CrashReporter.recentErrors().ifEmpty { listOf("none") }).joinToString("\n")
+                        clip.setText(androidx.compose.ui.text.AnnotatedString(text))
+                        android.widget.Toast.makeText(ctx, "Diagnostics copied", android.widget.Toast.LENGTH_SHORT).show()
+                    }
+                }
             }
 
             if (page == "appearance") item {
@@ -474,6 +568,10 @@ private val PAGES = listOf(
     },
     SettingsPage("notifications", "Notifications", Icons.Rounded.Notifications) { s ->
         listOfNotNull("Alerts".takeIf { s.alerts }, "New streams".takeIf { s.streamAlerts }).joinToString(" & ").ifBlank { "Off" } + " · every ${s.alertMinutes} min"
+    },
+    SettingsPage("home", "Home layout", Icons.Rounded.ViewAgenda) { s ->
+        val hidden = dev.nerdytech.jellyglance.data.HomeLayout.entries(s.homeLayout).count { !it.second }
+        if (s.homeLayout.isEmpty()) "Default order" else if (hidden > 0) "Custom · $hidden hidden" else "Custom order"
     },
     SettingsPage("security", "Privacy & security", Icons.Rounded.Lock) { if (it.appLock) "App lock on" else "App lock off" },
     SettingsPage("dashboard", "Dashboard & widget", Icons.Rounded.Dashboard) { "${it.dashboard.size} pinned widgets" },

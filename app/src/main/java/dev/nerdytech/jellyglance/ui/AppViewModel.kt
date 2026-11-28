@@ -153,8 +153,9 @@ class AppViewModel : ViewModel() {
     fun requestsChanged() = refreshAsync(listOf(route("requests"), Catalogue.FULL_REQUESTS))
 
     fun saveSession(baseUrl: String, s: dev.nerdytech.jellyglance.data.Auth.Session) = updateSettings {
+        dev.nerdytech.jellyglance.work.SessionWatch.signedIn(app)
         it.copy(baseUrl = baseUrl, sessionToken = s.token, sessionUser = s.user, sessionRole = s.role, sessionExp = s.exp, sessionExpired = false, sessionUserId = s.userId)
-    }.also { syncTheme() }
+    }.also { syncTheme(); app.live.start() }
 
     val me get() = app.me
     val insights get() = app.insights
@@ -163,6 +164,12 @@ class AppViewModel : ViewModel() {
     val jellyfin get() = app.jellyfin
     val requestAdmin get() = app.requestAdmin
     val parity get() = app.parity
+
+    /** Cached screen data (see JellyGlanceApp.memo); keyed per signed-in user. */
+    @Suppress("UNCHECKED_CAST")
+    fun <T> cached(key: String): T? = app.memo[settings.value.sessionUser + "|" + key] as? T
+    fun cache(key: String, value: Any?) { if (value != null) app.memo[settings.value.sessionUser + "|" + key] = value }
+    fun clearCache() = app.memo.clear()
 
     /** Text another app shared to us (a title or link to request). */
     var sharedText: String? = null
@@ -205,7 +212,7 @@ class AppViewModel : ViewModel() {
         }
     }
 
-    fun signOutAccount() = updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false) }
+    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false) } }
 
     fun signOut() {
         app.settings.clearServer()

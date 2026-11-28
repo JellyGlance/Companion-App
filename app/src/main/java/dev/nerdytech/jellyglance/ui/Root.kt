@@ -40,6 +40,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import dev.nerdytech.jellyglance.data.Catalogue
 import dev.nerdytech.jellyglance.ui.screens.ShareScreen
+import dev.nerdytech.jellyglance.ui.screens.SearchScreen
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.ui.screens.RequestRulesScreen
 import dev.nerdytech.jellyglance.ui.screens.ActivityScreen
@@ -70,22 +71,22 @@ import dev.nerdytech.jellyglance.ui.screens.UpcomingScreen
 import dev.nerdytech.jellyglance.ui.theme.JellyGlanceTheme
 import dev.nerdytech.jellyglance.ui.theme.ThemePresets
 
-data class TabRequest(val tab: String, val at: Long = System.nanoTime(), val share: String? = null)
+data class TabRequest(val tab: String, val at: Long = System.nanoTime(), val share: String? = null, val item: String? = null, val itemTitle: String = "")
 
-private data class Tab(val route: String, val label: String, val icon: ImageVector)
+private data class Tab(val route: String, @androidx.annotation.StringRes val label: Int, val icon: ImageVector)
 
 private val tabs = listOf(
-    Tab("dashboard", "Home", Icons.Rounded.Dashboard),
-    Tab("streams", "Streams", Icons.Rounded.PlayCircle),
-    Tab("requests", "Requests", Icons.Rounded.Inbox),
-    Tab("activity", "Activity", Icons.Rounded.BarChart),
-    Tab("settings", "Settings", Icons.Rounded.Settings),
+    Tab("dashboard", dev.nerdytech.jellyglance.R.string.tab_home, Icons.Rounded.Dashboard),
+    Tab("streams", dev.nerdytech.jellyglance.R.string.tab_streams, Icons.Rounded.PlayCircle),
+    Tab("requests", dev.nerdytech.jellyglance.R.string.tab_requests, Icons.Rounded.Inbox),
+    Tab("activity", dev.nerdytech.jellyglance.R.string.tab_activity, Icons.Rounded.BarChart),
+    Tab("settings", dev.nerdytech.jellyglance.R.string.tab_settings, Icons.Rounded.Settings),
 )
 
 /** Signed-in accounts get My Glance in place of the Settings tab (Settings opens from its gear). */
-private val accountTabs = tabs.dropLast(1) + Tab("me", "Me", Icons.Rounded.AccountCircle)
+private val accountTabs = tabs.dropLast(1) + Tab("me", dev.nerdytech.jellyglance.R.string.tab_me, Icons.Rounded.AccountCircle)
 /** Owners and admins also get the server admin hub, just before Me. */
-private val adminTabs = tabs.dropLast(1) + Tab("admin", "Admin", Icons.Rounded.AdminPanelSettings) + Tab("me", "Me", Icons.Rounded.AccountCircle)
+private val adminTabs = tabs.dropLast(1) + Tab("admin", dev.nerdytech.jellyglance.R.string.tab_admin, Icons.Rounded.AdminPanelSettings) + Tab("me", dev.nerdytech.jellyglance.R.string.tab_me, Icons.Rounded.AccountCircle)
 
 @Composable
 fun JellyGlanceRoot(startTab: TabRequest? = null, vm: AppViewModel = viewModel(), locked: Boolean = false, onUnlock: () -> Unit = {}) {
@@ -95,6 +96,7 @@ fun JellyGlanceRoot(startTab: TabRequest? = null, vm: AppViewModel = viewModel()
         // Surface supplies onBackground as the default content colour for screens without a Scaffold.
         Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
             androidx.compose.runtime.LaunchedEffect(settings.signedIn) { vm.discoverJellyfinUrl() }
+            if (!locked && settings.crashReports) dev.nerdytech.jellyglance.ui.screens.CrashPrompt()
             androidx.compose.runtime.CompositionLocalProvider(dev.nerdytech.jellyglance.ui.components.LocalJellyfinUrl provides settings.jellyfinUrl) {
                 when {
                     locked -> dev.nerdytech.jellyglance.ui.screens.LockScreen(onUnlock)
@@ -126,6 +128,8 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
         val bar = when { isAdmin -> adminTabs; settingsNow.signedIn -> accountTabs; else -> tabs }
         LaunchedEffect(startTab) {
             if (startTab?.share != null) { vm.sharedText = startTab.share; nav.navigate("share"); return@LaunchedEffect }
+            if (startTab?.tab == "signin") { nav.navigate("signin"); return@LaunchedEffect }
+            if (startTab?.item != null) { nav.navigate("item/" + Uri.encode(startTab.item) + "?title=" + Uri.encode(startTab.itemTitle)); return@LaunchedEffect }
             startTab?.tab?.takeIf { t -> (tabs + adminTabs).any { it.route == t } }?.let { goTab(it) }
         }
 
@@ -150,7 +154,7 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                                 },
                                 label = {
                                     Text(
-                                        tab.label, maxLines = 1, softWrap = false,
+                                        androidx.compose.ui.res.stringResource(tab.label), maxLines = 1, softWrap = false,
                                         style = if (bar.size > 5) MaterialTheme.typography.labelSmall else MaterialTheme.typography.labelMedium,
                                     )
                                 },
@@ -175,7 +179,7 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                                 BadgedBox(badge = { Badge { Text(Fields.fmtNum(streamCount.toDouble())) } }) { Icon(tab.icon, null) }
                             } else Icon(tab.icon, null)
                         },
-                        label = { Text(tab.label, maxLines = 1) },
+                        label = { Text(androidx.compose.ui.res.stringResource(tab.label), maxLines = 1) },
                     )
                 }
                 androidx.compose.foundation.layout.Spacer(Modifier.weight(1f))
@@ -185,7 +189,7 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                 enterTransition = { fadeIn() }, exitTransition = { fadeOut() },
             ) {
                 composable("dashboard") {
-                    DashboardScreen(vm, ::openWidget, onStreams = { goTab("streams") }, openItem = ::openItem, onRequests = { goTab("requests") }, onBrowse = { nav.navigate("browse") }, onUpcoming = { nav.navigate("upcoming") }, onIssues = { nav.navigate("issues") }, onSignIn = { nav.navigate("signin") }, onLibraries = { nav.navigate("libraries") }, onRecent = { nav.navigate("recent") })
+                    DashboardScreen(vm, ::openWidget, onStreams = { goTab("streams") }, openItem = ::openItem, onRequests = { goTab("requests") }, onBrowse = { nav.navigate("browse") }, onUpcoming = { nav.navigate("upcoming") }, onIssues = { nav.navigate("issues") }, onSignIn = { nav.navigate("signin") }, onLibraries = { nav.navigate("libraries") }, onRecent = { nav.navigate("recent") }, onSearch = { nav.navigate("search") })
                 }
                 composable("streams") { StreamsScreen(vm, ::openItem) }
                 composable("requests") {
@@ -197,6 +201,13 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                         },
                         openRules = { nav.navigate("request-rules") },
                         openIssues = { nav.navigate("admin/issues") },
+                    )
+                }
+                composable("search") {
+                    SearchScreen(
+                        vm, ::openItem, openMedia = { m -> vm.selectedMedia = m; nav.navigate("media") },
+                        openUser = { u -> vm.selectedUser = u; nav.navigate("user") },
+                        openRoute = { r -> nav.navigate(r) }, onBack = { nav.popBackStack() },
                     )
                 }
                 composable("share") {
@@ -246,7 +257,7 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                 composable("recent") { RecentlyAddedScreen(vm, ::openItem, onBack = { nav.popBackStack() }) }
                 composable("timeline") { TimelineScreen(vm, ::openItem, onBack = { nav.popBackStack() }) }
                 composable("signin") {
-                    SignInScreen(vm, vm.settings.value.baseUrl, onDone = { nav.popBackStack() }, onBack = { nav.popBackStack() })
+                    SignInScreen(vm, settingsNow.baseUrl, onDone = { nav.popBackStack() }, onBack = { nav.popBackStack() })
                 }
                 composable("issues") { IssuesScreen(vm, onBack = { nav.popBackStack() }) }
                 composable("upcoming") { UpcomingScreen(vm, onBack = { nav.popBackStack() }) }

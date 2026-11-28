@@ -1,6 +1,7 @@
 package dev.nerdytech.jellyglance.ui.screens
 
 import androidx.compose.foundation.Image
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -21,6 +22,10 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.Send
 import androidx.compose.material.icons.rounded.Stop
+import androidx.compose.material.icons.rounded.SkipPrevious
+import androidx.compose.material.icons.rounded.SkipNext
+import androidx.compose.material.icons.rounded.Replay30
+import androidx.compose.material.icons.rounded.Forward30
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
@@ -230,7 +235,7 @@ fun StopSheet(vm: AppViewModel, s: Stream, onDismiss: () -> Unit, onDone: (Strin
     ModalBottomSheet(onDismissRequest = onDismiss, sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)) {
         Column(Modifier.verticalScroll(rememberScrollState()).padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
             SheetHeader("Stream controls", s)
-            val linked = vm.settings.value.jellyfinLinked
+            val linked = vm.settings.collectAsStateWithLifecycle().value.jellyfinLinked
             if (s.mediaControl == false) ClientLimit(
                 "${clientName(s)} doesn't accept remote playback commands, so Pause/Resume aren't available " +
                     "and a stop may not take effect on that screen.",
@@ -239,6 +244,27 @@ fun StopSheet(vm: AppViewModel, s: Stream, onDismiss: () -> Unit, onDone: (Strin
                 Spacer(Modifier.height(14.dp))
                 Text("Playback", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(6.dp))
+                // Skip back/forward 30s and previous/next episode, like a remote.
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(bottom = 8.dp)) {
+                    val remote: List<Triple<String, androidx.compose.ui.graphics.vector.ImageVector, suspend () -> Unit>> = listOf(
+                        Triple("Previous", Icons.Rounded.SkipPrevious) { vm.jellyfin.playstate(s.sessionId, "PreviousTrack") },
+                        Triple("Back 30s", Icons.Rounded.Replay30) { vm.jellyfin.seek(s.sessionId, s.positionTicks - 300_000_000L) },
+                        Triple("Forward 30s", Icons.Rounded.Forward30) { vm.jellyfin.seek(s.sessionId, s.positionTicks + 300_000_000L) },
+                        Triple("Next", Icons.Rounded.SkipNext) { vm.jellyfin.playstate(s.sessionId, "NextTrack") },
+                    )
+                    remote.forEach { (label, icon, run) ->
+                        androidx.compose.material3.FilledTonalIconButton(
+                            onClick = {
+                                scope.launch {
+                                    busy = true; error = null
+                                    runCatching { run() }.onSuccess { onDone("$label · ${s.title}") }.onFailure { e -> error = e.message ?: "Jellyfin didn't accept that" }
+                                    busy = false
+                                }
+                            },
+                            enabled = !busy && s.sessionId.isNotBlank(), modifier = Modifier.weight(1f),
+                        ) { Icon(icon, label) }
+                    }
+                }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf("Pause" to Icons.Rounded.Pause, "Unpause" to Icons.Rounded.PlayArrow).forEach { (cmd, icon) ->
                         OutlinedButton(

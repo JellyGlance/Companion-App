@@ -68,10 +68,10 @@ fun StatisticsTab(vm: AppViewModel, tab: String, openItem: (String, String) -> U
         "Streams" -> "streams?days=$days"
         else -> "devices?days=$days&sort=recent"
     }
-    var data by remember(path) { mutableStateOf<Map<*, *>?>(null) }
+    var data by remember(path) { mutableStateOf<Map<*, *>?>(vm.cached("insights-$path")) }
     var error by remember(path) { mutableStateOf<String?>(null) }
     LaunchedEffect(path) {
-        runCatching { vm.parity.insights(path) }.onSuccess { data = it }
+        runCatching { vm.parity.insights(path) }.onSuccess { data = it; vm.cache("insights-$path", it) }
             .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
     }
     LazyColumn(

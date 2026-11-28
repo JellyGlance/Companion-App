@@ -38,8 +38,16 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
 
     override suspend fun doWork(): Result {
         val app = applicationContext as JellyGlanceApp
+        SessionWatch.check(applicationContext)
         val settings = app.settings.value
-        if (!settings.configured) return Result.success()
+        if (!settings.configured) {
+            // Signed out: say so on the widgets rather than showing stale numbers.
+            if (settings.sessionExpired) {
+                WidgetSnapshot.save(applicationContext, WidgetSnapshot.load(applicationContext).copy(error = "Signed out", updatedAt = System.currentTimeMillis()))
+                dev.nerdytech.jellyglance.widget.WidgetLists.updateAll(applicationContext)
+            }
+            return Result.success()
+        }
 
         val ids = listOf("nowplaying", "downloads", "requests", "health", "stalled", "issues")
         val defs = ids.mapNotNull { Catalogue.get(it) }
@@ -70,7 +78,10 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
             ),
         )
         val admin = settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")
-        val pending = if (admin) runCatching { app.requestAdmin.queue().requests.filter { it.pending } }.getOrNull() else null
+        // One request list for "new request" alerts (admins), the widget and "it's ready" alerts.
+        val queue = if (settings.signedIn && (admin || settings.readyAlerts)) runCatching { app.requestAdmin.queue().requests }.getOrNull() else null
+        val pending = if (admin) queue?.filter { it.pending } else null
+        queue?.let { ReadyNotifier.check(applicationContext, it) }
         dev.nerdytech.jellyglance.widget.WidgetLists.saveStreams(applicationContext, settings.baseUrl, streams)
         if (!admin || pending != null) dev.nerdytech.jellyglance.widget.WidgetLists.savePending(applicationContext, pending)
         dev.nerdytech.jellyglance.widget.WidgetLists.updateAll(applicationContext)
