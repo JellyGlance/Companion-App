@@ -20,8 +20,8 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
     fun start() {
         val s = settings()
         if (!s.signedIn || s.baseUrl.isBlank()) { stop(); return }
-        // Any change to the server, session or certificate trust rebuilds the connection.
-        val key = s.baseUrl + "|" + s.sessionToken + "|" + s.insecure
+        // Any change to the server, credentials or certificate trust rebuilds the connection.
+        val key = s.baseUrl + "|" + s.apiKey + "|" + s.sessionToken + "|" + s.insecure
         if (socket != null && connectedTo == key) return
         stop()
         runCatching {

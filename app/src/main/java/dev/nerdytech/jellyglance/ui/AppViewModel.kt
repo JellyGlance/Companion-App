@@ -78,7 +78,11 @@ class AppViewModel : ViewModel() {
         val before = settings.value
         app.settings.update(transform)
         val after = settings.value
-        if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.sessionToken != after.sessionToken) app.repository.clear()
+        if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.sessionToken != after.sessionToken) {
+            // Replace the live socket first, so the old one can't publish into the cleared cache.
+            app.live.refresh()
+            app.repository.clear()
+        }
         if (before.alertMinutes != after.alertMinutes) SyncWorker.schedule(app)
         if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.insecure != after.insecure) SyncWorker.runNow(app)
     }
