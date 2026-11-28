@@ -36,15 +36,19 @@ object ReadyNotifier {
             prefs.edit().putBoolean("primed", true).putStringSet("seen", ready.map { it.key }.toSet()).apply()
             return
         }
-        val fresh = ready.filter { it.key !in seen }
-        if (fresh.isNotEmpty() && canNotify(context)) fresh.take(5).forEach { notify(context, it) }
-        prefs.edit().putStringSet("seen", (seen + ready.map { it.key }).toList().takeLast(500).toSet()).apply()
+        if (!canNotify(context)) return  // keep everything eligible until notifications are allowed
+        // A few at a time; the rest stay unseen and go out on the next checks.
+        val sent = ready.filter { it.key !in seen }.take(5).filter { notify(context, it) }.map { it.key }
+        // Remember only what's still available (so nothing is dropped from the middle of the set) plus what just went out.
+        val readyKeys = ready.map { it.key }.toSet()
+        prefs.edit().putStringSet("seen", (seen intersect readyKeys) + sent).apply()
     }
 
     private fun canNotify(context: Context) = Build.VERSION.SDK_INT < 33 ||
         ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
 
-    private fun notify(context: Context, r: ManagedRequest) {
+    /** Returns whether the notification was handed to Android. */
+    private fun notify(context: Context, r: ManagedRequest): Boolean {
         val id = 30_000 + (r.key.hashCode() and 0x7FFF)
         val intent = Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)
             .putExtra(MainActivity.EXTRA_TAB, "requests")
@@ -57,6 +61,6 @@ object ReadyNotifier {
             .setContentText("You requested it · $what")
             .setContentIntent(open).setAutoCancel(true)
             .build()
-        try { NotificationManagerCompat.from(context).notify(id, n) } catch (_: SecurityException) {}
+        return try { NotificationManagerCompat.from(context).notify(id, n); true } catch (_: SecurityException) { false }
     }
 }

@@ -38,6 +38,18 @@ jobs:
             const repo = context.repo.repo;
             const ref = `heads/${head.ref}`;
 
+            // Leave the branch alone if anything was pushed to it after the merge.
+            try {
+              const { data } = await github.rest.git.getRef({ owner, repo, ref });
+              if (data.object.sha !== head.sha) {
+                core.info(`Keeping ${head.ref}: its tip ${data.object.sha} is not the merged head ${head.sha}`);
+                return;
+              }
+            } catch (error) {
+              if (error.status === 404) { core.info(`Branch ${head.ref} already deleted`); return; }
+              throw error;
+            }
+
             try {
               await github.rest.git.deleteRef({ owner, repo, ref });
               core.info(`Deleted ${head.ref}`);

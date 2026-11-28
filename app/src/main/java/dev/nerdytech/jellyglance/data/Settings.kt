@@ -46,7 +46,7 @@ data class AppSettings(
     /** Ask for fingerprint / face / screen lock when opening the app. */
     val appLock: Boolean = false,
     /** Keep crash reports on the phone and offer to share them on the next launch. */
-    val crashReports: Boolean = true,
+    val crashReports: Boolean = false,
     /** Tell me when something I requested is available. */
     val readyAlerts: Boolean = true,
     /** Home sections in order; a leading "-" hides one. Empty = default layout. */
@@ -99,7 +99,7 @@ class SettingsStore(context: Context) {
             updateChecks = prefs.getBoolean("updateChecks", true),
             requestAlerts = prefs.getBoolean("requestAlerts", true),
             appLock = prefs.getBoolean("appLock", false),
-            crashReports = prefs.getBoolean("crashReports", true),
+            crashReports = prefs.getBoolean("crashReports", false),
             readyAlerts = prefs.getBoolean("readyAlerts", true),
             homeLayout = prefs.getString("homeLayout", "")!!.split(',').filter { it.isNotBlank() },
             language = prefs.getString("language", "") ?: "",

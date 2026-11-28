@@ -160,6 +160,8 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
     var picked by remember { mutableStateOf(setOf<String>()) }
     var open by remember { mutableStateOf<ManagedRequest?>(null) }
     var editing by remember { mutableStateOf<ManagedRequest?>(null) }
+    // Bumped after an edit so the side pane reloads the request's details.
+    var edits by remember { mutableStateOf(0) }
     var confirm by remember { mutableStateOf<Pair<String, List<ManagedRequest>>?>(null) }
 
     suspend fun load() {
@@ -374,7 +376,7 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
                 if (r == null) Text(
                     "Select a request to see its details.", style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.align(Alignment.Center),
-                ) else androidx.compose.runtime.key(r.key) {
+                ) else androidx.compose.runtime.key(r.key, edits) {
                     RequestSheet(
                         vm, r, isAdmin && queue?.readOnly != true, busy,
                         onDismiss = { open = null },
@@ -401,6 +403,7 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
     editing?.let { r ->
         EditRequestSheet(vm, r, onDismiss = { editing = null }) { msg ->
             editing = null
+            edits++
             scope.launch { snackbar.showSnackbar(msg) }
             reloadSoon()
         }

@@ -244,12 +244,14 @@ fun StopSheet(vm: AppViewModel, s: Stream, onDismiss: () -> Unit, onDone: (Strin
                 Spacer(Modifier.height(14.dp))
                 Text("Playback", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(6.dp))
-                // Skip back/forward 30s and previous/next episode, like a remote.
+                // Skip back/forward 30s and previous/next episode, like a remote. Seeks start from the
+                // latest known position (live updates / polling), not the one when this sheet opened.
+                fun position(): Long = vm.nowPlaying(vm.routes.value)?.streams?.firstOrNull { it.sessionId == s.sessionId }?.positionTicks ?: s.positionTicks
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(bottom = 8.dp)) {
                     val remote: List<Triple<String, androidx.compose.ui.graphics.vector.ImageVector, suspend () -> Unit>> = listOf(
                         Triple("Previous", Icons.Rounded.SkipPrevious) { vm.jellyfin.playstate(s.sessionId, "PreviousTrack") },
-                        Triple("Back 30s", Icons.Rounded.Replay30) { vm.jellyfin.seek(s.sessionId, s.positionTicks - 300_000_000L) },
-                        Triple("Forward 30s", Icons.Rounded.Forward30) { vm.jellyfin.seek(s.sessionId, s.positionTicks + 300_000_000L) },
+                        Triple("Back 30s", Icons.Rounded.Replay30) { vm.jellyfin.seek(s.sessionId, position() - 300_000_000L) },
+                        Triple("Forward 30s", Icons.Rounded.Forward30) { vm.jellyfin.seek(s.sessionId, position() + 300_000_000L) },
                         Triple("Next", Icons.Rounded.SkipNext) { vm.jellyfin.playstate(s.sessionId, "NextTrack") },
                     )
                     remote.forEach { (label, icon, run) ->

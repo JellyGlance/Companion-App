@@ -54,7 +54,7 @@ keyPassword=...
 
 ## Releasing
 
-1. In a PR: bump `versionCode` and `versionName` in `app/build.gradle.kts`, and rename `## Unreleased` in `CHANGELOG.md` to `## vX.Y.Z`.
+1. In a PR: bump `versionCode` and `versionName` in `app/build.gradle.kts`, and add a `## vX.Y.Z` section to `CHANGELOG.md` (rename `## Unreleased` if there is one). The release notes come from that section.
 2. After it merges: `git tag v1.0.1 && git push origin v1.0.1` (the tag must match `versionName`).
 3. **JellyGlance Release Bot** (`.github/workflows/release.yml`) tests, builds the signed APK and publishes a release with `JellyGlance-Companion-v1.0.1.apk` and its `.sha256`. **Notify / Discord Release** then announces it. Installed apps see it within a day.
 

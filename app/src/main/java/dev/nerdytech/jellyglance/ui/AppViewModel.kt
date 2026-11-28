@@ -167,8 +167,10 @@ class AppViewModel : ViewModel() {
 
     /** Cached screen data (see JellyGlanceApp.memo); keyed per signed-in user. */
     @Suppress("UNCHECKED_CAST")
-    fun <T> cached(key: String): T? = app.memo[settings.value.sessionUser + "|" + key] as? T
-    fun cache(key: String, value: Any?) { if (value != null) app.memo[settings.value.sessionUser + "|" + key] = value }
+    fun <T> cached(key: String): T? = app.memo[cacheKey(key)] as? T
+    fun cache(key: String, value: Any?) { if (value != null) app.memo[cacheKey(key)] = value }
+    /** Per server and user, so another server or account never sees this one's data. */
+    private fun cacheKey(key: String) = settings.value.baseUrl + "|" + settings.value.sessionUser + "|" + key
     fun clearCache() = app.memo.clear()
 
     /** Text another app shared to us (a title or link to request). */

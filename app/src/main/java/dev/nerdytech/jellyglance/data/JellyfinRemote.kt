@@ -80,7 +80,7 @@ class JellyfinRemote(private val settings: () -> AppSettings, private val userDe
     /** Sessions that can be told to play something: remote-controllable and taking media commands. */
     suspend fun playTargets(): List<Session> = sessions().filter { it.controllable }
         .filterNot { it.client.contains("Home Assistant", true) || it.client.contains("Server Manager", true) }
-        .distinctBy { it.deviceName + it.client }
+        .distinctBy { it.id }
 
     /** Starts [itemIds] on another device, like "Play on" in Jellyfin's own apps. */
     suspend fun playOn(sessionId: String, itemIds: List<String>, startTicks: Long = 0) {

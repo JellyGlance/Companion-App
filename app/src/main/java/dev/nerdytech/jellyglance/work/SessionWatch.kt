@@ -48,16 +48,18 @@ object SessionWatch {
         when {
             s.sessionExpired && s.baseUrl.isNotBlank() -> {
                 if (prefs.getBoolean("expiredShown", false)) return
-                post(context, "Sign in to JellyGlance again", "Your session ended, so notifications, widgets and Approve buttons are paused. Tap to sign in.")
-                prefs.edit().putBoolean("expiredShown", true).apply()
+                if (post(context, "Sign in to JellyGlance again", "Your session ended, so notifications, widgets and Approve buttons are paused. Tap to sign in.")) {
+                    prefs.edit().putBoolean("expiredShown", true).apply()
+                }
             }
             else -> {
                 prefs.edit().putBoolean("expiredShown", false).apply()
                 val left = remaining(context) ?: return
                 val stage = "warn-${s.sessionExp}"
                 if (left in 1..WARN_BEFORE_MS && prefs.getString("warned", "") != stage) {
-                    post(context, "Your JellyGlance sign-in ends soon", "In about ${left / 60_000} minutes. Sign in again now to keep notifications and widgets working.")
-                    prefs.edit().putString("warned", stage).apply()
+                    if (post(context, "Your JellyGlance sign-in ends soon", "In about ${left / 60_000} minutes. Sign in again now to keep notifications and widgets working.")) {
+                        prefs.edit().putString("warned", stage).apply()
+                    }
                 }
             }
         }
@@ -69,10 +71,11 @@ object SessionWatch {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean("expiredShown", false).apply()
     }
 
-    private fun post(context: Context, title: String, text: String) {
+    /** Returns whether the notification was handed to Android (false without notification permission). */
+    private fun post(context: Context, title: String, text: String): Boolean {
         if (Build.VERSION.SDK_INT >= 33 &&
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
-        ) return
+        ) return false
         val open = PendingIntent.getActivity(
             context, NOTIFICATION_ID,
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra(MainActivity.EXTRA_TAB, "signin"),
@@ -84,6 +87,6 @@ object SessionWatch {
             .setStyle(NotificationCompat.BigTextStyle().bigText(text))
             .setContentIntent(open).setAutoCancel(true)
             .build()
-        try { NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, n) } catch (_: SecurityException) {}
+        return try { NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, n); true } catch (_: SecurityException) { false }
     }
 }

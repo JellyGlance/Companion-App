@@ -97,6 +97,9 @@ fun SearchScreen(
     val isAdmin = settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")
     var query by rememberSaveable { mutableStateOf("") }
     var titles by remember { mutableStateOf<List<MediaItem>?>(emptyList()) }
+    // A failed title search is shown as such (with Retry), never as "Nothing found".
+    var searchError by remember { mutableStateOf<String?>(null) }
+    var retry by remember { mutableStateOf(0) }
     var people by remember { mutableStateOf<List<UserRow>>(emptyList()) }
     var everyone by remember { mutableStateOf<List<UserRow>?>(null) }
     val focus = remember { FocusRequester() }
@@ -104,11 +107,17 @@ fun SearchScreen(
     LaunchedEffect(Unit) { everyone = runCatching { vm.library.users() }.getOrNull() }
 
     val q = query.trim()
-    LaunchedEffect(q) {
+    LaunchedEffect(q, retry) {
+        searchError = null
         if (q.length < 2) { titles = emptyList(); return@LaunchedEffect }
         delay(350)
         titles = null
-        titles = runCatching { vm.discover.search(q) }.getOrDefault(emptyList())
+        runCatching { vm.discover.search(q) }
+            .onSuccess { titles = it }
+            .onFailure { e ->
+                titles = emptyList()
+                searchError = (e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: e.message ?: "Search failed"
+            }
     }
     people = if (q.length < 2) emptyList() else everyone.orEmpty().filter { it.name.contains(q, true) }.take(6)
     val places = if (q.isEmpty()) emptyList() else PLACES.filter { (isAdmin || !it.admin) && (it.title.contains(q, true) || it.about.contains(q, true)) }
@@ -181,7 +190,15 @@ fun SearchScreen(
                 item { Header("Request", col) }
                 items(toRequest.take(15), key = { "r" + it.mediaType + it.mediaId }) { m -> TitleRow(m, col) { openMedia(m) } }
             }
-            if (q.length >= 2 && titles?.isEmpty() == true && people.isEmpty() && places.isEmpty()) item {
+            searchError?.let { err ->
+                item {
+                    Row(col.padding(top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Text("Couldn't search titles: $err", color = MaterialTheme.colorScheme.error, modifier = Modifier.weight(1f))
+                        androidx.compose.material3.TextButton(onClick = { retry++ }) { Text("Retry") }
+                    }
+                }
+            }
+            if (q.length >= 2 && searchError == null && titles?.isEmpty() == true && people.isEmpty() && places.isEmpty()) item {
                 Text("Nothing found for “$q”.", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 12.dp))
             }
         }

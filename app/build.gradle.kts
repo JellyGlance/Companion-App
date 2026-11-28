@@ -68,6 +68,11 @@ android {
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }
 
+// Lock resolved versions in app/gradle.lockfile, so the security scans (Trivy, OSV) see every
+// Android dependency and Renovate updates them deliberately. Refresh with:
+//   ./gradlew :app:dependencies --write-locks
+dependencyLocking { lockAllConfigurations() }
+
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
     implementation(composeBom)

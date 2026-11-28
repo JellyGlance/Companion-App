@@ -24,7 +24,10 @@ object CrashReporter {
 
     data class Report(val file: File, val title: String, val text: String)
 
+    private var settings: () -> AppSettings = { AppSettings() }
+
     fun install(context: Context, settings: () -> AppSettings) {
+        this.settings = settings
         val app = context.applicationContext
         val previous = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { thread, error ->
@@ -39,7 +42,8 @@ object CrashReporter {
     /** Remember a non-fatal error (kept in memory only, last 30). */
     @Synchronized
     fun note(what: String) {
-        recent.addLast("${Instant.now()}  $what")
+        // Scrub as it's recorded: a token that is later replaced is still caught by the patterns.
+        recent.addLast("${Instant.now()}  ${scrub(what, settings())}")
         while (recent.size > 30) recent.removeFirst()
     }
 
@@ -55,6 +59,10 @@ object CrashReporter {
         }
         // Tokens never belong in a report, even if an exception message carried one.
         listOf(s.sessionToken, s.apiKey, s.jellyfinToken).filter { it.length >= 8 }.forEach { t = t.replace(it, "<redacted>") }
+        // Anything that looks like a credential, current or not: JWTs, bearer/token/key values, long hex keys.
+        t = t.replace(Regex("""eyJ[\w-]{8,}\.[\w-]{8,}\.[\w-]{8,}"""), "<redacted>")
+            .replace(Regex("""(?i)(bearer\s+|(?:api[_-]?key|token|x-api-token|access_token)["'=:\s]+)[\w.\-~+/]{8,}"""), "$1<redacted>")
+            .replace(Regex("""\b[0-9a-fA-F]{32,}\b"""), "<redacted>")
         return t
     }
 

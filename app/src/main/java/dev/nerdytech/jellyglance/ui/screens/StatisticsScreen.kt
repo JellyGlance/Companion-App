@@ -74,8 +74,12 @@ fun StatisticsScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
     var stats by remember { mutableStateOf<Stats?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(days) {
-        stats = vm.cached("stats-$days")
-        runCatching { vm.stats.load(days) }.onSuccess { stats = it; error = null; vm.cache("stats-$days", it) }
+        val period = days
+        stats = vm.cached("stats-$period")
+        runCatching { vm.stats.load(period) }.onSuccess {
+            vm.cache("stats-$period", it)
+            if (period == days) { stats = it; error = null }
+        }
             .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
     }
     var tab by rememberSaveable { mutableIntStateOf(0) }

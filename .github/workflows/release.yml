@@ -1,4 +1,6 @@
 name: JellyGlance Release Bot
+# The tag in the run name lets Notify / Discord Release find it, even for a manual run from main.
+run-name: Release ${{ inputs.tag || github.ref_name }}
 
 # Pushing a tag like v1.0.1 tests, builds the signed APK and publishes a GitHub release with
 # the APK and its SHA-256, which the in-app updater checks (UPDATE_REPO in app/build.gradle.kts).
@@ -17,7 +19,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: release-${{ github.ref }}
+  # Per tag, so a tag push and a manual run for the same tag never publish at once.
+  group: release-${{ inputs.tag || github.ref_name }}
   cancel-in-progress: false
 
 jobs:

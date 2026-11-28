@@ -22,11 +22,15 @@ data class TrackedLibrary(val id: String, val name: String, val type: String, va
 data class SeasonGap(val season: Int, val have: Int, val expected: Int?, val missing: Int, val missingNumbers: List<Int>, val fromNumbering: Boolean)
 data class SeriesGaps(val title: String, val seasons: List<SeasonGap>, val sonarrUrl: String?, val sonarrSearchUrl: String?)
 
-class Parity(private val api: JellyGlanceApi) {
+class Parity(private val api: JellyGlanceApi, private val scope: () -> String = { "" }) {
     /** JellyGlance's incomplete-seasons report, loaded once per session (it scans every series). */
     @Volatile private var gapReport: List<SeriesGaps>? = null
+    /** Which server/session [gapReport] came from, so a different one never sees it. */
+    @Volatile private var gapScope: String = ""
 
     suspend fun gapsFor(title: String, year: Int): SeriesGaps? {
+        val here = scope()
+        if (gapScope != here) { gapReport = null; gapScope = here }
         val report = gapReport ?: run {
             val m = api.get("/incomplete-seasons/report") as? Map<*, *> ?: emptyMap<Any, Any>()
             m.maps("items").map { it ->

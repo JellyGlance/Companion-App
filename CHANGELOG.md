@@ -13,7 +13,7 @@
 - Languages: tabs, titles and common buttons in the 50+ languages JellyGlance's web dashboard supports, with a language picker in Settings > Appearance.
 - Episodes: tap any episode on a series page for its still, description and rating, Open in Jellyfin app (straight to that episode), Watched / Unwatched / Favourite, Refresh metadata, Jellyfin web, IMDb and who played it.
 - "Open in Jellyfin app" now restarts the Jellyfin app's screen, so a Jellyfin app left in the background reconnects and the jump works first time.
-- Crash reports: if the app crashes it keeps a report on the phone (server addresses and tokens removed) and offers to open a prefilled GitHub issue or share it next time. Off switch and "Copy diagnostics" in Settings > Privacy & security.
+- Crash reports (opt-in, Settings > Privacy & security): if the app crashes it keeps a report on the phone, with server addresses and anything that looks like a token removed, and offers to open a prefilled GitHub issue or share it next time. "Copy diagnostics" is there too.
 - Expired sign-ins: a warning an hour before a Jellyfin-based session ends, a clean sign-in prompt when it does, and a notification so widgets, notifications and Approve buttons don't fail silently. Widgets show "Signed out".
 - Faster screens: Home, Requests, Statistics and Me show their last data straight away and refresh in the background.
 - Fixed five places that read a setting once instead of following it (found by Android lint).

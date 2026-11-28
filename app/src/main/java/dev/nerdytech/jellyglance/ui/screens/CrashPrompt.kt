@@ -21,7 +21,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import dev.nerdytech.jellyglance.data.CrashReporter
-import dev.nerdytech.jellyglance.ui.Links
 
 /** After a crash: offer to report it on GitHub or share it. Nothing is sent without a tap. */
 @Composable
@@ -45,15 +44,20 @@ fun CrashPrompt() {
             }
         },
         confirmButton = {
-            TextButton(onClick = { Links.browser(ctx, CrashReporter.issueUrl(r)); done() }) { Text("Report on GitHub") }
+            TextButton(onClick = {
+                // Only clear the report once the browser actually opened; otherwise it stays for another try.
+                val opened = runCatching {
+                    ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(CrashReporter.issueUrl(r))))
+                }.isSuccess
+                if (opened) done() else android.widget.Toast.makeText(ctx, "No app can open the link. Try Share instead.", android.widget.Toast.LENGTH_LONG).show()
+            }) { Text("Report on GitHub") }
         },
         dismissButton = {
             Column {
                 TextButton(onClick = {
                     val share = Intent(Intent.ACTION_SEND).setType("text/plain")
                         .putExtra(Intent.EXTRA_SUBJECT, r.title).putExtra(Intent.EXTRA_TEXT, r.text)
-                    runCatching { ctx.startActivity(Intent.createChooser(share, "Share crash report")) }
-                    done()
+                    if (runCatching { ctx.startActivity(Intent.createChooser(share, "Share crash report")) }.isSuccess) done()
                 }) { Text("Share") }
                 TextButton(onClick = { done() }) { Text("Not now") }
             }

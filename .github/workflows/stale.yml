@@ -9,6 +9,8 @@ permissions:
   contents: read
   issues: write
   pull-requests: write
+  # actions/stale deletes and re-saves its progress cache between runs.
+  actions: write
 
 jobs:
   stale:

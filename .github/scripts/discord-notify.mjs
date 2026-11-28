@@ -328,7 +328,8 @@ async function sendIssue() {
         description,
         fields: [
           { name: "Author", value: `[@${author}](${authorUrl})`, inline: true },
-          { name: "Labels", value: labelText, inline: true },
+          // Discord rejects any field value over 1024 characters.
+          { name: "Labels", value: trimDescription(labelText, 1024), inline: true },
           ...(url
             ? [{ name: "Issue", value: `[Open on GitHub](${url})`, inline: false }]
             : []),

@@ -21,7 +21,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event.workflow_run.conclusion == 'success' &&
-       startsWith(github.event.workflow_run.head_branch, 'v'))
+       startsWith(github.event.workflow_run.display_title, 'Release v'))
     runs-on: ubuntu-latest
     env:
       # DISCORD_RELEASES_WEBHOOK is the org-wide name; RELEASE_WEBHOOK_URL is accepted too.
@@ -39,9 +39,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
-          RELEASE_TAG: ${{ github.event.workflow_run.head_branch || inputs.tag }}
+          RUN_TITLE: ${{ github.event.workflow_run.display_title }}
+          INPUT_TAG: ${{ inputs.tag }}
         run: |
           set -euo pipefail
+          # The Release Bot's run is named "Release vX.Y.Z" (tag push or a manual run from main).
+          RELEASE_TAG="${INPUT_TAG:-${RUN_TITLE#Release }}"
+          if ! [[ "$RELEASE_TAG" =~ ^v[0-9A-Za-z.+-]+$ ]]; then echo "::error::Not a release tag: $RELEASE_TAG"; exit 1; fi
           gh api "repos/${REPO}/releases/tags/${RELEASE_TAG}" > release.json
           jq -r '.body // ""' release.json > RELEASE_NOTES.txt
           {

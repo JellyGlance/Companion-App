@@ -570,7 +570,7 @@ fun PlayOnSheet(vm: AppViewModel, itemId: String, title: String, onDismiss: () -
         runCatching { vm.jellyfin.playTargets() }.onSuccess { targets = it }.onFailure { error = it.message ?: "Couldn't reach Jellyfin" }
     }
     androidx.compose.material3.ModalBottomSheet(onDismissRequest = onDismiss) {
-        Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
+        Column(Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
             Text("Play on…", style = MaterialTheme.typography.titleLarge)
             Text(title, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(12.dp))

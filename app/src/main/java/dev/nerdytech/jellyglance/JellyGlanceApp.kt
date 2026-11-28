@@ -66,7 +66,7 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         stats = dev.nerdytech.jellyglance.data.Statistics(api)
         extras = dev.nerdytech.jellyglance.data.Extras(api)
         requestAdmin = dev.nerdytech.jellyglance.data.RequestAdmin(api)
-        parity = dev.nerdytech.jellyglance.data.Parity(api)
+        parity = dev.nerdytech.jellyglance.data.Parity(api) { settings.value.baseUrl + "|" + settings.value.sessionUser }
         live = dev.nerdytech.jellyglance.data.LiveUpdates({ settings.value }, repository)
         jellyfin = dev.nerdytech.jellyglance.data.JellyfinRemote({ settings.value }) {
             runCatching { android.provider.Settings.Global.getString(contentResolver, android.provider.Settings.Global.DEVICE_NAME) }.getOrNull()
