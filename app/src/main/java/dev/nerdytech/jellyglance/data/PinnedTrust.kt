@@ -69,6 +69,7 @@ class PinnedTrust(initialPin: String, private val onFirstSeen: (String) -> Unit)
             Base64.encodeToString(MessageDigest.getInstance("SHA-256").digest(cert.publicKey.encoded), Base64.NO_WRAP)
 
         private var store: SettingsStore? = null
+        /** Only trusts with a saved certificate are reused; they never change, so a reset can't hit a stale one. */
         private val cache = HashMap<String, PinnedTrust>()
 
         fun install(settings: SettingsStore) { store = settings }
@@ -81,14 +82,15 @@ class PinnedTrust(initialPin: String, private val onFirstSeen: (String) -> Unit)
         @Synchronized
         fun forSettings(s: AppSettings): PinnedTrust {
             val base = s.baseUrl.trim().trimEnd('/')
-            val key = base + "|" + s.certPin
-            return cache.getOrPut(key) {
-                PinnedTrust(s.certPin) { seen ->
+            // Nothing remembered yet: a fresh one each time, until the first certificate is saved.
+            if (s.certPin.isBlank()) {
+                return PinnedTrust("") { seen ->
                     store?.update { now ->
                         if (now.baseUrl.trim().trimEnd('/') == base && now.insecure && now.certPin.isBlank()) now.copy(certPin = seen) else now
                     }
                 }
             }
+            return cache.getOrPut(base + "|" + s.certPin) { PinnedTrust(s.certPin) {} }
         }
     }
 }

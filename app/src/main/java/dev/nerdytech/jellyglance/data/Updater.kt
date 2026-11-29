@@ -127,7 +127,13 @@ class Updater(private val context: Context) {
      */
     fun verify(apk: File) {
         val pm = context.packageManager
-        val flags = if (Build.VERSION.SDK_INT >= 28) PackageManager.GET_SIGNING_CERTIFICATES else @Suppress("DEPRECATION") PackageManager.GET_SIGNATURES
+        // Android 9 only reads an archive's certificates when GET_SIGNATURES is also asked for.
+        @Suppress("DEPRECATION")
+        val flags = when {
+            Build.VERSION.SDK_INT == 28 -> PackageManager.GET_SIGNING_CERTIFICATES or PackageManager.GET_SIGNATURES
+            Build.VERSION.SDK_INT > 28 -> PackageManager.GET_SIGNING_CERTIFICATES
+            else -> PackageManager.GET_SIGNATURES
+        }
         val candidate = pm.getPackageArchiveInfo(apk.path, flags)
         val installed = pm.getPackageInfo(context.packageName, flags)
         fun fail(why: String): Nothing { apk.delete(); throw IOException(why) }
