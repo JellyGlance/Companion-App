@@ -2,14 +2,71 @@
 
 ## v1.0.6
 
-- Detailed stream notifications: the poster with the viewer's profile picture, the episode, device, Direct play or Transcode, quality, how far in and whether it's paused, with the episode still or film backdrop when expanded.
-- Admins can reply to a stream notification to message the viewer, or tap Stop to show a short notice and end the stream. Both ask you to unlock the phone first, and Message is hidden for clients that can't show messages.
-- Stream notifications go away when the stream ends, and several streams are grouped under one summary.
-- New request and "ready to watch" notifications show the poster (with the requester's picture), backdrop, year, genres, rating and 4K. Approve and Decline ask you to unlock first.
-- Self-signed certificates are now remembered: with "Allow self-signed certificates" on, the app trusts your server's certificate the first time and refuses any other after that, instead of accepting every certificate. If you replace the certificate, turn the option off and on again.
-- In-app updates only install an APK from a GitHub release with a matching checksum that is this app, newer, and signed with the JellyGlance key.
-- App lock (Android 11+) unlocks a key in the phone's secure hardware, so it can't be bypassed by faking the unlock.
-- Repo: workflows grant write access only to the jobs that need it; build-time test tooling updated to patched Netty, Guava, protobuf and commons-io.
+Richer notifications you can act on, and a security hardening pass across certificates, in-app updates, the app lock and the repo's automation.
+
+### Notifications
+
+**Stream alerts**
+- Each stream gets its own notification: "Alice is watching Severance", with the show's poster and the viewer's profile picture in a ring.
+- Shows the episode (S2E5 · name), device, Direct play or Transcode, quality (4K, 1080p…), how far in, and whether it's paused.
+- Expand it to see the episode still, or the film's backdrop.
+- Admins get two buttons:
+  - **Message**: type a reply right in the notification and it pops up on the viewer's screen. Hidden for clients that can't show messages (such as Roku).
+  - **Stop**: shows the viewer a short notice, then ends the stream.
+- Both buttons ask you to unlock the phone first.
+- The stream's notification stays after you message or if something fails, so you can message again or retry. A short separate notification confirms what happened.
+- Notifications are removed when the stream ends, and several streams are grouped under "3 people are watching".
+
+**Request alerts (admins)**
+- New requests show the poster with the requester's profile picture, and the backdrop when expanded.
+- Shows type, year, genres, rating and 4K.
+- **Approve** and **Decline** now ask you to unlock the phone first.
+- Grouped together when several arrive.
+
+**Ready to watch**
+- Same artwork and details, including your profile picture. Tap to open the title.
+
+**Reliability**
+- A missing poster never holds an alert back; it's sent without the picture.
+- Alerts aren't sent or marked as sent if Android stops the background check partway.
+- Overlapping background checks no longer leave a stale stream notification, with its Stop button, behind after the stream ends.
+
+### Security
+
+**Self-signed certificates**
+- "Allow self-signed certificates" used to accept *any* certificate. Now the app trusts your server's own certificate the first time it connects, and refuses any other after that, so nobody in the middle can swap theirs in.
+- Servers with a normal (CA-signed) certificate are checked as usual.
+- Applies to the app and to the live updates connection.
+- Every connection is held to the first certificate seen, including "Test connection" and the first requests after setup.
+- Changing the server address, or switching the option off and on, forgets the remembered certificate.
+- If the certificate changes, the app explains it and tells you how to trust the new one.
+- Settings and setup describe what the option now does.
+
+**In-app updates**
+- An update is only installed when it:
+  - comes from a GitHub release of this app with a matching SHA-256 checksum;
+  - is this app;
+  - is newer than the installed version;
+  - is signed with the same JellyGlance key.
+- Anything else is deleted before it reaches Android's installer.
+- Works on Android 9, which needs an extra step to read an update's signature.
+
+**App lock**
+- On Android 11 and newer, unlocking must also unlock a key in the phone's secure hardware, so the lock can't be passed by faking a successful fingerprint.
+- If your screen lock or fingerprints change, a new key is set up automatically.
+- Android 8 to 10 work as before.
+
+### Repository and build
+
+- Every workflow is read-only by default; write access is given only to the job that needs it (Release, Security, Stale, Delete merged branch, Welcome).
+- Build-time test tools updated to patched Netty 4.1.137, Guava 33.7.2, protobuf 3.25.5 and commons-io 2.14.0, clearing 21 high and critical scanner alerts. These only run on the build machine and were never in the APK.
+- Test-only org.json updated to 20260719 (CVE-2026-59171).
+
+### Upgrading
+
+- **Self-signed servers:** the first connection after updating remembers your server's current certificate. If you replace it later, turn "Allow self-signed certificates" off and on again in Settings.
+- **In-app updates:** release APKs now always come with a checksum file, which the app requires.
+- **New stream alerts:** turn on "New streams" in Settings → Notifications. Alerts still arrive with the background check, every 15 minutes or more.
 
 ## v1.0.5
 
