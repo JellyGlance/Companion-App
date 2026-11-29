@@ -16,6 +16,8 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 
 /**
  * "Now playing" alerts: one notification per stream with the poster, the viewer's picture,
@@ -28,10 +30,14 @@ object StreamNotifier {
     private const val SUMMARY_ID = 1002
     private const val ACTION = "dev.nerdytech.jellyglance.STREAM_ACTION"
     const val REPLY_KEY = "message"
+    private const val RESULT_TAG = "result"
 
     fun idFor(sessionId: String) = 40_000 + (sessionId.hashCode() and 0x7FFF)
 
-    suspend fun check(context: Context, streams: List<Stream>) {
+    /** The periodic and one-off syncs can overlap; one at a time keeps "streamIds" accurate. */
+    private val lock = Mutex()
+
+    suspend fun check(context: Context, streams: List<Stream>): Unit = lock.withLock {
         val app = context.applicationContext as JellyGlanceApp
         val s = app.settings.value
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
@@ -68,7 +74,7 @@ object StreamNotifier {
     }
 
     /** Clears every stream notification (alerts turned off or signed out). */
-    fun clearAll(context: Context) {
+    suspend fun clearAll(context: Context): Unit = lock.withLock {
         val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
         val nm = NotificationManagerCompat.from(context)
         prefs.getStringSet("streamIds", emptySet())?.forEach { nm.cancel(idFor(it)) }
@@ -141,12 +147,24 @@ object StreamNotifier {
         return try { NotificationManagerCompat.from(context).notify(id, b.build()); true } catch (_: SecurityException) { false }
     }
 
-    fun showResult(context: Context, sessionId: String, text: String) {
+    /**
+     * Feedback after Message or Stop, as its own short-lived notification so the stream's
+     * notification (and its buttons) stays. Re-posting the stream's notification also ends
+     * the "sending" spinner Android shows after an inline reply.
+     */
+    fun showResult(context: Context, sessionId: String, text: String, streamEnded: Boolean) {
+        val nm = NotificationManagerCompat.from(context)
+        val id = idFor(sessionId)
+        if (streamEnded) nm.cancel(id)
+        else try {
+            context.getSystemService(android.app.NotificationManager::class.java).activeNotifications
+                .firstOrNull { it.id == id && it.tag == null }?.let { nm.notify(id, it.notification) }
+        } catch (_: SecurityException) {}
         val n = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_STREAMS)
             .setSmallIcon(R.drawable.ic_stat_jelly).setColor(RichNotify.BRAND)
             .setContentTitle(text).setGroup(GROUP).setTimeoutAfter(8000).setAutoCancel(true).setOnlyAlertOnce(true)
             .build()
-        try { NotificationManagerCompat.from(context).notify(idFor(sessionId), n) } catch (_: SecurityException) {}
+        try { nm.notify(RESULT_TAG, id, n) } catch (_: SecurityException) {}
     }
 }
 
@@ -172,8 +190,8 @@ class StreamActionReceiver : BroadcastReceiver() {
                     }
                 }
                 StreamNotifier.showResult(
-                    context, sessionId,
-                    when {
+                    context, sessionId, streamEnded = r.isSuccess && action == "stop",
+                    text = when {
                         r.isFailure -> "Couldn't ${if (action == "stop") "stop" else "message"} $viewer: ${r.exceptionOrNull()?.message ?: "error"}"
                         action == "stop" -> "Stopping $title for $viewer"
                         else -> "Message sent to $viewer"

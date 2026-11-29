@@ -54,7 +54,7 @@ object ReadyNotifier {
             .putExtra(MainActivity.EXTRA_TAB, "requests")
             .apply { r.jellyfinItemId?.let { putExtra(MainActivity.EXTRA_ITEM, it); putExtra(MainActivity.EXTRA_ITEM_TITLE, r.title) } }
         val open = PendingIntent.getActivity(context, id, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        val n = RequestArt.builder(context, baseUrl, r, JellyGlanceApp.CHANNEL_REQUESTS, faceOf = null)
+        val n = RequestArt.builder(context, baseUrl, r, JellyGlanceApp.CHANNEL_REQUESTS, faceOf = r.requesterJellyfinId)
             .setContentTitle("${r.title} is ready to watch")
             .setContentIntent(open).setAutoCancel(true)
             .setGroup("dev.nerdytech.jellyglance.READY")

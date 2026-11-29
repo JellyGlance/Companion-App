@@ -36,10 +36,14 @@ object RichNotify {
 
     suspend fun image(context: Context, url: String?, width: Int, height: Int): Bitmap? {
         if (url.isNullOrBlank()) return null
-        return runCatching {
+        return try {
             val r = context.imageLoader.execute(ImageRequest.Builder(context).data(url).size(width, height).allowHardware(false).build())
             (r as? SuccessResult)?.drawable?.toBitmap(width, height)
-        }.getOrNull()
+        } catch (e: kotlinx.coroutines.CancellationException) {
+            throw e  // the worker was stopped: don't go on to post or record anything
+        } catch (_: Exception) {
+            null
+        }
     }
 
     /**
