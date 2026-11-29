@@ -69,28 +69,39 @@ class PinnedTrust(initialPin: String, private val onFirstSeen: (String) -> Unit)
             Base64.encodeToString(MessageDigest.getInstance("SHA-256").digest(cert.publicKey.encoded), Base64.NO_WRAP)
 
         private var store: SettingsStore? = null
-        /** Only trusts with a saved certificate are reused; they never change, so a reset can't hit a stale one. */
+        /** One trust per server and pin. A not-yet-pinned one is shared too, so once any connection
+         *  has seen the certificate, every later one (until a reset) must match it. */
         private val cache = HashMap<String, PinnedTrust>()
 
         fun install(settings: SettingsStore) { store = settings }
 
-        /**
-         * The trust for these settings. The first certificate seen is saved only if the settings
-         * still point at the same server with the option on, so a "Test connection" against an
-         * address that isn't saved yet never pins anything.
-         */
+        /** The server changed or the option was switched: forget every learned certificate. */
         @Synchronized
+        fun forget() = cache.clear()
+
+        /** Saves a learned certificate only while the settings still point at that server with the option on. */
+        private fun save(base: String, seen: String) {
+            store?.update { now ->
+                if (now.baseUrl.trim().trimEnd('/') == base && now.insecure && now.certPin.isBlank()) now.copy(certPin = seen) else now
+            }
+        }
+
+        /**
+         * The trust for these settings. A "Test connection" against an address that isn't saved
+         * yet learns its certificate in memory only; it is saved once that address is.
+         */
         fun forSettings(s: AppSettings): PinnedTrust {
             val base = s.baseUrl.trim().trimEnd('/')
-            // Nothing remembered yet: a fresh one each time, until the first certificate is saved.
-            if (s.certPin.isBlank()) {
-                return PinnedTrust("") { seen ->
-                    store?.update { now ->
-                        if (now.baseUrl.trim().trimEnd('/') == base && now.insecure && now.certPin.isBlank()) now.copy(certPin = seen) else now
-                    }
+            val trust = synchronized(this) {
+                cache.getOrPut(base + "|" + s.certPin) {
+                    if (s.certPin.isNotBlank()) PinnedTrust(s.certPin) {}
+                    else PinnedTrust("") { seen -> save(base, seen) }
                 }
             }
-            return cache.getOrPut(base + "|" + s.certPin) { PinnedTrust(s.certPin) {} }
+            // Learned during an unsaved test, now in use for the saved server: remember it.
+            // Outside the lock, as saving goes through the settings store.
+            if (s.certPin.isBlank() && trust.pin.isNotBlank()) save(base, trust.pin)
+            return trust
         }
     }
 }

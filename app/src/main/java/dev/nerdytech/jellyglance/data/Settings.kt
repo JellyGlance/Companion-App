@@ -124,6 +124,7 @@ class SettingsStore(context: Context) {
             val sameServer = it.baseUrl.trim().trimEnd('/') == old.baseUrl.trim().trimEnd('/')
             if (it.insecure && old.insecure && sameServer) it else it.copy(certPin = "")
         }
+        if (s.baseUrl.trim().trimEnd('/') != old.baseUrl.trim().trimEnd('/') || s.insecure != old.insecure) PinnedTrust.forget()
         prefs.edit()
             .putString("baseUrl", s.baseUrl.trim().trimEnd('/'))
             .putString("apiKey", s.apiKey.trim())
