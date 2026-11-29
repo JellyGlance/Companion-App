@@ -105,7 +105,11 @@ class AppViewModel : ViewModel() {
 
     /** Checks a URL + key before saving them. Returns a short description of the server. */
     suspend fun testConnection(url: String, key: String, insecure: Boolean): Result<String> {
-        val probe = settings.value.copy(baseUrl = url.trim().trimEnd('/'), apiKey = key.trim(), insecure = insecure)
+        val current = settings.value
+        val base = url.trim().trimEnd('/')
+        // The remembered certificate belongs to the saved server; a different address starts fresh.
+        val samePin = base == current.baseUrl.trim().trimEnd('/') && insecure && current.insecure
+        val probe = current.copy(baseUrl = base, apiKey = key.trim(), insecure = insecure, certPin = if (samePin) current.certPin else "")
         return try {
             val data = app.api.get("/api/jellyfin/status", probe)
             val flat = Fields.flatten(data)

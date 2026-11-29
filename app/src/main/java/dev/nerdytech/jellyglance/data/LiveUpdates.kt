@@ -35,17 +35,11 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
             // Same trust choice as the REST client: self-signed certificates only when the user allowed them.
             var trusted: okhttp3.OkHttpClient? = null
             if (s.insecure) {
-                val trustAll = object : javax.net.ssl.X509TrustManager {
-                    override fun checkClientTrusted(chain: Array<out java.security.cert.X509Certificate>?, authType: String?) = Unit
-                    override fun checkServerTrusted(chain: Array<out java.security.cert.X509Certificate>?, authType: String?) = Unit
-                    override fun getAcceptedIssuers(): Array<java.security.cert.X509Certificate> = emptyArray()
-                }
-                val ssl = javax.net.ssl.SSLContext.getInstance("TLS").apply { init(null, arrayOf(trustAll), java.security.SecureRandom()) }
-                val client = okhttp3.OkHttpClient.Builder()
-                    .sslSocketFactory(ssl.socketFactory, trustAll)
-                    .hostnameVerifier { _, _ -> true }
+                val trust = PinnedTrust.forSettings(s)
+                trusted = okhttp3.OkHttpClient.Builder()
+                    .sslSocketFactory(trust.socketFactory, trust)
+                    .hostnameVerifier(trust)
                     .build()
-                trusted = client
             }
             val opts = builder.build()
             trusted?.let { opts.callFactory = it; opts.webSocketFactory = it }

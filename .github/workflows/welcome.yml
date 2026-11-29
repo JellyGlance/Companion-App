@@ -11,8 +11,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
-  pull-requests: write
 
 jobs:
   welcome:
@@ -22,6 +20,9 @@ jobs:
       (github.event.pull_request.user.type || github.event.issue.user.type) != 'Bot'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    permissions:
+      issues: write
+      pull-requests: write
     steps:
       - name: Checkout (main, for the bot token action)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7

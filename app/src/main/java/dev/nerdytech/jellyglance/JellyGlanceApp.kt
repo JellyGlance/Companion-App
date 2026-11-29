@@ -54,6 +54,7 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         instance = this
         settings = SettingsStore(this)
         dev.nerdytech.jellyglance.data.CrashReporter.install(this) { settings.value }
+        dev.nerdytech.jellyglance.data.PinnedTrust.install(settings)
         api = JellyGlanceApi({ settings.value }, onSessionRejected = {
             settings.update { it.copy(sessionToken = "", sessionExp = 0, sessionExpired = true) }
         })

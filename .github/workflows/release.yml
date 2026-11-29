@@ -16,7 +16,7 @@ on:
         required: true
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   # Per tag, so a tag push and a manual run for the same tag never publish at once.
@@ -28,6 +28,9 @@ jobs:
     name: "JellyGlance Release Bot · Build & publish"
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      # Publishes the release when the Release Bot app isn't configured.
+      contents: write
     env:
       TAG: ${{ inputs.tag || github.ref_name }}
       REPO: ${{ github.repository }}

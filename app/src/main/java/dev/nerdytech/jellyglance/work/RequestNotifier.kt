@@ -27,10 +27,11 @@ import kotlinx.coroutines.launch
 object RequestNotifier {
     private const val PREFS = "request-alerts"
     private const val ACTION = "dev.nerdytech.jellyglance.REQUEST_ACTION"
+    private const val GROUP = "dev.nerdytech.jellyglance.REQUESTS"
 
     private fun idFor(r: String) = 20_000 + (r.hashCode() and 0x7FFF)
 
-    fun check(context: Context, pending: List<ManagedRequest>) {
+    suspend fun check(context: Context, pending: List<ManagedRequest>) {
         val app = context.applicationContext as JellyGlanceApp
         val s = app.settings.value
         if (!s.requestAlerts || !s.signedIn || s.sessionRole !in setOf("Owner", "Admin")) return
@@ -45,7 +46,7 @@ object RequestNotifier {
             return
         }
         // A few at a time; the rest go out on the next checks. Only still-pending requests are remembered.
-        val sent = pending.filter { it.key !in seen }.take(5).filter { notify(context, it) }.map { it.key }
+        val sent = pending.filter { it.key !in seen }.take(5).filter { notify(context, s.baseUrl, it) }.map { it.key }
         prefs.edit().putStringSet("seen", (seen intersect pending.map { it.key }.toSet()) + sent).apply()
     }
 
@@ -57,22 +58,20 @@ object RequestNotifier {
         PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
     )
 
-    private fun notify(context: Context, r: ManagedRequest): Boolean {
+    private suspend fun notify(context: Context, baseUrl: String, r: ManagedRequest): Boolean {
         val open = PendingIntent.getActivity(
             context, idFor(r.key),
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra(MainActivity.EXTRA_TAB, "requests"),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
-        val what = listOf(if (r.isTv) "Series" else "Movie", r.year).filter { it.isNotBlank() }.joinToString(" · ")
-        val n = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_REQUESTS)
-            .setSmallIcon(R.drawable.ic_stat_jelly)
-            .setColor(0xFF8B5CF8.toInt())
+        val n = RequestArt.builder(context, baseUrl, r, JellyGlanceApp.CHANNEL_REQUESTS, faceOf = r.requesterJellyfinId)
             .setContentTitle("${r.requestedBy.ifBlank { "Someone" }} requested ${r.title}")
-            .setContentText(what)
             .setContentIntent(open)
+            .setGroup(GROUP)
             .setAutoCancel(true)
-            .addAction(0, "Approve", actionIntent(context, r, "approve"))
-            .addAction(0, "Decline", actionIntent(context, r, "decline"))
+            // Unlock first, so a locked phone can't approve or decline.
+            .addAction(NotificationCompat.Action.Builder(0, "Approve", actionIntent(context, r, "approve")).setAuthenticationRequired(true).build())
+            .addAction(NotificationCompat.Action.Builder(0, "Decline", actionIntent(context, r, "decline")).setAuthenticationRequired(true).build())
             .build()
         return try { NotificationManagerCompat.from(context).notify(idFor(r.key), n); true } catch (_: SecurityException) { false }
     }
@@ -80,7 +79,7 @@ object RequestNotifier {
     fun showResult(context: Context, key: String, text: String) {
         val n = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_REQUESTS)
             .setSmallIcon(R.drawable.ic_stat_jelly).setColor(0xFF8B5CF8.toInt())
-            .setContentTitle(text).setTimeoutAfter(8000).setAutoCancel(true).setOnlyAlertOnce(true)
+            .setContentTitle(text).setGroup(GROUP).setTimeoutAfter(8000).setAutoCancel(true).setOnlyAlertOnce(true)
             .build()
         try { NotificationManagerCompat.from(context).notify(idFor(key), n) } catch (_: SecurityException) {}
     }

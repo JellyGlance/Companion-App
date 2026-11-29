@@ -25,7 +25,6 @@ import dev.nerdytech.jellyglance.data.Catalogue
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.Level
 import dev.nerdytech.jellyglance.data.RouteState
-import dev.nerdytech.jellyglance.data.Stream
 import dev.nerdytech.jellyglance.widget.GlanceWidget
 import dev.nerdytech.jellyglance.widget.WidgetSnapshot
 import java.util.concurrent.TimeUnit
@@ -88,7 +87,7 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         dev.nerdytech.jellyglance.tile.StatusTile.refresh(applicationContext, streams.size, pending?.size)
 
         if (settings.alerts) notifyProblems(states, settings.pinned)
-        if (settings.streamAlerts) notifyStreams(streams)
+        if (settings.streamAlerts) StreamNotifier.check(applicationContext, streams) else StreamNotifier.clearAll(applicationContext)
         if (pending != null) RequestNotifier.check(applicationContext, pending)
         return Result.success()
     }
@@ -124,18 +123,6 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         )
     }
 
-    private fun notifyStreams(items: List<Stream>) {
-        val prefs = applicationContext.getSharedPreferences("alerts", Context.MODE_PRIVATE)
-        val seen = prefs.getStringSet("streams", emptySet()) ?: emptySet()
-        // Session id plus title, so a new episode in the same session counts as a new stream.
-        val byId = items.associateBy { it.sessionId + "|" + it.title + it.subtitle }
-        prefs.edit().putStringSet("streams", byId.keys).apply()
-        val fresh = byId.filterKeys { it !in seen }.values
-        if (fresh.isEmpty()) return
-        val lines = fresh.map { "${it.title} — ${it.viewer} on ${it.device.ifBlank { it.client }}" }
-        post(STREAM_ID, JellyGlanceApp.CHANNEL_STREAMS, if (fresh.size == 1) "Now playing: ${lines[0]}" else "${fresh.size} new streams", lines.joinToString("\n"), tab = "streams")
-    }
-
     private fun post(id: Int, channel: String, title: String, text: String, tab: String = "dashboard") {
         if (ContextCompat.checkSelfPermission(applicationContext, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED &&
             android.os.Build.VERSION.SDK_INT >= 33
@@ -164,7 +151,6 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         private const val PERIODIC = "jellyglance-sync"
         private const val ONCE = "jellyglance-sync-now"
         private const val ALERT_ID = 1001
-        private const val STREAM_ID = 1002
 
         private val constraints = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
 

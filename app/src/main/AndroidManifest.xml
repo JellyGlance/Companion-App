@@ -64,6 +64,7 @@
         </provider>
 
         <receiver android:name=".work.RequestActionReceiver" android:exported="false" />
+        <receiver android:name=".work.StreamActionReceiver" android:exported="false" />
 
         <receiver
             android:name=".widget.GlanceWidgetReceiver"

@@ -23,8 +23,8 @@ android {
         // -PupdateTest=true lets a debug build exercise the full update flow (testing only).
         buildConfigField("boolean", "UPDATE_TEST", "${project.findProperty("updateTest") == "true"}")
         buildConfigField("String", "UPDATE_REPO", "\"${project.findProperty("updateRepo") ?: "JellyGlance/Companion-App"}\"")
-        versionCode = 31
-        versionName = "1.0.5"
+        versionCode = 32
+        versionName = "1.0.6"
     }
 
     signingConfigs {
@@ -73,6 +73,20 @@ android {
 //   ./gradlew :app:dependencies --write-locks
 dependencyLocking { lockAllConfigurations() }
 
+// AGP's on-device test runner (UTP) brings old Netty, Guava, protobuf and commons-io with known
+// CVEs. It only runs on the build machine and never ships in the APK, but keep it patched so
+// the security scans stay meaningful. Remove once AGP ships these versions itself.
+configurations.matching { it.name.startsWith("_internal-unified-test-platform") }.configureEach {
+    resolutionStrategy.eachDependency {
+        when {
+            requested.group == "io.netty" && requested.version.orEmpty().startsWith("4.1.") -> useVersion("4.1.137.Final")
+            requested.group == "com.google.guava" && requested.name == "guava" -> useVersion("33.7.2-jre")
+            requested.group == "com.google.protobuf" && requested.name.startsWith("protobuf-java") -> useVersion("3.25.5")
+            requested.group == "commons-io" && requested.name == "commons-io" -> useVersion("2.14.0")
+        }
+    }
+}
+
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2024.12.01")
     implementation(composeBom)
@@ -99,5 +113,5 @@ dependencies {
     implementation("io.coil-kt:coil-svg:2.7.0")
     debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.json:json:20240303")
+    testImplementation("org.json:json:20260719")
 }
