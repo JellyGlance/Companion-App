@@ -67,9 +67,45 @@ class MainActivity : FragmentActivity() {
             .setSubtitle("Use your fingerprint, face or screen lock")
             .setAllowedAuthenticators(allowed)
             .build()
-        BiometricPrompt(this, ContextCompat.getMainExecutor(this), object : BiometricPrompt.AuthenticationCallback() {
-            override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) { locked.value = false }
-        }).authenticate(info)
+        // Android 11+: unlocking must also unlock a key in the phone's secure hardware and use it,
+        // so the lock can't be passed by faking the "succeeded" callback.
+        val cipher = if (Build.VERSION.SDK_INT >= 30) runCatching { lockCipher() }.getOrNull() else null
+        val prompt = BiometricPrompt(this, ContextCompat.getMainExecutor(this), object : BiometricPrompt.AuthenticationCallback() {
+            override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+                if (cipher == null) { locked.value = false; return }
+                val proven = runCatching { result.cryptoObject?.cipher?.doFinal(byteArrayOf(1)) != null }.getOrDefault(false)
+                if (proven) locked.value = false
+            }
+        })
+        if (cipher != null) prompt.authenticate(info, BiometricPrompt.CryptoObject(cipher)) else prompt.authenticate(info)
+    }
+
+    /** AES key that only works right after the user authenticates (fingerprint, face or screen lock). */
+    @androidx.annotation.RequiresApi(30)
+    private fun lockCipher(): javax.crypto.Cipher {
+        val alias = "jellyglance-app-lock"
+        val ks = java.security.KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
+        fun create(): javax.crypto.SecretKey {
+            val gen = javax.crypto.KeyGenerator.getInstance(android.security.keystore.KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
+            gen.init(
+                android.security.keystore.KeyGenParameterSpec.Builder(alias, android.security.keystore.KeyProperties.PURPOSE_ENCRYPT)
+                    .setBlockModes(android.security.keystore.KeyProperties.BLOCK_MODE_GCM)
+                    .setEncryptionPaddings(android.security.keystore.KeyProperties.ENCRYPTION_PADDING_NONE)
+                    .setUserAuthenticationRequired(true)
+                    .setUserAuthenticationParameters(0, android.security.keystore.KeyProperties.AUTH_BIOMETRIC_STRONG or android.security.keystore.KeyProperties.AUTH_DEVICE_CREDENTIAL)
+                    .build(),
+            )
+            return gen.generateKey()
+        }
+        fun init(key: javax.crypto.SecretKey) = javax.crypto.Cipher.getInstance("AES/GCM/NoPadding").apply { init(javax.crypto.Cipher.ENCRYPT_MODE, key) }
+        val key = (ks.getKey(alias, null) as? javax.crypto.SecretKey) ?: create()
+        return try {
+            init(key)
+        } catch (_: android.security.keystore.KeyPermanentlyInvalidatedException) {
+            // Screen lock or fingerprints changed: start over with a fresh key.
+            ks.deleteEntry(alias)
+            init(create())
+        }
     }
 
     override fun onNewIntent(intent: Intent) {

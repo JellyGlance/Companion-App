@@ -122,7 +122,7 @@ fun SetupScreen(vm: AppViewModel) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Allow self-signed certificates", style = MaterialTheme.typography.bodyLarge)
-                    Text("Only for servers you trust on your own network", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Trusts your server's own certificate the first time, then refuses any other", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 Switch(checked = insecure, onCheckedChange = { insecure = it })
             }

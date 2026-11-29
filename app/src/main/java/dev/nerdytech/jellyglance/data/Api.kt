@@ -12,14 +12,8 @@ import java.net.HttpURLConnection
 import java.net.SocketTimeoutException
 import java.net.URL
 import java.net.UnknownHostException
-import java.security.SecureRandom
-import java.security.cert.X509Certificate
 import javax.net.ssl.HttpsURLConnection
-import javax.net.ssl.SSLContext
 import javax.net.ssl.SSLException
-import javax.net.ssl.SSLSocketFactory
-import javax.net.ssl.TrustManager
-import javax.net.ssl.X509TrustManager
 
 /** A failure the UI can explain in one line. */
 class ApiException(val kind: Kind, val detail: String = "") : Exception(detail.ifBlank { kind.message }) {
@@ -123,8 +117,9 @@ class JellyGlanceApi(
         val conn = url.openConnection() as HttpURLConnection
         try {
             if (conn is HttpsURLConnection && s.insecure) {
-                conn.sslSocketFactory = trustAllFactory
-                conn.hostnameVerifier = javax.net.ssl.HostnameVerifier { _, _ -> true }
+                val trust = PinnedTrust.forSettings(s)
+                conn.sslSocketFactory = trust.socketFactory
+                conn.hostnameVerifier = trust
             }
             conn.requestMethod = if (method == "GET-TEXT") "GET" else method
             conn.connectTimeout = 8000
@@ -160,6 +155,9 @@ class JellyGlanceApi(
             CrashReporter.note("$method ${route.substringBefore('?')} -> ${e.kind}${e.detail.takeIf { it.isNotBlank() }?.let { ": " + it.take(120) } ?: ""}")
             throw e
         } catch (e: SSLException) {
+            if (generateSequence<Throwable>(e) { it.cause }.any { it.message?.contains(PinnedTrust.CHANGED) == true }) {
+                throw ApiException(ApiException.Kind.TLS, "This server's certificate has changed since you first connected. If you replaced it, turn \"Allow self-signed certificates\" off and on again in Settings to trust the new one.")
+            }
             throw ApiException(ApiException.Kind.TLS, e.message ?: "")
         } catch (e: SocketTimeoutException) {
             throw ApiException(ApiException.Kind.TIMEOUT)
@@ -197,15 +195,6 @@ class JellyGlanceApi(
             is Float -> v.toDouble()
             is Number -> v.toDouble()
             else -> v
-        }
-
-        private val trustAllFactory: SSLSocketFactory by lazy {
-            val tm = object : X509TrustManager {
-                override fun checkClientTrusted(chain: Array<out X509Certificate>?, authType: String?) = Unit
-                override fun checkServerTrusted(chain: Array<out X509Certificate>?, authType: String?) = Unit
-                override fun getAcceptedIssuers(): Array<X509Certificate> = emptyArray()
-            }
-            SSLContext.getInstance("TLS").apply { init(null, arrayOf<TrustManager>(tm), SecureRandom()) }.socketFactory
         }
     }
 }

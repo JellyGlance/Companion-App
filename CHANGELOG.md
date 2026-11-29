@@ -6,6 +6,10 @@
 - Admins can reply to a stream notification to message the viewer, or tap Stop to show a short notice and end the stream. Both ask you to unlock the phone first, and Message is hidden for clients that can't show messages.
 - Stream notifications go away when the stream ends, and several streams are grouped under one summary.
 - New request and "ready to watch" notifications show the poster (with the requester's picture), backdrop, year, genres, rating and 4K. Approve and Decline ask you to unlock first.
+- Self-signed certificates are now remembered: with "Allow self-signed certificates" on, the app trusts your server's certificate the first time and refuses any other after that, instead of accepting every certificate. If you replace the certificate, turn the option off and on again.
+- In-app updates only install an APK from a GitHub release with a matching checksum that is this app, newer, and signed with the JellyGlance key.
+- App lock (Android 11+) unlocks a key in the phone's secure hardware, so it can't be bypassed by faking the unlock.
+- Repo: workflows grant write access only to the jobs that need it; build-time test tooling updated to patched Netty, Guava, protobuf and commons-io.
 
 ## v1.0.5
 

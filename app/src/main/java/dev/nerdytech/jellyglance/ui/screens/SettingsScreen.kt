@@ -271,7 +271,7 @@ fun SettingsScreen(
                     }
                 }
                 Group {
-                    Toggle("Allow self-signed certificates", "Skip TLS checks for this server", settings.insecure) { on -> vm.updateSettings { it.copy(insecure = on) } }
+                    Toggle("Allow self-signed certificates", "Trust this server's own certificate the first time, then refuse any other", settings.insecure) { on -> vm.updateSettings { it.copy(insecure = on) } }
                     Spacer(Modifier.height(8.dp))
                     Text("Refresh every ${interval.toInt()} s", style = MaterialTheme.typography.bodyLarge)
                     Text("How often open screens poll JellyGlance", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)

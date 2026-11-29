@@ -13,6 +13,8 @@ data class AppSettings(
     val apiKey: String = "",
     val refreshSeconds: Int = 30,
     val insecure: Boolean = false,
+    /** With [insecure]: SHA-256 of the server certificate's public key, remembered on first connect (see PinnedTrust). */
+    val certPin: String = "",
     val dashboard: List<String> = Catalogue.DEFAULT_DASHBOARD,
     val pinned: Map<String, String> = emptyMap(),
     val alerts: Boolean = false,
@@ -75,6 +77,7 @@ class SettingsStore(context: Context) {
             apiKey = prefs.getString("apiKey", "") ?: "",
             refreshSeconds = prefs.getInt("refreshSeconds", 30),
             insecure = prefs.getBoolean("insecure", false),
+            certPin = prefs.getString("certPin", "") ?: "",
             dashboard = if (dash == null) Catalogue.DEFAULT_DASHBOARD else dash.split(',').filter { it.isNotBlank() },
             pinned = (prefs.getStringSet("pinned", emptySet()) ?: emptySet()).mapNotNull {
                 val i = it.indexOf('=')
@@ -112,13 +115,21 @@ class SettingsStore(context: Context) {
         )
     }
 
+    // Synchronized: the network thread saves a newly seen certificate while the UI may be editing.
+    @Synchronized
     fun update(transform: (AppSettings) -> AppSettings) {
-        val s = transform(state.value)
+        val old = state.value
+        val s = transform(old).let {
+            // A new server, or the option switched off or on, forgets the remembered certificate.
+            val sameServer = it.baseUrl.trim().trimEnd('/') == old.baseUrl.trim().trimEnd('/')
+            if (it.insecure && old.insecure && sameServer) it else it.copy(certPin = "")
+        }
         prefs.edit()
             .putString("baseUrl", s.baseUrl.trim().trimEnd('/'))
             .putString("apiKey", s.apiKey.trim())
             .putInt("refreshSeconds", s.refreshSeconds)
             .putBoolean("insecure", s.insecure)
+            .putString("certPin", s.certPin)
             .putString("dashboard2", s.dashboard.joinToString(","))
             .putStringSet("pinned", s.pinned.map { (k, v) -> "$k=$v" }.toSet())
             .putBoolean("alerts", s.alerts)

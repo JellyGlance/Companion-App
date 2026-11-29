@@ -2,6 +2,8 @@ package dev.nerdytech.jellyglance.data
 
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageInfo
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
@@ -79,6 +81,9 @@ class Updater(private val context: Context) {
 
     /** Downloads the release APK, reporting progress 0..1, and verifies its checksum when published. */
     suspend fun download(r: Release, onProgress: (Float) -> Unit): File = withContext(Dispatchers.IO) {
+        if (!fromGitHub(r.apkUrl) || r.sha256Url == null || !fromGitHub(r.sha256Url)) {
+            throw IOException("This release isn't a signed GitHub release with a checksum, so it can't be installed from the app")
+        }
         dir().listFiles()?.forEach { it.delete() }
         val out = File(dir(), "JellyGlance-${r.version}.apk")
         val conn = open(r.apkUrl).apply { setRequestProperty("Accept", "application/octet-stream"); instanceFollowRedirects = true }
@@ -97,14 +102,13 @@ class Updater(private val context: Context) {
                 }
             }
         }
-        r.sha256Url?.let { url ->
-            val expected = open(url).inputStream.bufferedReader().use { it.readText() }.trim().split(Regex("\\s+")).first().lowercase()
-            val actual = digest.digest().joinToString("") { "%02x".format(it) }
-            if (expected.length == 64 && expected != actual) {
-                out.delete()
-                throw IOException("The download didn't match the release checksum, so it wasn't installed")
-            }
+        val expected = open(r.sha256Url).inputStream.bufferedReader().use { it.readText() }.trim().split(Regex("\\s+")).first().lowercase()
+        val actual = digest.digest().joinToString("") { "%02x".format(it) }
+        if (expected.length != 64 || expected != actual) {
+            out.delete()
+            throw IOException("The download didn't match the release checksum, so it wasn't installed")
         }
+        verify(out)
         out
     }
 
@@ -117,7 +121,35 @@ class Updater(private val context: Context) {
         )
     }
 
+    /**
+     * Only hands Android an APK that is this app, newer than what's installed, and signed with
+     * the same key, so a tampered or wrong file never reaches the installer.
+     */
+    fun verify(apk: File) {
+        val pm = context.packageManager
+        val flags = if (Build.VERSION.SDK_INT >= 28) PackageManager.GET_SIGNING_CERTIFICATES else @Suppress("DEPRECATION") PackageManager.GET_SIGNATURES
+        val candidate = pm.getPackageArchiveInfo(apk.path, flags)
+        val installed = pm.getPackageInfo(context.packageName, flags)
+        fun fail(why: String): Nothing { apk.delete(); throw IOException(why) }
+        if (candidate == null) fail("The download isn't a valid app package")
+        if (candidate.packageName != context.packageName) fail("The download is a different app, so it wasn't installed")
+        if (versionOf(candidate) <= versionOf(installed)) fail("The download isn't newer than the installed version")
+        if (signers(candidate) != signers(installed) || signers(installed).isEmpty()) fail("The download isn't signed with the JellyGlance key, so it wasn't installed")
+    }
+
+    private fun versionOf(p: PackageInfo): Long = if (Build.VERSION.SDK_INT >= 28) p.longVersionCode else @Suppress("DEPRECATION") p.versionCode.toLong()
+
+    private fun signers(p: PackageInfo): Set<String> {
+        val sigs = if (Build.VERSION.SDK_INT >= 28) {
+            p.signingInfo?.let { if (it.hasMultipleSigners()) it.apkContentsSigners else it.signingCertificateHistory }
+        } else {
+            @Suppress("DEPRECATION") p.signatures
+        }
+        return sigs.orEmpty().map { MessageDigest.getInstance("SHA-256").digest(it.toByteArray()).joinToString("") { b -> "%02x".format(b) } }.toSet()
+    }
+
     fun install(apk: File) {
+        verify(apk)
         val uri = FileProvider.getUriForFile(context, "${context.packageName}.updates", apk)
         val intent = Intent(Intent.ACTION_VIEW).setDataAndType(uri, "application/vnd.android.package-archive")
             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
@@ -125,6 +157,11 @@ class Updater(private val context: Context) {
     }
 
     companion object {
+        /** Release files come from GitHub (downloads redirect to its asset hosts). */
+        private fun fromGitHub(url: String): Boolean = runCatching { URL(url) }.getOrNull()?.let {
+            it.protocol == "https" && it.host == "github.com"
+        } == true
+
         /** True when [candidate] (e.g. 1.16.0) is a higher version than [current] (e.g. 1.15.1-debug). */
         fun isNewer(candidate: String, current: String): Boolean {
             fun parts(v: String) = v.removePrefix("v").substringBefore('-').split('.').map { it.toIntOrNull() ?: 0 }

@@ -152,14 +152,19 @@ object StreamNotifier {
      * notification (and its buttons) stays. Re-posting the stream's notification also ends
      * the "sending" spinner Android shows after an inline reply.
      */
-    fun showResult(context: Context, sessionId: String, text: String, streamEnded: Boolean) {
+    suspend fun showResult(context: Context, sessionId: String, text: String, streamEnded: Boolean) {
         val nm = NotificationManagerCompat.from(context)
         val id = idFor(sessionId)
-        if (streamEnded) nm.cancel(id)
-        else try {
-            context.getSystemService(android.app.NotificationManager::class.java).activeNotifications
-                .firstOrNull { it.id == id && it.tag == null }?.let { nm.notify(id, it.notification) }
-        } catch (_: SecurityException) {}
+        // Under the same lock as check/clearAll, so a cleanup can't run between the lookup and the
+        // re-post and leave an untracked stream notification behind.
+        lock.withLock {
+            val tracked = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getStringSet("streamIds", emptySet()).orEmpty()
+            if (streamEnded || sessionId !in tracked) nm.cancel(id)
+            else try {
+                context.getSystemService(android.app.NotificationManager::class.java).activeNotifications
+                    .firstOrNull { it.id == id && it.tag == null }?.let { nm.notify(id, it.notification) }
+            } catch (_: SecurityException) {}
+        }
         val n = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_STREAMS)
             .setSmallIcon(R.drawable.ic_stat_jelly).setColor(RichNotify.BRAND)
             .setContentTitle(text).setGroup(GROUP).setTimeoutAfter(8000).setAutoCancel(true).setOnlyAlertOnce(true)
