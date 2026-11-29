@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.6
+
+- Detailed stream notifications: the poster with the viewer's profile picture, the episode, device, Direct play or Transcode, quality, how far in and whether it's paused, with the episode still or film backdrop when expanded.
+- Admins can reply to a stream notification to message the viewer, or tap Stop to show a short notice and end the stream. Both ask you to unlock the phone first, and Message is hidden for clients that can't show messages.
+- Stream notifications go away when the stream ends, and several streams are grouped under one summary.
+- New request and "ready to watch" notifications show the poster (with the requester's picture), backdrop, year, genres, rating and 4K. Approve and Decline ask you to unlock first.
+
 ## v1.0.5
 
 - Play on another device: start any movie, episode or season on your TV, a browser or another phone (needs the Jellyfin link), and remote controls for streams: back/forward 30s and previous/next episode.

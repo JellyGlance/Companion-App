@@ -24,7 +24,7 @@ object ReadyNotifier {
     private fun mine(r: ManagedRequest, userName: String, userId: String) =
         (userId.isNotBlank() && r.requesterJellyfinId == userId) || (userName.isNotBlank() && r.requestedBy.equals(userName, true))
 
-    fun check(context: Context, requests: List<ManagedRequest>) {
+    suspend fun check(context: Context, requests: List<ManagedRequest>) {
         val app = context.applicationContext as JellyGlanceApp
         val s = app.settings.value
         if (!s.readyAlerts || !s.signedIn) return
@@ -38,7 +38,7 @@ object ReadyNotifier {
         }
         if (!canNotify(context)) return  // keep everything eligible until notifications are allowed
         // A few at a time; the rest stay unseen and go out on the next checks.
-        val sent = ready.filter { it.key !in seen }.take(5).filter { notify(context, it) }.map { it.key }
+        val sent = ready.filter { it.key !in seen }.take(5).filter { notify(context, s.baseUrl, it) }.map { it.key }
         // Remember only what's still available (so nothing is dropped from the middle of the set) plus what just went out.
         val readyKeys = ready.map { it.key }.toSet()
         prefs.edit().putStringSet("seen", (seen intersect readyKeys) + sent).apply()
@@ -48,18 +48,16 @@ object ReadyNotifier {
         ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED
 
     /** Returns whether the notification was handed to Android. */
-    private fun notify(context: Context, r: ManagedRequest): Boolean {
+    private suspend fun notify(context: Context, baseUrl: String, r: ManagedRequest): Boolean {
         val id = 30_000 + (r.key.hashCode() and 0x7FFF)
         val intent = Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP)
             .putExtra(MainActivity.EXTRA_TAB, "requests")
             .apply { r.jellyfinItemId?.let { putExtra(MainActivity.EXTRA_ITEM, it); putExtra(MainActivity.EXTRA_ITEM_TITLE, r.title) } }
         val open = PendingIntent.getActivity(context, id, intent, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
-        val what = listOf(if (r.isTv) "Series" else "Movie", r.year).filter { it.isNotBlank() }.joinToString(" · ")
-        val n = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_REQUESTS)
-            .setSmallIcon(R.drawable.ic_stat_jelly).setColor(0xFF8B5CF8.toInt())
+        val n = RequestArt.builder(context, baseUrl, r, JellyGlanceApp.CHANNEL_REQUESTS, faceOf = null)
             .setContentTitle("${r.title} is ready to watch")
-            .setContentText("You requested it · $what")
             .setContentIntent(open).setAutoCancel(true)
+            .setGroup("dev.nerdytech.jellyglance.READY")
             .build()
         return try { NotificationManagerCompat.from(context).notify(id, n); true } catch (_: SecurityException) { false }
     }
