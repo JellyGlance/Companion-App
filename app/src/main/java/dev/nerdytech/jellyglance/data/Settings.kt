@@ -70,15 +70,25 @@ data class AppSettings(
 /** SharedPreferences-backed settings exposed as a StateFlow so Compose and workers see one copy. */
 class SettingsStore(context: Context) {
     private val prefs: SharedPreferences = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
+    private val secrets = SecretBox.keystore()
+
+    init {
+        // Older versions kept these in plain text; encrypt them once.
+        val plain = SECRET_KEYS.mapNotNull { k -> prefs.getString(k, null)?.takeIf { it.isNotEmpty() && !SecretBox.isSealed(it) }?.let { k to it } }
+        if (plain.isNotEmpty()) prefs.edit().apply { plain.forEach { (k, v) -> putString(k, secrets.seal(v)) } }.apply()
+    }
+
     private val state = MutableStateFlow(read())
     val flow: StateFlow<AppSettings> = state.asStateFlow()
     val value: AppSettings get() = state.value
+
+    private fun secret(key: String): String = secrets.open(prefs.getString(key, "") ?: "")
 
     private fun read(): AppSettings {
         val dash = prefs.getString("dashboard2", null)
         return AppSettings(
             baseUrl = prefs.getString("baseUrl", "") ?: "",
-            apiKey = prefs.getString("apiKey", "") ?: "",
+            apiKey = secret("apiKey"),
             refreshSeconds = prefs.getInt("refreshSeconds", 30),
             insecure = prefs.getBoolean("insecure", false),
             certPin = prefs.getString("certPin", "") ?: "",
@@ -94,14 +104,14 @@ class SettingsStore(context: Context) {
             dynamicColor = prefs.getBoolean("dynamicColor", false),
             themeName = prefs.getString("themeName", "JellyGlance") ?: "JellyGlance",
             serverTheme = (prefs.getString("serverTheme", "") ?: "").split(',').mapNotNull { it.toLongOrNull() }.takeIf { it.size == 4 } ?: emptyList(),
-            sessionToken = prefs.getString("sessionToken", "") ?: "",
+            sessionToken = secret("sessionToken"),
             sessionUser = prefs.getString("sessionUser", "") ?: "",
             sessionRole = prefs.getString("sessionRole", "") ?: "",
             sessionUserId = prefs.getString("sessionUserId", "") ?: "",
             sessionExp = prefs.getLong("sessionExp", 0),
             sessionExpired = prefs.getBoolean("sessionExpired", false),
             jellyfinUrl = prefs.getString("jellyfinUrl", "") ?: "",
-            jellyfinToken = prefs.getString("jellyfinToken", "") ?: "",
+            jellyfinToken = secret("jellyfinToken"),
             jellyfinUserId = prefs.getString("jellyfinUserId", "") ?: "",
             updateChecks = prefs.getBoolean("updateChecks", true),
             requestAlerts = prefs.getBoolean("requestAlerts", true),
@@ -132,7 +142,7 @@ class SettingsStore(context: Context) {
         if (s.baseUrl.trim().trimEnd('/') != old.baseUrl.trim().trimEnd('/') || s.insecure != old.insecure) PinnedTrust.forget()
         prefs.edit()
             .putString("baseUrl", s.baseUrl.trim().trimEnd('/'))
-            .putString("apiKey", s.apiKey.trim())
+            .putString("apiKey", secrets.seal(s.apiKey.trim()))
             .putInt("refreshSeconds", s.refreshSeconds)
             .putBoolean("insecure", s.insecure)
             .putString("certPin", s.certPin)
@@ -145,14 +155,14 @@ class SettingsStore(context: Context) {
             .putBoolean("dynamicColor", s.dynamicColor)
             .putString("themeName", s.themeName)
             .putString("serverTheme", s.serverTheme.joinToString(","))
-            .putString("sessionToken", s.sessionToken)
+            .putString("sessionToken", secrets.seal(s.sessionToken))
             .putString("sessionUser", s.sessionUser)
             .putString("sessionRole", s.sessionRole)
             .putString("sessionUserId", s.sessionUserId)
             .putLong("sessionExp", s.sessionExp)
             .putBoolean("sessionExpired", s.sessionExpired)
             .putString("jellyfinUrl", s.jellyfinUrl)
-            .putString("jellyfinToken", s.jellyfinToken)
+            .putString("jellyfinToken", secrets.seal(s.jellyfinToken))
             .putString("jellyfinUserId", s.jellyfinUserId)
             .putBoolean("updateChecks", s.updateChecks)
             .putBoolean("requestAlerts", s.requestAlerts)
@@ -166,6 +176,11 @@ class SettingsStore(context: Context) {
             .putStringSet("dismissed", s.dismissed.map { (k, v) -> "$k@$v" }.toSet())
             .apply()
         state.value = read()
+    }
+
+    private companion object {
+        /** Settings that hold sign-in secrets and are stored encrypted (see SecretBox). */
+        val SECRET_KEYS = listOf("apiKey", "sessionToken", "jellyfinToken")
     }
 
     fun clearServer() = update { AppSettings(theme = it.theme, themeName = it.themeName, serverTheme = it.serverTheme, dynamicColor = it.dynamicColor) }

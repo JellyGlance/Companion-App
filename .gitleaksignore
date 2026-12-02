@@ -1,0 +1,2 @@
+# Made-up JWT-shaped test value in an earlier commit of the token encryption change (not a real token).
+bbe6c5bce5f443b03e505429660926a7f64f6ece:app/src/test/java/dev/nerdytech/jellyglance/data/SecretBoxTest.kt:jwt:16
