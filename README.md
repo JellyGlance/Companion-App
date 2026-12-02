@@ -2,7 +2,7 @@
 
 # JellyGlance Companion for Android
 
-A native Android app (Kotlin + Jetpack Compose) for [JellyGlance](https://jellyglance.com): your Jellyfin server's streams, stats, requests, libraries and health in your pocket.
+The official Android app for [JellyGlance](https://jellyglance.com), built with Kotlin and Jetpack Compose: your Jellyfin server's streams, stats, requests, libraries and health in your pocket.
 
 ## Features
 
@@ -56,4 +56,4 @@ keyPassword=...
 
 Signed in, the app uses your JellyGlance session (a Bearer token) on the same routes the web dashboard uses; an API key still works for the widget routes. Streams can also be controlled through Jellyfin directly once you link Jellyfin with Quick Connect (Settings or a title's menu).
 
-JellyGlance is a separate project; this app is unofficial. MIT licensed. Brand logos from [Simple Icons](https://simpleicons.org) (CC0), Poppins under the SIL Open Font License.
+Part of the JellyGlance project. Full guide: [Android app](https://docs.jellyglance.com/guide/android-app/) in the JellyGlance docs. MIT licensed. Brand logos from [Simple Icons](https://simpleicons.org) (CC0), Poppins under the SIL Open Font License.

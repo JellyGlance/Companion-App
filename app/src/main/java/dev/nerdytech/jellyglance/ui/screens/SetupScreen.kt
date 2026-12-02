@@ -137,7 +137,7 @@ fun SetupScreen(vm: AppViewModel) {
             }
             Spacer(Modifier.height(24.dp))
             Text(
-                "You'll sign in with your JellyGlance account next. JellyGlance is a separate project and this companion app is unofficial.",
+                "You'll sign in with your JellyGlance account next.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f),
                 textAlign = TextAlign.Center,
             )
