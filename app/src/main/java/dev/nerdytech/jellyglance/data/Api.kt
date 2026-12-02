@@ -21,7 +21,7 @@ class ApiException(val kind: Kind, val detail: String = "") : Exception(detail.i
         NOT_CONFIGURED("Setup", "Not configured yet: enter your JellyGlance URL."),
         BAD_URL("URL", "Invalid server URL. Include http:// or https://."),
         AUTH("Auth", "Authentication failed: check the API key."),
-        FORBIDDEN("Forbidden", "This API key is not allowed to do that (needs widgets-write or full access)."),
+        FORBIDDEN("Forbidden", "You don't have permission for that on this JellyGlance server."),
         MISSING("Missing", "Route not found: check the URL and your JellyGlance version."),
         UNAVAILABLE("Unavailable", "JellyGlance could not load that widget (503)."),
         HTTP("HTTP", "JellyGlance returned an error."),
@@ -135,16 +135,7 @@ class JellyGlanceApi(
             }
             val code = conn.responseCode
             val text = (if (code in 200..299) conn.inputStream else conn.errorStream)?.bufferedReader()?.use { it.readText() } ?: ""
-            when {
-                // JellyGlance passes some upstream errors through with their status (a Wizarr or Seerr 401),
-                // so only its own token/key rejection counts as "signed out".
-                code == 401 && isOwnAuthFailure(text) -> throw ApiException(ApiException.Kind.AUTH, serverMessage(text))
-                code == 401 -> throw ApiException(ApiException.Kind.HTTP, serverMessage(text).ifBlank { "The service behind JellyGlance refused the request (401)" })
-                code == 403 -> throw ApiException(if (method == "GET") ApiException.Kind.AUTH else ApiException.Kind.FORBIDDEN)
-                code == 404 -> throw ApiException(ApiException.Kind.MISSING)
-                code == 503 -> throw ApiException(ApiException.Kind.UNAVAILABLE)
-                code !in 200..299 -> throw ApiException(ApiException.Kind.HTTP, serverMessage(text).ifBlank { "HTTP $code" })
-            }
+            failureFor(code, text)?.let { throw it }
             if (text.isBlank()) return@withContext null
             try {
                 toKotlin(JSONTokener(text).nextValue())
@@ -173,10 +164,38 @@ class JellyGlanceApi(
     }
 
     companion object {
+        private val OWN_AUTH_FAILURE = Regex("invalid token|authentication failed|invalid api key|no api keys", RegexOption.IGNORE_CASE)
+        private val ACCOUNT_DISABLED = Regex("disabled in JellyGlance", RegexOption.IGNORE_CASE)
+
+        /**
+         * What a non-2xx answer means. Only AUTH signs the user out, so it is kept for answers that
+         * really mean "this sign-in is no longer valid":
+         * - a 401 from JellyGlance's own authenticate() (server.js): bad or expired token, wrong or
+         *   missing API key. JellyGlance passes some upstream 401s through (Wizarr, Seerr), so other
+         *   401 bodies are ordinary errors.
+         * - the 403 JellyGlance sends when the account has been disabled, and the 403 older servers
+         *   send for a wrong API key.
+         * Every other 403 is "signed in, but not allowed to do that" (an admin-only widget or route)
+         * and must not sign anyone out.
+         */
+        fun failureFor(code: Int, text: String): ApiException? {
+            val msg = serverMessage(text)
+            return when {
+                code in 200..299 -> null
+                code == 401 && isOwnAuthFailure(text) -> ApiException(ApiException.Kind.AUTH, msg)
+                code == 401 -> ApiException(ApiException.Kind.HTTP, msg.ifBlank { "The service behind JellyGlance refused the request (401)" })
+                code == 403 && (ACCOUNT_DISABLED.containsMatchIn(msg) || msg.equals("Invalid API key", ignoreCase = true)) -> ApiException(ApiException.Kind.AUTH, msg)
+                code == 403 -> ApiException(ApiException.Kind.FORBIDDEN, msg)
+                code == 404 -> ApiException(ApiException.Kind.MISSING)
+                code == 503 -> ApiException(ApiException.Kind.UNAVAILABLE)
+                else -> ApiException(ApiException.Kind.HTTP, msg.ifBlank { "HTTP $code" })
+            }
+        }
+
         /** The 401 bodies JellyGlance's own authenticate() sends (server.js), or an empty 401. */
         fun isOwnAuthFailure(text: String): Boolean {
             val msg = serverMessage(text)
-            return text.isBlank() || msg.isBlank() || Regex("invalid token|authentication failed", RegexOption.IGNORE_CASE).containsMatchIn(msg)
+            return text.isBlank() || msg.isBlank() || OWN_AUTH_FAILURE.containsMatchIn(msg)
         }
 
         /** JellyGlance errors come back as {error}, {errorMessage} or {message}. */
