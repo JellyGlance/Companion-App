@@ -2,6 +2,7 @@ package dev.nerdytech.jellyglance.data
 
 import dev.nerdytech.jellyglance.BuildConfig
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
@@ -16,7 +17,12 @@ import javax.net.ssl.HttpsURLConnection
 import javax.net.ssl.SSLException
 
 /** A failure the UI can explain in one line. */
-class ApiException(val kind: Kind, val detail: String = "") : Exception(detail.ifBlank { kind.message }) {
+class ApiException(
+    val kind: Kind,
+    val detail: String = "",
+    /** With RATE_LIMITED: how long JellyGlance asked us to wait. */
+    val retryAfterMs: Long = 0,
+) : Exception(detail.ifBlank { kind.message }) {
     enum class Kind(val short: String, val message: String) {
         NOT_CONFIGURED("Setup", "Not configured yet: enter your JellyGlance URL."),
         BAD_URL("URL", "Invalid server URL. Include http:// or https://."),
@@ -29,6 +35,7 @@ class ApiException(val kind: Kind, val detail: String = "") : Exception(detail.i
         TLS("TLS", "TLS certificate error. Turn on \"Allow self-signed certificates\" if this is expected."),
         TIMEOUT("Timeout", "Timed out reaching JellyGlance."),
         OFFLINE("Offline", "Can't reach JellyGlance."),
+        RATE_LIMITED("Busy", "JellyGlance is getting too many requests. Trying again shortly."),
     }
 }
 
@@ -41,7 +48,18 @@ class JellyGlanceApi(
 
     /** [lenient] accepts a plain-text reply (some JellyGlance routes answer "OK" instead of JSON). */
     suspend fun get(route: String, override: AppSettings? = null, useSession: Boolean = true, lenient: Boolean = false): Any? =
-        withSessionFallback(useSession, override) { session -> request(if (lenient) "GET-TEXT" else "GET", route, null, override, session) }
+        withSessionFallback(useSession, override) { session ->
+            retryIfBriefWait { request(if (lenient) "GET-TEXT" else "GET", route, null, override, session) }
+        }
+
+    /** A read that was rate limited with a short wait is tried once more after that wait. */
+    private suspend fun retryIfBriefWait(call: suspend () -> Any?): Any? = try {
+        call()
+    } catch (e: ApiException) {
+        if (e.kind != ApiException.Kind.RATE_LIMITED || e.retryAfterMs !in 1..MAX_INLINE_RETRY_MS) throw e
+        delay(e.retryAfterMs)
+        call()
+    }
 
     suspend fun post(route: String, body: JSONObject): Any? =
         withSessionFallback(true, null) { session -> request("POST", route, body.toString(), null, session) }
@@ -114,6 +132,11 @@ class JellyGlanceApi(
             throw ApiException(ApiException.Kind.BAD_URL)
         }
 
+        // While JellyGlance has asked us to back off, don't send it anything (polls and widgets included).
+        RateLimit.remainingMs(base).takeIf { it > 0 }?.let { wait ->
+            throw ApiException(ApiException.Kind.RATE_LIMITED, RateLimit.message(wait), wait)
+        }
+
         val conn = url.openConnection() as HttpURLConnection
         try {
             if (conn is HttpsURLConnection && s.insecure) {
@@ -135,6 +158,11 @@ class JellyGlanceApi(
             }
             val code = conn.responseCode
             val text = (if (code in 200..299) conn.inputStream else conn.errorStream)?.bufferedReader()?.use { it.readText() } ?: ""
+            if (code == 429) {
+                val wait = RateLimit.parseRetryAfter(conn.getHeaderField("Retry-After"), conn.getHeaderField("RateLimit-Reset"))
+                RateLimit.backOff(base, wait)
+                throw ApiException(ApiException.Kind.RATE_LIMITED, RateLimit.message(wait), wait)
+            }
             failureFor(code, text)?.let { throw it }
             if (text.isBlank()) return@withContext null
             try {
@@ -164,6 +192,9 @@ class JellyGlanceApi(
     }
 
     companion object {
+        /** Reads rate limited for up to this long wait and retry once; longer waits show "Busy". */
+        const val MAX_INLINE_RETRY_MS = 5_000L
+
         private val OWN_AUTH_FAILURE = Regex("invalid token|authentication failed|invalid api key|no api keys", RegexOption.IGNORE_CASE)
         private val ACCOUNT_DISABLED = Regex("disabled in JellyGlance", RegexOption.IGNORE_CASE)
 
@@ -215,5 +246,47 @@ class JellyGlanceApi(
             is Number -> v.toDouble()
             else -> v
         }
+    }
+}
+
+/**
+ * JellyGlance's rate limits (express-rate-limit, utils/security.js) answer 429 with Retry-After
+ * and RateLimit-Reset. This remembers the wait per server so the app, its widgets and background
+ * work stop calling until it has passed.
+ */
+object RateLimit {
+    /** Used when a 429 carries no usable header. */
+    const val DEFAULT_WAIT_MS = 30_000L
+    private const val MAX_WAIT_MS = 10 * 60_000L
+
+    private val until = java.util.concurrent.ConcurrentHashMap<String, Long>()
+
+    fun backOff(server: String, waitMs: Long, now: Long = System.currentTimeMillis()) {
+        until.merge(server, now + waitMs) { a, b -> maxOf(a, b) }
+    }
+
+    fun remainingMs(server: String, now: Long = System.currentTimeMillis()): Long {
+        val end = until[server] ?: return 0
+        if (end <= now) { until.remove(server, end); return 0 }
+        return end - now
+    }
+
+    fun clear() = until.clear()
+
+    /** Retry-After is seconds or an HTTP date; RateLimit-Reset is seconds. */
+    fun parseRetryAfter(retryAfter: String?, rateLimitReset: String?, now: Long = System.currentTimeMillis()): Long {
+        val fromSeconds = { v: String? -> v?.trim()?.toLongOrNull()?.takeIf { it >= 0 }?.let { it * 1000 } }
+        val fromDate = { v: String? ->
+            runCatching { java.time.ZonedDateTime.parse(v!!.trim(), java.time.format.DateTimeFormatter.RFC_1123_DATE_TIME).toInstant().toEpochMilli() - now }
+                .getOrNull()?.coerceAtLeast(0)
+        }
+        val ms = fromSeconds(retryAfter) ?: fromDate(retryAfter) ?: fromSeconds(rateLimitReset) ?: DEFAULT_WAIT_MS
+        return ms.coerceIn(1_000L, MAX_WAIT_MS)
+    }
+
+    fun message(waitMs: Long): String {
+        val seconds = (waitMs + 999) / 1000
+        val wait = if (seconds >= 120) "${(seconds + 59) / 60} minutes" else "$seconds seconds"
+        return "JellyGlance is getting too many requests. Try again in $wait."
     }
 }
