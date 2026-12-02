@@ -143,7 +143,7 @@ private fun statusColor(r: ManagedRequest): Color = when {
 @Composable
 fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, openRules: () -> Unit, modifier: Modifier = Modifier, openIssues: () -> Unit = {}) {
     val settings by vm.settings.collectAsStateWithLifecycle()
-    val isAdmin = settings.sessionRole in setOf("Owner", "Admin")
+    val isAdmin = settings.access.isAdmin
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
     var queue by remember { mutableStateOf<RequestQueue?>(vm.cached("requests-queue")) }

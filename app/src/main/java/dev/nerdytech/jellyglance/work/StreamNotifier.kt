@@ -52,7 +52,7 @@ object StreamNotifier {
         (shown - live).forEach { nm.cancel(idFor(it)) }
 
         val fresh = byKey.filterKeys { it !in seen }.values
-        val admin = s.signedIn && s.sessionRole in setOf("Owner", "Admin")
+        val admin = s.signedIn && s.access.isAdmin
         val sent = if (RichNotify.canNotify(context)) fresh.filter { notify(context, s.baseUrl, it, admin) }.map { it.sessionId } else emptyList()
         val stillShown = (shown intersect live) + sent
         prefs.edit().putStringSet("streams", byKey.keys).putStringSet("streamIds", stillShown).apply()

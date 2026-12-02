@@ -57,7 +57,11 @@ data class AppSettings(
     val language: String = "",
     /** A release version the user chose to skip. */
     val skippedUpdate: String = "",
+    /** Permissions JellyGlance reported for the signed-in account; null until it has said (see Access). */
+    val sessionPermissions: Set<String>? = null,
 ) {
+    /** What the signed-in account may do; the server's answer, or its defaults for the role until then. */
+    val access: Access get() = Access(sessionRole.ifBlank { "Viewer" }, sessionPermissions ?: Access.defaults(sessionRole.ifBlank { "Viewer" }))
     val jellyfinLinked: Boolean get() = jellyfinUrl.isNotBlank() && jellyfinToken.isNotBlank() && jellyfinUserId.isNotBlank()
     val configured: Boolean get() = baseUrl.isNotBlank() && (apiKey.isNotBlank() || sessionToken.isNotBlank())
     val signedIn: Boolean get() = sessionToken.isNotBlank() && (sessionExp == 0L || sessionExp * 1000 > System.currentTimeMillis())
@@ -107,6 +111,7 @@ class SettingsStore(context: Context) {
             homeLayout = prefs.getString("homeLayout", "")!!.split(',').filter { it.isNotBlank() },
             language = prefs.getString("language", "") ?: "",
             skippedUpdate = prefs.getString("skippedUpdate", "") ?: "",
+            sessionPermissions = prefs.getStringSet("sessionPermissions", null)?.toSet(),
             jellyfinDeviceId = prefs.getString("jellyfinDeviceId", null) ?: java.util.UUID.randomUUID().toString().also { prefs.edit().putString("jellyfinDeviceId", it).apply() },
             dismissed = (prefs.getStringSet("dismissed", emptySet()) ?: emptySet()).mapNotNull {
                 val i = it.lastIndexOf('@')
@@ -157,6 +162,7 @@ class SettingsStore(context: Context) {
             .putString("homeLayout", s.homeLayout.joinToString(","))
             .putString("language", s.language)
             .putString("skippedUpdate", s.skippedUpdate)
+            .also { e -> if (s.sessionPermissions == null) e.remove("sessionPermissions") else e.putStringSet("sessionPermissions", s.sessionPermissions) }
             .putStringSet("dismissed", s.dismissed.map { (k, v) -> "$k@$v" }.toSet())
             .apply()
         state.value = read()

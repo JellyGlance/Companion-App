@@ -170,7 +170,7 @@ fun SettingsScreen(
         ) {
             if (page == null) {
                 item { ProfileCard(vm, settings, onSignIn) { openPage("account") } }
-                val admin = settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")
+                val admin = settings.signedIn && settings.access.adminTools
                 item { SectionHeader("App", Modifier.padding(top = 16.dp)) }
                 item {
                     Group {
@@ -291,7 +291,7 @@ fun SettingsScreen(
                 Group {
                     Toggle("Server alerts", "Failing health checks, stalled downloads and open issues", settings.alerts) { enableNotifications("alerts", it) }
                     Toggle("New streams", "Tell me when someone starts playing", settings.streamAlerts) { enableNotifications("streams", it) }
-                    if (settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")) {
+                    if (settings.signedIn && settings.access.isAdmin) {
                         Toggle("New requests", "Approve or decline right from the notification", settings.requestAlerts) { enableNotifications("requests", it) }
                     }
                     if (settings.signedIn) Toggle("Ready to watch", "When something you requested is in Jellyfin", settings.readyAlerts) { enableNotifications("ready", it) }
