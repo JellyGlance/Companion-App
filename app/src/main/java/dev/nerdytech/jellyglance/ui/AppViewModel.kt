@@ -14,6 +14,7 @@ import dev.nerdytech.jellyglance.data.AppSettings
 import dev.nerdytech.jellyglance.data.Catalogue
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.RouteState
+import dev.nerdytech.jellyglance.data.cacheAccount
 import dev.nerdytech.jellyglance.work.SyncWorker
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.StateFlow
@@ -178,7 +179,7 @@ class AppViewModel : ViewModel() {
     fun <T> cached(key: String): T? = app.memo[cacheKey(key)] as? T
     fun cache(key: String, value: Any?) { if (value != null) app.memo[cacheKey(key)] = value }
     /** Per server and user, so another server or account never sees this one's data. */
-    private fun cacheKey(key: String) = settings.value.baseUrl + "|" + settings.value.sessionUser + "|" + key
+    private fun cacheKey(key: String) = settings.value.cacheAccount() + "|" + key
     fun clearCache() = app.memo.clear()
 
     /** Text another app shared to us (a title or link to request). */
