@@ -48,6 +48,7 @@ import dev.nerdytech.jellyglance.data.ApiException
 import dev.nerdytech.jellyglance.ui.AppViewModel
 import dev.nerdytech.jellyglance.ui.theme.LocalBrand
 import kotlinx.coroutines.launch
+import dev.nerdytech.jellyglance.ui.components.PlainHttpWarning
 
 /** First run: find the JellyGlance server, then sign in with an account. */
 @Composable
@@ -118,6 +119,7 @@ fun SetupScreen(vm: AppViewModel) {
                 supportingText = { Text("The address you open JellyGlance on in a browser.") },
                 modifier = Modifier.fillMaxWidth(),
             )
+            PlainHttpWarning(url, Modifier.fillMaxWidth())
             Spacer(Modifier.height(4.dp))
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {

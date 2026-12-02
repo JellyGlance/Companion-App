@@ -108,6 +108,8 @@ import dev.nerdytech.jellyglance.ui.components.SectionHeader
 import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.work.SyncWorker
 import kotlinx.coroutines.launch
+import dev.nerdytech.jellyglance.ui.components.PlainHttp
+import dev.nerdytech.jellyglance.ui.components.PlainHttpWarning
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -236,6 +238,7 @@ fun SettingsScreen(
                         value = url, onValueChange = { url = it }, label = { Text("JellyGlance URL") }, singleLine = true,
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri), modifier = Modifier.fillMaxWidth(),
                     )
+                    PlainHttpWarning(url, Modifier.fillMaxWidth())
                     Spacer(Modifier.height(8.dp))
                     OutlinedTextField(
                         value = key, onValueChange = { key = it }, label = { Text("API key (optional)") }, singleLine = true,
@@ -561,7 +564,7 @@ private data class SettingsPage(val key: String, val title: String, val icon: an
 private val PAGES = listOf(
     SettingsPage("account", "Account", Icons.Rounded.Person) { if (it.signedIn) "Signed in as ${it.sessionUser}" else "Not signed in" },
     SettingsPage("connection", "Connection", Icons.Rounded.Link) { s ->
-        listOf(s.baseUrl.removePrefix("https://").removePrefix("http://"), "refresh ${s.refreshSeconds}s", if (s.apiKey.isNotBlank()) "API key set" else "no API key").joinToString(" · ")
+        listOfNotNull(s.baseUrl.removePrefix("https://").removePrefix("http://"), if (PlainHttp.isPlain(s.baseUrl)) "not encrypted" else null, "refresh ${s.refreshSeconds}s", if (s.apiKey.isNotBlank()) "API key set" else "no API key").joinToString(" · ")
     },
     SettingsPage("appearance", "Appearance", Icons.Rounded.Palette) { s ->
         listOf(s.theme.name.lowercase().replaceFirstChar { it.uppercase() }, if (s.dynamicColor) "Material You" else if (s.themeName == "Server") "Web dashboard theme" else s.themeName).joinToString(" · ")

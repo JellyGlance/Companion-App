@@ -394,6 +394,7 @@ fun JellyfinLinkSheet(vm: AppViewModel, onDone: (Boolean) -> Unit) {
             androidx.compose.material3.OutlinedTextField(
                 url, { url = it.trim() }, label = { Text("Jellyfin address") }, singleLine = true, modifier = Modifier.fillMaxWidth(),
             )
+            dev.nerdytech.jellyglance.ui.components.PlainHttpWarning(url, Modifier.fillMaxWidth(), what = "your Jellyfin sign-in")
             Spacer(Modifier.height(12.dp))
             val code = qc
             if (code == null) {
