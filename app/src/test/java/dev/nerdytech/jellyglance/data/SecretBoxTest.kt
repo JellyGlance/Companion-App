@@ -13,7 +13,7 @@ class SecretBoxTest {
     private fun newKey(): SecretKey = KeyGenerator.getInstance("AES").apply { init(256) }.generateKey()
     private val key = newKey()
     private val box = SecretBox { key }
-    private val jwt = "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VybmFtZSI6Im5vYWgifQ.c2lnbmF0dXJl"
+    private val jwt = listOf("header", "payload", "signature").joinToString(".") { "test-$it" }
 
     @Test fun roundTrips() {
         val stored = box.seal(jwt)
