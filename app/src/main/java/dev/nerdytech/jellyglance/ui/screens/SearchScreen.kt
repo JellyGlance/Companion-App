@@ -94,7 +94,7 @@ fun SearchScreen(
     openUser: (UserRow) -> Unit, openRoute: (String) -> Unit, onBack: () -> Unit,
 ) {
     val settings by vm.settings.collectAsStateWithLifecycle()
-    val isAdmin = settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")
+    val isAdmin = settings.signedIn && settings.access.adminTools
     var query by rememberSaveable { mutableStateOf("") }
     var titles by remember { mutableStateOf<List<MediaItem>?>(emptyList()) }
     // A failed title search is shown as such (with Retry), never as "Nothing found".

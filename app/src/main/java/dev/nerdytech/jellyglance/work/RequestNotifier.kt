@@ -34,7 +34,7 @@ object RequestNotifier {
     suspend fun check(context: Context, pending: List<ManagedRequest>) {
         val app = context.applicationContext as JellyGlanceApp
         val s = app.settings.value
-        if (!s.requestAlerts || !s.signedIn || s.sessionRole !in setOf("Owner", "Admin")) return
+        if (!s.requestAlerts || !s.signedIn || !s.access.isAdmin) return
         if (Build.VERSION.SDK_INT >= 33 &&
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) return

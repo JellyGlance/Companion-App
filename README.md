@@ -14,7 +14,7 @@ A native Android app (Kotlin + Jetpack Compose) for [JellyGlance](https://jellyg
 - **Title pages**: ratings (IMDb, Rotten Tomatoes, TMDB), seasons and episodes, play history, and "Open in Jellyfin app", which jumps the Jellyfin app on the phone straight to that title.
 - **My Glance**: now playing, continue watching, watchlist, favourites, achievements, goals and your requests.
 
-**Admin** (Owner / Admin accounts get an Admin tab)
+**Admin** (accounts whose JellyGlance role has the Settings permission get an Admin tab: Owner and Admin by default)
 - JellyGlance tasks, downloads, webhooks, integrations, backups, Wizarr invites, Jellyfin devices and plugins.
 - Repair hub, reported issues, Jellyfin scheduled tasks, task logs, API keys, library tracking and activity-monitor intervals.
 

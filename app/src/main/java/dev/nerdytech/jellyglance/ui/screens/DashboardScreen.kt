@@ -134,7 +134,7 @@ fun DashboardScreen(
     var lastPlay by remember { mutableStateOf<dev.nerdytech.jellyglance.data.LastPlay?>(vm.cached("home-last")) }
     var apps by remember { mutableStateOf<List<dev.nerdytech.jellyglance.data.AppHealth>>(vm.cached("home-apps") ?: emptyList()) }
     val signedIn = settings.signedIn
-    val isAdmin = signedIn && settings.sessionRole in setOf("Owner", "Admin")
+    val isAdmin = signedIn && settings.access.adminTools
     androidx.compose.runtime.LaunchedEffect(signedIn) {
         if (!signedIn) return@LaunchedEffect
         while (true) {

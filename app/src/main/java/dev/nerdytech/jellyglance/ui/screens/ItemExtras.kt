@@ -481,7 +481,7 @@ private fun EpisodeSheet(vm: AppViewModel, e: EpisodeRow, series: String, series
         }
     }
     val userId = settings.sessionUserId
-    val isAdmin = settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")
+    val isAdmin = settings.signedIn && settings.access.isAdmin
 
     androidx.compose.material3.ModalBottomSheet(onDismissRequest = onDismiss) {
         Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 24.dp).verticalScroll(androidx.compose.foundation.rememberScrollState())) {
@@ -672,7 +672,7 @@ private fun SeasonSheet(
                         style = MaterialTheme.typography.bodyMedium, color = Warn,
                     )
                     Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        if (settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")) androidx.compose.material3.Button(
+                        if (settings.signedIn && settings.access.isAdmin) androidx.compose.material3.Button(
                             onClick = { act("Asked Sonarr to search") { vm.parity.searchAgain(series?.name.orEmpty(), "tv", series?.tmdb, series?.tvdb) } },
                             enabled = !busy && series != null,
                         ) { Text("Search in Sonarr") }

@@ -95,7 +95,7 @@ fun JellyGlanceRoot(startTab: TabRequest? = null, vm: AppViewModel = viewModel()
     JellyGlanceTheme(settings.theme, settings.dynamicColor, ThemePresets.resolve(settings.themeName, settings.serverTheme)) {
         // Surface supplies onBackground as the default content colour for screens without a Scaffold.
         Surface(color = MaterialTheme.colorScheme.background, modifier = Modifier.fillMaxSize()) {
-            androidx.compose.runtime.LaunchedEffect(settings.signedIn) { vm.discoverJellyfinUrl() }
+            androidx.compose.runtime.LaunchedEffect(settings.signedIn) { vm.discoverJellyfinUrl(); vm.refreshAccess() }
             if (!locked && settings.crashReports) dev.nerdytech.jellyglance.ui.screens.CrashPrompt()
             androidx.compose.runtime.CompositionLocalProvider(dev.nerdytech.jellyglance.ui.components.LocalJellyfinUrl provides settings.jellyfinUrl) {
                 when {
@@ -124,7 +124,7 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
         }
         // Launcher shortcuts and notifications open a specific tab.
         val settingsNow by vm.settings.collectAsStateWithLifecycle()
-        val isAdmin = settingsNow.signedIn && settingsNow.sessionRole in setOf("Owner", "Admin")
+        val isAdmin = settingsNow.signedIn && settingsNow.access.adminTools
         val bar = when { isAdmin -> adminTabs; settingsNow.signedIn -> accountTabs; else -> tabs }
         LaunchedEffect(startTab) {
             if (startTab?.share != null) { vm.sharedText = startTab.share; nav.navigate("share"); return@LaunchedEffect }

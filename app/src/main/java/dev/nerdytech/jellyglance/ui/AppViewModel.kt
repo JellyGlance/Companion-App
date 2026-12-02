@@ -162,8 +162,15 @@ class AppViewModel : ViewModel() {
 
     fun saveSession(baseUrl: String, s: dev.nerdytech.jellyglance.data.Auth.Session) = updateSettings {
         dev.nerdytech.jellyglance.work.SessionWatch.signedIn(app)
-        it.copy(baseUrl = baseUrl, sessionToken = s.token, sessionUser = s.user, sessionRole = s.role, sessionExp = s.exp, sessionExpired = false, sessionUserId = s.userId)
-    }.also { syncTheme(); app.live.start() }
+        it.copy(baseUrl = baseUrl, sessionToken = s.token, sessionUser = s.user, sessionRole = s.role, sessionExp = s.exp, sessionExpired = false, sessionUserId = s.userId, sessionPermissions = null)
+    }.also { syncTheme(); refreshAccess(); app.live.start() }
+
+    /** Takes the account's role and permissions from JellyGlance (GET /api/getconfig). */
+    fun refreshAccess() = viewModelScope.launch {
+        if (!settings.value.signedIn) return@launch
+        val access = dev.nerdytech.jellyglance.data.Access.load(app.api) ?: return@launch
+        updateSettings { if (it.signedIn && (it.sessionRole != access.role || it.sessionPermissions != access.permissions)) it.copy(sessionRole = access.role, sessionPermissions = access.permissions) else it }
+    }
 
     val me get() = app.me
     val insights get() = app.insights
@@ -222,7 +229,7 @@ class AppViewModel : ViewModel() {
         }
     }
 
-    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false) } }
+    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false, sessionPermissions = null) } }
 
     fun signOut() {
         app.live.stop()

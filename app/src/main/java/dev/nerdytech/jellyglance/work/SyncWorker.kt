@@ -38,6 +38,12 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
     override suspend fun doWork(): Result {
         val app = applicationContext as JellyGlanceApp
         SessionWatch.check(applicationContext)
+        // Follow role changes made on the server (promoted, demoted, permissions edited).
+        if (app.settings.value.signedIn) {
+            dev.nerdytech.jellyglance.data.Access.load(app.api)?.let { a ->
+                app.settings.update { if (it.signedIn && (it.sessionRole != a.role || it.sessionPermissions != a.permissions)) it.copy(sessionRole = a.role, sessionPermissions = a.permissions) else it }
+            }
+        }
         val settings = app.settings.value
         if (!settings.configured) {
             // Signed out: say so on the widgets rather than showing stale numbers.
@@ -76,7 +82,7 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
                 updatedAt = System.currentTimeMillis(),
             ),
         )
-        val admin = settings.signedIn && settings.sessionRole in setOf("Owner", "Admin")
+        val admin = settings.signedIn && settings.access.isAdmin
         // One request list for "new request" alerts (admins), the widget and "it's ready" alerts.
         val queue = if (settings.signedIn && (admin || settings.readyAlerts)) runCatching { app.requestAdmin.queue().requests }.getOrNull() else null
         val pending = if (admin) queue?.filter { it.pending } else null
