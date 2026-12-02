@@ -20,8 +20,14 @@ data class RouteState(
     val cached: Boolean = false,
 )
 
-class Repository(private val api: JellyGlanceApi, private val cacheDir: java.io.File? = null) {
-    private val _routes = MutableStateFlow<Map<String, RouteState>>(loadDisk())
+class Repository(
+    private val api: JellyGlanceApi,
+    private val cacheDir: java.io.File? = null,
+    /** The current account (see cacheAccount); data is cached and shown per account. */
+    private val account: () -> String = { "" },
+) {
+    @Volatile private var loadedFor = account()
+    private val _routes = MutableStateFlow<Map<String, RouteState>>(loadDisk(loadedFor))
     val routes: StateFlow<Map<String, RouteState>> = _routes.asStateFlow()
 
     /** Optional routes the key turned out not to be allowed to read; skipped until settings change. */
@@ -32,19 +38,34 @@ class Repository(private val api: JellyGlanceApi, private val cacheDir: java.io.
         Unit
     }
 
+    /** Switches to the current account's data when the account changed (sign in, sign out, session rejected). */
+    @Synchronized
+    fun useAccount() {
+        val now = account()
+        if (now == loadedFor) return
+        loadedFor = now
+        blocked.clear()
+        _routes.value = loadDisk(now)
+    }
+
     suspend fun refresh(route: String): RouteState {
+        useAccount()
+        val owner = loadedFor
         if (route in blocked) return _routes.value[route] ?: RouteState()
         _routes.update { it + (route to (it[route] ?: RouteState()).copy(loading = true)) }
         val next = try {
             val data = api.get(route)
+            // Answered for an account that is no longer the current one: don't show or keep it.
+            if (account() != owner) return RouteState()
             val flat = Fields.flatten(data)
             val prev = _routes.value[route]
             val hist = (prev?.history ?: emptyMap()).toMutableMap()
             flat.leaves.forEach { l -> l.num?.let { hist[l.path] = ((hist[l.path] ?: emptyList()) + it).takeLast(HISTORY) } }
             flat.lists.forEach { l -> hist[l.path] = ((hist[l.path] ?: emptyList()) + l.items.size.toDouble()).takeLast(HISTORY) }
-            saveDisk(route, data)
+            saveDisk(owner, route, data)
             RouteState(data, flat, null, System.currentTimeMillis(), false, hist)
         } catch (e: ApiException) {
+            if (account() != owner) return RouteState(error = e)
             if (route in OPTIONAL && e.kind in setOf(ApiException.Kind.AUTH, ApiException.Kind.FORBIDDEN, ApiException.Kind.MISSING, ApiException.Kind.NOT_JSON)) {
                 blocked += route
                 _routes.update { it - route }
@@ -62,27 +83,32 @@ class Repository(private val api: JellyGlanceApi, private val cacheDir: java.io.
         _routes.update { it + (route to RouteState(data, Fields.flatten(data), null, System.currentTimeMillis(), false, prev?.history ?: emptyMap())) }
     }
 
+    @Synchronized
     fun clear() {
+        loadedFor = account()
         blocked.clear()
         _routes.value = emptyMap()
         cacheDir?.listFiles()?.forEach { it.delete() }
     }
 
-    // Offline cache: the last good response per route, so the app shows something without a connection.
-    private fun fileFor(route: String) = cacheDir?.let { java.io.File(it, route.hashCode().toUInt().toString(16) + ".json") }
+    // Offline cache: the last good response per account and route, so the app shows something without a connection.
+    private fun fileFor(account: String, route: String) = cacheDir?.let { java.io.File(it, sha256(account + "\n" + route).take(32) + ".json") }
 
-    private fun saveDisk(route: String, data: Any?) {
-        val f = fileFor(route) ?: return
+    private fun saveDisk(account: String, route: String, data: Any?) {
+        val f = fileFor(account, route) ?: return
         runCatching {
             cacheDir!!.mkdirs()
-            f.writeText(org.json.JSONObject().put("route", route).put("data", org.json.JSONObject.wrap(data)).toString())
+            f.writeText(org.json.JSONObject().put("account", account).put("route", route).put("data", org.json.JSONObject.wrap(data)).toString())
         }
     }
 
-    private fun loadDisk(): Map<String, RouteState> = runCatching {
+    private fun loadDisk(account: String): Map<String, RouteState> = runCatching {
         cacheDir?.listFiles { f -> f.extension == "json" }.orEmpty().mapNotNull { f ->
             runCatching {
                 val j = org.json.JSONObject(f.readText())
+                // Copies saved before the cache was kept per account can't be told apart, so drop them.
+                if (!j.has("account")) { f.delete(); return@runCatching null }
+                if (j.getString("account") != account) return@runCatching null
                 val data = JellyGlanceApi.toKotlin(j.opt("data"))
                 j.getString("route") to RouteState(data, Fields.flatten(data), null, f.lastModified(), false, cached = true)
             }.getOrNull()

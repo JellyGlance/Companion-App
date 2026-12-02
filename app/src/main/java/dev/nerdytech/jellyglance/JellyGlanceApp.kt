@@ -6,6 +6,7 @@ import android.app.NotificationManager
 import dev.nerdytech.jellyglance.data.JellyGlanceApi
 import dev.nerdytech.jellyglance.data.Repository
 import dev.nerdytech.jellyglance.data.SettingsStore
+import dev.nerdytech.jellyglance.data.cacheAccount
 import dev.nerdytech.jellyglance.work.SyncWorker
 import kotlinx.coroutines.launch
 
@@ -57,8 +58,12 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         dev.nerdytech.jellyglance.data.PinnedTrust.install(settings)
         api = JellyGlanceApi({ settings.value }, onSessionRejected = {
             settings.update { it.copy(sessionToken = "", sessionExp = 0, sessionExpired = true) }
+            // Nothing the rejected session loaded stays on screen or on disk.
+            live.stop()
+            memo.clear()
+            repository.clear()
         })
-        repository = Repository(api, java.io.File(filesDir, "route-cache"))
+        repository = Repository(api, java.io.File(filesDir, "route-cache")) { settings.value.cacheAccount() }
         auth = dev.nerdytech.jellyglance.data.Auth(api)
         discover = dev.nerdytech.jellyglance.data.Discover(api)
         library = dev.nerdytech.jellyglance.data.Library(api)
@@ -72,7 +77,7 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         live = dev.nerdytech.jellyglance.data.LiveUpdates({ settings.value }, repository)
         // Settings changes (server, session, certificate trust) take effect on the live connection straight away.
         kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.SupervisorJob() + kotlinx.coroutines.Dispatchers.Default).launch {
-            settings.flow.collect { live.refresh() }
+            settings.flow.collect { live.refresh(); repository.useAccount() }
         }
         jellyfin = dev.nerdytech.jellyglance.data.JellyfinRemote({ settings.value }) {
             runCatching { android.provider.Settings.Global.getString(contentResolver, android.provider.Settings.Global.DEVICE_NAME) }.getOrNull()
