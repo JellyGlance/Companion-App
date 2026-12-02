@@ -1,5 +1,34 @@
 # Changelog
 
+## v1.0.7
+
+Sign-in is more reliable, tokens on the phone are encrypted, and the app now follows the role and permissions set on your JellyGlance server.
+
+### Sign-in and accounts
+
+- You are only signed out when JellyGlance itself rejects the sign-in: an expired or invalid session, a disabled account, or a wrong API key. A "you don't have permission" answer, such as an admin-only widget on Home, no longer signs you out.
+- If the session is rejected, cached screens and the offline copy are cleared. The cache is kept separately for each account and server, so you don't see another person's data after switching or signing in again.
+- Your API key, session and Jellyfin link are stored encrypted with a key in the phone's secure hardware (Android Keystore). Existing installs are upgraded automatically the first time you open this version.
+
+### Permissions
+
+- The app reads your role and permissions from the server, so a change made under Users in the web dashboard shows up in the app.
+- The Admin tab is shown when your role has the Settings permission (Owner and Admin by default; a custom role can have it too).
+- Approving or declining requests, stopping a stream and refreshing a title in Jellyfin still need an Owner or Admin account, the same as on the web dashboard.
+
+### Connection
+
+- If the server address is plain http://, a warning explains that your sign-in and API key travel unencrypted. http:// stays allowed on a home network or VPN; use https:// for anything reachable from the internet.
+- When the server is busy and asks you to wait, the app backs off for the time it gives and then retries, instead of immediately trying again.
+
+### About the app
+
+- The README and the setup screen now describe Companion as the official JellyGlance Android app.
+
+### Upgrading
+
+- Stay signed in after the update. Tokens already on the phone are encrypted the first time you open this version; you shouldn't need to sign in again.
+
 ## v1.0.6
 
 Richer notifications you can act on, and a security hardening pass across certificates, in-app updates, the app lock and the repo's automation.
