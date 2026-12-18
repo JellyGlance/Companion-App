@@ -1,5 +1,34 @@
 # Changelog
 
+## v1.0.8
+
+Stay signed in for days instead of hours, get alerts within seconds, and a new app icon.
+
+### Sign-in
+
+- The app now signs in for 7 days instead of 12 hours, and renews the sign-in by itself while you use it, so you're no longer signed out twice a day.
+- The renewal happens when you open the app and in the background check. Your role and permissions are checked again each time, so a disabled account still can't stay signed in.
+- Needs the latest JellyGlance server (with sign-in renewal). With an older server the app works as before: a 12 hour sign-in and a warning shortly before it ends.
+
+### Notifications
+
+- New **Instant alerts** option in Settings → Notifications. New streams show up within seconds, and new requests and server alerts within a minute, instead of every 15 minutes.
+- It keeps a live connection to your server open, so it uses more battery and shows a silent notification while it's on. It starts again by itself after the phone restarts.
+- For alerts while the phone is asleep, also set JellyGlance's battery use to Unrestricted in Android's app settings.
+
+### App lock
+
+- The app lock now waits 5 minutes away before asking again, instead of 30 seconds.
+
+### Look
+
+- New app icon, the same one JellyGlance uses when you install the web dashboard.
+
+### Upgrading
+
+- **Sign-in:** after updating the server, you're moved to a 7 day sign-in at the next renewal; no need to sign in again.
+- **Instant alerts:** off by default. Turn it on in Settings → Notifications.
+
 ## v1.0.7
 
 Sign-in is more reliable, tokens on the phone are encrypted, and the app now follows the role and permissions set on your JellyGlance server.

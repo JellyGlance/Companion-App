@@ -37,6 +37,7 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
 
     override suspend fun doWork(): Result {
         val app = applicationContext as JellyGlanceApp
+        SessionWatch.renewIfDue(applicationContext)
         SessionWatch.check(applicationContext)
         // Follow role changes made on the server (promoted, demoted, permissions edited).
         if (app.settings.value.signedIn) {
@@ -156,6 +157,7 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
     companion object {
         private const val PERIODIC = "jellyglance-sync"
         private const val ONCE = "jellyglance-sync-now"
+        private const val SOON = "jellyglance-sync-soon"
         private const val ALERT_ID = 1001
 
         private val constraints = Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build()
@@ -165,6 +167,12 @@ class SyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
             val minutes = app.settings.value.alertMinutes.coerceAtLeast(15).toLong()
             val req = PeriodicWorkRequestBuilder<SyncWorker>(minutes, TimeUnit.MINUTES).setConstraints(constraints).build()
             WorkManager.getInstance(context).enqueueUniquePeriodicWork(PERIODIC, ExistingPeriodicWorkPolicy.UPDATE, req)
+        }
+
+        /** Queues a check after any that's running, so a change seen mid-check isn't lost. */
+        fun runSoon(context: Context) {
+            val req = OneTimeWorkRequestBuilder<SyncWorker>().setConstraints(constraints).build()
+            WorkManager.getInstance(context).enqueueUniqueWork(SOON, ExistingWorkPolicy.APPEND_OR_REPLACE, req)
         }
 
         fun runNow(context: Context) {

@@ -180,7 +180,7 @@ fun DashboardScreen(
                 val col = Modifier.widthIn(max = 640.dp).fillMaxWidth()
                 item { Header(health, attention.size, firstError != null, android.net.Uri.parse(base).host ?: base, col, onIssues, onSearch) }
                 item { UpdateBanner(vm, col) }
-                // A Jellyfin-based session lasts 12 hours and can't be renewed, so say so before it ends.
+                // A Jellyfin-based session lasts 12 hours. The app renews it, but if that fails, say so before it ends.
                 val left = if (settings.sessionExp > 0 && settings.sessionToken.isNotBlank()) settings.sessionExp * 1000 - System.currentTimeMillis() else -1
                 if (left in 1..dev.nerdytech.jellyglance.work.SessionWatch.WARN_BEFORE_MS) item {
                     Row(

@@ -12,6 +12,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.core.content.ContextCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.fragment.app.FragmentActivity
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.launch
 import dev.nerdytech.jellyglance.ui.JellyGlanceRoot
 import dev.nerdytech.jellyglance.ui.TabRequest
 
@@ -45,9 +47,11 @@ class MainActivity : FragmentActivity() {
     override fun onStart() {
         super.onStart()
         dev.nerdytech.jellyglance.work.SessionWatch.expireIfNeeded(this)
+        lifecycleScope.launch { dev.nerdytech.jellyglance.work.SessionWatch.renewIfDue(this@MainActivity) }
+        dev.nerdytech.jellyglance.work.InstantAlerts.sync(this)
         (application as JellyGlanceApp).live.start()
-        // Lock again after more than 30 seconds away.
-        if (lockOn && leftAt > 0 && SystemClock.elapsedRealtime() - leftAt > 30_000) locked.value = true
+        // Lock again after more than 5 minutes away.
+        if (lockOn && leftAt > 0 && SystemClock.elapsedRealtime() - leftAt > 5 * 60_000) locked.value = true
         if (locked.value) unlock()
     }
 
@@ -55,7 +59,8 @@ class MainActivity : FragmentActivity() {
         super.onStop()
         if (!isChangingConfigurations) {
             leftAt = SystemClock.elapsedRealtime()
-            (application as JellyGlanceApp).live.stop()
+            // Instant alerts keep the connection open in the background.
+            if (!dev.nerdytech.jellyglance.work.InstantAlerts.keepsLiveOpen) (application as JellyGlanceApp).live.stop()
         }
     }
 
