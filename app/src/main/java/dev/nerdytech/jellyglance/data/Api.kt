@@ -68,6 +68,9 @@ class JellyGlanceApi(
     suspend fun request(method: String, route: String, body: JSONObject?): Any? =
         withSessionFallback(true, null) { session -> request(method, route, body?.toString(), null, session) }
 
+    /** Swaps the current session for a fresh one (POST /auth/refresh). No API key fallback. */
+    suspend fun renewSession(): Any? = request("POST", "/auth/refresh", JSONObject().put("client", Auth.APP_CLIENT).toString(), null, session = true)
+
     /** Unauthenticated calls to the /auth routes, for signing in. */
     suspend fun auth(route: String, body: JSONObject?, baseUrl: String? = null): Any? {
         val s = settings().let { if (baseUrl != null) it.copy(baseUrl = baseUrl) else it }.copy(apiKey = "", sessionToken = "")

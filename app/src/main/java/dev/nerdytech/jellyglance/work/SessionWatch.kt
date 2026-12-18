@@ -14,14 +14,32 @@ import dev.nerdytech.jellyglance.MainActivity
 import dev.nerdytech.jellyglance.R
 
 /**
- * JellyGlance sessions from a Jellyfin sign-in expire (12 hours) and JellyGlance has no way to
- * renew one, so the app warns shortly before, ends the session cleanly when it lapses, and says
- * so instead of letting notifications, widgets and Approve buttons fail silently.
+ * JellyGlance sessions from a Jellyfin sign-in expire (7 days for the app, 12 hours on older servers). The app renews them in good time
+ * while it's in use; if that can't happen (an older JellyGlance, or the phone was offline), it warns
+ * shortly before, ends the session cleanly when it lapses, and says so instead of letting
+ * notifications, widgets and Approve buttons fail silently.
  */
 object SessionWatch {
     private const val PREFS = "session-watch"
     private const val NOTIFICATION_ID = 1004
     const val WARN_BEFORE_MS = 60 * 60 * 1000L
+    /** Without an issue time, renew once less than this is left. */
+    private const val RENEW_BEFORE_MS = 6 * 60 * 60 * 1000L
+
+    /** Swaps a session that's past half its life for a fresh one. Failures are left to the warnings. */
+    suspend fun renewIfDue(context: Context) {
+        val app = context.applicationContext as JellyGlanceApp
+        val s = app.settings.value
+        val old = s.sessionToken
+        val left = remaining(context) ?: return
+        val renewWithin = if (s.sessionIssued > 0 && s.sessionExp > s.sessionIssued) (s.sessionExp - s.sessionIssued) * 500 else RENEW_BEFORE_MS
+        if (left !in 1..renewWithin) return
+        val fresh = runCatching { app.auth.renew() }.getOrNull() ?: return
+        if (fresh.exp <= 0) return
+        // Only if the same session is still signed in (not signed out or switched meanwhile).
+        app.settings.update { if (it.sessionToken == old) it.copy(sessionToken = fresh.token, sessionExp = fresh.exp, sessionIssued = fresh.issued, sessionExpired = false) else it }
+        if (app.settings.value.sessionToken == fresh.token) signedIn(context)
+    }
 
     /** Ends a session whose expiry has passed. Returns true if it just ended. */
     fun expireIfNeeded(context: Context): Boolean {

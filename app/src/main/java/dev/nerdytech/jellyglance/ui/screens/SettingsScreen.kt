@@ -137,6 +137,7 @@ fun SettingsScreen(
             "streams" -> vm.updateSettings { it.copy(streamAlerts = true) }
             "requests" -> vm.updateSettings { it.copy(requestAlerts = true) }
             "ready" -> vm.updateSettings { it.copy(readyAlerts = true) }
+            "instant" -> vm.updateSettings { it.copy(instantAlerts = true) }
         }
         pendingToggle = null
     }
@@ -150,7 +151,7 @@ fun SettingsScreen(
             return
         }
         vm.updateSettings {
-            when (which) { "alerts" -> it.copy(alerts = on); "requests" -> it.copy(requestAlerts = on); "ready" -> it.copy(readyAlerts = on); else -> it.copy(streamAlerts = on) }
+            when (which) { "alerts" -> it.copy(alerts = on); "requests" -> it.copy(requestAlerts = on); "ready" -> it.copy(readyAlerts = on); "instant" -> it.copy(instantAlerts = on); else -> it.copy(streamAlerts = on) }
         }
         if (on) SyncWorker.runNow(ctx)
     }
@@ -295,6 +296,11 @@ fun SettingsScreen(
                         Toggle("New requests", "Approve or decline right from the notification", settings.requestAlerts) { enableNotifications("requests", it) }
                     }
                     if (settings.signedIn) Toggle("Ready to watch", "When something you requested is in Jellyfin", settings.readyAlerts) { enableNotifications("ready", it) }
+                    Toggle(
+                        "Instant alerts",
+                        "Get alerts within seconds instead of every 15 minutes. Keeps a live connection open, uses more battery and shows a silent notification. For alerts while the phone sleeps, set JellyGlance's battery use to Unrestricted.",
+                        settings.instantAlerts,
+                    ) { enableNotifications("instant", it) }
                     Spacer(Modifier.height(8.dp))
                     Text("Check every", style = MaterialTheme.typography.bodyLarge)
                     Text("Android runs background checks at most every 15 minutes", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -390,7 +396,7 @@ fun SettingsScreen(
                 Group {
                     Toggle(
                         "Lock JellyGlance",
-                        if (canLock) "Ask for your fingerprint, face or screen lock when opening the app, and after 30 seconds away"
+                        if (canLock) "Ask for your fingerprint, face or screen lock when opening the app, and after 5 minutes away"
                         else "Set up a screen lock or fingerprint in Android's settings first",
                         settings.appLock && canLock,
                     ) { on -> if (canLock || !on) vm.updateSettings { it.copy(appLock = on) } }
@@ -570,7 +576,7 @@ private val PAGES = listOf(
         listOf(s.theme.name.lowercase().replaceFirstChar { it.uppercase() }, if (s.dynamicColor) "Material You" else if (s.themeName == "Server") "Web dashboard theme" else s.themeName).joinToString(" · ")
     },
     SettingsPage("notifications", "Notifications", Icons.Rounded.Notifications) { s ->
-        listOfNotNull("Alerts".takeIf { s.alerts }, "New streams".takeIf { s.streamAlerts }).joinToString(" & ").ifBlank { "Off" } + " · every ${s.alertMinutes} min"
+        listOfNotNull("Alerts".takeIf { s.alerts }, "New streams".takeIf { s.streamAlerts }).joinToString(" & ").ifBlank { "Off" } + if (s.instantAlerts) " · instant" else " · every ${s.alertMinutes} min"
     },
     SettingsPage("home", "Home layout", Icons.Rounded.ViewAgenda) { s ->
         val hidden = dev.nerdytech.jellyglance.data.HomeLayout.entries(s.homeLayout).count { !it.second }

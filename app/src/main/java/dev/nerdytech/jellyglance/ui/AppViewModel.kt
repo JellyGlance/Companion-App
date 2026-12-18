@@ -85,6 +85,7 @@ class AppViewModel : ViewModel() {
             app.repository.clear()
         }
         if (before.alertMinutes != after.alertMinutes) SyncWorker.schedule(app)
+        if (before.instantAlerts != after.instantAlerts || before.configured != after.configured) dev.nerdytech.jellyglance.work.InstantAlerts.sync(app)
         if (before.baseUrl != after.baseUrl || before.apiKey != after.apiKey || before.insecure != after.insecure) SyncWorker.runNow(app)
     }
 
@@ -163,7 +164,7 @@ class AppViewModel : ViewModel() {
 
     fun saveSession(baseUrl: String, s: dev.nerdytech.jellyglance.data.Auth.Session) = updateSettings {
         dev.nerdytech.jellyglance.work.SessionWatch.signedIn(app)
-        it.copy(baseUrl = baseUrl, sessionToken = s.token, sessionUser = s.user, sessionRole = s.role, sessionExp = s.exp, sessionExpired = false, sessionUserId = s.userId, sessionPermissions = null)
+        it.copy(baseUrl = baseUrl, sessionToken = s.token, sessionUser = s.user, sessionRole = s.role, sessionExp = s.exp, sessionIssued = s.issued, sessionExpired = false, sessionUserId = s.userId, sessionPermissions = null)
     }.also { syncTheme(); refreshAccess(); app.live.start() }
 
     /** Takes the account's role and permissions from JellyGlance (GET /api/getconfig). */
@@ -230,7 +231,7 @@ class AppViewModel : ViewModel() {
         }
     }
 
-    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionExpired = false, sessionPermissions = null) } }
+    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionIssued = 0, sessionExpired = false, sessionPermissions = null) } }
 
     fun signOut() {
         app.live.stop()

@@ -19,6 +19,8 @@ data class AppSettings(
     val pinned: Map<String, String> = emptyMap(),
     val alerts: Boolean = false,
     val streamAlerts: Boolean = false,
+    /** Keep a live connection open in the background so alerts arrive within seconds (see InstantAlerts). */
+    val instantAlerts: Boolean = false,
     val alertMinutes: Int = 15,
     val theme: ThemeMode = ThemeMode.SYSTEM,
     val dynamicColor: Boolean = false,
@@ -35,6 +37,8 @@ data class AppSettings(
     val sessionUserId: String = "",
     /** JWT expiry in epoch seconds, 0 when the token has none (local accounts). */
     val sessionExp: Long = 0,
+    /** When the session was issued (JWT iat, seconds); renewal starts halfway through its life. */
+    val sessionIssued: Long = 0,
     val sessionExpired: Boolean = false,
     /** Direct Jellyfin link, used to make the Jellyfin app open a title (see JellyfinRemote). */
     val jellyfinUrl: String = "",
@@ -99,6 +103,7 @@ class SettingsStore(context: Context) {
             }.toMap(),
             alerts = prefs.getBoolean("alerts", false),
             streamAlerts = prefs.getBoolean("streamAlerts", false),
+            instantAlerts = prefs.getBoolean("instantAlerts", false),
             alertMinutes = prefs.getInt("alertMinutes", 15),
             theme = runCatching { ThemeMode.valueOf(prefs.getString("theme", "SYSTEM")!!) }.getOrDefault(ThemeMode.SYSTEM),
             dynamicColor = prefs.getBoolean("dynamicColor", false),
@@ -109,6 +114,7 @@ class SettingsStore(context: Context) {
             sessionRole = prefs.getString("sessionRole", "") ?: "",
             sessionUserId = prefs.getString("sessionUserId", "") ?: "",
             sessionExp = prefs.getLong("sessionExp", 0),
+            sessionIssued = prefs.getLong("sessionIssued", 0),
             sessionExpired = prefs.getBoolean("sessionExpired", false),
             jellyfinUrl = prefs.getString("jellyfinUrl", "") ?: "",
             jellyfinToken = secret("jellyfinToken"),
@@ -150,6 +156,7 @@ class SettingsStore(context: Context) {
             .putStringSet("pinned", s.pinned.map { (k, v) -> "$k=$v" }.toSet())
             .putBoolean("alerts", s.alerts)
             .putBoolean("streamAlerts", s.streamAlerts)
+            .putBoolean("instantAlerts", s.instantAlerts)
             .putInt("alertMinutes", s.alertMinutes)
             .putString("theme", s.theme.name)
             .putBoolean("dynamicColor", s.dynamicColor)
@@ -160,6 +167,7 @@ class SettingsStore(context: Context) {
             .putString("sessionRole", s.sessionRole)
             .putString("sessionUserId", s.sessionUserId)
             .putLong("sessionExp", s.sessionExp)
+            .putLong("sessionIssued", s.sessionIssued)
             .putBoolean("sessionExpired", s.sessionExpired)
             .putString("jellyfinUrl", s.jellyfinUrl)
             .putString("jellyfinToken", secrets.seal(s.jellyfinToken))

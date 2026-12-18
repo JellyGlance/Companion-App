@@ -96,6 +96,9 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         nm.createNotificationChannel(NotificationChannel(CHANNEL_UPDATES, "App updates", NotificationManager.IMPORTANCE_LOW).apply {
             description = "A new version of JellyGlance Companion is out"
         })
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_INSTANT, "Instant alerts", NotificationManager.IMPORTANCE_MIN).apply {
+            description = "Shown while JellyGlance keeps a live connection open for instant alerts"
+        })
         SyncWorker.schedule(this)
         // Refresh widgets and the Quick Settings tile whenever the app starts.
         if (settings.value.configured) SyncWorker.runNow(this)
@@ -107,6 +110,7 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         const val CHANNEL_STREAMS = "streams"
         const val CHANNEL_UPDATES = "updates"
         const val CHANNEL_REQUESTS = "requests"
+        const val CHANNEL_INSTANT = "instant"
         lateinit var instance: JellyGlanceApp
             private set
     }

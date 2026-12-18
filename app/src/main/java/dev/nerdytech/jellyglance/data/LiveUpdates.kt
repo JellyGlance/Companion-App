@@ -16,6 +16,10 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
 
     val connected: Boolean get() = socket?.connected() == true
 
+    /** Called with the playing session ids whenever someone starts or stops (not on progress updates). */
+    @Volatile var onStreamsChanged: ((Set<String>) -> Unit)? = null
+    @Volatile private var lastIds: Set<String>? = null
+
     @Synchronized
     fun start() {
         val s = settings()
@@ -57,6 +61,8 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
                     synchronized(this@LiveUpdates) {
                         if (socket === created && connectedTo == key) repository.push(Catalogue.LIVE_SESSIONS, data)
                     }
+                    val ids = (0 until playing.length()).mapNotNull { playing.optJSONObject(it)?.optString("Id")?.ifBlank { null } }.toSet()
+                    if (ids != lastIds) { lastIds = ids; onStreamsChanged?.invoke(ids) }
                 }
                 on(Socket.EVENT_CONNECT) { android.util.Log.i("JellyGlanceLive", "Live updates connected") }
                 on(Socket.EVENT_CONNECT_ERROR) { args ->
