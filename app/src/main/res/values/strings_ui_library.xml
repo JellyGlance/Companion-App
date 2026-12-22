@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English strings for the title, library, widget browser, upcoming and needs-attention screens. -->
+<resources>
+    <!-- Item details -->
+    <string name="item_in_your_library">In your library</string>
+    <string name="item_plays">Plays</string>
+    <string name="item_stat_watched">Watched</string>
+    <string name="item_on_disk">On disk</string>
+    <string name="item_last_played">Last played</string>
+    <string name="item_never">Never</string>
+    <string name="item_runtime">Runtime</string>
+    <string name="item_rating">Rating</string>
+    <string name="item_genres">Genres</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Audio</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d episode</item>
+        <item quantity="other">%d episodes</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d missing</item>
+        <item quantity="other">%d missing</item>
+    </plurals>
+    <string name="item_counting_episodes">Counting episodes…</string>
+    <string name="item_season_options">Season options</string>
+    <string name="item_play_history">Play history</string>
+    <string name="item_no_plays">Nobody has played this yet.</string>
+    <string name="item_no_plays_episode">Nobody has played this episode yet.</string>
+    <string name="item_loading">Loading…</string>
+    <string name="item_transcode">Transcode</string>
+    <string name="item_direct">Direct</string>
+    <string name="item_rating_open">Open</string>
+    <string name="item_rt_audience">RT audience</string>
+    <string name="item_opening_in_jellyfin">Opening %1$s in Jellyfin</string>
+    <string name="item_jump_title_failed">Couldn\'t jump to the title: %1$s</string>
+    <string name="item_jump_episode_failed">Couldn\'t jump to the episode: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Open in Jellyfin app</string>
+    <string name="item_open_in_jellyfin">Open in Jellyfin</string>
+    <string name="item_more_actions">More actions</string>
+    <string name="item_jellyfin_web">Jellyfin web</string>
+    <string name="item_jellyfin_web_sub">Opens this exact title in the browser</string>
+    <string name="item_open_in_jellyglance">Open in JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">This title on the web dashboard</string>
+    <string name="item_play_on_another_device">Play on another device</string>
+    <string name="item_play_on_another_device_sub">Start it on your TV, a browser or another phone</string>
+    <string name="item_refresh_metadata">Refresh metadata</string>
+    <string name="item_refresh_metadata_sub">Ask Jellyfin to rescan this title</string>
+    <string name="item_unlink_jellyfin">Unlink Jellyfin</string>
+    <string name="item_unlink_jellyfin_sub">Stop jumping straight to titles in the Jellyfin app</string>
+    <string name="item_link_jellyfin">Link Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Lets the button open titles directly in the Jellyfin app</string>
+    <string name="item_code_expired">The code expired. Get a new one.</string>
+    <string name="item_link_jellyfin_explain">The Jellyfin app can\'t be sent a link, but Jellyfin can tell it which title to show. Link once with Quick Connect.</string>
+    <string name="item_jellyfin_address">Jellyfin address</string>
+    <string name="item_your_jellyfin_sign_in">your Jellyfin sign-in</string>
+    <string name="item_get_quick_connect_code">Get a Quick Connect code</string>
+    <string name="item_quick_connect_steps">In the Jellyfin app: menu → Settings → Quick Connect, enter this code and authorise.</string>
+    <string name="item_waiting_for_approval">Waiting for approval…</string>
+    <string name="item_jellyfin_address_unknown">Jellyfin\'s address isn\'t known yet</string>
+    <!-- %1$s: what was done (e.g. "Marked watched"), %2$s: the episode or season -->
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Couldn\'t do that</string>
+    <string name="item_marked_watched">Marked watched</string>
+    <string name="item_marked_unwatched">Marked unwatched</string>
+    <string name="item_added_to_favourites">Added to favourites</string>
+    <string name="item_metadata_refresh_started">Metadata refresh started</string>
+    <string name="item_unwatched">Unwatched</string>
+    <string name="item_favourite">Favourite</string>
+    <string name="item_cant_reach_jellyfin">Couldn\'t reach Jellyfin</string>
+    <string name="item_play_on">Play on…</string>
+    <string name="item_link_for_play_on">Link Jellyfin once (Quick Connect) so the app can start playback on your other devices.</string>
+    <string name="item_no_devices">No devices are ready. Open Jellyfin on your TV, a browser or another phone, then try again. (Jellyfin Roku can\'t be controlled remotely.)</string>
+    <string name="item_playing_on">Playing on %1$s</string>
+    <string name="item_device_refused">%1$s didn\'t accept it: %2$s</string>
+    <string name="item_refresh_devices">Refresh devices</string>
+    <string name="item_mark_watched">Mark watched</string>
+    <string name="item_mark_unwatched">Mark unwatched</string>
+    <string name="item_play_season_on_another_device">Play season on another device</string>
+    <string name="item_missing_episodes">Missing episodes</string>
+    <string name="item_no_gaps_flagged">JellyGlance hasn\'t flagged any gaps in this series.</string>
+    <string name="item_nothing_missing_season">Nothing missing in this season.</string>
+    <!-- %1$d: episodes present, %2$d: episodes expected, %3$s: list of missing episodes -->
+    <string name="item_gap_have_of">%1$d of %2$d episodes · missing %3$s</string>
+    <string name="item_gap_have">%1$d episodes · missing %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (from gaps in numbering; connect Sonarr for aired counts)</string>
+    <string name="item_asked_sonarr_search">Asked Sonarr to search</string>
+    <string name="item_search_in_sonarr">Search in Sonarr</string>
+    <string name="item_open_in_sonarr">Open in Sonarr</string>
+    <string name="item_add_to_sonarr">Add to Sonarr</string>
+    <string name="item_back">Back</string>
+    <string name="item_refreshing_metadata">Jellyfin is refreshing the metadata</string>
+    <string name="item_refresh_failed">Refresh failed</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Request</string>
+    <string name="item_not_requested">Not requested through Seerr</string>
+    <string name="item_download">Download</string>
+    <string name="item_not_in_queue">Not in the download queue</string>
+    <string name="item_release">Release</string>
+    <string name="item_no_upcoming_release">No upcoming release in the Arr calendar</string>
+    <string name="item_missing">Missing</string>
+    <string name="item_also_connected">Also connected: %1$s</string>
+    <string name="item_status_approved">Approved</string>
+    <string name="item_status_requested">Requested</string>
+    <string name="item_requested_and_approved">Requested and approved: %1$s</string>
+    <string name="item_requested_waiting">Requested %1$s. Waiting for approval.</string>
+    <string name="item_request_failed">Request failed</string>
+    <string name="item_type_series">Series</string>
+    <string name="item_type_movie">Movie</string>
+    <string name="item_runtime_minutes">%1$d min</string>
+    <string name="item_request_action">Request</string>
+    <string name="item_trailer">Trailer</string>
+    <!-- %1$d: requests used, %2$d: request limit, %3$d: number of days -->
+    <plurals name="item_quota_tv">
+        <item quantity="one">You\'ve used %1$d of %2$d show request in the last %3$d days.</item>
+        <item quantity="other">You\'ve used %1$d of %2$d show requests in the last %3$d days.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">You\'ve used %1$d of %2$d movie request in the last %3$d days.</item>
+        <item quantity="other">You\'ve used %1$d of %2$d movie requests in the last %3$d days.</item>
+    </plurals>
+    <string name="item_cast">Cast</string>
+    <string name="item_request_title">Request %1$s</string>
+    <string name="item_choose_seasons">Choose the seasons to request.</string>
+    <string name="item_seasons_load_failed">Couldn\'t load the season list from Seerr.</string>
+    <string name="item_all_seasons">All seasons</string>
+    <string name="item_cancel">Cancel</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">Request %d season</item>
+        <item quantity="other">Request %d seasons</item>
+    </plurals>
+
+    <!-- Libraries -->
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s show</item>
+        <item quantity="other">%1$s shows</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s episode</item>
+        <item quantity="other">%1$s episodes</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s title</item>
+        <item quantity="other">%1$s titles</item>
+    </plurals>
+    <string name="library_time_watched">%1$s watched</string>
+    <string name="library_last_played">last: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">Hide %d empty library</item>
+        <item quantity="other">Hide %d empty libraries</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Show %d library with nothing synced</item>
+        <item quantity="other">Show %d libraries with nothing synced</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance has no titles stored for these. They may have been removed from Jellyfin, or never synced.</string>
+    <string name="library_last_reported">Jellyfin last reported %1$s</string>
+    <string name="library_sort_title">Title</string>
+    <string name="library_sort_most_played">Most played</string>
+    <string name="library_sort_watch_time">Watch time</string>
+    <string name="library_sort_size">Size</string>
+    <string name="library_search_in">Search %1$s</string>
+    <string name="library_clear">Clear</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d play</item>
+        <item quantity="other">%d plays</item>
+    </plurals>
+    <string name="library_is_empty">This library is empty</string>
+    <string name="library_no_matches">Nothing matches \"%1$s\"</string>
+    <string name="library_nothing_stored">Nothing stored for this library</string>
+    <!-- %1$s: item count, %2$s: library name -->
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin last reported %1$s item in %2$s, but JellyGlance has none stored under it. If the library still exists in Jellyfin, a full sync brings it back; if it was removed, there\'s nothing to show.</item>
+        <item quantity="other">Jellyfin last reported %1$s items in %2$s, but JellyGlance has none stored under it. If the library still exists in Jellyfin, a full sync brings it back; if it was removed, there\'s nothing to show.</item>
+    </plurals>
+    <string name="library_starting">Starting…</string>
+    <string name="library_sync_started">Full sync started. It can take several minutes; reload when it finishes.</string>
+    <string name="library_sync_failed">Couldn\'t start the sync: %1$s</string>
+    <string name="library_run_full_sync">Run full sync</string>
+    <string name="library_reload">Reload</string>
+
+    <!-- Widget browser -->
+    <string name="browse_widgets">Widgets</string>
+    <string name="browse_all_widgets">All widgets</string>
+    <string name="browse_pinned">Pinned</string>
+    <string name="browse_search_widgets">Search widgets</string>
+    <string name="browse_remove_from_dashboard">Remove from dashboard</string>
+    <string name="browse_add_to_dashboard">Add to dashboard</string>
+    <string name="browse_custom_route">Custom route</string>
+    <string name="browse_custom_route_hint">Open any JellyGlance widget route, for example /api/widgets/health.</string>
+    <string name="browse_open">Open</string>
+    <string name="browse_pinned_hint">Pinned widgets appear at the bottom of Home. Reorder them here; pin more from All widgets.</string>
+    <string name="browse_move_up">Move up</string>
+    <string name="browse_move_down">Move down</string>
+
+    <!-- Widget detail -->
+    <string name="detail_show_fields">Show fields</string>
+    <string name="detail_show_raw_json">Show raw JSON</string>
+    <string name="detail_refresh">Refresh</string>
+    <string name="detail_loading">Loading</string>
+    <string name="detail_updated">Updated %1$s</string>
+    <string name="detail_manage_streams">Manage streams</string>
+    <string name="detail_raw_json">Raw JSON</string>
+    <string name="detail_fields_header">Fields · tap the pin to show one on the card</string>
+    <string name="detail_unpin">Unpin</string>
+    <string name="detail_pin">Pin</string>
+    <string name="detail_pin_count">Pin count</string>
+    <string name="detail_empty">Empty</string>
+
+    <!-- Upcoming releases -->
+    <string name="upcoming_title">Upcoming releases</string>
+    <string name="upcoming_tab_coming_up">Coming up %1$d</string>
+    <string name="upcoming_tab_missing">Missing %1$d</string>
+    <string name="upcoming_partial_note">Showing the few releases the calendar widget includes. A full-access key shows the whole calendar.</string>
+    <string name="upcoming_nothing_scheduled">Nothing scheduled</string>
+    <string name="upcoming_nothing_missing">Nothing missing</string>
+    <string name="upcoming_add_to_calendar">Add to calendar</string>
+    <string name="upcoming_event_source">From %1$s via JellyGlance</string>
+    <string name="upcoming_no_calendar_app">No calendar app found</string>
+
+    <!-- Needs attention -->
+    <string name="issues_title">Needs attention</string>
+    <string name="issues_test_sent">Test delivery sent. The webhook is working again.</string>
+    <string name="issues_still_failing">Still failing. Check the error below.</string>
+    <string name="issues_test_failed">Couldn\'t send a test delivery</string>
+    <string name="issues_dismissed_msg">Dismissed. It comes back if it happens again.</string>
+    <string name="issues_undo">Undo</string>
+    <string name="issues_all_clear">All clear</string>
+    <string name="issues_nothing">Nothing needs attention.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d dismissed.</item>
+        <item quantity="other">%d dismissed.</item>
+    </plurals>
+    <string name="issues_resumed">Resumed</string>
+    <string name="issues_paused">Paused</string>
+    <string name="issues_failed">Failed</string>
+    <string name="issues_need_full_key">Error details and test deliveries need a full-access API key.</string>
+    <string name="issues_hide_dismissed">Hide dismissed</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">Show %d dismissed</item>
+        <item quantity="other">Show %d dismissed</item>
+    </plurals>
+    <string name="issues_restore">Restore</string>
+    <string name="issues_last_seen">last %1$s</string>
+    <string name="issues_recent_failures">Recent failures</string>
+    <string name="issues_send_test">Send test</string>
+    <string name="issues_resume">Resume</string>
+    <string name="issues_pause">Pause</string>
+    <string name="issues_dismiss">Dismiss</string>
+
+    <!-- Active transcodes (Tdarr), recently added, timeline -->
+    <string name="library_tdarr_title">Active transcodes</string>
+    <string name="library_tdarr_online">Online</string>
+    <string name="library_tdarr_offline">Offline</string>
+    <string name="library_tdarr_active">Active</string>
+    <string name="library_tdarr_queue">Queue</string>
+    <string name="library_tdarr_processed">Processed</string>
+    <string name="library_tdarr_saved">Saved</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d errored</item>
+        <item quantity="other">%d errored</item>
+    </plurals>
+    <string name="library_tdarr_node">Node %1$s</string>
+    <string name="library_tdarr_node_resumed">Node resumed</string>
+    <string name="library_tdarr_node_paused">Node paused</string>
+    <string name="library_tdarr_tab_active">Active %1$d</string>
+    <string name="library_tdarr_tab_queued">Queued %1$d</string>
+    <string name="library_tdarr_tab_history">History</string>
+    <string name="library_tdarr_nothing">Nothing transcoding right now</string>
+    <!-- %1$s: space saved, %2$d: percentage saved -->
+    <string name="library_tdarr_job_saved">Saved %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Skip</string>
+    <string name="library_tdarr_skip_title">Skip this job?</string>
+    <string name="library_tdarr_will_cancel">Tdarr will cancel \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr will skip \"%1$s\".</string>
+    <string name="library_tdarr_skipped">Skipped</string>
+    <string name="library_nothing_watched">Nothing watched yet</string>
+</resources>

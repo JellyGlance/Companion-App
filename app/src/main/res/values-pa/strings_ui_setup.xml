@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punjabi -->
+<resources>
+    <string name="setupshare_row">ਦੂਜਾ ਫ਼ੋਨ ਸੈੱਟ ਕਰੋ</string>
+    <string name="setupshare_row_desc">ਇਸ ਸਰਵਰ ਅਤੇ ਤੁਹਾਡੀਆਂ ਤਰਜੀਹਾਂ ਵਾਲਾ QR ਕੋਡ ਦਿਖਾਓ</string>
+    <string name="setupshare_title">ਦੂਜਾ ਫ਼ੋਨ ਸੈੱਟ ਕਰੋ</string>
+    <string name="setupshare_scan">ਦੂਜੇ ਫ਼ੋਨ ਦੇ ਕੈਮਰੇ ਨਾਲ ਇਸਨੂੰ ਸਕੈਨ ਕਰੋ। ਇਹ ਇਸ ਸਰਵਰ ਅਤੇ ਤੁਹਾਡੀਆਂ ਤਰਜੀਹਾਂ ਨਾਲ JellyGlance ਖੋਲ੍ਹਦਾ ਹੈ; ਸਾਈਨ ਇਨ ਤੁਹਾਨੂੰ ਉੱਥੇ ਹੀ ਕਰਨਾ ਪਵੇਗਾ।</string>
+    <string name="setupshare_no_secrets">ਤੁਹਾਡੀ API ਕੁੰਜੀ ਅਤੇ ਸਾਈਨ ਇਨ ਕਦੇ ਵੀ ਕੋਡ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦੇ।</string>
+    <string name="setupshare_qr_desc">ਦੂਜਾ ਫ਼ੋਨ ਸੈੱਟ ਕਰਨ ਲਈ QR ਕੋਡ</string>
+    <string name="setupshare_prefilled">ਤੁਹਾਡੇ ਦੂਜੇ ਫ਼ੋਨ ਤੋਂ ਸਰਵਰ ਅਤੇ ਤਰਜੀਹਾਂ। ਜਾਰੀ ਰੱਖਣ ’ਤੇ ਇਹ ਲਾਗੂ ਹੋ ਜਾਣਗੀਆਂ।</string>
+    <string name="setupshare_apply_title">ਕੀ ਦੂਜੇ ਫ਼ੋਨ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤਣੀਆਂ ਹਨ?</string>
+    <string name="setupshare_apply_text">ਇਹ ਸਿਰਫ਼ ਤੁਹਾਡੀਆਂ ਤਰਜੀਹਾਂ ਬਦਲਦਾ ਹੈ। ਸਰਵਰ ਅਤੇ ਸਾਈਨ ਇਨ ਜਿਵੇਂ ਹਨ ਉਵੇਂ ਹੀ ਰਹਿਣਗੇ।</string>
+    <string name="setupshare_nothing">ਤੁਹਾਡੀਆਂ ਤਰਜੀਹਾਂ ਪਹਿਲਾਂ ਹੀ ਦੂਜੇ ਫ਼ੋਨ ਨਾਲ ਮੇਲ ਖਾਂਦੀਆਂ ਹਨ।</string>
+    <string name="setupshare_apply">ਵਰਤੋ</string>
+    <string name="backup_header">ਸੈਟਿੰਗਾਂ ਦਾ ਬੈਕਅੱਪ</string>
+    <string name="backup_save">ਸੈਟਿੰਗਾਂ ਦਾ ਬੈਕਅੱਪ ਲਓ</string>
+    <string name="backup_save_desc">ਆਪਣੀਆਂ ਤਰਜੀਹਾਂ ਅਤੇ ਸਰਵਰ ਪਤਾ ਫ਼ਾਈਲ ਵਿੱਚ ਰੱਖਿਅਤ ਕਰੋ। ਕੋਈ ਕੁੰਜੀ ਜਾਂ ਸਾਈਨ ਇਨ ਨਹੀਂ।</string>
+    <string name="backup_restore">ਸੈਟਿੰਗਾਂ ਬਹਾਲ ਕਰੋ</string>
+    <string name="backup_restore_desc">ਬੈਕਅੱਪ ਫ਼ਾਈਲ ਤੋਂ ਤਰਜੀਹਾਂ ਲੋਡ ਕਰੋ</string>
+    <string name="backup_saved">ਸੈਟਿੰਗਾਂ ਰੱਖਿਅਤ ਕੀਤੀਆਂ</string>
+    <string name="backup_save_failed">ਬੈਕਅੱਪ ਰੱਖਿਅਤ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="backup_bad_file">ਇਹ JellyGlance ਸੈਟਿੰਗਾਂ ਦਾ ਬੈਕਅੱਪ ਨਹੀਂ ਹੈ, ਜਾਂ ਇਹ ਨਵੇਂ ਵਰਜਨ ਦਾ ਹੈ।</string>
+    <string name="backup_restore_title">ਕੀ ਸੈਟਿੰਗਾਂ ਬਹਾਲ ਕਰਨੀਆਂ ਹਨ?</string>
+    <string name="backup_will_change">ਇਹ ਬਦਲੇਗਾ:</string>
+    <string name="backup_restored">ਸੈਟਿੰਗਾਂ ਬਹਾਲ ਕੀਤੀਆਂ</string>
+    <string name="backup_restore_action">ਬਹਾਲ ਕਰੋ</string>
+    <string name="backup_switch_title">ਕੀ ਸਰਵਰ ਵੀ ਬਦਲਣਾ ਹੈ?</string>
+    <string name="backup_switch_text">ਬੈਕਅੱਪ %1$s ਲਈ ਹੈ, ਪਰ ਇਹ ਫ਼ੋਨ %2$s ਵਰਤਦਾ ਹੈ। ਬਦਲਣ ’ਤੇ ਮੁੜ ਸਾਈਨ ਇਨ ਕਰਨਾ ਪਵੇਗਾ।</string>
+    <string name="backup_switch_yes">ਸਰਵਰ ਬਦਲੋ</string>
+    <string name="backup_switch_no">ਇਹੀ ਸਰਵਰ ਰੱਖੋ</string>
+    <string name="backup_ok">ਠੀਕ ਹੈ</string>
+    <string name="backup_item_appearance">ਥੀਮ ਅਤੇ ਰੰਗ</string>
+    <string name="backup_item_widgets">ਵਿਜੇਟ ਦੀ ਦਿੱਖ</string>
+    <string name="backup_item_dashboard">ਡੈਸ਼ਬੋਰਡ ਕਾਰਡ</string>
+    <string name="backup_item_home">ਹੋਮ ਲੇਆਉਟ</string>
+    <string name="backup_item_alerts">ਅਲਰਟ</string>
+    <string name="backup_item_quiet">ਸ਼ਾਂਤ ਘੰਟੇ</string>
+    <string name="backup_item_digest">ਸਾਰ ਅਤੇ ਹਫ਼ਤਾਵਾਰੀ ਸਾਰ</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Finnish -->
+<resources>
+    <string name="servers_row">Palvelimet</string>
+    <string name="servers_row_summary_one">Vain tämä palvelin. Lisää toinen, niin voit vaihtaa niiden välillä</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d tallennettu palvelin</item>
+        <item quantity="other">%d tallennettua palvelinta</item>
+    </plurals>
+    <string name="servers_title">Palvelimet</string>
+    <string name="servers_current">Käytössä nyt</string>
+    <string name="servers_signed_in_as">Kirjautunut: %1$s</string>
+    <string name="servers_api_key">Yhdistetty API-avaimella</string>
+    <string name="servers_add">Lisää toinen palvelin</string>
+    <string name="servers_close">Sulje</string>
+    <string name="servers_cancel">Peruuta</string>
+    <string name="servers_switch">Vaihda</string>
+    <string name="servers_switch_title">Vaihdetaanko palvelimeen %1$s?</string>
+    <string name="servers_switch_text">Koontinäyttö, widgetit ja ilmoitukset näyttävät tämän palvelimen. Sen oma kirjautuminen tulee mukana; jos se on päättynyt, sinua pyydetään kirjautumaan uudelleen.</string>
+    <string name="servers_remove">Poista</string>
+    <string name="servers_remove_named">Poista %1$s</string>
+    <string name="servers_remove_title">Poistetaanko %1$s?</string>
+    <string name="servers_remove_text">Sen tallennettu kirjautuminen poistetaan tästä puhelimesta. Voit lisätä sen uudelleen milloin tahansa.</string>
+</resources>

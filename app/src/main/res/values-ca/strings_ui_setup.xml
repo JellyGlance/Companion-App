@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Catalan -->
+<resources>
+    <string name="setupshare_row">Configura un altre telèfon</string>
+    <string name="setupshare_row_desc">Mostra un codi QR amb aquest servidor i les teves preferències</string>
+    <string name="setupshare_title">Configura un altre telèfon</string>
+    <string name="setupshare_scan">Escaneja\'l amb la càmera de l\'altre telèfon. S\'obrirà JellyGlance amb aquest servidor i les teves preferències; hauràs d\'iniciar la sessió allà.</string>
+    <string name="setupshare_no_secrets">La clau d\'API i la sessió mai no formen part del codi.</string>
+    <string name="setupshare_qr_desc">Codi QR per configurar un altre telèfon</string>
+    <string name="setupshare_prefilled">Servidor i preferències de l\'altre telèfon. S\'aplicaran quan continuïs.</string>
+    <string name="setupshare_apply_title">Vols fer servir la configuració d\'un altre telèfon?</string>
+    <string name="setupshare_apply_text">Només canvien les preferències. El servidor i la sessió es queden com estan.</string>
+    <string name="setupshare_nothing">Les teves preferències ja coincideixen amb les de l\'altre telèfon.</string>
+    <string name="setupshare_apply">Fes-les servir</string>
+    <string name="backup_header">Còpia de la configuració</string>
+    <string name="backup_save">Desa una còpia</string>
+    <string name="backup_save_desc">Desa les preferències i l\'adreça del servidor en un fitxer. Sense claus ni sessió.</string>
+    <string name="backup_restore">Restaura la configuració</string>
+    <string name="backup_restore_desc">Carrega preferències des d\'un fitxer de còpia</string>
+    <string name="backup_saved">Configuració desada</string>
+    <string name="backup_save_failed">No s\'ha pogut desar la còpia</string>
+    <string name="backup_bad_file">Això no és una còpia de configuració de JellyGlance, o és d\'una versió més nova.</string>
+    <string name="backup_restore_title">Vols restaurar la configuració?</string>
+    <string name="backup_will_change">Això canviarà:</string>
+    <string name="backup_restored">Configuració restaurada</string>
+    <string name="backup_restore_action">Restaura</string>
+    <string name="backup_switch_title">Vols canviar també de servidor?</string>
+    <string name="backup_switch_text">La còpia és de %1$s, però aquest telèfon fa servir %2$s. Canviar vol dir tornar a iniciar la sessió.</string>
+    <string name="backup_switch_yes">Canvia de servidor</string>
+    <string name="backup_switch_no">Mantén aquest servidor</string>
+    <string name="backup_ok">D\'acord</string>
+    <string name="backup_item_appearance">Tema i colors</string>
+    <string name="backup_item_widgets">Aspecte dels widgets</string>
+    <string name="backup_item_dashboard">Targetes del tauler</string>
+    <string name="backup_item_home">Disseny d\'inici</string>
+    <string name="backup_item_alerts">Alertes</string>
+    <string name="backup_item_quiet">Hores de silenci</string>
+    <string name="backup_item_digest">Resum diari i setmanal</string>
+</resources>

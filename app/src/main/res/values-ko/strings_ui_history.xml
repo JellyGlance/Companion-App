@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Korean -->
+<resources>
+    <string name="history_back">뒤로</string>
+    <string name="history_cancel">취소</string>
+    <string name="history_today">오늘</string>
+    <string name="history_yesterday">어제</string>
+    <string name="history_alerts_title">알림 기록</string>
+    <string name="history_alerts_about">앱이 보낸 모든 알림</string>
+    <string name="history_clear">지우기</string>
+    <string name="history_clear_title">알림 기록을 지울까요?</string>
+    <string name="history_clear_text">목록의 모든 항목이 삭제됩니다. 알림 창에 남아 있는 알림은 그대로 유지돼요.</string>
+    <string name="history_alerts_empty_title">아직 알림이 없어요</string>
+    <string name="history_alerts_empty_text">앱이 보낸 알림이 최신순으로 여기에 표시되어, 스와이프해서 지운 알림도 다시 확인할 수 있어요.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">알림 %d개</item>
+    </plurals>
+    <string name="history_kind_stream">스트림 시작</string>
+    <string name="history_kind_stream_ended">스트림 종료</string>
+    <string name="history_kind_transcode">트랜스코딩</string>
+    <string name="history_kind_request">새 요청</string>
+    <string name="history_kind_ready">시청 가능</string>
+    <string name="history_kind_episode">새 에피소드</string>
+    <string name="history_kind_server">서버 문제</string>
+    <string name="history_kind_signin">로그인</string>
+    <string name="history_kind_update">앱 업데이트</string>
+    <string name="history_kind_digest">일일 요약</string>
+    <string name="history_kind_weekly">주간 요약</string>
+    <string name="history_kind_other">알림</string>
+    <string name="history_health_title">상태 기록</string>
+    <string name="history_health_about">최근 7일간의 가동률과 장애</string>
+    <string name="history_health_week">최근 7일</string>
+    <string name="history_health_today_strip">오늘, 시간별</string>
+    <string name="history_health_incidents">장애</string>
+    <string name="history_health_no_incidents">최근 7일간 문제가 없었어요.</string>
+    <string name="history_health_uptime">가동률 %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">확인 %d회 기준</item>
+    </plurals>
+    <string name="history_health_empty_title">아직 표시할 내용이 많지 않아요</string>
+    <string name="history_health_empty_text">서버 상태는 백그라운드 확인 때마다 기록돼요. 몇 시간 뒤에는 하루 현황을, 일주일 뒤에는 전체 차트를 볼 수 있어요.</string>
+    <string name="history_health_ongoing">진행 중</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">서버에 연결할 수 없음</string>
+    <string name="history_health_failed">상태 확인 실패</string>
+    <string name="history_health_lasted">%1$s 지속</string>
+    <string name="history_health_for">지금까지 %1$s</string>
+    <string name="history_duration_minutes">%1$d분</string>
+    <string name="history_duration_hours">%1$d시간 %2$d분</string>
+    <string name="history_duration_days">%1$d일 %2$d시간</string>
+    <string name="history_legend_good">정상</string>
+    <string name="history_legend_warn">일부 문제</string>
+    <string name="history_legend_bad">대부분 중단</string>
+    <string name="history_legend_none">데이터 없음</string>
+    <string name="history_day_chart">일별 가동률: %1$s</string>
+</resources>

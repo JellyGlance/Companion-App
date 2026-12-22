@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Traditional, Taiwan) -->
+<resources>
+    <string name="common_failed">失敗</string>
+    <string name="common_sign_in">登入</string>
+    <string name="common_today">今天</string>
+    <string name="common_tomorrow">明天</string>
+    <string name="common_yesterday">昨天</string>
+    <string name="common_pending">待處理</string>
+    <string name="common_approved">已核准</string>
+    <string name="common_declined">已拒絕</string>
+    <string name="common_retrying">正在重試</string>
+    <string name="common_resumed">已繼續</string>
+    <string name="common_paused">已暫停</string>
+    <string name="common_resume">繼續</string>
+    <string name="common_pause">暫停</string>
+    <string name="common_more">更多</string>
+    <string name="common_more_count">還有 %1$d 個</string>
+    <plurals name="home_signin_ends_minutes">
+        <item quantity="other">你的登入將在 %d 分鐘後到期。請重新登入，讓通知和小工具繼續正常運作。</item>
+    </plurals>
+    <string name="home_offline_showing_since">離線 · 顯示 JellyGlance 於%1$s的資料</string>
+    <string name="home_session_expired_api_key">你的 JellyGlance 工作階段已過期，暫時改用 API 金鑰。</string>
+    <string name="home_plays">播放</string>
+    <string name="home_viewers">觀看者</string>
+    <plurals name="home_plays_24h">
+        <item quantity="other">24 小時內播放 %1$s 次</item>
+    </plurals>
+    <string name="home_duration_this_week">本週 %1$s</string>
+    <plurals name="home_users_count">
+        <item quantity="other">%d 位使用者</item>
+    </plurals>
+    <string name="home_snack_sync_started">已開始同步 Jellyfin</string>
+    <string name="home_snack_testing_integrations">正在測試整合</string>
+    <string name="home_snack_backup_started">已開始備份</string>
+    <string name="home_library">媒體庫</string>
+    <string name="home_shows">影集</string>
+    <string name="home_episodes">集數</string>
+    <string name="home_added_this_week">本週新增 %1$d 個</string>
+    <string name="home_on_disk">磁碟占用 %1$s</string>
+    <string name="home_incoming">即將下載約 %1$s</string>
+    <plurals name="home_stalled_count">
+        <item quantity="other">%d 個已停滯</item>
+    </plurals>
+    <string name="home_nothing_downloading">沒有正在下載的內容</string>
+    <string name="home_in_queue">佇列中 %1$d 個</string>
+    <plurals name="home_open_issues">
+        <item quantity="other">%d 個未解決問題</item>
+    </plurals>
+    <string name="home_latest">最新</string>
+    <string name="home_needs_action">需要處理</string>
+    <string name="home_request_number">請求 #%1$s</string>
+    <string name="home_open_requests_web">在 JellyGlance 中開啟請求</string>
+    <string name="home_coming_up">即將推出</string>
+    <string name="home_today_count">今天 %1$d 個</string>
+    <string name="home_calendar_older_only">日曆小工具只會列出較早的發行內容。使用完整存取金鑰即可查看接下來的內容。</string>
+    <string name="home_nothing_scheduled">沒有排程</string>
+    <plurals name="home_see_all_upcoming">
+        <item quantity="other">查看全部 %d 個即將推出的內容</item>
+    </plurals>
+    <plurals name="home_missed_releases">
+        <item quantity="other">過去 5 週內發行的 %1$s 個內容仍無檔案</item>
+    </plurals>
+    <string name="home_pinned_widgets">已釘選的小工具</string>
+    <string name="home_pin_more_widgets">釘選更多小工具</string>
+    <string name="home_good_morning">早安</string>
+    <string name="home_good_afternoon">午安</string>
+    <string name="home_good_evening">晚安</string>
+    <string name="home_search_everything">搜尋全部內容</string>
+    <string name="home_status_offline">離線</string>
+    <string name="home_status_checking">正在檢查</string>
+    <string name="home_status_jellyfin_down">Jellyfin 無法連線</string>
+    <string name="home_status_attention">需要注意</string>
+    <string name="home_status_healthy">運作正常</string>
+    <plurals name="home_issues_need_attention">
+        <item quantity="other">%d 個問題需要注意</item>
+    </plurals>
+    <string name="home_review">查看</string>
+    <string name="home_nothing_playing">沒有正在播放的內容</string>
+    <plurals name="home_playing_now">
+        <item quantity="other">%d 個正在播放</item>
+    </plurals>
+    <plurals name="home_transcoding_count">
+        <item quantity="other">%d 個正在轉碼</item>
+    </plurals>
+    <string name="home_streams_empty">只要有人開始播放，串流就會顯示在這裡。</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_edit">編輯</string>
+    <string name="myglance_account_not_found">在 JellyGlance 中找不到你的 Jellyfin 帳戶。</string>
+    <string name="myglance_update_failed">無法更新 Jellyfin</string>
+    <string name="myglance_mark_watched">標示為已看</string>
+    <string name="myglance_mark_unwatched">標示為未看</string>
+    <string name="myglance_favourite">收藏</string>
+    <string name="myglance_remove_favourite">取消收藏</string>
+    <string name="myglance_add_watchlist">加入待看清單</string>
+    <string name="myglance_remove_watchlist">從待看清單移除</string>
+    <string name="myglance_title">我的 GLANCE</string>
+    <string name="myglance_you">你</string>
+    <string name="myglance_viewer">觀看者</string>
+    <string name="myglance_nothing_playing">你的帳戶上沒有正在播放的內容。</string>
+    <string name="myglance_continue">繼續</string>
+    <string name="myglance_achievements">成就</string>
+    <string name="myglance_earned_of_total">%1$d/%2$d</string>
+    <string name="myglance_totals_so_far">目前已看 %1$s 部電影、%2$s 集，共 %3$s 小時。</string>
+    <string name="myglance_year_goals">%1$d 年目標</string>
+    <string name="myglance_set_goals">設定目標</string>
+    <string name="myglance_no_goals">還沒有目標。</string>
+    <string name="myglance_goal_progress">%1$s：%2$s/%3$s · %4$s</string>
+    <string name="myglance_next_tier_at">下一級：%1$s</string>
+    <string name="myglance_locked">未解鎖</string>
+    <string name="myglance_show_fewer">收合</string>
+    <plurals name="myglance_show_all_badges">
+        <item quantity="other">顯示全部 %d 枚徽章</item>
+    </plurals>
+    <string name="myglance_your_taste">你的口味</string>
+    <string name="myglance_rail_continue">繼續觀看</string>
+    <string name="myglance_rail_continue_sub">從上次停下的地方繼續</string>
+    <string name="myglance_rail_next_up">接下來</string>
+    <string name="myglance_rail_next_up_sub">你的影集中下一集未看內容</string>
+    <string name="myglance_rail_picks">為你推薦</string>
+    <string name="myglance_rail_picks_sub">符合你常看類型的未看內容</string>
+    <string name="myglance_rail_because">因為你看過《%1$s》</string>
+    <string name="myglance_rail_because_sub">你還沒播放過的相似類型</string>
+    <string name="myglance_coming_up_sub">你追蹤內容的新發行</string>
+    <string name="myglance_rail_watchlist_sub">已儲存在 Jellyfin 中</string>
+    <string name="myglance_rail_stale">在待看清單裡放了好一陣子</string>
+    <string name="myglance_rail_stale_sub">儲存超過 30 天仍未觀看</string>
+    <string name="myglance_rail_favourites_sub">你的 Jellyfin 收藏</string>
+    <string name="myglance_rail_recent">最近觀看</string>
+    <string name="myglance_rail_recent_sub">你最近看完的內容</string>
+    <string name="myglance_my_requests">我的請求</string>
+    <string name="myglance_open_title">開啟內容</string>
+    <string name="myglance_hours">小時</string>
+    <string name="myglance_goals_saved">目標已儲存</string>
+    <string name="myglance_goals_save_failed">無法儲存目標</string>
+    <string name="common_back">返回</string>
+    <string name="stats_tab_overview">總覽</string>
+    <string name="stats_tab_recap">回顧</string>
+    <string name="stats_tab_taste_map">口味地圖</string>
+    <string name="stats_tab_up_next">接下來</string>
+    <string name="stats_tab_library_health">媒體庫健康度</string>
+    <string name="stats_tab_devices">裝置</string>
+    <plurals name="stats_days_count">
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <string name="stats_recap_title">你在 Jellyfin 上的 %1$s</string>
+    <string name="stats_label_plays">播放</string>
+    <string name="stats_label_watched">已觀看</string>
+    <string name="stats_label_active_days">活躍天數</string>
+    <string name="stats_label_titles">內容</string>
+    <string name="stats_label_people">人</string>
+    <string name="stats_longest_binge">最長連看</string>
+    <plurals name="stats_binge_line">
+        <item quantity="other">%1$s：%2$d 集，%3$s，%4$s</item>
+    </plurals>
+    <string name="stats_top_shows">熱門影集</string>
+    <string name="stats_top_movies">熱門電影</string>
+    <plurals name="stats_plays_count">
+        <item quantity="other">%d 次播放</item>
+    </plurals>
+    <string name="stats_by_month">依月份</string>
+    <string name="stats_time_of_day">時段</string>
+    <string name="stats_genres">類型</string>
+    <string name="stats_who_watched_most">誰看得最多</string>
+    <string name="stats_apps">應用程式</string>
+    <plurals name="stats_plays_and_time">
+        <item quantity="other">%1$d 次播放 · %2$s</item>
+    </plurals>
+    <string name="stats_most_watched">看得最多：%1$s</string>
+    <string name="stats_who_watches_alike">口味相似的人</string>
+    <string name="stats_both_like">都喜歡%1$s</string>
+    <plurals name="stats_stalled_days">
+        <item quantity="other">已停滯（%d 天沒有播放）</item>
+    </plurals>
+    <string name="stats_next_episode">下一集：S%1$dE%2$d %3$s · %4$d/%5$d · %6$s</string>
+    <string name="stats_label_files">檔案</string>
+    <string name="stats_label_on_disk">磁碟占用</string>
+    <string name="stats_label_never_watched">從未觀看</string>
+    <plurals name="stats_unwatched_for_days">
+        <item quantity="other">%d+ 天未觀看</item>
+    </plurals>
+    <string name="stats_always_transcoded">總是轉碼</string>
+    <string name="stats_duplicates">重複項目</string>
+    <plurals name="stats_copies_line">
+        <item quantity="other">%1$s (%2$s) · %3$d 個副本</item>
+    </plurals>
+    <string name="stats_largest_files">最大的檔案</string>
+    <string name="stats_label_transcodes">轉碼</string>
+    <string name="stats_label_transcoded">已轉碼</string>
+    <string name="stats_peak_at_once">峰值：同時 %1$d 個，%2$s</string>
+    <string name="stats_daily_plays">每日播放</string>
+    <string name="stats_playback_method">播放方式</string>
+    <string name="stats_why_transcoded">轉碼原因</string>
+    <string name="stats_codecs">編解碼器</string>
+    <string name="stats_n_transcoded">%1$d 個已轉碼</string>
+    <string name="stats_label_devices">裝置</string>
+    <string name="stats_label_struggling">播放吃力</string>
+    <string name="stats_seen">最後出現 %1$s</string>
+    <string name="stats_pct_direct">%1$s 直接播放</string>
+    <string name="stats_days_short">%1$d 天</string>
+    <string name="stats_time">時長</string>
+    <string name="stats_total_plays">總播放次數</string>
+    <string name="stats_direct_play">直接播放</string>
+    <string name="stats_transcode">轉碼</string>
+    <string name="stats_top_library">熱門媒體庫</string>
+    <string name="stats_most_active">最活躍</string>
+    <string name="stats_top_client">熱門用戶端</string>
+    <string name="stats_daily_watch_time">每日觀看時長</string>
+    <string name="stats_by_weekday">依星期</string>
+    <string name="stats_by_hour">依小時</string>
+    <string name="stats_hour_short">%1$d 時</string>
+    <string name="stats_most_viewed_movies">觀看最多的電影</string>
+    <string name="stats_most_viewed_series">觀看最多的影集</string>
+    <string name="stats_most_popular_movies">最受歡迎的電影</string>
+    <string name="stats_most_popular_series">最受歡迎的影集</string>
+    <plurals name="stats_viewers_count">
+        <item quantity="other">%d 位觀看者</item>
+    </plurals>
+    <string name="stats_clients">用戶端</string>
+    <string name="stats_by_media_type">依媒體類型</string>
+    <string name="stats_time_in_total">總計 %1$s</string>
+    <plurals name="stats_plays_in_total">
+        <item quantity="other">共播放 %1$s 次</item>
+    </plurals>
+    <string name="stats_peak">峰值：%1$s · %2$s</string>
+    <string name="home_hour_am">上午 %1$d 點</string>
+    <string name="home_hour_pm">下午 %1$d 點</string>
+    <string name="home_last_stream">最近一次串流 %1$s：%2$s 在 %4$s 上觀看了 %3$s。</string>
+    <string name="home_peak_hours">尖峰時段</string>
+    <plurals name="home_peak_hours_range">
+        <item quantity="other">最近 %1$d 天 · %2$s 次播放</item>
+    </plurals>
+    <plurals name="home_peak_busiest">
+        <item quantity="other">最忙：%1$s %2$s · %3$d 次播放</item>
+    </plurals>
+    <string name="home_peak_quietest">最閒：%1$s %2$s · 適合維護</string>
+    <string name="home_runway_over_year">剩餘空間夠用一年以上</string>
+    <plurals name="home_runway_days_left">
+        <item quantity="other">剩餘空間約夠 %d 天</item>
+    </plurals>
+    <string name="home_runway_no_history">歷史資料不足，暫時無法預測</string>
+    <string name="home_disk_runway">磁碟餘裕</string>
+    <string name="home_runway_range">範圍 %1$d–%2$d 天</string>
+    <string name="home_runway_per_day">每天 %1$s</string>
+    <string name="home_runway_confidence">信賴度：%1$s</string>
+    <string name="home_free_of_total">可用 %1$s，共 %2$s</string>
+    <string name="home_hall_of_fame">名人堂</string>
+    <plurals name="home_plays_and_hours">
+        <item quantity="other">%1$s 次播放 · %2$s 小時</item>
+    </plurals>
+    <plurals name="home_plays_formatted">
+        <item quantity="other">%1$s 次播放</item>
+    </plurals>
+    <string name="home_this_week">本週</string>
+    <string name="home_top_title">熱門內容</string>
+    <string name="home_quiet_this_week">本週沒動靜：%1$s</string>
+    <string name="home_plays_today">今日播放</string>
+    <string name="home_hours_today">今日時數</string>
+    <string name="home_hours_unit">小時</string>
+    <string name="home_active_today">今日活躍</string>
+    <string name="home_compared_last_week">與上週同一天相比</string>
+    <string name="home_milestones">里程碑</string>
+    <string name="home_milestones_unlocked">已解鎖 %1$d/%2$d</string>
+    <string name="home_watch_tonight">今晚看什麼</string>
+    <string name="home_watch_tonight_sub">家裡正在看的內容</string>
+    <string name="home_quick_actions">快速動作</string>
+    <string name="home_sync_jellyfin">同步 Jellyfin</string>
+    <string name="home_test_integrations">測試整合</string>
+    <string name="home_run_backup">立即備份</string>
+    <string name="home_open_requests">未處理請求</string>
+    <string name="home_connected_apps">已連結的應用程式</string>
+    <plurals name="home_apps_all_healthy">
+        <item quantity="other">全部 %d 個運作正常</item>
+    </plurals>
+    <string name="home_apps_failing">%2$d 個中有 %1$d 個出錯</string>
+    <string name="common_clear">清除</string>
+    <string name="common_never">從不</string>
+    <string name="activity_filter_all">全部</string>
+    <string name="activity_transcodes">轉碼</string>
+    <string name="activity_watched_today">今日觀看</string>
+    <string name="activity_plays_24h">24 小時播放</string>
+    <string name="activity_new">新</string>
+    <string name="activity_live_now">正在播放 · %1$d</string>
+    <string name="activity_history">歷史紀錄</string>
+    <string name="activity_search_hint">搜尋內容或人員</string>
+    <string name="activity_thats_everything">已經到底了</string>
+    <string name="activity_no_plays_yet">還沒有播放紀錄</string>
+    <string name="activity_nothing_matches">沒有符合「%1$s」的內容</string>
+    <string name="activity_earlier">更早</string>
+    <string name="activity_direct">直接播放</string>
+    <string name="activity_watched_this_week">本週觀看</string>
+    <string name="activity_hours_value">%1$s 小時</string>
+    <string name="activity_watched_all_time">累計觀看</string>
+    <string name="activity_recent_plays">最近播放</string>
+    <string name="activity_no_playback_yet">還沒有播放紀錄</string>
+    <string name="activity_top_titles_week">本週熱門內容</string>
+    <string name="activity_not_enough_plays">播放次數還不夠</string>
+    <string name="activity_top_viewers_week">本週觀看達人</string>
+    <string name="activity_users_trailing">今日活躍 %1$d · 共 %2$d</string>
+    <plurals name="streams_streaming_count">
+        <item quantity="other">%d 個串流</item>
+    </plurals>
+    <string name="streams_full_key_hint">海報、進度和暫停狀態需要完整存取權限的 API 金鑰。小工具金鑰只能取得標題、觀看者和裝置。</string>
+    <string name="streams_stop_title">要停止串流嗎？</string>
+    <string name="streams_stop_message">這會停止 %2$s 在 %3$s 上播放的 %1$s。</string>
+    <string name="streams_no_session_id">這個串流沒有工作階段 ID，因此無法在這裡停止。</string>
+    <string name="streams_stopped">已停止 %1$s</string>
+    <string name="streams_stop_failed">無法停止串流</string>
+    <string name="streams_empty_title">沒有正在播放的內容</string>
+    <string name="streams_empty_body">JellyGlance 正在留意新的串流。往下拉即可再次檢查。</string>
+    <string name="streams_detail_client">用戶端</string>
+    <string name="streams_detail_device">裝置</string>
+    <string name="streams_detail_playback">播放</string>
+    <string name="streams_detail_quality">畫質</string>
+    <string name="streams_detail_transcode_reason">轉碼原因</string>
+    <string name="streams_details">詳細資訊</string>
+    <string name="streams_open_title">開啟此內容</string>
+    <string name="streams_message">傳送訊息</string>
+    <plurals name="users_plays_watched">
+        <item quantity="other">%1$s 次播放 · 已觀看 %2$s</item>
+    </plurals>
+    <string name="users_last_watched">最近：%1$s</string>
+    <string name="users_last_seen">最後活動</string>
+    <string name="users_watch_history">觀看紀錄</string>
+    <string name="common_load_more">載入更多</string>
+    <string name="users_no_plays">沒有播放紀錄。</string>
+    <string name="common_loading_short">載入中</string>
+    <string name="common_loading">載入中…</string>
+    <string name="common_unknown_title">未知內容</string>
+    <string name="common_plain_http_what">你的登入資訊和 API 金鑰</string>
+    <string name="common_plain_http_warning">透過 http:// 連線未加密：你與伺服器之間網路上的任何人都能讀取%1$s。在家用網路或 VPN 中使用沒問題；任何可從網際網路存取的服務請使用 https://。</string>
+    <string name="common_connected">已連線</string>
+    <string name="common_connected_version">已連線。Jellyfin %1$s</string>
+</resources>

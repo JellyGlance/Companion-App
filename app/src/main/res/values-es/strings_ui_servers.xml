@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spanish -->
+<resources>
+    <string name="servers_row">Servidores</string>
+    <string name="servers_row_summary_one">Solo este servidor. Añade otro para alternar entre ellos</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d servidor guardado</item>
+        <item quantity="many">%d servidores guardados</item>
+        <item quantity="other">%d servidores guardados</item>
+    </plurals>
+    <string name="servers_title">Servidores</string>
+    <string name="servers_current">En uso</string>
+    <string name="servers_signed_in_as">Sesión iniciada como %1$s</string>
+    <string name="servers_api_key">Conectado con una clave de API</string>
+    <string name="servers_add">Añadir otro servidor</string>
+    <string name="servers_close">Cerrar</string>
+    <string name="servers_cancel">Cancelar</string>
+    <string name="servers_switch">Cambiar</string>
+    <string name="servers_switch_title">¿Cambiar a %1$s?</string>
+    <string name="servers_switch_text">El panel, los widgets y las alertas mostrarán este servidor. Su propia sesión viene con él; si ha caducado, tendrás que volver a iniciar sesión.</string>
+    <string name="servers_remove">Quitar</string>
+    <string name="servers_remove_named">Quitar %1$s</string>
+    <string name="servers_remove_title">¿Quitar %1$s?</string>
+    <string name="servers_remove_text">Su sesión guardada se borra de este teléfono. Puedes volver a añadirlo cuando quieras.</string>
+</resources>

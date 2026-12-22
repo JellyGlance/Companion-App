@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch -->
+<resources>
+    <string name="streamctl_pause">Pauzeren</string>
+    <string name="streamctl_resume">Hervatten</string>
+    <string name="streamctl_back_30">30 seconden terug</string>
+    <string name="streamctl_forward_30">30 seconden vooruit</string>
+    <string name="streamctl_seek">Afspeelpositie</string>
+    <string name="streamctl_command_failed">De speler accepteerde die opdracht niet</string>
+    <string name="streamctl_more">Meer opties</string>
+    <string name="streamctl_message_all">Iedereen een bericht sturen</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="other">%1$d streams</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} en {time} worden per stream ingevuld.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d speler kan geen berichten tonen en wordt overgeslagen.</item>
+        <item quantity="other">%1$d spelers kunnen geen berichten tonen en worden overgeslagen.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Verstuurd naar %1$d stream</item>
+        <item quantity="other">Verstuurd naar %1$d streams</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Verstuurd naar %1$d · %2$d stream heeft het niet ontvangen</item>
+        <item quantity="other">Verstuurd naar %1$d · %2$d streams hebben het niet ontvangen</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Kan het bericht niet versturen: %1$s</string>
+    <string name="streamctl_stop_all">Alle streams stoppen</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Dit stopt %1$d stream voor degene die kijkt.</item>
+        <item quantity="other">Dit stopt alle %1$d streams voor iedereen die kijkt.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d stream stoppen</item>
+        <item quantity="other">%1$d streams stoppen</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Bevestig dat jij het bent</string>
+    <string name="streamctl_unlock_subtitle">Ontgrendel om alle streams te stoppen</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d stream gestopt</item>
+        <item quantity="other">%1$d streams gestopt</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d gestopt · %2$d stream kon niet worden gestopt</item>
+        <item quantity="other">%1$d gestopt · %2$d streams konden niet worden gestopt</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Kan de streams niet stoppen: %1$s</string>
+</resources>

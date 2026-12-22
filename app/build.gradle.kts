@@ -23,8 +23,8 @@ android {
         // -PupdateTest=true lets a debug build exercise the full update flow (testing only).
         buildConfigField("boolean", "UPDATE_TEST", "${project.findProperty("updateTest") == "true"}")
         buildConfigField("String", "UPDATE_REPO", "\"${project.findProperty("updateRepo") ?: "JellyGlance/Companion-App"}\"")
-        versionCode = 34
-        versionName = "1.0.8"
+        versionCode = 35
+        versionName = "1.0.9"
     }
 
     signingConfigs {
@@ -111,6 +111,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("io.coil-kt:coil-compose:2.7.0")
     implementation("io.coil-kt:coil-svg:2.7.0")
+    implementation("com.google.zxing:core:3.5.3")
     debugImplementation("androidx.compose.ui:ui-tooling")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20260719")

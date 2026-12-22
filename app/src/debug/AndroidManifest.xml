@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug builds only: adb shell am broadcast -a dev.nerdytech.jellyglance.TEST_NOTIFICATIONS -p <package> -->
+        <receiver android:name="dev.nerdytech.jellyglance.work.TestNotifications" android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="dev.nerdytech.jellyglance.TEST_NOTIFICATIONS" />
+            </intent-filter>
+        </receiver>
+        <!-- Debug builds only: a GitHub token for testing, sent with adb (see SetGithubToken.kt). -->
+        <receiver android:name="dev.nerdytech.jellyglance.work.SetGithubToken" android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="dev.nerdytech.jellyglance.SET_GITHUB_TOKEN" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Danish -->
+<resources>
+    <string name="streamctl_pause">Pause</string>
+    <string name="streamctl_resume">Genoptag</string>
+    <string name="streamctl_back_30">30 sekunder tilbage</string>
+    <string name="streamctl_forward_30">30 sekunder frem</string>
+    <string name="streamctl_seek">Afspilningsposition</string>
+    <string name="streamctl_command_failed">Afspilleren accepterede ikke kommandoen</string>
+    <string name="streamctl_more">Flere muligheder</string>
+    <string name="streamctl_message_all">Besked til alle</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="other">%1$d streams</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} og {time} udfyldes for hver stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d afspiller kan ikke vise beskeder og springes over.</item>
+        <item quantity="other">%1$d afspillere kan ikke vise beskeder og springes over.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Sendt til %1$d stream</item>
+        <item quantity="other">Sendt til %1$d streams</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Sendt til %1$d · %2$d stream fik den ikke</item>
+        <item quantity="other">Sendt til %1$d · %2$d streams fik den ikke</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Kunne ikke sende beskeden: %1$s</string>
+    <string name="streamctl_stop_all">Stop alle streams</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Dette stopper %1$d stream for den, der ser med.</item>
+        <item quantity="other">Dette stopper alle %1$d streams for alle, der ser med.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Stop %1$d stream</item>
+        <item quantity="other">Stop %1$d streams</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Bekræft, at det er dig</string>
+    <string name="streamctl_unlock_subtitle">Lås op for at stoppe alle streams</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Stoppede %1$d stream</item>
+        <item quantity="other">Stoppede %1$d streams</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Stoppede %1$d · %2$d stream kunne ikke stoppes</item>
+        <item quantity="other">Stoppede %1$d · %2$d streams kunne ikke stoppes</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Kunne ikke stoppe streams: %1$s</string>
+</resources>

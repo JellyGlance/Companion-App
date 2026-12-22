@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hungarian -->
+<resources>
+    <string name="streamctl_pause">Szünet</string>
+    <string name="streamctl_resume">Folytatás</string>
+    <string name="streamctl_back_30">Vissza 30 másodpercet</string>
+    <string name="streamctl_forward_30">Előre 30 másodpercet</string>
+    <string name="streamctl_seek">Lejátszási pozíció</string>
+    <string name="streamctl_command_failed">A lejátszó nem fogadta el a parancsot</string>
+    <string name="streamctl_more">További lehetőségek</string>
+    <string name="streamctl_message_all">Üzenet mindenkinek</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="other">%1$d stream</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} és {time} minden streamnél automatikusan kitöltődik.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d lejátszó nem tud üzenetet megjeleníteni, ezért kimarad.</item>
+        <item quantity="other">%1$d lejátszó nem tud üzenetet megjeleníteni, ezért kimaradnak.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Elküldve %1$d streamnek</item>
+        <item quantity="other">Elküldve %1$d streamnek</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Elküldve: %1$d · %2$d stream nem kapta meg</item>
+        <item quantity="other">Elküldve: %1$d · %2$d stream nem kapta meg</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Nem sikerült elküldeni az üzenetet: %1$s</string>
+    <string name="streamctl_stop_all">Összes stream leállítása</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Ez leállít %1$d streamet annak, aki nézi.</item>
+        <item quantity="other">Ez leállítja mind a(z) %1$d streamet minden nézőnél.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d stream leállítása</item>
+        <item quantity="other">%1$d stream leállítása</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Erősítsd meg, hogy te vagy</string>
+    <string name="streamctl_unlock_subtitle">Oldd fel az összes stream leállításához</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d stream leállítva</item>
+        <item quantity="other">%1$d stream leállítva</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Leállítva: %1$d · %2$d streamet nem sikerült leállítani</item>
+        <item quantity="other">Leállítva: %1$d · %2$d streamet nem sikerült leállítani</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Nem sikerült leállítani a streameket: %1$s</string>
+</resources>

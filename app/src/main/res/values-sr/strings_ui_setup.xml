@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serbian (Cyrillic) -->
+<resources>
+    <string name="setupshare_row">Подеси други телефон</string>
+    <string name="setupshare_row_desc">Прикажи QR кôд са овим сервером и вашим подешавањима</string>
+    <string name="setupshare_title">Подеси други телефон</string>
+    <string name="setupshare_scan">Скенирајте га камером другог телефона. Отвара JellyGlance са овим сервером и вашим подешавањима; тамо се и даље пријављујете.</string>
+    <string name="setupshare_no_secrets">Ваш API кључ и пријава никада нису део кода.</string>
+    <string name="setupshare_qr_desc">QR кôд за подешавање другог телефона</string>
+    <string name="setupshare_prefilled">Сервер и подешавања са вашег другог телефона. Примењују се када наставите.</string>
+    <string name="setupshare_apply_title">Користити подешавања са другог телефона?</string>
+    <string name="setupshare_apply_text">Ово мења само ваша подешавања. Сервер и пријава остају исти.</string>
+    <string name="setupshare_nothing">Ваша подешавања се већ поклапају са другим телефоном.</string>
+    <string name="setupshare_apply">Користи</string>
+    <string name="backup_header">Резервна копија подешавања</string>
+    <string name="backup_save">Направи резервну копију</string>
+    <string name="backup_save_desc">Сачувајте подешавања и адресу сервера у датотеку. Без кључева и пријаве.</string>
+    <string name="backup_restore">Врати подешавања</string>
+    <string name="backup_restore_desc">Учитај подешавања из резервне копије</string>
+    <string name="backup_saved">Подешавања су сачувана</string>
+    <string name="backup_save_failed">Чување резервне копије није успело</string>
+    <string name="backup_bad_file">Ово није резервна копија подешавања JellyGlance или је из новије верзије.</string>
+    <string name="backup_restore_title">Вратити подешавања?</string>
+    <string name="backup_will_change">Промениће се:</string>
+    <string name="backup_restored">Подешавања су враћена</string>
+    <string name="backup_restore_action">Врати</string>
+    <string name="backup_switch_title">Променити и сервер?</string>
+    <string name="backup_switch_text">Резервна копија је за %1$s, а овај телефон користи %2$s. Промена значи поновну пријаву.</string>
+    <string name="backup_switch_yes">Промени сервер</string>
+    <string name="backup_switch_no">Задржи овај сервер</string>
+    <string name="backup_ok">У реду</string>
+    <string name="backup_item_appearance">Тема и боје</string>
+    <string name="backup_item_widgets">Изглед виџета</string>
+    <string name="backup_item_dashboard">Картице контролне табле</string>
+    <string name="backup_item_home">Распоред почетног екрана</string>
+    <string name="backup_item_alerts">Обавештења</string>
+    <string name="backup_item_quiet">Тихи сати</string>
+    <string name="backup_item_digest">Дневни и недељни преглед</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thai -->
+<resources>
+    <string name="streamctl_pause">หยุดชั่วคราว</string>
+    <string name="streamctl_resume">เล่นต่อ</string>
+    <string name="streamctl_back_30">ย้อนกลับ 30 วินาที</string>
+    <string name="streamctl_forward_30">ข้ามไป 30 วินาที</string>
+    <string name="streamctl_seek">ตำแหน่งการเล่น</string>
+    <string name="streamctl_command_failed">เครื่องเล่นไม่รับคำสั่งนั้น</string>
+    <string name="streamctl_more">ตัวเลือกเพิ่มเติม</string>
+    <string name="streamctl_message_all">ส่งข้อความถึงทุกคน</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d สตรีม</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} และ {time} จะถูกเติมให้สำหรับแต่ละสตรีม</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">เครื่องเล่น %1$d เครื่องแสดงข้อความไม่ได้และจะถูกข้ามไป</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">ส่งถึง %1$d สตรีมแล้ว</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">ส่งถึง %1$d แล้ว · %2$d สตรีมไม่ได้รับ</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">ส่งข้อความไม่ได้: %1$s</string>
+    <string name="streamctl_stop_all">หยุดสตรีมทั้งหมด</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">การดำเนินการนี้จะหยุดทั้ง %1$d สตรีมสำหรับทุกคนที่กำลังดู</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">หยุด %1$d สตรีม</item>
+    </plurals>
+    <string name="streamctl_unlock_title">ยืนยันว่าเป็นคุณ</string>
+    <string name="streamctl_unlock_subtitle">ปลดล็อกเพื่อหยุดทุกสตรีม</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">หยุดแล้ว %1$d สตรีม</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">หยุดแล้ว %1$d · %2$d สตรีมหยุดไม่ได้</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">หยุดสตรีมไม่ได้: %1$s</string>
+</resources>

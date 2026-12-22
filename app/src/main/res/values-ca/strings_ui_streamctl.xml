@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Catalan -->
+<resources>
+    <string name="streamctl_pause">Pausa</string>
+    <string name="streamctl_resume">Reprèn</string>
+    <string name="streamctl_back_30">Enrere 30 segons</string>
+    <string name="streamctl_forward_30">Endavant 30 segons</string>
+    <string name="streamctl_seek">Posició de reproducció</string>
+    <string name="streamctl_command_failed">El reproductor no ha acceptat l\'ordre</string>
+    <string name="streamctl_more">Més opcions</string>
+    <string name="streamctl_message_all">Missatge a tothom</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d reproducció</item>
+        <item quantity="many">%1$d reproduccions</item>
+        <item quantity="other">%1$d reproduccions</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} i {time} s\'omplen per a cada reproducció.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d reproductor no pot mostrar missatges i s\'ometrà.</item>
+        <item quantity="many">%1$d reproductors no poden mostrar missatges i s\'ometran.</item>
+        <item quantity="other">%1$d reproductors no poden mostrar missatges i s\'ometran.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Enviat a %1$d reproducció</item>
+        <item quantity="many">Enviat a %1$d reproduccions</item>
+        <item quantity="other">Enviat a %1$d reproduccions</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Enviat a %1$d · %2$d reproducció no l\'ha rebut</item>
+        <item quantity="many">Enviat a %1$d · %2$d reproduccions no l\'han rebut</item>
+        <item quantity="other">Enviat a %1$d · %2$d reproduccions no l\'han rebut</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">No s\'ha pogut enviar el missatge: %1$s</string>
+    <string name="streamctl_stop_all">Atura totes les reproduccions</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Això atura %1$d reproducció per a la persona que la mira.</item>
+        <item quantity="many">Això atura les %1$d reproduccions per a tothom qui les mira.</item>
+        <item quantity="other">Això atura les %1$d reproduccions per a tothom qui les mira.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Atura %1$d reproducció</item>
+        <item quantity="many">Atura %1$d reproduccions</item>
+        <item quantity="other">Atura %1$d reproduccions</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Confirma que ets tu</string>
+    <string name="streamctl_unlock_subtitle">Desbloqueja per aturar totes les reproduccions</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d reproducció aturada</item>
+        <item quantity="many">%1$d reproduccions aturades</item>
+        <item quantity="other">%1$d reproduccions aturades</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Aturades %1$d · %2$d reproducció no s\'ha pogut aturar</item>
+        <item quantity="many">Aturades %1$d · %2$d reproduccions no s\'han pogut aturar</item>
+        <item quantity="other">Aturades %1$d · %2$d reproduccions no s\'han pogut aturar</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">No s\'han pogut aturar les reproduccions: %1$s</string>
+</resources>

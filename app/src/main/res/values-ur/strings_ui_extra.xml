@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">اسٹوریج</string>
+    <string name="widget_storage_description">ڈسک کی خالی جگہ اور بھرنے میں باقی وقت</string>
+    <string name="widget_storage_title">اسٹوریج</string>
+    <string name="widget_storage_free_pct">%1$d%% خالی</string>
+    <string name="widget_storage_free_of">%1$s میں سے خالی</string>
+    <string name="widget_storage_empty">ابھی ڈسک کے اعداد و شمار نہیں</string>
+    <string name="widget_storage_empty_sub">سائن ان اکاؤنٹس کے لیے اگلی جانچ کے بعد نظر آئیں گے</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% خالی</string>
+    <string name="widget_preview_storage_of">43.6 TB میں سے خالی</string>
+    <string name="settings_low_space">ڈسک میں کم جگہ</string>
+    <string name="settings_low_space_desc">جب خالی جگہ %1$d%% سے کم ہو جائے، یا ایک ماہ میں بھر جائے</string>
+    <string name="storage_alert_title">صرف %1$s خالی (%2$d%%)</string>
+    <string name="storage_alert_text">کل %1$s میں سے۔ کچھ جگہ خالی کرنے کا وقت ہے۔</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">موجودہ رفتار سے تقریباً %d دن میں بھر جائے گی</item>
+        <item quantity="other">موجودہ رفتار سے تقریباً %d دن میں بھر جائے گی</item>
+    </plurals>
+    <string name="storage_alert_headline">ڈسک میں جگہ کم ہو رہی ہے</string>
+    <string name="storage_alert_caption">اسٹوریج</string>
+    <string name="storage_free_of">%2$s میں سے %1$s خالی</string>
+    <string name="profile_open">%1$s کی پروفائل کھولیں</string>
+    <string name="profile_watching_now">ابھی دیکھ رہے ہیں</string>
+    <string name="profile_this_week">اس ہفتے</string>
+    <string name="profile_devices">آلات</string>
+    <string name="profile_most_watched">سب سے زیادہ دیکھا گیا</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">ان کے آخری پلے سے</item>
+        <item quantity="other">ان کے آخری %d پلے سے</item>
+    </plurals>
+    <string name="upcoming_export_all">سب کو کیلنڈر میں ایکسپورٹ کریں</string>
+    <string name="history_kind_action">کارروائی کی گئی</string>
+    <string name="history_kind_storage">ڈسک میں کم جگہ</string>
+</resources>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Šįvakar valdiklis, veiklos kalendorius, savaičių palyginimas, trūkstami epizodai, Spartieji veiksmai, paieškos istorija, tik skaitymo režimas, diagnostika. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Šįvakar</string>
+    <string name="widget_tonight_description">Kas rodoma šiandien ir kas pridėta nuo vidurnakčio</string>
+    <string name="widget_tonight_title">Šįvakar</string>
+    <string name="widget_tonight_airing">Rodoma šiandien</string>
+    <string name="widget_tonight_added">Pridėta šiandien</string>
+    <string name="widget_tonight_waiting">Dar neatsisiųsta</string>
+    <string name="widget_tonight_empty">Šįvakar nieko naujo</string>
+    <string name="widget_tonight_empty_sub">Šiandien nieko nerodoma ir dar nieko nepridėta</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d paruoštas</item>
+        <item quantity="few">%d paruošti</item>
+        <item quantity="many">%d paruošta</item>
+        <item quantity="other">%d paruošta</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 paruošti</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Serveris nepasiekiamas nuo %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalendorius</string>
+    <string name="stats_tab_compare">Ši savaitė</string>
+    <string name="stats_tab_gaps">Trūkstami epizodai</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Ankstesnis mėnuo</string>
+    <string name="calendar_next_month">Kitas mėnuo</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d diena su peržiūromis</item>
+        <item quantity="few">%d dienos su peržiūromis</item>
+        <item quantity="many">%d dienos su peržiūromis</item>
+        <item quantity="other">%d dienų su peržiūromis</item>
+    </plurals>
+    <string name="calendar_no_plays">Šią dieną nieko nebuvo leista.</string>
+    <string name="calendar_too_far">Ta diena per sena, kad būtų galima išvardyti kiekvieną peržiūrą. Sumos viršuje vis tiek skaičiuojamos.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Paskutinės septynios dienos, įskaitant šiandien, palyginti su septyniomis ankstesnėmis.</string>
+    <string name="compare_last_week">Praėjusi savaitė: %1$s</string>
+    <string name="compare_new">Nauja</string>
+    <string name="compare_this_week">Ši savaitė</string>
+    <string name="compare_top_viewers">Aktyviausi žiūrovai</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Tikrinamas kiekvienas sezonas…</string>
+    <string name="gaps_none">Trūkstamų epizodų nėra. Visi sezonai pilni.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serialui trūksta %2$d epizodų</item>
+        <item quantity="few">%1$d serialams trūksta %2$d epizodų</item>
+        <item quantity="many">%1$d serialo trūksta %2$d epizodų</item>
+        <item quantity="other">%1$d serialų trūksta %2$d epizodų</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Lyginama su %1$s. Paieška paprašo jo ieškoti trūkstamų epizodų.</string>
+    <string name="gaps_sonarr_off">Sonarr neprijungtas, todėl spragos randamos pagal epizodų numeraciją.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Trūksta %d epizodo</item>
+        <item quantity="few">Trūksta %d epizodų</item>
+        <item quantity="many">Trūksta %d epizodo</item>
+        <item quantity="other">Trūksta %d epizodų</item>
+    </plurals>
+    <string name="gaps_season">%1$d sezonas</string>
+    <string name="gaps_have_of">%1$d iš %2$d</string>
+    <string name="gaps_search">Ieškoti trūkstamų</string>
+    <string name="gaps_searching">Klausiama Sonarr…</string>
+    <string name="gaps_search_started">Sonarr ieško</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Redaguoti sparčiuosius veiksmus</string>
+    <string name="quick_edit_title">Spartieji veiksmai</string>
+    <string name="quick_empty">Veiksmų nepasirinkta. Bakstelėkite pieštuką, kad pridėtumėte.</string>
+    <string name="quick_scan_libraries">Nuskaityti bibliotekas</string>
+    <string name="quick_scan_started">Bibliotekų nuskaitymas pradėtas</string>
+    <string name="quick_open_streams">Atidaryti srautus</string>
+    <string name="quick_pinned_jobs">Prisegtos Jellyfin užduotys</string>
+    <string name="quick_pin_hint">Prisekite bet kurią užduotį iš Administratorius &gt; Jellyfin suplanuotos užduotys, kad ji atsirastų čia.</string>
+    <string name="quick_save">Išsaugoti</string>
+    <string name="quick_pin_job">Prisegti %1$s prie sparčiųjų veiksmų</string>
+    <string name="quick_unpin_job">Atsegti %1$s nuo sparčiųjų veiksmų</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Išsaugotos paieškos</string>
+    <string name="search_recent">Naujausios</string>
+    <string name="search_clear_recent">Išvalyti</string>
+    <string name="search_forget">Pašalinti %1$s iš naujausių paieškų</string>
+    <string name="search_unsave">Pašalinti %1$s iš išsaugotų paieškų</string>
+    <string name="search_save_this">Išsaugoti šią paiešką</string>
+    <string name="search_unsave_this">Pašalinti iš išsaugotų paieškų</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Tik skaitymo režimas</string>
+    <string name="readonly_title">Tik skaitymo režimas</string>
+    <string name="readonly_desc">Žiūrėti, bet neliesti: slepia patvirtinimo, stabdymo, žinučių ir administratoriaus veiksmus ir juos atmeta, jei bandoma. Išjungiant prašoma ekrano užrakto, jei telefone jis yra.</string>
+    <string name="readonly_on">Tik skaitymas</string>
+    <string name="readonly_unlock_title">Išjungti tik skaitymo režimą</string>
+    <string name="readonly_unlock_sub">Patvirtinkite, kad tai jūs</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Bendrinti diagnostiką</string>
+    <string name="diagnostics_building">Tikrinamas ryšys…</string>
+</resources>

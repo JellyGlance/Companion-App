@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Emmagatzematge</string>
+    <string name="widget_storage_description">Espai lliure al disc i quant falta perquè s\'ompli</string>
+    <string name="widget_storage_title">Emmagatzematge</string>
+    <string name="widget_storage_free_pct">%1$d%% lliure</string>
+    <string name="widget_storage_free_of">lliure de %1$s</string>
+    <string name="widget_storage_empty">Encara no hi ha dades del disc</string>
+    <string name="widget_storage_empty_sub">Apareixen després de la propera comprovació, per als comptes amb sessió iniciada</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% lliure</string>
+    <string name="widget_preview_storage_of">lliure de 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Poc espai al disc</string>
+    <string name="settings_low_space_desc">Quan l\'espai lliure baixi del %1$d%% o s\'hagi d\'omplir en menys d\'un mes</string>
+    <string name="storage_alert_title">Només %1$s lliures (%2$d%%)</string>
+    <string name="storage_alert_text">D\'un total de %1$s. És hora de fer lloc.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Ple en aproximadament %d dia al ritme actual</item>
+        <item quantity="many">Ple en uns %d de dies al ritme actual</item>
+        <item quantity="other">Ple en uns %d dies al ritme actual</item>
+    </plurals>
+    <string name="storage_alert_headline">S\'està acabant l\'espai al disc</string>
+    <string name="storage_alert_caption">Emmagatzematge</string>
+    <string name="storage_free_of">%1$s lliures de %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Obre el perfil de %1$s</string>
+    <string name="profile_watching_now">Mirant ara</string>
+    <string name="profile_this_week">Aquesta setmana</string>
+    <string name="profile_devices">Dispositius</string>
+    <string name="profile_most_watched">El més vist</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">De l\'última reproducció</item>
+        <item quantity="many">De les últimes %d de reproduccions</item>
+        <item quantity="other">De les últimes %d reproduccions</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Exporta-ho tot al calendari</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Acció feta</string>
+    <string name="history_kind_storage">Poc espai al disc</string>
+</resources>

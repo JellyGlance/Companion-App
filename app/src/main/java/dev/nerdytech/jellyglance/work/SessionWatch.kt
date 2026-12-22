@@ -66,7 +66,7 @@ object SessionWatch {
         when {
             s.sessionExpired && s.baseUrl.isNotBlank() -> {
                 if (prefs.getBoolean("expiredShown", false)) return
-                if (post(context, "Sign in to JellyGlance again", "Your session ended, so notifications, widgets and Approve buttons are paused. Tap to sign in.")) {
+                if (post(context, expiresAt = null)) {
                     prefs.edit().putBoolean("expiredShown", true).apply()
                 }
             }
@@ -75,7 +75,7 @@ object SessionWatch {
                 val left = remaining(context) ?: return
                 val stage = "warn-${s.sessionExp}"
                 if (left in 1..WARN_BEFORE_MS && prefs.getString("warned", "") != stage) {
-                    if (post(context, "Your JellyGlance sign-in ends soon", "In about ${left / 60_000} minutes. Sign in again now to keep notifications and widgets working.")) {
+                    if (post(context, expiresAt = s.sessionExp * 1000)) {
                         prefs.edit().putString("warned", stage).apply()
                     }
                 }
@@ -89,8 +89,12 @@ object SessionWatch {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean("expiredShown", false).apply()
     }
 
-    /** Returns whether the notification was handed to Android (false without notification permission). */
-    private fun post(context: Context, title: String, text: String): Boolean {
+    /**
+     * "Sign-in ends soon" (amber, with a live countdown to [expiresAt]) or, with no time,
+     * "You've been signed out" (red). Both have a Sign in button.
+     * Returns whether the notification was handed to Android (false without notification permission).
+     */
+    internal fun post(context: Context, expiresAt: Long?): Boolean {
         if (Build.VERSION.SDK_INT >= 33 &&
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
         ) return false
@@ -99,12 +103,46 @@ object SessionWatch {
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP).putExtra(MainActivity.EXTRA_TAB, "signin"),
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
         )
-        val n = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_ALERTS)
-            .setSmallIcon(R.drawable.ic_stat_jelly).setColor(0xFF8B5CF8.toInt())
-            .setContentTitle(title).setContentText(text)
-            .setStyle(NotificationCompat.BigTextStyle().bigText(text))
+        val b = NotificationCompat.Builder(context, JellyGlanceApp.CHANNEL_ALERTS)
+            .setSmallIcon(R.drawable.ic_stat_jelly)
             .setContentIntent(open).setAutoCancel(true)
-            .build()
-        return try { NotificationManagerCompat.from(context).notify(NOTIFICATION_ID, n); true } catch (_: SecurityException) { false }
+            .addAction(NotificationCompat.Action.Builder(0, context.getString(R.string.notif_session_sign_in), open).build())
+        val s = (context.applicationContext as JellyGlanceApp).settings.value
+        val who = s.sessionUser.ifBlank { null }
+        if (expiresAt != null) {
+            val at = java.text.DateFormat.getTimeInstance(java.text.DateFormat.SHORT).format(java.util.Date(expiresAt))
+            // How much of the sign-in is left, when its start is known.
+            val issued = s.sessionIssued * 1000
+            val left = if (issued in 1 until expiresAt) (expiresAt - System.currentTimeMillis()).toFloat() / (expiresAt - issued) else null
+            CardNotify.apply(
+                context, b, CardNotify.AMBER, R.drawable.ic_nt_timer,
+                title = context.getString(R.string.notif_session_soon_title),
+                text = context.getString(R.string.notif_session_soon_text),
+                headline = context.getString(R.string.notif_session_soon_headline),
+                caption = listOfNotNull(who, context.getString(R.string.notif_session_ends_at, at)).joinToString(" · "),
+                rows = listOf(
+                    CardNotify.Row(R.drawable.ic_nt_warning, context.getString(R.string.notif_session_soon_row_stop)),
+                    CardNotify.Row(R.drawable.ic_nt_check, context.getString(R.string.notif_session_soon_row_renew)),
+                ),
+                countdownTo = expiresAt,
+                progress = left,
+            )
+            // The header counts down too, and the notification goes once it's over.
+            b.setWhen(expiresAt).setShowWhen(true).setUsesChronometer(true).setChronometerCountDown(true)
+                .setTimeoutAfter((expiresAt - System.currentTimeMillis()).coerceAtLeast(1))
+        } else {
+            CardNotify.apply(
+                context, b, CardNotify.RED, R.drawable.ic_nt_lock,
+                title = context.getString(R.string.notif_session_out_title),
+                text = context.getString(R.string.notif_session_out_text),
+                headline = context.getString(R.string.notif_session_out_headline),
+                caption = listOfNotNull(who, context.getString(R.string.notif_session_ended)).joinToString(" · "),
+                rows = listOf(
+                    CardNotify.Row(R.drawable.ic_nt_warning, context.getString(R.string.notif_session_out_row_paused)),
+                    CardNotify.Row(R.drawable.ic_nt_check, context.getString(R.string.notif_session_out_row_tap)),
+                ),
+            )
+        }
+        return RichNotify.post(context, NOTIFICATION_ID, b.build(), dev.nerdytech.jellyglance.data.AlertLog.SIGN_IN, "signin")
     }
 }

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latvian -->
+<resources>
+    <string name="channel_alerts_name">Servera brīdinājumi</string>
+    <string name="channel_alerts_description">Neizdevušās stāvokļa pārbaudes, iestrēgušas lejupielādes un neatrisinātas problēmas</string>
+    <string name="channel_streams_name">Jaunas straumes</string>
+    <string name="channel_streams_description">Kāds sāka atskaņošanu Jellyfin</string>
+    <string name="channel_requests_name">Jauni pieprasījumi</string>
+    <string name="channel_requests_description">Kāds pieprasīja filmu vai seriālu (Apstiprināt / Noraidīt no paziņojuma)</string>
+    <string name="channel_updates_name">Lietotnes atjauninājumi</string>
+    <string name="channel_updates_description">Ir iznākusi jauna JellyGlance Companion versija</string>
+    <string name="channel_transcodes_name">Pārkodēšana</string>
+    <string name="channel_transcodes_description">Straume sāka pārveidot video, kas noslogo serveri</string>
+    <string name="channel_episodes_name">Jaunas sērijas</string>
+    <string name="channel_episodes_description">Ir gatava skatīšanai jauna sērija no seriāla, kam sekojat</string>
+    <string name="channel_digest_name">Dienas kopsavilkums</string>
+    <string name="channel_digest_description">Vakara kopsavilkums par dienas atskaņojumiem un jauniem nosaukumiem</string>
+    <string name="channel_instant_name">Tūlītēji brīdinājumi</string>
+    <string name="channel_instant_description">Tiek rādīts, kamēr JellyGlance uztur tiešsaistes savienojumu tūlītējiem brīdinājumiem</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="zero">vēl +%d</item>
+        <item quantity="one">vēl +%d</item>
+        <item quantity="other">vēl +%d</item>
+    </plurals>
+    <string name="notif_error_fallback">kļūda</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="zero">Tiek atskaņotas %d straumes</item>
+        <item quantity="one">Tiek atskaņota %d straume</item>
+        <item quantity="other">Tiek atskaņotas %d straumes</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s beidza skatīties</string>
+    <string name="notif_stream_paused">Pauzēts</string>
+    <string name="notif_stream_on_device">ierīcē %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s ierīcē %2$s</string>
+    <string name="notif_stream_follow_live">Sekot tiešraidē</string>
+    <string name="notif_stream_message">Ziņa</string>
+    <string name="notif_stream_message_to">Ziņa: %1$s</string>
+    <string name="notif_stream_stop">Apturēt</string>
+    <string name="notif_stream_stop_failed">Neizdevās apturēt %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Neizdevās nosūtīt ziņu %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Aptur %1$s lietotājam %2$s</string>
+    <string name="notif_stream_message_sent">Ziņa nosūtīta: %1$s</string>
+
+    <string name="notif_follow_live">Seko tiešraidē</string>
+    <string name="notif_follow_stop">Pārtraukt sekot</string>
+
+    <string name="notif_request_series">Seriāls</string>
+    <string name="notif_request_movie">Filma</string>
+    <plurals name="notif_request_summary">
+        <item quantity="zero">%d jauni pieprasījumi</item>
+        <item quantity="one">%d jauns pieprasījums</item>
+        <item quantity="other">%d jauni pieprasījumi</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="zero">Apstiprināt visus (%d)</item>
+        <item quantity="one">Apstiprināt visus (%d)</item>
+        <item quantity="other">Apstiprināt visus (%d)</item>
+    </plurals>
+    <string name="notif_request_by">Pieprasīja %1$s</string>
+    <string name="notif_request_someone">kāds</string>
+    <string name="notif_request_approve">Apstiprināt</string>
+    <string name="notif_request_decline">Noraidīt</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="zero">Apstiprināti %d pieprasījumi</item>
+        <item quantity="one">Apstiprināts %d pieprasījums</item>
+        <item quantity="other">Apstiprināti %d pieprasījumi</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Apstiprināti: %1$d, neizdevās: %2$d</string>
+    <string name="notif_request_approve_failed">Neizdevās apstiprināt: %1$s</string>
+    <string name="notif_request_approved">Apstiprināts: %1$s</string>
+    <string name="notif_request_declined">Noraidīts: %1$s</string>
+    <string name="notif_request_approve_title_failed">Neizdevās apstiprināt %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Neizdevās noraidīt %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="zero">%d pieprasījumi ir gatavi skatīšanai</item>
+        <item quantity="one">%d pieprasījums ir gatavs skatīšanai</item>
+        <item quantity="other">%d pieprasījumi ir gatavi skatīšanai</item>
+    </plurals>
+    <string name="notif_ready_status">Gatavs skatīšanai</string>
+
+    <string name="notif_transcode_original">Oriģināls</string>
+    <string name="notif_transcode_lower">zemāka kvalitāte</string>
+    <string name="notif_transcode_why">Iemesls: %1$s</string>
+    <string name="notif_transcode_hardware">Aparatūra: %1$s</string>
+    <string name="notif_transcode_software">Programmatūras pārkodēšana (CPU)</string>
+    <string name="notif_transcode_4k">4K pārkodēšana</string>
+    <string name="notif_transcode_headline">Pārkodē</string>
+    <string name="notif_transcode_title_4k">4K pārkodēšana: %1$s</string>
+    <string name="notif_transcode_title">Pārkodē: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d h %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Skatījās %1$s</string>
+    <string name="notif_digest_watched">Noskatīts %1$s</string>
+    <string name="notif_digest_most_watched">Skatītākais: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="zero">Skatītākais: %1$s (%2$d atskaņojumi)</item>
+        <item quantity="one">Skatītākais: %1$s (%2$d atskaņojums)</item>
+        <item quantity="other">Skatītākais: %1$s (%2$d atskaņojumi)</item>
+    </plurals>
+    <string name="notif_digest_new">Jauns: %1$s</string>
+    <string name="notif_digest_this_week">Šonedēļ: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Šonedēļ: %1$s · aktīvākais skatītājs %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="zero">%d atskaņojumi</item>
+        <item quantity="one">%d atskaņojums</item>
+        <item quantity="other">%d atskaņojumi</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="zero">%d jauni nosaukumi</item>
+        <item quantity="one">%d jauns nosaukums</item>
+        <item quantity="other">%d jauni nosaukumi</item>
+    </plurals>
+    <string name="notif_digest_title">Šodien: %1$s</string>
+    <string name="notif_digest_quiet">Mierīga diena</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="zero">Šodien %d atskaņojumi</item>
+        <item quantity="one">Šodien %d atskaņojums</item>
+        <item quantity="other">Šodien %d atskaņojumi</item>
+    </plurals>
+    <string name="notif_digest_caption">Jūsu diena JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Kopā noskatīts %1$s</string>
+    <string name="notif_week_top">Populārākais: %1$s</string>
+    <string name="notif_week_added">Pievienots: %1$s</string>
+    <string name="notif_week_busiest">Aktīvākā diena: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="zero">%d atskaņojumi</item>
+        <item quantity="one">%d atskaņojums</item>
+        <item quantity="other">%d atskaņojumi</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="zero">%d jauni</item>
+        <item quantity="one">%d jauns</item>
+        <item quantity="other">%d jauni</item>
+    </plurals>
+    <string name="notif_week_title">Jūsu nedēļa: %1$s</string>
+    <string name="notif_week_quiet">Mierīga nedēļa</string>
+    <plurals name="notif_week_headline">
+        <item quantity="zero">Šonedēļ %d atskaņojumi</item>
+        <item quantity="one">Šonedēļ %d atskaņojums</item>
+        <item quantity="other">Šonedēļ %d atskaņojumi</item>
+    </plurals>
+    <string name="notif_week_caption">Jūsu nedēļa JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="zero">%d jaunas sērijas</item>
+        <item quantity="one">%d jauna sērija</item>
+        <item quantity="other">%d jaunas sērijas</item>
+    </plurals>
+    <string name="notif_episode_new">Jauna sērija · %1$s</string>
+
+    <string name="notif_session_sign_in">Pierakstīties</string>
+    <string name="notif_session_soon_title">Jūsu pierakstīšanās drīz beigsies</string>
+    <string name="notif_session_soon_text">Pierakstieties vēlreiz, lai brīdinājumi, logrīki un pogas Apstiprināt turpinātu darboties.</string>
+    <string name="notif_session_soon_headline">Pierakstīšanās drīz beigsies</string>
+    <string name="notif_session_ends_at">beigsies %1$s</string>
+    <string name="notif_session_soon_row_stop">Kad tā beigsies, brīdinājumi, logrīki un pogas Apstiprināt pārstās darboties</string>
+    <string name="notif_session_soon_row_renew">Pierakstieties vēlreiz tagad, lai tie turpinātu darboties</string>
+    <string name="notif_session_out_title">Jūs esat izrakstīts</string>
+    <string name="notif_session_out_text">Brīdinājumi, logrīki un pogas Apstiprināt ir pauzēti, līdz jūs atkal pierakstīsieties.</string>
+    <string name="notif_session_out_headline">Izrakstīts</string>
+    <string name="notif_session_ended">jūsu sesija ir beigusies</string>
+    <string name="notif_session_out_row_paused">Brīdinājumi, logrīki un pogas Apstiprināt ir pauzēti</string>
+    <string name="notif_session_out_row_tap">Pieskarieties Pierakstīties, lai turpinātu no vietas, kur palikāt</string>
+
+    <string name="notif_update_action">Atjaunināt</string>
+    <string name="notif_update_skip">Izlaist šo versiju</string>
+    <string name="notif_update_title">Pieejams atjauninājums</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · jums ir %2$s</string>
+    <string name="notif_update_caption">JellyGlance Companion atjauninājums</string>
+
+    <string name="notif_problems_health">%1$s: stāvokļa pārbaude neizdodas</string>
+    <string name="notif_problems_offline">JellyGlance nav sasniedzams</string>
+    <string name="notif_problems_open">Atvērt informācijas paneli</string>
+    <plurals name="notif_problems_count">
+        <item quantity="zero">%d lietām nepieciešama uzmanība</item>
+        <item quantity="one">%d lietai nepieciešama uzmanība</item>
+        <item quantity="other">%d lietām nepieciešama uzmanība</item>
+    </plurals>
+    <string name="notif_problems_tap">Pieskarieties, lai atvērtu informācijas paneli</string>
+    <string name="notif_problems_headline">Nepieciešama uzmanība</string>
+    <string name="notif_problems_caption">Jūsu JellyGlance serverī</string>
+
+    <string name="notif_instant_title">Tūlītēji brīdinājumi ir ieslēgti</string>
+    <string name="notif_instant_text">Seko jaunām straumēm un pieprasījumiem</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="zero">Apstiprināt visus (%d)</item>
+        <item quantity="one">Apstiprināt visus (%d)</item>
+        <item quantity="other">Apstiprināt visus (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="zero">Apstiprināt visus %d gaidošos pieprasījumus</item>
+        <item quantity="one">Apstiprināt %d gaidošo pieprasījumu</item>
+        <item quantity="other">Apstiprināt visus %d gaidošos pieprasījumus</item>
+    </plurals>
+
+    <string name="widget_refresh">Atsvaidzināt</string>
+    <string name="widget_offline">Bezsaistē</string>
+    <string name="widget_healthy">Kārtībā</string>
+    <string name="widget_problem">Problēma</string>
+    <string name="widget_streams">Straumes</string>
+    <string name="widget_downloads">Lejupielādes</string>
+    <string name="widget_requests">Pieprasījumi</string>
+    <string name="widget_series">Seriāls</string>
+    <string name="widget_movie">Filma</string>
+
+    <string name="widget_cant_refresh">Nevar atsvaidzināt: %1$s</string>
+    <string name="widget_nothing_playing">Nekas netiek atskaņots</string>
+
+    <string name="widget_now_playing">Pašlaik atskaņo</string>
+    <plurals name="widget_live_count">
+        <item quantity="zero">%d tiešraidē</item>
+        <item quantity="one">%d tiešraidē</item>
+        <item quantity="other">%d tiešraidē</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Nekas netiek atskaņots</string>
+    <string name="widget_nothing_is_playing_sub">Straumes parādīsies šeit, tiklīdz tās sāksies</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="zero">%d gaida</item>
+        <item quantity="one">%d gaida</item>
+        <item quantity="other">%d gaida</item>
+    </plurals>
+    <string name="widget_admins_only">Tikai administratoriem</string>
+    <string name="widget_admins_only_sub">Pierakstieties kā JellyGlance administrators, lai apstiprinātu šeit</string>
+    <string name="widget_caught_up">Viss izdarīts</string>
+    <string name="widget_caught_up_sub">Nav gaidošu pieprasījumu</string>
+    <string name="widget_someone">Kāds</string>
+    <string name="widget_approve">Apstiprināt</string>
+    <string name="widget_decline">Noraidīt</string>
+    <string name="widget_the_request">pieprasījumu</string>
+
+    <string name="widget_load_title">Servera noslodze</string>
+    <string name="widget_load_idle">Dīkstāvē</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="zero">%d pārkodē</item>
+        <item quantity="one">%d pārkodē</item>
+        <item quantity="other">%d pārkodē</item>
+    </plurals>
+    <string name="widget_load_all_direct">Visas tieši</string>
+    <string name="widget_load_mbps_out">Mbps izejošie</string>
+    <string name="widget_load_chart">Joslas platums pēdējo sešu stundu laikā</string>
+    <string name="widget_load_transcode">Pārkodēšana</string>
+    <string name="widget_load_transcode_hw">Pārkodēšana · %1$d HW</string>
+    <string name="widget_load_direct">Tieši</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Nesen pievienots</string>
+    <plurals name="widget_recent_today">
+        <item quantity="zero">%d šodien</item>
+        <item quantity="one">%d šodien</item>
+        <item quantity="other">%d šodien</item>
+    </plurals>
+    <string name="widget_recent_empty">Pagaidām nekā jauna</string>
+    <string name="widget_recent_empty_sub">Jauni nosaukumi parādīsies šeit</string>
+
+    <string name="widget_upcoming_title">Gaidāmie</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="zero">%d šonedēļ</item>
+        <item quantity="one">%d šonedēļ</item>
+        <item quantity="other">%d šonedēļ</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nekas nav ieplānots</string>
+    <string name="widget_upcoming_empty_sub">Sonarr un Radarr izlaidumi parādīsies šeit</string>
+    <string name="widget_upcoming_downloaded">Lejupielādēts</string>
+    <string name="widget_today">Šodien</string>
+    <string name="widget_today_at">Šodien %1$s</string>
+    <string name="widget_tomorrow">Rīt</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="zero">%d iestrēgušas</item>
+        <item quantity="one">%d iestrēgusi</item>
+        <item quantity="other">%d iestrēgušas</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="zero">%d aktīvas</item>
+        <item quantity="one">%d aktīva</item>
+        <item quantity="other">%d aktīvas</item>
+    </plurals>
+    <string name="widget_downloads_empty">Nekas netiek lejupielādēts</string>
+    <string name="widget_downloads_empty_sub">Aktīvās lejupielādes parādīsies šeit</string>
+    <string name="widget_downloads_stalled_label">Iestrēgusi</string>
+
+    <string name="widget_preview_live">2 tiešraidē</string>
+    <string name="widget_preview_transcoding">1 pārkodē</string>
+    <string name="widget_preview_today">3 šodien</string>
+    <string name="widget_preview_this_week">4 šonedēļ</string>
+    <string name="widget_preview_pending">2 gaida</string>
+    <string name="widget_preview_active">2 aktīvas</string>
+    <string name="widget_preview_movie_year">Filma · 2024</string>
+    <string name="widget_preview_series_year">Seriāls · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Filma · 2024</string>
+    <string name="widget_preview_request_series">Kim · Seriāls · 2022</string>
+    <string name="widget_preview_today_time">Šodien 21:00</string>
+    <string name="widget_preview_friday">Pk</string>
+    <string name="widget_preview_movie_release">Filmas izlaidums</string>
+</resources>

@@ -1,6 +1,8 @@
 package dev.nerdytech.jellyglance.ui.screens
 
 import androidx.compose.foundation.clickable
+import dev.nerdytech.jellyglance.data.displayTip
+import dev.nerdytech.jellyglance.data.displayName
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -54,6 +56,8 @@ import dev.nerdytech.jellyglance.data.Catalogue
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.RouteState
 import dev.nerdytech.jellyglance.data.WidgetDef
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.stringResource
 import dev.nerdytech.jellyglance.ui.AppViewModel
 import dev.nerdytech.jellyglance.ui.components.IconChip
 import dev.nerdytech.jellyglance.ui.components.SectionHeader
@@ -61,6 +65,7 @@ import dev.nerdytech.jellyglance.ui.components.SectionHeader
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BrowseScreen(vm: AppViewModel, openWidget: (String) -> Unit, openRoute: (String) -> Unit, onBack: () -> Unit) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     val settings by vm.settings.collectAsStateWithLifecycle()
     val routes by vm.routes.collectAsStateWithLifecycle()
     var tab by rememberSaveable { mutableIntStateOf(0) }
@@ -75,8 +80,8 @@ fun BrowseScreen(vm: AppViewModel, openWidget: (String) -> Unit, openRoute: (Str
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
             LargeTopAppBar(
-                title = { Text("Widgets") }, scrollBehavior = scroll,
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } },
+                title = { Text(stringResource(R.string.browse_widgets)) }, scrollBehavior = scroll,
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back)) } },
             )
         },
     ) { pad ->
@@ -86,8 +91,8 @@ fun BrowseScreen(vm: AppViewModel, openWidget: (String) -> Unit, openRoute: (Str
         ) {
             item {
                 SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(bottom = 12.dp)) {
-                    listOf("All widgets", "Pinned").forEachIndexed { i, label ->
-                        SegmentedButton(selected = tab == i, onClick = { tab = i }, shape = SegmentedButtonDefaults.itemShape(i, 2)) { Text(label) }
+                    listOf(R.string.browse_all_widgets, R.string.browse_pinned).forEachIndexed { i, label ->
+                        SegmentedButton(selected = tab == i, onClick = { tab = i }, shape = SegmentedButtonDefaults.itemShape(i, 2)) { Text(stringResource(label)) }
                     }
                 }
             }
@@ -95,28 +100,29 @@ fun BrowseScreen(vm: AppViewModel, openWidget: (String) -> Unit, openRoute: (Str
                 item {
                     OutlinedTextField(
                         value = query, onValueChange = { query = it }, singleLine = true,
-                        placeholder = { Text("Search widgets") }, leadingIcon = { Icon(Icons.Rounded.Search, null) },
+                        placeholder = { Text(stringResource(R.string.browse_search_widgets)) }, leadingIcon = { Icon(Icons.Rounded.Search, null) },
                         shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth(),
                     )
                 }
                 val filtered = Catalogue.all.filter {
-                    query.isBlank() || it.name.contains(query, true) || it.tip.contains(query, true) || it.category.label.contains(query, true)
+                    query.isBlank() || it.name.contains(query, true) || it.tip.contains(query, true) || it.category.label.contains(query, true) ||
+                        it.displayName(ctx).contains(query, true) || it.displayTip(ctx).contains(query, true) || ctx.getString(it.category.labelRes).contains(query, true)
                 }
                 filtered.groupBy { it.category }.forEach { (cat, defs) ->
-                    item(key = "h-${cat.name}") { SectionHeader(cat.label, Modifier.padding(top = 12.dp)) }
+                    item(key = "h-${cat.name}") { SectionHeader(stringResource(cat.labelRes), Modifier.padding(top = 12.dp)) }
                     items(defs, key = { it.id }) { def ->
                         WidgetRow(def, routes[def.route], settings.pinned[def.id], onOpen = { openWidget(def.id) }) {
                             IconButton(onClick = { vm.toggleDashboard(def.id) }) {
-                                if (def.id in settings.dashboard) Icon(Icons.Rounded.CheckCircle, "Remove from dashboard", tint = MaterialTheme.colorScheme.primary)
-                                else Icon(Icons.Rounded.AddCircleOutline, "Add to dashboard", tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                                if (def.id in settings.dashboard) Icon(Icons.Rounded.CheckCircle, stringResource(R.string.browse_remove_from_dashboard), tint = MaterialTheme.colorScheme.primary)
+                                else Icon(Icons.Rounded.AddCircleOutline, stringResource(R.string.browse_add_to_dashboard), tint = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }
                 }
                 item {
-                    SectionHeader("Custom route", Modifier.padding(top = 16.dp))
+                    SectionHeader(stringResource(R.string.browse_custom_route), Modifier.padding(top = 16.dp))
                     Text(
-                        "Open any JellyGlance widget route, for example /api/widgets/health.",
+                        stringResource(R.string.browse_custom_route_hint),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     Spacer(Modifier.padding(4.dp))
@@ -126,14 +132,14 @@ fun BrowseScreen(vm: AppViewModel, openWidget: (String) -> Unit, openRoute: (Str
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri, imeAction = ImeAction.Go),
                         keyboardActions = KeyboardActions(onGo = { if (custom.length > 1) openRoute(custom.trim()) }),
                         trailingIcon = {
-                            IconButton(onClick = { if (custom.length > 1) openRoute(custom.trim()) }) { Icon(Icons.AutoMirrored.Rounded.OpenInNew, "Open") }
+                            IconButton(onClick = { if (custom.length > 1) openRoute(custom.trim()) }) { Icon(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.browse_open)) }
                         },
                     )
                 }
             } else {
                 item {
                     Text(
-                        "Pinned widgets appear at the bottom of Home. Reorder them here; pin more from All widgets.",
+                        stringResource(R.string.browse_pinned_hint),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                         modifier = Modifier.padding(bottom = 8.dp),
                     )
@@ -142,8 +148,8 @@ fun BrowseScreen(vm: AppViewModel, openWidget: (String) -> Unit, openRoute: (Str
                 items(mine, key = { "d-" + it.id }) { def ->
                     val i = settings.dashboard.indexOf(def.id)
                     WidgetRow(def, routes[def.route], settings.pinned[def.id], onOpen = { openWidget(def.id) }) {
-                        IconButton(onClick = { vm.moveDashboard(def.id, -1) }, enabled = i > 0) { Icon(Icons.Rounded.KeyboardArrowUp, "Move up") }
-                        IconButton(onClick = { vm.moveDashboard(def.id, 1) }, enabled = i < settings.dashboard.size - 1) { Icon(Icons.Rounded.KeyboardArrowDown, "Move down") }
+                        IconButton(onClick = { vm.moveDashboard(def.id, -1) }, enabled = i > 0) { Icon(Icons.Rounded.KeyboardArrowUp, stringResource(R.string.browse_move_up)) }
+                        IconButton(onClick = { vm.moveDashboard(def.id, 1) }, enabled = i < settings.dashboard.size - 1) { Icon(Icons.Rounded.KeyboardArrowDown, stringResource(R.string.browse_move_down)) }
                     }
                 }
             }
@@ -165,7 +171,7 @@ private fun WidgetRow(
         Spacer(Modifier.width(14.dp))
         Column(Modifier.weight(1f)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(def.name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f, fill = false))
+                Text(def.displayName(), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f, fill = false))
                 if (head != null) {
                     Spacer(Modifier.width(8.dp))
                     Text(head.value, style = MaterialTheme.typography.labelLarge, color = Color(def.category.color), maxLines = 1)
@@ -174,7 +180,7 @@ private fun WidgetRow(
                     Text(state.error.kind.short, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.error, maxLines = 1)
                 }
             }
-            Text(def.tip, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            Text(def.displayTip(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
         }
         actions()
     }

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">भण्डारण</string>
+    <string name="widget_storage_description">खाली डिस्क ठाउँ र भरिन कति समय बाँकी</string>
+    <string name="widget_storage_title">भण्डारण</string>
+    <string name="widget_storage_free_pct">%1$d%% खाली</string>
+    <string name="widget_storage_free_of">%1$s मध्ये खाली</string>
+    <string name="widget_storage_empty">अझै डिस्क विवरण छैन</string>
+    <string name="widget_storage_empty_sub">साइन इन गरिएका खाताहरूका लागि, अर्को जाँचपछि देखिन्छ</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% खाली</string>
+    <string name="widget_preview_storage_of">43.6 TB मध्ये खाली</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">कम डिस्क ठाउँ</string>
+    <string name="settings_low_space_desc">खाली ठाउँ %1$d%% भन्दा तल झर्दा, वा एक महिनाभित्र भरिने भएमा</string>
+    <string name="storage_alert_title">केवल %1$s खाली (%2$d%%)</string>
+    <string name="storage_alert_text">कुल %1$s मध्ये। केही ठाउँ खाली गर्ने समय।</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">हालको गतिमा लगभग %d दिनमा भरिन्छ</item>
+        <item quantity="other">हालको गतिमा लगभग %d दिनमा भरिन्छ</item>
+    </plurals>
+    <string name="storage_alert_headline">डिस्क ठाउँ कम हुँदैछ</string>
+    <string name="storage_alert_caption">भण्डारण</string>
+    <string name="storage_free_of">%2$s मध्ये %1$s खाली</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s को प्रोफाइल खोल्नुहोस्</string>
+    <string name="profile_watching_now">अहिले हेर्दै</string>
+    <string name="profile_this_week">यो हप्ता</string>
+    <string name="profile_devices">उपकरणहरू</string>
+    <string name="profile_most_watched">सबैभन्दा धेरै हेरिएको</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">उनीहरूको पछिल्लो प्लेबाट</item>
+        <item quantity="other">उनीहरूको पछिल्ला %d प्लेबाट</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">सबै क्यालेन्डरमा निर्यात गर्नुहोस्</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">कारबाही गरियो</string>
+    <string name="history_kind_storage">कम डिस्क ठाउँ</string>
+</resources>

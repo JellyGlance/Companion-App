@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filipino (Tagalog) -->
+<resources>
+    <string name="setupshare_row">Mag-set up ng ibang phone</string>
+    <string name="setupshare_row_desc">Magpakita ng QR code na may server na ito at ang mga preference mo</string>
+    <string name="setupshare_title">Mag-set up ng ibang phone</string>
+    <string name="setupshare_scan">I-scan ito gamit ang camera ng ibang phone. Bubuksan nito ang JellyGlance gamit ang server na ito at ang mga preference mo; kailangan mo pa ring mag-sign in doon.</string>
+    <string name="setupshare_no_secrets">Hindi kailanman kasama sa code ang API key at sign-in mo.</string>
+    <string name="setupshare_qr_desc">QR code para mag-set up ng ibang phone</string>
+    <string name="setupshare_prefilled">Server at mga preference mula sa iba mong phone. Ilalapat ang mga ito kapag nagpatuloy ka.</string>
+    <string name="setupshare_apply_title">Gamitin ang settings mula sa ibang phone?</string>
+    <string name="setupshare_apply_text">Mga preference mo lang ang babaguhin nito. Mananatili ang server at sign-in mo.</string>
+    <string name="setupshare_nothing">Tugma na ang mga preference mo sa ibang phone.</string>
+    <string name="setupshare_apply">Gamitin</string>
+    <string name="backup_header">Backup ng settings</string>
+    <string name="backup_save">I-back up ang settings</string>
+    <string name="backup_save_desc">I-save ang mga preference at address ng server sa isang file. Walang key o sign-in.</string>
+    <string name="backup_restore">I-restore ang settings</string>
+    <string name="backup_restore_desc">Mag-load ng mga preference mula sa backup file</string>
+    <string name="backup_saved">Na-save ang settings</string>
+    <string name="backup_save_failed">Hindi na-save ang backup</string>
+    <string name="backup_bad_file">Hindi ito backup ng settings ng JellyGlance, o galing ito sa mas bagong bersyon.</string>
+    <string name="backup_restore_title">I-restore ang settings?</string>
+    <string name="backup_will_change">Babaguhin nito ang:</string>
+    <string name="backup_restored">Na-restore ang settings</string>
+    <string name="backup_restore_action">I-restore</string>
+    <string name="backup_switch_title">Lumipat din ng server?</string>
+    <string name="backup_switch_text">Para sa %1$s ang backup, pero %2$s ang gamit ng phone na ito. Kapag lumipat, kailangang mag-sign in ulit.</string>
+    <string name="backup_switch_yes">Lumipat ng server</string>
+    <string name="backup_switch_no">Panatilihin ang server na ito</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema at mga kulay</string>
+    <string name="backup_item_widgets">Itsura ng widget</string>
+    <string name="backup_item_dashboard">Mga card ng dashboard</string>
+    <string name="backup_item_home">Layout ng Home</string>
+    <string name="backup_item_alerts">Mga alerto</string>
+    <string name="backup_item_quiet">Quiet hours</string>
+    <string name="backup_item_digest">Buod at lingguhang recap</string>
+</resources>

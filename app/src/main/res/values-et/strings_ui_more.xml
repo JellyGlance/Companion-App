@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Täna õhtul</string>
+    <string name="widget_tonight_description">Mis täna eetris on ja mis on pärast keskööd lisatud</string>
+    <string name="widget_tonight_title">Täna õhtul</string>
+    <string name="widget_tonight_airing">Täna eetris</string>
+    <string name="widget_tonight_added">Täna lisatud</string>
+    <string name="widget_tonight_waiting">Pole veel alla laaditud</string>
+    <string name="widget_tonight_empty">Täna õhtul pole midagi uut</string>
+    <string name="widget_tonight_empty_sub">Täna pole midagi eetris ja midagi pole veel lisatud</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d valmis</item>
+        <item quantity="other">%d valmis</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 valmis</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Server pole kättesaadav alates %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalender</string>
+    <string name="stats_tab_compare">See nädal</string>
+    <string name="stats_tab_gaps">Puuduvad osad</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Eelmine kuu</string>
+    <string name="calendar_next_month">Järgmine kuu</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d päev esitustega</item>
+        <item quantity="other">%d päeva esitustega</item>
+    </plurals>
+    <string name="calendar_no_plays">Sel päeval ei esitatud midagi.</string>
+    <string name="calendar_too_far">See päev on liiga kaugel, et iga esitust loetleda. Ülal olevad kogusummad loevad siiski.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Viimased seitse päeva koos tänasega võrreldes eelneva seitsmega.</string>
+    <string name="compare_last_week">Eelmine nädal: %1$s</string>
+    <string name="compare_new">Uus</string>
+    <string name="compare_this_week">See nädal</string>
+    <string name="compare_top_viewers">Aktiivseimad vaatajad</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Kõiki hooaegu kontrollitakse…</string>
+    <string name="gaps_none">Puuduvaid osi pole. Kõik hooajad on täielikud.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d sarjal puudub %2$d osa</item>
+        <item quantity="other">%1$d sarjal puudub %2$d osa</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Võrreldud: %1$s. Otsing palub tal puuduvaid osi otsida.</string>
+    <string name="gaps_sonarr_off">Sonarr pole ühendatud, seega leitakse lüngad osade nummerduse järgi.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d osa puudub</item>
+        <item quantity="other">%d osa puudub</item>
+    </plurals>
+    <string name="gaps_season">Hooaeg %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">Otsi puuduvaid</string>
+    <string name="gaps_searching">Küsitakse Sonarrilt…</string>
+    <string name="gaps_search_started">Sonarr otsib</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Muuda kiirtoiminguid</string>
+    <string name="quick_edit_title">Kiirtoimingud</string>
+    <string name="quick_empty">Toiminguid pole valitud. Lisamiseks puuduta pliiatsit.</string>
+    <string name="quick_scan_libraries">Skanni meediakogusid</string>
+    <string name="quick_scan_started">Meediakogu skannimine alustatud</string>
+    <string name="quick_open_streams">Ava vood</string>
+    <string name="quick_pinned_jobs">Kinnitatud Jellyfini ülesanded</string>
+    <string name="quick_pin_hint">Kinnita ülesanne jaotises Administraator &gt; Jellyfini ajastatud ülesanded, et see siia lisada.</string>
+    <string name="quick_save">Salvesta</string>
+    <string name="quick_pin_job">Kinnita %1$s kiirtoimingutesse</string>
+    <string name="quick_unpin_job">Eemalda %1$s kiirtoimingutest</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Salvestatud otsingud</string>
+    <string name="search_recent">Hiljutised</string>
+    <string name="search_clear_recent">Tühjenda</string>
+    <string name="search_forget">Eemalda %1$s hiljutistest otsingutest</string>
+    <string name="search_unsave">Eemalda %1$s salvestatud otsingutest</string>
+    <string name="search_save_this">Salvesta see otsing</string>
+    <string name="search_unsave_this">Eemalda salvestatud otsingutest</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Kirjutuskaitstud režiim</string>
+    <string name="readonly_title">Kirjutuskaitstud režiim</string>
+    <string name="readonly_desc">Vaata, aga ära puutu: peidab kinnitamise, peatamise, sõnumite ja administraatori toimingud ning keelab need katse korral. Väljalülitamisel küsitakse ekraanilukku, kui telefonil see on.</string>
+    <string name="readonly_on">Kirjutuskaitstud</string>
+    <string name="readonly_unlock_title">Lülita kirjutuskaitstud režiim välja</string>
+    <string name="readonly_unlock_sub">Kinnita, et see oled sina</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Jaga diagnostikat</string>
+    <string name="diagnostics_building">Ühendust testitakse…</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="servers_row">الخوادم</string>
+    <string name="servers_row_summary_one">هذا الخادم فقط. أضف خادمًا آخر للتبديل بينهما</string>
+    <plurals name="servers_row_summary">
+        <item quantity="zero">%d خادم محفوظ</item>
+        <item quantity="one">%d خادم محفوظ</item>
+        <item quantity="two">%d خادم محفوظ</item>
+        <item quantity="few">%d خوادم محفوظة</item>
+        <item quantity="many">%d خادمًا محفوظًا</item>
+        <item quantity="other">%d خادم محفوظ</item>
+    </plurals>
+    <string name="servers_title">الخوادم</string>
+    <string name="servers_current">قيد الاستخدام الآن</string>
+    <string name="servers_signed_in_as">تم تسجيل الدخول باسم %1$s</string>
+    <string name="servers_api_key">متصل بمفتاح API</string>
+    <string name="servers_add">إضافة خادم آخر</string>
+    <string name="servers_close">إغلاق</string>
+    <string name="servers_cancel">إلغاء</string>
+    <string name="servers_switch">تبديل</string>
+    <string name="servers_switch_title">التبديل إلى %1$s؟</string>
+    <string name="servers_switch_text">ستعرض لوحة المعلومات والأدوات والتنبيهات هذا الخادم. يأتي معه تسجيل الدخول الخاص به؛ وإذا انتهت صلاحيته، فسيُطلب منك تسجيل الدخول مرة أخرى.</string>
+    <string name="servers_remove">إزالة</string>
+    <string name="servers_remove_named">إزالة %1$s</string>
+    <string name="servers_remove_title">إزالة %1$s؟</string>
+    <string name="servers_remove_text">سيُحذف تسجيل الدخول المحفوظ له من هذا الهاتف. يمكنك إضافته مرة أخرى في أي وقت.</string>
+</resources>

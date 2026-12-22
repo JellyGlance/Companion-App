@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ukrainian -->
+<resources>
+    <string name="history_back">Назад</string>
+    <string name="history_cancel">Скасувати</string>
+    <string name="history_today">Сьогодні</string>
+    <string name="history_yesterday">Учора</string>
+    <string name="history_alerts_title">Історія сповіщень</string>
+    <string name="history_alerts_about">Усі сповіщення, які надіслав застосунок</string>
+    <string name="history_clear">Очистити</string>
+    <string name="history_clear_title">Очистити історію сповіщень?</string>
+    <string name="history_clear_text">Усі записи буде видалено зі списку. Сповіщення в шторці залишаться.</string>
+    <string name="history_alerts_empty_title">Сповіщень ще немає</string>
+    <string name="history_alerts_empty_text">Сповіщення від застосунку з\'являтимуться тут, від найновіших, тож ви зможете переглянути все, що змахнули.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d сповіщення</item>
+        <item quantity="few">%d сповіщення</item>
+        <item quantity="many">%d сповіщень</item>
+        <item quantity="other">%d сповіщення</item>
+    </plurals>
+    <string name="history_kind_stream">Трансляцію розпочато</string>
+    <string name="history_kind_stream_ended">Трансляцію завершено</string>
+    <string name="history_kind_transcode">Перекодування</string>
+    <string name="history_kind_request">Новий запит</string>
+    <string name="history_kind_ready">Готово до перегляду</string>
+    <string name="history_kind_episode">Нова серія</string>
+    <string name="history_kind_server">Проблема із сервером</string>
+    <string name="history_kind_signin">Вхід</string>
+    <string name="history_kind_update">Оновлення застосунку</string>
+    <string name="history_kind_digest">Щоденний підсумок</string>
+    <string name="history_kind_weekly">Тижневий підсумок</string>
+    <string name="history_kind_other">Сповіщення</string>
+    <string name="history_health_title">Історія стану</string>
+    <string name="history_health_about">Час роботи та інциденти за останні 7 днів</string>
+    <string name="history_health_week">Останні 7 днів</string>
+    <string name="history_health_today_strip">Сьогодні, по годинах</string>
+    <string name="history_health_incidents">Інциденти</string>
+    <string name="history_health_no_incidents">За останні 7 днів проблем не було.</string>
+    <string name="history_health_uptime">Час роботи: %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">За %d перевіркою</item>
+        <item quantity="few">За %d перевірками</item>
+        <item quantity="many">За %d перевірками</item>
+        <item quantity="other">За %d перевірки</item>
+    </plurals>
+    <string name="history_health_empty_title">Поки що мало даних</string>
+    <string name="history_health_empty_text">Стан сервера записується під час кожної фонової перевірки. Поверніться за кілька годин, щоб побачити картину дня, а через тиждень — повний графік.</string>
+    <string name="history_health_ongoing">триває</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Сервер недоступний</string>
+    <string name="history_health_failed">Перевірки стану не вдалися</string>
+    <string name="history_health_lasted">Тривало %1$s</string>
+    <string name="history_health_for">Триває вже %1$s</string>
+    <string name="history_duration_minutes">%1$d хв</string>
+    <string name="history_duration_hours">%1$d год %2$d хв</string>
+    <string name="history_duration_days">%1$d д %2$d год</string>
+    <string name="history_legend_good">Справний</string>
+    <string name="history_legend_warn">Є проблеми</string>
+    <string name="history_legend_bad">Переважно недоступний</string>
+    <string name="history_legend_none">Немає даних</string>
+    <string name="history_day_chart">Час роботи за день: %1$s</string>
+</resources>

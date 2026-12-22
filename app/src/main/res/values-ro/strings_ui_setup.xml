@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Romanian -->
+<resources>
+    <string name="setupshare_row">Configurează alt telefon</string>
+    <string name="setupshare_row_desc">Afișează un cod QR cu acest server și preferințele tale</string>
+    <string name="setupshare_title">Configurează alt telefon</string>
+    <string name="setupshare_scan">Scanează-l cu camera celuilalt telefon. Se deschide JellyGlance cu acest server și preferințele tale; autentificarea o faci tot acolo.</string>
+    <string name="setupshare_no_secrets">Cheia API și autentificarea nu fac niciodată parte din cod.</string>
+    <string name="setupshare_qr_desc">Cod QR pentru configurarea altui telefon</string>
+    <string name="setupshare_prefilled">Server și preferințe de pe celălalt telefon. Se aplică atunci când continui.</string>
+    <string name="setupshare_apply_title">Folosești setările de pe alt telefon?</string>
+    <string name="setupshare_apply_text">Se schimbă doar preferințele. Serverul și autentificarea rămân la fel.</string>
+    <string name="setupshare_nothing">Preferințele tale sunt deja la fel ca pe celălalt telefon.</string>
+    <string name="setupshare_apply">Folosește-le</string>
+    <string name="backup_header">Copie de rezervă a setărilor</string>
+    <string name="backup_save">Fă o copie a setărilor</string>
+    <string name="backup_save_desc">Salvează preferințele și adresa serverului într-un fișier. Fără chei sau autentificare.</string>
+    <string name="backup_restore">Restabilește setările</string>
+    <string name="backup_restore_desc">Încarcă preferințele dintr-un fișier de rezervă</string>
+    <string name="backup_saved">Setări salvate</string>
+    <string name="backup_save_failed">Copia de rezervă nu a putut fi salvată</string>
+    <string name="backup_bad_file">Aceasta nu este o copie de rezervă JellyGlance sau provine dintr-o versiune mai nouă.</string>
+    <string name="backup_restore_title">Restabilești setările?</string>
+    <string name="backup_will_change">Se va schimba:</string>
+    <string name="backup_restored">Setări restabilite</string>
+    <string name="backup_restore_action">Restabilește</string>
+    <string name="backup_switch_title">Schimbi și serverul?</string>
+    <string name="backup_switch_text">Copia de rezervă este pentru %1$s, dar acest telefon folosește %2$s. Schimbarea înseamnă o nouă autentificare.</string>
+    <string name="backup_switch_yes">Schimbă serverul</string>
+    <string name="backup_switch_no">Păstrează acest server</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Temă și culori</string>
+    <string name="backup_item_widgets">Aspectul widgeturilor</string>
+    <string name="backup_item_dashboard">Cardurile panoului</string>
+    <string name="backup_item_home">Aspectul ecranului principal</string>
+    <string name="backup_item_alerts">Alerte</string>
+    <string name="backup_item_quiet">Ore de liniște</string>
+    <string name="backup_item_digest">Rezumat și recapitulare săptămânală</string>
+</resources>

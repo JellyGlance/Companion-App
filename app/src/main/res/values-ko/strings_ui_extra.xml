@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">저장 공간</string>
+    <string name="widget_storage_description">남은 디스크 공간과 가득 찰 때까지 남은 기간</string>
+    <string name="widget_storage_title">저장 공간</string>
+    <string name="widget_storage_free_pct">%1$d%% 남음</string>
+    <string name="widget_storage_free_of">%1$s 중 남음</string>
+    <string name="widget_storage_empty">아직 디스크 정보 없음</string>
+    <string name="widget_storage_empty_sub">로그인한 계정은 다음 확인 후 표시됩니다</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% 남음</string>
+    <string name="widget_preview_storage_of">43.6 TB 중 남음</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">디스크 공간 부족</string>
+    <string name="settings_low_space_desc">남은 공간이 %1$d%% 미만이거나 한 달 안에 가득 찰 때</string>
+    <string name="storage_alert_title">%1$s만 남음 (%2$d%%)</string>
+    <string name="storage_alert_text">전체 %1$s 중. 공간을 확보할 때입니다.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="other">현재 속도라면 약 %d일 후 가득 참</item>
+    </plurals>
+    <string name="storage_alert_headline">디스크 공간이 부족합니다</string>
+    <string name="storage_alert_caption">저장 공간</string>
+    <string name="storage_free_of">%2$s 중 %1$s 남음</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s님의 프로필 열기</string>
+    <string name="profile_watching_now">지금 시청 중</string>
+    <string name="profile_this_week">이번 주</string>
+    <string name="profile_devices">기기</string>
+    <string name="profile_most_watched">가장 많이 시청</string>
+    <plurals name="profile_based_on">
+        <item quantity="other">최근 재생 %d회 기준</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">모두 캘린더로 내보내기</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">조치 완료</string>
+    <string name="history_kind_storage">디스크 공간 부족</string>
+</resources>

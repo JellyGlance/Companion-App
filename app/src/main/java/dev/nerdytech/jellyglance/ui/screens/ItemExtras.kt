@@ -63,6 +63,9 @@ import dev.nerdytech.jellyglance.ui.AppViewModel
 import dev.nerdytech.jellyglance.ui.components.Avatar
 import dev.nerdytech.jellyglance.ui.components.Pill
 import dev.nerdytech.jellyglance.ui.theme.Warn
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 
 /** Library stats, seasons/episodes and play history for an item; needs a signed-in session. */
@@ -91,19 +94,19 @@ fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String
             Text(s.overview, style = MaterialTheme.typography.bodyMedium)
         }
         Spacer(Modifier.height(12.dp))
-        Block("In your library") {
+        Block(stringResource(R.string.item_in_your_library)) {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Stat(Fields.fmtNum(s.plays.toDouble()), "Plays", Modifier.weight(1f))
-                Stat(if (s.playSeconds > 0) Fields.fmtDuration(s.playSeconds) else "0m", "Watched", Modifier.weight(1f))
-                Stat(if (s.size > 0) Fields.fmtBytes(s.size) else "–", "On disk", Modifier.weight(1f))
+                Stat(Fields.fmtNum(s.plays.toDouble()), stringResource(R.string.item_plays), Modifier.weight(1f))
+                Stat(if (s.playSeconds > 0) Fields.fmtDuration(s.playSeconds) else "0m", stringResource(R.string.item_stat_watched), Modifier.weight(1f))
+                Stat(if (s.size > 0) Fields.fmtBytes(s.size) else "–", stringResource(R.string.item_on_disk), Modifier.weight(1f))
             }
             Spacer(Modifier.height(10.dp))
             listOf(
-                "Last played" to (s.lastPlayed?.let { Fields.formatString(it) } ?: "Never"),
-                "Runtime" to (if (s.runtimeTicks > 0) Models.ticksToClock(s.runtimeTicks) else ""),
-                "Rating" to listOfNotNull(s.rating?.let { String.format("%.1f", it) }, s.officialRating.takeIf { it.isNotBlank() }).joinToString(" · "),
-                "Genres" to s.genres.joinToString(", "),
-                "Video" to s.video, "Audio" to s.audio,
+                stringResource(R.string.item_last_played) to (s.lastPlayed?.let { Fields.formatString(it) } ?: stringResource(R.string.item_never)),
+                stringResource(R.string.item_runtime) to (if (s.runtimeTicks > 0) Models.ticksToClock(s.runtimeTicks) else ""),
+                stringResource(R.string.item_rating) to listOfNotNull(s.rating?.let { String.format("%.1f", it) }, s.officialRating.takeIf { it.isNotBlank() }).joinToString(" · "),
+                stringResource(R.string.item_genres) to s.genres.joinToString(", "),
+                stringResource(R.string.item_video) to s.video, stringResource(R.string.item_audio) to s.audio,
             ).filter { it.second.isNotBlank() }.forEach { (k, v) -> KV(k, v) }
             if (s.path.isNotBlank()) {
                 Spacer(Modifier.height(6.dp))
@@ -112,7 +115,7 @@ fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String
         }
     }
     if (seasons.isNotEmpty()) {
-        Block("Seasons") {
+        Block(stringResource(R.string.seasons)) {
             val open = remember { mutableStateMapOf<String, List<EpisodeRow>?>() }
             // Episode lists, fetched up front so season counts are real (the server's counts include duplicates).
             val loaded = remember { mutableStateMapOf<String, List<EpisodeRow>>() }
@@ -144,15 +147,15 @@ fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String
                         Text(season.name, style = MaterialTheme.typography.bodyLarge)
                         Text(
                             listOfNotNull(
-                                (loaded[season.id] ?: open[season.id])?.size?.let { "$it episodes" } ?: "Counting episodes…",
+                                (loaded[season.id] ?: open[season.id])?.size?.let { pluralStringResource(R.plurals.item_episodes_count, it, it) } ?: stringResource(R.string.item_counting_episodes),
                                 season.size.takeIf { it > 0 }?.let { Fields.fmtBytes(it) },
-                                gaps?.seasons?.firstOrNull { it.season == season.number }?.missing?.takeIf { it > 0 }?.let { "$it missing" },
+                                gaps?.seasons?.firstOrNull { it.season == season.number }?.missing?.takeIf { it > 0 }?.let { pluralStringResource(R.plurals.item_missing_count, it, it) },
                             ).joinToString(" · "),
                             style = MaterialTheme.typography.labelSmall,
                             color = if (gaps?.seasons?.any { it.season == season.number && it.missing > 0 } == true) Warn else MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
-                    IconButton(onClick = { seasonMenu = season }) { Icon(Icons.Rounded.MoreVert, "Season options") }
+                    IconButton(onClick = { seasonMenu = season }) { Icon(Icons.Rounded.MoreVert, stringResource(R.string.item_season_options)) }
                     Icon(if (expanded) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore, null)
                 }
                 AnimatedVisibility(expanded) {
@@ -172,8 +175,8 @@ fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String
         }
     }
     history?.let { h ->
-        Block("Play history") {
-            if (h.isEmpty()) Text("Nobody has played this yet.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Block(stringResource(R.string.item_play_history)) {
+            if (h.isEmpty()) Text(stringResource(R.string.item_no_plays), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             h.forEach { HistoryLine(it, showTitle = seasons.isNotEmpty(), baseUrl = settings.baseUrl) }
         }
     }
@@ -198,7 +201,7 @@ fun HistoryLine(r: HistoryRow, showTitle: Boolean = true, showUser: Boolean = tr
             Text(r.at?.let { Fields.formatString(it) } ?: "", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (r.method.isNotBlank()) {
                 val trans = r.method.contains("transcode", true)
-                Pill(if (trans) "Transcode" else "Direct", if (trans) Warn else MaterialTheme.colorScheme.primary)
+                Pill(if (trans) stringResource(R.string.item_transcode) else stringResource(R.string.item_direct), if (trans) Warn else MaterialTheme.colorScheme.primary)
             }
         }
     }
@@ -240,20 +243,23 @@ private fun RatingsRow(s: ItemStats, seerr: Map<String, Double>) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
     val isTv = s.type in setOf("Series", "Season", "Episode")
     data class Pill(val label: String, val value: String, val color: androidx.compose.ui.graphics.Color, val url: String?)
+    val openLabel = stringResource(R.string.item_rating_open)
+    val searchLabel = stringResource(R.string.search)
+    val rtAudience = stringResource(R.string.item_rt_audience)
     val pills = buildList {
         // Seerr: community = TMDB vote average, rottenTomatoes/critic = RT critics; imdb only with an OMDb key.
         val tmdb = seerr["tmdb"] ?: seerr["community"]
-        if (s.tmdb != null || tmdb != null) add(Pill("TMDB", tmdb?.let { "${(it * 10).toInt()}%" } ?: "Open", androidx.compose.ui.graphics.Color(0xFF01B4E4),
+        if (s.tmdb != null || tmdb != null) add(Pill("TMDB", tmdb?.let { "${(it * 10).toInt()}%" } ?: openLabel, androidx.compose.ui.graphics.Color(0xFF01B4E4),
             s.tmdb?.let { "https://www.themoviedb.org/${if (isTv) "tv" else "movie"}/$it" }))
         val imdb = seerr["imdb"]
-        if (s.imdb != null || imdb != null) add(Pill("IMDb", imdb?.let { String.format("%.1f", it) } ?: (s.rating?.let { String.format("%.1f", it) } ?: "Open"),
+        if (s.imdb != null || imdb != null) add(Pill("IMDb", imdb?.let { String.format("%.1f", it) } ?: (s.rating?.let { String.format("%.1f", it) } ?: openLabel),
             androidx.compose.ui.graphics.Color(0xFFF5C518), s.imdb?.let { "https://www.imdb.com/title/$it/" }))
         val rt = seerr["rottenTomatoes"] ?: seerr["critic"] ?: s.criticRating
-        add(Pill("RT", rt?.let { "${it.toInt()}%" } ?: "Search", androidx.compose.ui.graphics.Color(0xFFFA320A),
+        add(Pill("RT", rt?.let { "${it.toInt()}%" } ?: searchLabel, androidx.compose.ui.graphics.Color(0xFFFA320A),
             "https://www.rottentomatoes.com/search?search=" + android.net.Uri.encode(s.name + if (s.year > 0) " ${s.year}" else "")))
-        (seerr["rottenTomatoesAudience"] ?: seerr["audienceScore"])?.let { add(Pill("RT audience", "${it.toInt()}%", androidx.compose.ui.graphics.Color(0xFFFA6A0A), null)) }
+        (seerr["rottenTomatoesAudience"] ?: seerr["audienceScore"])?.let { add(Pill(rtAudience, "${it.toInt()}%", androidx.compose.ui.graphics.Color(0xFFFA6A0A), null)) }
         seerr["metacritic"]?.let { add(Pill("Metacritic", it.toInt().toString(), androidx.compose.ui.graphics.Color(0xFF66CC33), null)) }
-        if (isTv && s.tvdb != null) add(Pill("TVDB", "Open", androidx.compose.ui.graphics.Color(0xFF6CD491), "https://thetvdb.com/dereferrer/series/${s.tvdb}"))
+        if (isTv && s.tvdb != null) add(Pill("TVDB", openLabel, androidx.compose.ui.graphics.Color(0xFF6CD491), "https://thetvdb.com/dereferrer/series/${s.tvdb}"))
     }
     if (pills.isEmpty()) return
     Row(Modifier.horizontalScroll(androidx.compose.foundation.rememberScrollState()).padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -303,8 +309,8 @@ private fun ActionBar(vm: AppViewModel, itemId: String, s: ItemStats, jellyGlanc
         opening = true
         scope.launch {
             runCatching { vm.jellyfin.showOnThisPhone(itemId, s.type.ifBlank { "Movie" }, s.name) }
-                .onSuccess { toast("Opening ${s.name} in Jellyfin") }
-                .onFailure { e -> toast((e as? dev.nerdytech.jellyglance.data.ApiException)?.detail?.ifBlank { null } ?: "Couldn't jump to the title: ${e.message}") }
+                .onSuccess { toast(ctx.getString(R.string.item_opening_in_jellyfin, s.name)) }
+                .onFailure { e -> toast((e as? dev.nerdytech.jellyglance.data.ApiException)?.detail?.ifBlank { null } ?: ctx.getString(R.string.item_jump_title_failed, e.message.orEmpty())) }
             opening = false
         }
     }
@@ -320,11 +326,11 @@ private fun ActionBar(vm: AppViewModel, itemId: String, s: ItemStats, jellyGlanc
             androidx.compose.material3.Button(onClick = ::primary, enabled = !opening, modifier = Modifier.weight(1f).height(48.dp)) {
                 if (opening) CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp) else Icon(Icons.Rounded.PlayArrow, null, Modifier.size(20.dp))
                 Spacer(Modifier.width(8.dp))
-                Text(if (app != null) "Open in Jellyfin app" else "Open in Jellyfin")
+                Text(if (app != null) stringResource(R.string.item_open_in_jellyfin_app) else stringResource(R.string.item_open_in_jellyfin))
             }
         } else Spacer(Modifier.weight(1f))
         androidx.compose.material3.FilledTonalIconButton(onClick = { more = true }, modifier = Modifier.size(48.dp)) {
-            Icon(Icons.Rounded.MoreVert, "More actions")
+            Icon(Icons.Rounded.MoreVert, stringResource(R.string.item_more_actions))
         }
     }
     if (linking) JellyfinLinkSheet(vm, onDone = { ok -> linking = false; if (ok) openInApp() })
@@ -342,18 +348,18 @@ private fun ActionBar(vm: AppViewModel, itemId: String, s: ItemStats, jellyGlanc
         }
         Text(s.name, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp))
         if (s.jellyfinUrl.isNotBlank() && app != null) {
-            Item(Icons.Rounded.Language, "Jellyfin web", "Opens this exact title in the browser") { dev.nerdytech.jellyglance.ui.Links.browser(ctx, s.jellyfinUrl) }
+            Item(Icons.Rounded.Language, stringResource(R.string.item_jellyfin_web), stringResource(R.string.item_jellyfin_web_sub)) { dev.nerdytech.jellyglance.ui.Links.browser(ctx, s.jellyfinUrl) }
         }
         s.arrLinks.forEach { (label, url) -> Item(Icons.Rounded.Dns, label) { dev.nerdytech.jellyglance.ui.Links.open(ctx, url) } }
-        if (jellyGlanceUrl.isNotBlank()) Item(Icons.Rounded.Dashboard, "Open in JellyGlance", "This title on the web dashboard") {
+        if (jellyGlanceUrl.isNotBlank()) Item(Icons.Rounded.Dashboard, stringResource(R.string.item_open_in_jellyglance), stringResource(R.string.item_open_in_jellyglance_sub)) {
             dev.nerdytech.jellyglance.ui.Links.browser(ctx, jellyGlanceUrl)
         }
-        Item(Icons.Rounded.Cast, "Play on another device", "Start it on your TV, a browser or another phone") { playOn = true }
-        Item(Icons.Rounded.Refresh, "Refresh metadata", "Ask Jellyfin to rescan this title") { onRefresh() }
+        Item(Icons.Rounded.Cast, stringResource(R.string.item_play_on_another_device), stringResource(R.string.item_play_on_another_device_sub)) { playOn = true }
+        Item(Icons.Rounded.Refresh, stringResource(R.string.item_refresh_metadata), stringResource(R.string.item_refresh_metadata_sub)) { onRefresh() }
         if (app != null) {
-            if (settings.jellyfinLinked) Item(Icons.Rounded.LinkOff, "Unlink Jellyfin", "Stop jumping straight to titles in the Jellyfin app") {
+            if (settings.jellyfinLinked) Item(Icons.Rounded.LinkOff, stringResource(R.string.item_unlink_jellyfin), stringResource(R.string.item_unlink_jellyfin_sub)) {
                 vm.updateSettings { it.copy(jellyfinToken = "", jellyfinUserId = "") }
-            } else Item(Icons.Rounded.Link, "Link Jellyfin", "Lets the button open titles directly in the Jellyfin app") { linking = true }
+            } else Item(Icons.Rounded.Link, stringResource(R.string.item_link_jellyfin), stringResource(R.string.item_link_jellyfin_sub)) { linking = true }
         }
         Spacer(Modifier.height(24.dp))
     }
@@ -364,6 +370,7 @@ private fun ActionBar(vm: AppViewModel, itemId: String, s: ItemStats, jellyGlanc
 @Composable
 fun JellyfinLinkSheet(vm: AppViewModel, onDone: (Boolean) -> Unit) {
     val settings by vm.settings.collectAsStateWithLifecycle()
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     var url by remember { mutableStateOf(settings.jellyfinUrl) }
     var qc by remember { mutableStateOf<dev.nerdytech.jellyglance.data.JellyfinRemote.QuickConnect?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
@@ -381,20 +388,20 @@ fun JellyfinLinkSheet(vm: AppViewModel, onDone: (Boolean) -> Unit) {
             }
         }
         qc = null
-        error = "The code expired. Get a new one."
+        error = ctx.getString(R.string.item_code_expired)
     }
     androidx.compose.material3.ModalBottomSheet(onDismissRequest = { onDone(false) }) {
         Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 28.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("Link Jellyfin", style = MaterialTheme.typography.titleLarge)
+            Text(stringResource(R.string.item_link_jellyfin), style = MaterialTheme.typography.titleLarge)
             Text(
-                "The Jellyfin app can't be sent a link, but Jellyfin can tell it which title to show. Link once with Quick Connect.",
+                stringResource(R.string.item_link_jellyfin_explain),
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.padding(vertical = 8.dp),
             )
             androidx.compose.material3.OutlinedTextField(
-                url, { url = it.trim() }, label = { Text("Jellyfin address") }, singleLine = true, modifier = Modifier.fillMaxWidth(),
+                url, { url = it.trim() }, label = { Text(stringResource(R.string.item_jellyfin_address)) }, singleLine = true, modifier = Modifier.fillMaxWidth(),
             )
-            dev.nerdytech.jellyglance.ui.components.PlainHttpWarning(url, Modifier.fillMaxWidth(), what = "your Jellyfin sign-in")
+            dev.nerdytech.jellyglance.ui.components.PlainHttpWarning(url, Modifier.fillMaxWidth(), what = stringResource(R.string.item_your_jellyfin_sign_in))
             Spacer(Modifier.height(12.dp))
             val code = qc
             if (code == null) {
@@ -405,21 +412,21 @@ fun JellyfinLinkSheet(vm: AppViewModel, onDone: (Boolean) -> Unit) {
                             .onFailure { error = (it as? dev.nerdytech.jellyglance.data.ApiException)?.detail?.ifBlank { null } ?: it.message }
                         busy = false
                     }
-                }, enabled = !busy && url.startsWith("http"), modifier = Modifier.fillMaxWidth().height(48.dp)) { Text("Get a Quick Connect code") }
+                }, enabled = !busy && url.startsWith("http"), modifier = Modifier.fillMaxWidth().height(48.dp)) { Text(stringResource(R.string.item_get_quick_connect_code)) }
             } else {
                 Text(
                     code.code.chunked(3).joinToString(" "), style = MaterialTheme.typography.displaySmall,
                     fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.primary,
                 )
                 Text(
-                    "In the Jellyfin app: menu → Settings → Quick Connect, enter this code and authorise.",
+                    stringResource(R.string.item_quick_connect_steps),
                     style = MaterialTheme.typography.bodySmall, textAlign = androidx.compose.ui.text.style.TextAlign.Center,
                     modifier = Modifier.padding(vertical = 8.dp),
                 )
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.size(14.dp), strokeWidth = 2.dp)
                     Spacer(Modifier.width(8.dp))
-                    Text("Waiting for approval…", style = MaterialTheme.typography.labelMedium)
+                    Text(stringResource(R.string.item_waiting_for_approval), style = MaterialTheme.typography.labelMedium)
                 }
             }
             error?.let { Text(it, color = MaterialTheme.colorScheme.error, modifier = Modifier.padding(top = 10.dp)) }
@@ -463,21 +470,21 @@ private fun EpisodeSheet(vm: AppViewModel, e: EpisodeRow, series: String, series
         }
         scope.launch {
             runCatching { vm.jellyfin.showOnThisPhone(e.id, "Episode", e.name) }
-                .onSuccess { toast("Opening $code in Jellyfin") }
-                .onFailure { err -> toast((err as? dev.nerdytech.jellyglance.data.ApiException)?.detail?.ifBlank { null } ?: "Couldn't jump to the episode: ${err.message}") }
+                .onSuccess { toast(ctx.getString(R.string.item_opening_in_jellyfin, code)) }
+                .onFailure { err -> toast((err as? dev.nerdytech.jellyglance.data.ApiException)?.detail?.ifBlank { null } ?: ctx.getString(R.string.item_jump_episode_failed, err.message.orEmpty())) }
         }
     }
     fun open() = when {
         app != null && settings.jellyfinLinked -> openInApp()
         app != null -> linking = true
         webUrl != null -> dev.nerdytech.jellyglance.ui.Links.browser(ctx, webUrl)
-        else -> toast("Jellyfin's address isn't known yet")
+        else -> toast(ctx.getString(R.string.item_jellyfin_address_unknown))
     }
     fun act(label: String, block: suspend () -> Unit) {
         busy = label
         scope.launch {
-            runCatching { block() }.onSuccess { toast("$label: $code") }
-                .onFailure { err -> toast((err as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: "Couldn't do that") }
+            runCatching { block() }.onSuccess { toast(ctx.getString(R.string.item_action_done, label, code)) }
+                .onFailure { err -> toast((err as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: ctx.getString(R.string.item_action_failed)) }
             busy = null
         }
     }
@@ -511,38 +518,38 @@ private fun EpisodeSheet(vm: AppViewModel, e: EpisodeRow, series: String, series
             Spacer(Modifier.height(16.dp))
             androidx.compose.material3.Button(onClick = { open() }, modifier = Modifier.fillMaxWidth()) {
                 Icon(Icons.Rounded.PlayArrow, null); Spacer(Modifier.width(8.dp))
-                Text(if (app != null) "Open in Jellyfin app" else "Open in Jellyfin")
+                Text(if (app != null) stringResource(R.string.item_open_in_jellyfin_app) else stringResource(R.string.item_open_in_jellyfin))
             }
             androidx.compose.material3.OutlinedButton(onClick = { playOnEp = true }, modifier = Modifier.fillMaxWidth().padding(top = 8.dp)) {
-                Icon(Icons.Rounded.Cast, null); Spacer(Modifier.width(8.dp)); Text("Play on another device")
+                Icon(Icons.Rounded.Cast, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.item_play_on_another_device))
             }
             if (userId.isNotBlank()) {
                 Spacer(Modifier.height(8.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     androidx.compose.material3.OutlinedButton(
-                        onClick = { act("Marked watched") { vm.me.action(userId, e.id, "markWatched") } },
+                        onClick = { act(ctx.getString(R.string.item_marked_watched)) { vm.me.action(userId, e.id, "markWatched") } },
                         enabled = busy == null, modifier = Modifier.weight(1f),
-                    ) { Text("Watched", maxLines = 1) }
+                    ) { Text(stringResource(R.string.watched), maxLines = 1) }
                     androidx.compose.material3.OutlinedButton(
-                        onClick = { act("Marked unwatched") { vm.me.action(userId, e.id, "markUnwatched") } },
+                        onClick = { act(ctx.getString(R.string.item_marked_unwatched)) { vm.me.action(userId, e.id, "markUnwatched") } },
                         enabled = busy == null, modifier = Modifier.weight(1f),
-                    ) { Text("Unwatched", maxLines = 1) }
+                    ) { Text(stringResource(R.string.item_unwatched), maxLines = 1) }
                     androidx.compose.material3.OutlinedButton(
-                        onClick = { act("Added to favourites") { vm.me.action(userId, e.id, "favourite") } },
+                        onClick = { act(ctx.getString(R.string.item_added_to_favourites)) { vm.me.action(userId, e.id, "favourite") } },
                         enabled = busy == null, modifier = Modifier.weight(1f),
-                    ) { Icon(Icons.Rounded.Favorite, "Favourite", Modifier.size(18.dp)) }
+                    ) { Icon(Icons.Rounded.Favorite, stringResource(R.string.item_favourite), Modifier.size(18.dp)) }
                 }
             }
             Row(Modifier.horizontalScroll(androidx.compose.foundation.rememberScrollState()).padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                if (isAdmin) TextButton(onClick = { act("Metadata refresh started") { vm.refreshItem(e.id).getOrThrow() } }, enabled = busy == null) { Text("Refresh metadata") }
-                if (webUrl != null && app != null) TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.browser(ctx, webUrl) }) { Text("Jellyfin web") }
+                if (isAdmin) TextButton(onClick = { act(ctx.getString(R.string.item_metadata_refresh_started)) { vm.refreshItem(e.id).getOrThrow() } }, enabled = busy == null) { Text(stringResource(R.string.item_refresh_metadata)) }
+                if (webUrl != null && app != null) TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.browser(ctx, webUrl) }) { Text(stringResource(R.string.item_jellyfin_web)) }
                 details?.imdb?.let { id -> TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.imdb(ctx, id) }) { Text("IMDb") } }
             }
             Spacer(Modifier.height(8.dp))
-            Text("Play history", style = MaterialTheme.typography.titleSmall)
+            Text(stringResource(R.string.item_play_history), style = MaterialTheme.typography.titleSmall)
             when {
-                history == null -> Text("Loading…", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                history!!.isEmpty() -> Text("Nobody has played this episode yet.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                history == null -> Text(stringResource(R.string.item_loading), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                history!!.isEmpty() -> Text(stringResource(R.string.item_no_plays_episode), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 else -> history!!.take(10).forEach { HistoryLine(it, showTitle = false, baseUrl = settings.baseUrl) }
             }
         }
@@ -568,22 +575,22 @@ fun PlayOnSheet(vm: AppViewModel, itemId: String, title: String, onDismiss: () -
     LaunchedEffect(settings.jellyfinLinked, reload) {
         if (!settings.jellyfinLinked) return@LaunchedEffect
         targets = null; error = null
-        runCatching { vm.jellyfin.playTargets() }.onSuccess { targets = it }.onFailure { error = it.message ?: "Couldn't reach Jellyfin" }
+        runCatching { vm.jellyfin.playTargets() }.onSuccess { targets = it }.onFailure { error = it.message ?: ctx.getString(R.string.item_cant_reach_jellyfin) }
     }
     androidx.compose.material3.ModalBottomSheet(onDismissRequest = onDismiss) {
         Column(Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
-            Text("Play on…", style = MaterialTheme.typography.titleLarge)
+            Text(stringResource(R.string.item_play_on), style = MaterialTheme.typography.titleLarge)
             Text(title, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.height(12.dp))
             when {
                 !settings.jellyfinLinked -> {
-                    Text("Link Jellyfin once (Quick Connect) so the app can start playback on your other devices.", style = MaterialTheme.typography.bodyMedium)
-                    androidx.compose.material3.Button(onClick = { linking = true }, modifier = Modifier.padding(top = 10.dp)) { Text("Link Jellyfin") }
+                    Text(stringResource(R.string.item_link_for_play_on), style = MaterialTheme.typography.bodyMedium)
+                    androidx.compose.material3.Button(onClick = { linking = true }, modifier = Modifier.padding(top = 10.dp)) { Text(stringResource(R.string.item_link_jellyfin)) }
                 }
                 error != null -> Text(error!!, color = MaterialTheme.colorScheme.error)
                 targets == null -> CircularProgressIndicator(Modifier.size(24.dp))
                 targets!!.isEmpty() -> Text(
-                    "No devices are ready. Open Jellyfin on your TV, a browser or another phone, then try again. (Jellyfin Roku can't be controlled remotely.)",
+                    stringResource(R.string.item_no_devices),
                     style = MaterialTheme.typography.bodyMedium,
                 )
                 else -> targets!!.forEach { t ->
@@ -591,8 +598,8 @@ fun PlayOnSheet(vm: AppViewModel, itemId: String, title: String, onDismiss: () -
                         Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).clickable {
                             scope.launch {
                                 runCatching { vm.jellyfin.playOn(t.id, listOf(itemId)) }
-                                    .onSuccess { android.widget.Toast.makeText(ctx, "Playing on ${t.deviceName.ifBlank { t.client }}", android.widget.Toast.LENGTH_SHORT).show(); onDismiss() }
-                                    .onFailure { error = "${t.deviceName} didn't accept it: ${it.message}" }
+                                    .onSuccess { android.widget.Toast.makeText(ctx, ctx.getString(R.string.item_playing_on, t.deviceName.ifBlank { t.client }), android.widget.Toast.LENGTH_SHORT).show(); onDismiss() }
+                                    .onFailure { error = ctx.getString(R.string.item_device_refused, t.deviceName, it.message.orEmpty()) }
                             }
                         }.padding(vertical = 12.dp, horizontal = 4.dp),
                         verticalAlignment = Alignment.CenterVertically,
@@ -607,7 +614,7 @@ fun PlayOnSheet(vm: AppViewModel, itemId: String, title: String, onDismiss: () -
                     }
                 }
             }
-            if (settings.jellyfinLinked) TextButton(onClick = { reload++ }, modifier = Modifier.padding(top = 4.dp)) { Text("Refresh devices") }
+            if (settings.jellyfinLinked) TextButton(onClick = { reload++ }, modifier = Modifier.padding(top = 4.dp)) { Text(stringResource(R.string.item_refresh_devices)) }
         }
     }
     if (linking) JellyfinLinkSheet(vm, onDone = { linking = false })
@@ -629,8 +636,8 @@ private fun SeasonSheet(
     fun act(label: String, block: suspend () -> Unit) {
         busy = true
         scope.launch {
-            runCatching { block() }.onSuccess { toast("$label: ${season.name}") }
-                .onFailure { e -> toast((e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: "Couldn't do that") }
+            runCatching { block() }.onSuccess { toast(ctx.getString(R.string.item_action_done, label, season.name)) }
+                .onFailure { e -> toast((e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: ctx.getString(R.string.item_action_failed)) }
             busy = false
         }
     }
@@ -640,45 +647,46 @@ private fun SeasonSheet(
             Text(series?.name.orEmpty(), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
             Text(season.name, style = MaterialTheme.typography.titleLarge)
             Text(
-                listOfNotNull(episodes?.size?.let { "$it episodes" }, season.size.takeIf { it > 0 }?.let { Fields.fmtBytes(it) }).joinToString(" · "),
+                listOfNotNull(episodes?.size?.let { pluralStringResource(R.plurals.item_episodes_count, it, it) }, season.size.takeIf { it > 0 }?.let { Fields.fmtBytes(it) }).joinToString(" · "),
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Spacer(Modifier.height(14.dp))
             if (userId.isNotBlank()) Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 // Marking the season item marks its episodes too; every stored copy is covered.
                 androidx.compose.material3.OutlinedButton(
-                    onClick = { act("Marked watched") { season.ids.forEach { vm.me.action(userId, it, "markWatched") } } },
+                    onClick = { act(ctx.getString(R.string.item_marked_watched)) { season.ids.forEach { vm.me.action(userId, it, "markWatched") } } },
                     enabled = !busy, modifier = Modifier.weight(1f),
-                ) { Text("Mark watched", maxLines = 1) }
+                ) { Text(stringResource(R.string.item_mark_watched), maxLines = 1) }
                 androidx.compose.material3.OutlinedButton(
-                    onClick = { act("Marked unwatched") { season.ids.forEach { vm.me.action(userId, it, "markUnwatched") } } },
+                    onClick = { act(ctx.getString(R.string.item_marked_unwatched)) { season.ids.forEach { vm.me.action(userId, it, "markUnwatched") } } },
                     enabled = !busy, modifier = Modifier.weight(1f),
-                ) { Text("Mark unwatched", maxLines = 1) }
+                ) { Text(stringResource(R.string.item_mark_unwatched), maxLines = 1) }
             }
             androidx.compose.material3.OutlinedButton(onClick = { playOn = true }, modifier = Modifier.fillMaxWidth().padding(top = 8.dp)) {
-                Icon(Icons.Rounded.Cast, null); Spacer(Modifier.width(8.dp)); Text("Play season on another device")
+                Icon(Icons.Rounded.Cast, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.item_play_season_on_another_device))
             }
             Spacer(Modifier.height(16.dp))
-            Text("Missing episodes", style = MaterialTheme.typography.titleSmall)
+            Text(stringResource(R.string.item_missing_episodes), style = MaterialTheme.typography.titleSmall)
             when {
                 gap == null || gap.missing == 0 -> Text(
-                    if (gaps == null) "JellyGlance hasn't flagged any gaps in this series." else "Nothing missing in this season.",
+                    if (gaps == null) stringResource(R.string.item_no_gaps_flagged) else stringResource(R.string.item_nothing_missing_season),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 else -> {
+                    val missingList = gap.missingNumbers.takeIf { it.isNotEmpty() }?.joinToString(", ") { "E$it" } ?: "${gap.missing}"
+                    val gapLine = gap.expected?.let { stringResource(R.string.item_gap_have_of, gap.have, it, missingList) }
+                        ?: stringResource(R.string.item_gap_have, gap.have, missingList)
                     Text(
-                        "${gap.have}${gap.expected?.let { " of $it" } ?: ""} episodes · missing " +
-                            (gap.missingNumbers.takeIf { it.isNotEmpty() }?.joinToString(", ") { "E$it" } ?: "${gap.missing}") +
-                            if (gap.fromNumbering) " (from gaps in numbering; connect Sonarr for aired counts)" else "",
+                        if (gap.fromNumbering) stringResource(R.string.item_gap_from_numbering, gapLine) else gapLine,
                         style = MaterialTheme.typography.bodyMedium, color = Warn,
                     )
                     Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (settings.signedIn && settings.access.isAdmin) androidx.compose.material3.Button(
-                            onClick = { act("Asked Sonarr to search") { vm.parity.searchAgain(series?.name.orEmpty(), "tv", series?.tmdb, series?.tvdb) } },
+                            onClick = { act(ctx.getString(R.string.item_asked_sonarr_search)) { vm.parity.searchAgain(series?.name.orEmpty(), "tv", series?.tmdb, series?.tvdb) } },
                             enabled = !busy && series != null,
-                        ) { Text("Search in Sonarr") }
+                        ) { Text(stringResource(R.string.item_search_in_sonarr)) }
                         (gaps?.sonarrUrl ?: gaps?.sonarrSearchUrl)?.let { url ->
-                            TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.open(ctx, url) }) { Text(if (gaps?.sonarrUrl != null) "Open in Sonarr" else "Add to Sonarr") }
+                            TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.open(ctx, url) }) { Text(if (gaps?.sonarrUrl != null) stringResource(R.string.item_open_in_sonarr) else stringResource(R.string.item_add_to_sonarr)) }
                         }
                     }
                 }

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tamil -->
+<resources>
+    <string name="servers_row">சர்வர்கள்</string>
+    <string name="servers_row_summary_one">இந்த சர்வர் மட்டும். அவற்றுக்கிடையே மாற இன்னொன்றைச் சேர்க்கவும்</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d சேமித்த சர்வர்</item>
+        <item quantity="other">%d சேமித்த சர்வர்கள்</item>
+    </plurals>
+    <string name="servers_title">சர்வர்கள்</string>
+    <string name="servers_current">இப்போது பயன்பாட்டில்</string>
+    <string name="servers_signed_in_as">%1$s ஆக உள்நுழைந்துள்ளீர்கள்</string>
+    <string name="servers_api_key">API கீ மூலம் இணைக்கப்பட்டது</string>
+    <string name="servers_add">மற்றொரு சர்வரைச் சேர்</string>
+    <string name="servers_close">மூடு</string>
+    <string name="servers_cancel">ரத்துசெய்</string>
+    <string name="servers_switch">மாற்று</string>
+    <string name="servers_switch_title">%1$s-க்கு மாறவா?</string>
+    <string name="servers_switch_text">உங்கள் டாஷ்போர்டு, விட்ஜெட்டுகள், அறிவிப்புகள் இந்த சர்வரைக் காட்டும். அதன் சொந்த உள்நுழைவும் உடன் வரும்; அது காலாவதியாகியிருந்தால் மீண்டும் உள்நுழையக் கேட்கப்படுவீர்கள்.</string>
+    <string name="servers_remove">அகற்று</string>
+    <string name="servers_remove_named">%1$s-ஐ அகற்று</string>
+    <string name="servers_remove_title">%1$s-ஐ அகற்றவா?</string>
+    <string name="servers_remove_text">சேமித்த உள்நுழைவு இந்த ஃபோனிலிருந்து நீக்கப்படும். எப்போது வேண்டுமானாலும் மீண்டும் சேர்க்கலாம்.</string>
+</resources>

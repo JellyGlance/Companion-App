@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bengali -->
+<resources>
+    <string name="item_in_your_library">আপনার লাইব্রেরিতে</string>
+    <string name="item_plays">প্লে</string>
+    <string name="item_stat_watched">দেখা হয়েছে</string>
+    <string name="item_on_disk">ডিস্কে</string>
+    <string name="item_last_played">শেষ প্লে</string>
+    <string name="item_never">কখনো না</string>
+    <string name="item_runtime">দৈর্ঘ্য</string>
+    <string name="item_rating">রেটিং</string>
+    <string name="item_genres">ধরন</string>
+    <string name="item_video">ভিডিও</string>
+    <string name="item_audio">অডিও</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%dটি পর্ব</item>
+        <item quantity="other">%dটি পর্ব</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%dটি নেই</item>
+        <item quantity="other">%dটি নেই</item>
+    </plurals>
+    <string name="item_counting_episodes">পর্ব গোনা হচ্ছে…</string>
+    <string name="item_season_options">সিজনের বিকল্প</string>
+    <string name="item_play_history">প্লে ইতিহাস</string>
+    <string name="item_no_plays">এখনো কেউ এটি প্লে করেনি।</string>
+    <string name="item_no_plays_episode">এখনো কেউ এই পর্বটি প্লে করেনি।</string>
+    <string name="item_loading">লোড হচ্ছে…</string>
+    <string name="item_transcode">ট্রান্সকোড</string>
+    <string name="item_direct">সরাসরি</string>
+    <string name="item_rating_open">খুলুন</string>
+    <string name="item_rt_audience">RT দর্শক</string>
+    <string name="item_opening_in_jellyfin">Jellyfin-এ %1$s খোলা হচ্ছে</string>
+    <string name="item_jump_title_failed">টাইটেলে যাওয়া যায়নি: %1$s</string>
+    <string name="item_jump_episode_failed">পর্বে যাওয়া যায়নি: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Jellyfin অ্যাপে খুলুন</string>
+    <string name="item_open_in_jellyfin">Jellyfin-এ খুলুন</string>
+    <string name="item_more_actions">আরও অ্যাকশন</string>
+    <string name="item_jellyfin_web">Jellyfin ওয়েব</string>
+    <string name="item_jellyfin_web_sub">ঠিক এই টাইটেলটি ব্রাউজারে খোলে</string>
+    <string name="item_open_in_jellyglance">JellyGlance-এ খুলুন</string>
+    <string name="item_open_in_jellyglance_sub">ওয়েব ড্যাশবোর্ডে এই টাইটেল</string>
+    <string name="item_play_on_another_device">অন্য ডিভাইসে প্লে করুন</string>
+    <string name="item_play_on_another_device_sub">আপনার টিভি, ব্রাউজার বা অন্য ফোনে শুরু করুন</string>
+    <string name="item_refresh_metadata">মেটাডেটা রিফ্রেশ করুন</string>
+    <string name="item_refresh_metadata_sub">Jellyfin-কে এই টাইটেলটি আবার স্ক্যান করতে বলুন</string>
+    <string name="item_unlink_jellyfin">Jellyfin আনলিংক করুন</string>
+    <string name="item_unlink_jellyfin_sub">Jellyfin অ্যাপে সরাসরি টাইটেল খোলা বন্ধ করুন</string>
+    <string name="item_link_jellyfin">Jellyfin লিংক করুন</string>
+    <string name="item_link_jellyfin_sub">বোতামটি সরাসরি Jellyfin অ্যাপে টাইটেল খুলবে</string>
+    <string name="item_code_expired">কোডের মেয়াদ শেষ। নতুন একটি নিন।</string>
+    <string name="item_link_jellyfin_explain">Jellyfin অ্যাপে লিংক পাঠানো যায় না, তবে Jellyfin অ্যাপটিকে বলে দিতে পারে কোন টাইটেল দেখাতে হবে। Quick Connect দিয়ে একবার লিংক করুন।</string>
+    <string name="item_jellyfin_address">Jellyfin ঠিকানা</string>
+    <string name="item_your_jellyfin_sign_in">আপনার Jellyfin সাইন-ইন</string>
+    <string name="item_get_quick_connect_code">Quick Connect কোড নিন</string>
+    <string name="item_quick_connect_steps">Jellyfin অ্যাপে: মেনু → সেটিংস → Quick Connect, এই কোডটি লিখে অনুমোদন দিন।</string>
+    <string name="item_waiting_for_approval">অনুমোদনের অপেক্ষায়…</string>
+    <string name="item_jellyfin_address_unknown">Jellyfin-এর ঠিকানা এখনো জানা নেই</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">এটি করা যায়নি</string>
+    <string name="item_marked_watched">দেখা হিসেবে চিহ্নিত</string>
+    <string name="item_marked_unwatched">না-দেখা হিসেবে চিহ্নিত</string>
+    <string name="item_added_to_favourites">প্রিয়তে যোগ হয়েছে</string>
+    <string name="item_metadata_refresh_started">মেটাডেটা রিফ্রেশ শুরু হয়েছে</string>
+    <string name="item_unwatched">দেখা হয়নি</string>
+    <string name="item_favourite">প্রিয়</string>
+    <string name="item_cant_reach_jellyfin">Jellyfin-এ পৌঁছানো যায়নি</string>
+    <string name="item_play_on">যেখানে প্লে করবেন…</string>
+    <string name="item_link_for_play_on">Jellyfin একবার লিংক করুন (Quick Connect), যাতে অ্যাপটি আপনার অন্য ডিভাইসে প্লেব্যাক শুরু করতে পারে।</string>
+    <string name="item_no_devices">কোনো ডিভাইস প্রস্তুত নেই। আপনার টিভি, ব্রাউজার বা অন্য ফোনে Jellyfin খুলে আবার চেষ্টা করুন। (Jellyfin Roku দূর থেকে নিয়ন্ত্রণ করা যায় না।)</string>
+    <string name="item_playing_on">%1$s-এ প্লে হচ্ছে</string>
+    <string name="item_device_refused">%1$s এটি গ্রহণ করেনি: %2$s</string>
+    <string name="item_refresh_devices">ডিভাইস রিফ্রেশ করুন</string>
+    <string name="item_mark_watched">দেখা হিসেবে চিহ্নিত করুন</string>
+    <string name="item_mark_unwatched">না-দেখা হিসেবে চিহ্নিত করুন</string>
+    <string name="item_play_season_on_another_device">অন্য ডিভাইসে সিজন প্লে করুন</string>
+    <string name="item_missing_episodes">অনুপস্থিত পর্ব</string>
+    <string name="item_no_gaps_flagged">JellyGlance এই সিরিজে কোনো ফাঁক পায়নি।</string>
+    <string name="item_nothing_missing_season">এই সিজনে কিছুই বাদ নেই।</string>
+    <string name="item_gap_have_of">%2$dটির মধ্যে %1$dটি পর্ব · নেই %3$s</string>
+    <string name="item_gap_have">%1$dটি পর্ব · নেই %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (নম্বরের ফাঁক থেকে; সম্প্রচারিত সংখ্যার জন্য Sonarr সংযুক্ত করুন)</string>
+    <string name="item_asked_sonarr_search">Sonarr-কে খুঁজতে বলা হয়েছে</string>
+    <string name="item_search_in_sonarr">Sonarr-এ খুঁজুন</string>
+    <string name="item_open_in_sonarr">Sonarr-এ খুলুন</string>
+    <string name="item_add_to_sonarr">Sonarr-এ যোগ করুন</string>
+    <string name="item_back">ফিরে যান</string>
+    <string name="item_refreshing_metadata">Jellyfin মেটাডেটা রিফ্রেশ করছে</string>
+    <string name="item_refresh_failed">রিফ্রেশ ব্যর্থ হয়েছে</string>
+    <string name="item_web">ওয়েব</string>
+    <string name="item_request">অনুরোধ</string>
+    <string name="item_not_requested">Seerr-এর মাধ্যমে অনুরোধ করা হয়নি</string>
+    <string name="item_download">ডাউনলোড</string>
+    <string name="item_not_in_queue">ডাউনলোড কিউতে নেই</string>
+    <string name="item_release">রিলিজ</string>
+    <string name="item_no_upcoming_release">Arr ক্যালেন্ডারে কোনো আসন্ন রিলিজ নেই</string>
+    <string name="item_missing">নেই</string>
+    <string name="item_also_connected">এগুলোও সংযুক্ত: %1$s</string>
+    <string name="item_status_approved">অনুমোদিত</string>
+    <string name="item_status_requested">অনুরোধ করা হয়েছে</string>
+    <string name="item_requested_and_approved">অনুরোধ ও অনুমোদিত: %1$s</string>
+    <string name="item_requested_waiting">%1$s অনুরোধ করা হয়েছে। অনুমোদনের অপেক্ষায়।</string>
+    <string name="item_request_failed">অনুরোধ ব্যর্থ হয়েছে</string>
+    <string name="item_type_series">সিরিজ</string>
+    <string name="item_type_movie">মুভি</string>
+    <string name="item_runtime_minutes">%1$d মিনিট</string>
+    <string name="item_request_action">অনুরোধ করুন</string>
+    <string name="item_trailer">ট্রেলার</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">গত %3$d দিনে আপনি %2$dটির মধ্যে %1$dটি শো অনুরোধ ব্যবহার করেছেন।</item>
+        <item quantity="other">গত %3$d দিনে আপনি %2$dটির মধ্যে %1$dটি শো অনুরোধ ব্যবহার করেছেন।</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">গত %3$d দিনে আপনি %2$dটির মধ্যে %1$dটি মুভি অনুরোধ ব্যবহার করেছেন।</item>
+        <item quantity="other">গত %3$d দিনে আপনি %2$dটির মধ্যে %1$dটি মুভি অনুরোধ ব্যবহার করেছেন।</item>
+    </plurals>
+    <string name="item_cast">অভিনয়ে</string>
+    <string name="item_request_title">%1$s অনুরোধ করুন</string>
+    <string name="item_choose_seasons">অনুরোধের জন্য সিজন বেছে নিন।</string>
+    <string name="item_seasons_load_failed">Seerr থেকে সিজনের তালিকা লোড করা যায়নি।</string>
+    <string name="item_all_seasons">সব সিজন</string>
+    <string name="item_cancel">বাতিল</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">%dটি সিজন অনুরোধ করুন</item>
+        <item quantity="other">%dটি সিজন অনুরোধ করুন</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$sটি শো</item>
+        <item quantity="other">%1$sটি শো</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$sটি পর্ব</item>
+        <item quantity="other">%1$sটি পর্ব</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$sটি আইটেম</item>
+        <item quantity="other">%1$sটি আইটেম</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$sটি টাইটেল</item>
+        <item quantity="other">%1$sটি টাইটেল</item>
+    </plurals>
+    <string name="library_time_watched">%1$s দেখা হয়েছে</string>
+    <string name="library_last_played">শেষ: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">%dটি খালি লাইব্রেরি লুকান</item>
+        <item quantity="other">%dটি খালি লাইব্রেরি লুকান</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">কিছু সিঙ্ক না হওয়া %dটি লাইব্রেরি দেখান</item>
+        <item quantity="other">কিছু সিঙ্ক না হওয়া %dটি লাইব্রেরি দেখান</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance-এ এগুলোর জন্য কোনো টাইটেল সংরক্ষিত নেই। হয়তো এগুলো Jellyfin থেকে সরানো হয়েছে, বা কখনো সিঙ্ক হয়নি।</string>
+    <string name="library_last_reported">Jellyfin শেষবার জানিয়েছে %1$s</string>
+    <string name="library_sort_title">টাইটেল</string>
+    <string name="library_sort_most_played">সবচেয়ে বেশি প্লে</string>
+    <string name="library_sort_watch_time">দেখার সময়</string>
+    <string name="library_sort_size">আকার</string>
+    <string name="library_search_in">%1$s-এ খুঁজুন</string>
+    <string name="library_clear">মুছুন</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d বার প্লে</item>
+        <item quantity="other">%d বার প্লে</item>
+    </plurals>
+    <string name="library_is_empty">এই লাইব্রেরি খালি</string>
+    <string name="library_no_matches">\"%1$s\"-এর সাথে কিছুই মেলেনি</string>
+    <string name="library_nothing_stored">এই লাইব্রেরির জন্য কিছুই সংরক্ষিত নেই</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin শেষবার %2$s-এ %1$sটি আইটেম জানিয়েছে, কিন্তু JellyGlance-এ এর অধীনে কিছুই সংরক্ষিত নেই। লাইব্রেরিটি যদি এখনো Jellyfin-এ থাকে, একটি পূর্ণ সিঙ্ক এটি ফিরিয়ে আনবে; যদি সরানো হয়ে থাকে, দেখানোর কিছু নেই।</item>
+        <item quantity="other">Jellyfin শেষবার %2$s-এ %1$sটি আইটেম জানিয়েছে, কিন্তু JellyGlance-এ এর অধীনে কিছুই সংরক্ষিত নেই। লাইব্রেরিটি যদি এখনো Jellyfin-এ থাকে, একটি পূর্ণ সিঙ্ক এটি ফিরিয়ে আনবে; যদি সরানো হয়ে থাকে, দেখানোর কিছু নেই।</item>
+    </plurals>
+    <string name="library_starting">শুরু হচ্ছে…</string>
+    <string name="library_sync_started">পূর্ণ সিঙ্ক শুরু হয়েছে। কয়েক মিনিট লাগতে পারে; শেষ হলে আবার লোড করুন।</string>
+    <string name="library_sync_failed">সিঙ্ক শুরু করা যায়নি: %1$s</string>
+    <string name="library_run_full_sync">পূর্ণ সিঙ্ক চালান</string>
+    <string name="library_reload">আবার লোড করুন</string>
+
+    <string name="browse_widgets">উইজেট</string>
+    <string name="browse_all_widgets">সব উইজেট</string>
+    <string name="browse_pinned">পিন করা</string>
+    <string name="browse_search_widgets">উইজেট খুঁজুন</string>
+    <string name="browse_remove_from_dashboard">ড্যাশবোর্ড থেকে সরান</string>
+    <string name="browse_add_to_dashboard">ড্যাশবোর্ডে যোগ করুন</string>
+    <string name="browse_custom_route">কাস্টম রুট</string>
+    <string name="browse_custom_route_hint">যেকোনো JellyGlance উইজেট রুট খুলুন, যেমন /api/widgets/health।</string>
+    <string name="browse_open">খুলুন</string>
+    <string name="browse_pinned_hint">পিন করা উইজেট হোমের নিচে দেখায়। এখানে ক্রম বদলান; সব উইজেট থেকে আরও পিন করুন।</string>
+    <string name="browse_move_up">উপরে সরান</string>
+    <string name="browse_move_down">নিচে সরান</string>
+
+    <string name="detail_show_fields">ফিল্ড দেখান</string>
+    <string name="detail_show_raw_json">র JSON দেখান</string>
+    <string name="detail_refresh">রিফ্রেশ</string>
+    <string name="detail_loading">লোড হচ্ছে</string>
+    <string name="detail_updated">আপডেট হয়েছে %1$s</string>
+    <string name="detail_manage_streams">স্ট্রিম পরিচালনা</string>
+    <string name="detail_raw_json">র JSON</string>
+    <string name="detail_fields_header">ফিল্ড · কার্ডে দেখাতে পিনে ট্যাপ করুন</string>
+    <string name="detail_unpin">আনপিন</string>
+    <string name="detail_pin">পিন</string>
+    <string name="detail_pin_count">সংখ্যা পিন করুন</string>
+    <string name="detail_empty">খালি</string>
+
+    <string name="upcoming_title">আসন্ন রিলিজ</string>
+    <string name="upcoming_tab_coming_up">আসছে %1$d</string>
+    <string name="upcoming_tab_missing">নেই %1$d</string>
+    <string name="upcoming_partial_note">ক্যালেন্ডার উইজেটে থাকা অল্প কিছু রিলিজ দেখানো হচ্ছে। পূর্ণ-অ্যাক্সেস কী পুরো ক্যালেন্ডার দেখায়।</string>
+    <string name="upcoming_nothing_scheduled">কিছুই নির্ধারিত নেই</string>
+    <string name="upcoming_nothing_missing">কিছুই বাদ নেই</string>
+    <string name="upcoming_add_to_calendar">ক্যালেন্ডারে যোগ করুন</string>
+    <string name="upcoming_event_source">%1$s থেকে JellyGlance-এর মাধ্যমে</string>
+    <string name="upcoming_no_calendar_app">কোনো ক্যালেন্ডার অ্যাপ পাওয়া যায়নি</string>
+
+    <string name="issues_title">মনোযোগ প্রয়োজন</string>
+    <string name="issues_test_sent">টেস্ট ডেলিভারি পাঠানো হয়েছে। ওয়েবহুক আবার কাজ করছে।</string>
+    <string name="issues_still_failing">এখনো ব্যর্থ হচ্ছে। নিচের ত্রুটি দেখুন।</string>
+    <string name="issues_test_failed">টেস্ট ডেলিভারি পাঠানো যায়নি</string>
+    <string name="issues_dismissed_msg">খারিজ করা হয়েছে। আবার ঘটলে এটি ফিরে আসবে।</string>
+    <string name="issues_undo">পূর্বাবস্থায় ফেরান</string>
+    <string name="issues_all_clear">সব ঠিক আছে</string>
+    <string name="issues_nothing">কিছুতেই মনোযোগ দরকার নেই।</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%dটি খারিজ।</item>
+        <item quantity="other">%dটি খারিজ।</item>
+    </plurals>
+    <string name="issues_resumed">আবার চালু হয়েছে</string>
+    <string name="issues_paused">বিরতিতে</string>
+    <string name="issues_failed">ব্যর্থ</string>
+    <string name="issues_need_full_key">ত্রুটির বিবরণ ও টেস্ট ডেলিভারির জন্য পূর্ণ-অ্যাক্সেস API কী দরকার।</string>
+    <string name="issues_hide_dismissed">খারিজ করাগুলো লুকান</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">%dটি খারিজ করা দেখান</item>
+        <item quantity="other">%dটি খারিজ করা দেখান</item>
+    </plurals>
+    <string name="issues_restore">ফিরিয়ে আনুন</string>
+    <string name="issues_last_seen">শেষ %1$s</string>
+    <string name="issues_recent_failures">সাম্প্রতিক ব্যর্থতা</string>
+    <string name="issues_send_test">টেস্ট পাঠান</string>
+    <string name="issues_resume">আবার চালু করুন</string>
+    <string name="issues_pause">বিরতি দিন</string>
+    <string name="issues_dismiss">খারিজ করুন</string>
+
+    <string name="library_tdarr_title">সক্রিয় ট্রান্সকোড</string>
+    <string name="library_tdarr_online">অনলাইন</string>
+    <string name="library_tdarr_offline">অফলাইন</string>
+    <string name="library_tdarr_active">সক্রিয়</string>
+    <string name="library_tdarr_queue">কিউ</string>
+    <string name="library_tdarr_processed">প্রক্রিয়াকৃত</string>
+    <string name="library_tdarr_saved">সাশ্রয়</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%dটিতে ত্রুটি</item>
+        <item quantity="other">%dটিতে ত্রুটি</item>
+    </plurals>
+    <string name="library_tdarr_node">নোড %1$s</string>
+    <string name="library_tdarr_node_resumed">নোড আবার চালু হয়েছে</string>
+    <string name="library_tdarr_node_paused">নোড বিরতিতে</string>
+    <string name="library_tdarr_tab_active">সক্রিয় %1$d</string>
+    <string name="library_tdarr_tab_queued">কিউতে %1$d</string>
+    <string name="library_tdarr_tab_history">ইতিহাস</string>
+    <string name="library_tdarr_nothing">এখন কিছুই ট্রান্সকোড হচ্ছে না</string>
+    <string name="library_tdarr_job_saved">%1$s সাশ্রয় (%2$d%%)</string>
+    <string name="library_tdarr_skip">এড়িয়ে যান</string>
+    <string name="library_tdarr_skip_title">এই কাজটি এড়িয়ে যাবেন?</string>
+    <string name="library_tdarr_will_cancel">Tdarr \"%1$s\" বাতিল করবে।</string>
+    <string name="library_tdarr_will_skip">Tdarr \"%1$s\" এড়িয়ে যাবে।</string>
+    <string name="library_tdarr_skipped">এড়িয়ে যাওয়া হয়েছে</string>
+    <string name="library_nothing_watched">এখনো কিছুই দেখা হয়নি</string>
+</resources>

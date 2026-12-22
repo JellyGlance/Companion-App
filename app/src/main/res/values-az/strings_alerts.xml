@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="channel_alerts_name">Server xəbərdarlıqları</string>
+    <string name="channel_alerts_description">Uğursuz yoxlamalar, ilişib qalan endirmələr və açıq problemlər</string>
+    <string name="channel_streams_name">Yeni yayımlar</string>
+    <string name="channel_streams_description">Kimsə Jellyfin-də oxutmağa başladı</string>
+    <string name="channel_requests_name">Yeni sorğular</string>
+    <string name="channel_requests_description">Kimsə film və ya serial istədi (bildirişdən Təsdiqlə / Rədd et)</string>
+    <string name="channel_updates_name">Tətbiq yeniləmələri</string>
+    <string name="channel_updates_description">JellyGlance Companion-un yeni versiyası çıxıb</string>
+    <string name="channel_transcodes_name">Transkodlamalar</string>
+    <string name="channel_transcodes_description">Yayım videonu çevirməyə başladı, bu da serveri yükləyir</string>
+    <string name="channel_episodes_name">Yeni epizodlar</string>
+    <string name="channel_episodes_description">İzlədiyin serialın yeni epizodu baxmağa hazırdır</string>
+    <string name="channel_digest_name">Gündəlik xülasə</string>
+    <string name="channel_digest_description">Günün oxutmaları və yeni başlıqları haqqında axşam xülasəsi</string>
+    <string name="channel_instant_name">Ani xəbərdarlıqlar</string>
+    <string name="channel_instant_description">JellyGlance ani xəbərdarlıqlar üçün canlı bağlantını açıq saxladıqca göstərilir</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d daha</item>
+        <item quantity="other">+%d daha</item>
+    </plurals>
+    <string name="notif_error_fallback">xəta</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d yayım oxudulur</item>
+        <item quantity="other">%d yayım oxudulur</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s baxmağı dayandırdı</string>
+    <string name="notif_stream_paused">Fasilədə</string>
+    <string name="notif_stream_on_device">%1$s cihazında</string>
+    <string name="notif_stream_viewer_on">%1$s, %2$s cihazında</string>
+    <string name="notif_stream_follow_live">Canlı izlə</string>
+    <string name="notif_stream_message">Mesaj</string>
+    <string name="notif_stream_message_to">%1$s üçün mesaj</string>
+    <string name="notif_stream_stop">Dayandır</string>
+    <string name="notif_stream_stop_failed">%1$s dayandırıla bilmədi: %2$s</string>
+    <string name="notif_stream_message_failed">%1$s üçün mesaj göndərilə bilmədi: %2$s</string>
+    <string name="notif_stream_stopping">%1$s, %2$s üçün dayandırılır</string>
+    <string name="notif_stream_message_sent">Mesaj %1$s üçün göndərildi</string>
+
+    <string name="notif_follow_live">Canlı izlənir</string>
+    <string name="notif_follow_stop">İzləməni dayandır</string>
+
+    <string name="notif_request_series">Serial</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d yeni sorğu</item>
+        <item quantity="other">%d yeni sorğu</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">%d sorğunu təsdiqlə</item>
+        <item quantity="other">Hamısını təsdiqlə (%d)</item>
+    </plurals>
+    <string name="notif_request_by">İstəyən: %1$s</string>
+    <string name="notif_request_someone">kimsə</string>
+    <string name="notif_request_approve">Təsdiqlə</string>
+    <string name="notif_request_decline">Rədd et</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d sorğu təsdiqləndi</item>
+        <item quantity="other">%d sorğu təsdiqləndi</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d təsdiqləndi, %2$d uğursuz oldu</string>
+    <string name="notif_request_approve_failed">Təsdiqlənmədi: %1$s</string>
+    <string name="notif_request_approved">Təsdiqləndi: %1$s</string>
+    <string name="notif_request_declined">Rədd edildi: %1$s</string>
+    <string name="notif_request_approve_title_failed">%1$s təsdiqlənə bilmədi: %2$s</string>
+    <string name="notif_request_decline_title_failed">%1$s rədd edilə bilmədi: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d sorğu baxmağa hazırdır</item>
+        <item quantity="other">%d sorğu baxmağa hazırdır</item>
+    </plurals>
+    <string name="notif_ready_status">Baxmağa hazırdır</string>
+
+    <string name="notif_transcode_original">Orijinal</string>
+    <string name="notif_transcode_lower">aşağı keyfiyyət</string>
+    <string name="notif_transcode_why">Səbəb: %1$s</string>
+    <string name="notif_transcode_hardware">Avadanlıq: %1$s</string>
+    <string name="notif_transcode_software">Proqram transkodlaması (CPU)</string>
+    <string name="notif_transcode_4k">4K transkodlama</string>
+    <string name="notif_transcode_headline">Transkodlanır</string>
+    <string name="notif_transcode_title_4k">4K transkodlama: %1$s</string>
+    <string name="notif_transcode_title">Transkodlanır: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d s %2$d dəq</string>
+    <string name="notif_digest_minutes">%1$d dəq</string>
+    <string name="notif_digest_watched_by">Baxan: %1$s</string>
+    <string name="notif_digest_watched">%1$s baxılıb</string>
+    <string name="notif_digest_most_watched">Ən çox baxılan: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Ən çox baxılan: %1$s (%2$d oxutma)</item>
+        <item quantity="other">Ən çox baxılan: %1$s (%2$d oxutma)</item>
+    </plurals>
+    <string name="notif_digest_new">Yeni: %1$s</string>
+    <string name="notif_digest_this_week">Bu həftə: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Bu həftə: %1$s · ən aktiv tamaşaçı %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d oxutma</item>
+        <item quantity="other">%d oxutma</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d yeni başlıq</item>
+        <item quantity="other">%d yeni başlıq</item>
+    </plurals>
+    <string name="notif_digest_title">Bu gün: %1$s</string>
+    <string name="notif_digest_quiet">Sakit gün</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">Bu gün %d oxutma</item>
+        <item quantity="other">Bu gün %d oxutma</item>
+    </plurals>
+    <string name="notif_digest_caption">JellyGlance-də günün · %1$s</string>
+
+    <string name="notif_week_total">Cəmi %1$s baxılıb</string>
+    <string name="notif_week_top">Ən yaxşı: %1$s</string>
+    <string name="notif_week_added">Əlavə edildi: %1$s</string>
+    <string name="notif_week_busiest">Ən aktiv gün: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d oxutma</item>
+        <item quantity="other">%d oxutma</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d yeni</item>
+        <item quantity="other">%d yeni</item>
+    </plurals>
+    <string name="notif_week_title">Həftən: %1$s</string>
+    <string name="notif_week_quiet">Sakit həftə</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">Bu həftə %d oxutma</item>
+        <item quantity="other">Bu həftə %d oxutma</item>
+    </plurals>
+    <string name="notif_week_caption">JellyGlance-də həftən</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d yeni epizod</item>
+        <item quantity="other">%d yeni epizod</item>
+    </plurals>
+    <string name="notif_episode_new">Yeni epizod · %1$s</string>
+
+    <string name="notif_session_sign_in">Daxil ol</string>
+    <string name="notif_session_soon_title">Girişinin müddəti tezliklə bitir</string>
+    <string name="notif_session_soon_text">Xəbərdarlıqlar, vidcetlər və Təsdiqlə düymələri işləməyə davam etsin deyə yenidən daxil ol.</string>
+    <string name="notif_session_soon_headline">Giriş tezliklə bitir</string>
+    <string name="notif_session_ends_at">bitmə vaxtı: %1$s</string>
+    <string name="notif_session_soon_row_stop">Bitəndə xəbərdarlıqlar, vidcetlər və Təsdiqlə düymələri dayanır</string>
+    <string name="notif_session_soon_row_renew">İşləməyə davam etsinlər deyə indi yenidən daxil ol</string>
+    <string name="notif_session_out_title">Hesabdan çıxış edildi</string>
+    <string name="notif_session_out_text">Yenidən daxil olana qədər xəbərdarlıqlar, vidcetlər və Təsdiqlə düymələri fasilədədir.</string>
+    <string name="notif_session_out_headline">Çıxış edildi</string>
+    <string name="notif_session_ended">sessiyanın müddəti bitdi</string>
+    <string name="notif_session_out_row_paused">Xəbərdarlıqlar, vidcetlər və Təsdiqlə düymələri fasilədədir</string>
+    <string name="notif_session_out_row_tap">Qaldığın yerdən davam etmək üçün Daxil ol-a toxun</string>
+
+    <string name="notif_update_action">Yenilə</string>
+    <string name="notif_update_skip">Bu versiyanı keç</string>
+    <string name="notif_update_title">Yeniləmə mövcuddur</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · səndə %2$s var</string>
+    <string name="notif_update_caption">JellyGlance Companion yeniləməsi</string>
+
+    <string name="notif_problems_health">%1$s: vəziyyət yoxlaması uğursuzdur</string>
+    <string name="notif_problems_offline">JellyGlance əlçatan deyil</string>
+    <string name="notif_problems_open">İdarə panelini aç</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d şey diqqət tələb edir</item>
+        <item quantity="other">%d şey diqqət tələb edir</item>
+    </plurals>
+    <string name="notif_problems_tap">İdarə panelini açmaq üçün toxun</string>
+    <string name="notif_problems_headline">Diqqət tələb edir</string>
+    <string name="notif_problems_caption">JellyGlance serverində</string>
+
+    <string name="notif_instant_title">Ani xəbərdarlıqlar aktivdir</string>
+    <string name="notif_instant_text">Yeni yayımlar və sorğular izlənilir</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">%d sorğunu təsdiqlə</item>
+        <item quantity="other">Hamısını təsdiqlə (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">%d gözləyən sorğunu təsdiqlə</item>
+        <item quantity="other">Gözləyən %d sorğunun hamısını təsdiqlə</item>
+    </plurals>
+
+    <string name="widget_refresh">Yenilə</string>
+    <string name="widget_offline">Oflayn</string>
+    <string name="widget_healthy">Qaydasındadır</string>
+    <string name="widget_problem">Problem</string>
+    <string name="widget_streams">Yayımlar</string>
+    <string name="widget_downloads">Endirmələr</string>
+    <string name="widget_requests">Sorğular</string>
+    <string name="widget_series">Serial</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Yenilənmir: %1$s</string>
+    <string name="widget_nothing_playing">Heç nə oxudulmur</string>
+
+    <string name="widget_now_playing">İndi oxudulur</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d canlı</item>
+        <item quantity="other">%d canlı</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Hazırda heç nə oxudulmur</string>
+    <string name="widget_nothing_is_playing_sub">Yayımlar başlayanda burada görünür</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d gözləyir</item>
+        <item quantity="other">%d gözləyir</item>
+    </plurals>
+    <string name="widget_admins_only">Yalnız adminlər</string>
+    <string name="widget_admins_only_sub">Burada təsdiqləmək üçün JellyGlance admini kimi daxil ol</string>
+    <string name="widget_caught_up">Hər şey hazırdır</string>
+    <string name="widget_caught_up_sub">Gözləyən sorğu yoxdur</string>
+    <string name="widget_someone">Kimsə</string>
+    <string name="widget_approve">Təsdiqlə</string>
+    <string name="widget_decline">Rədd et</string>
+    <string name="widget_the_request">sorğu</string>
+
+    <string name="widget_load_title">Server yükü</string>
+    <string name="widget_load_idle">Boşdadır</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d transkodlanır</item>
+        <item quantity="other">%d transkodlanır</item>
+    </plurals>
+    <string name="widget_load_all_direct">Hamısı birbaşa</string>
+    <string name="widget_load_mbps_out">Mbps çıxış</string>
+    <string name="widget_load_chart">Son altı saatda bant genişliyi</string>
+    <string name="widget_load_transcode">Transkodlama</string>
+    <string name="widget_load_transcode_hw">Transkodlama · %1$d HW</string>
+    <string name="widget_load_direct">Birbaşa</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Son əlavə edilənlər</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">bu gün %d</item>
+        <item quantity="other">bu gün %d</item>
+    </plurals>
+    <string name="widget_recent_empty">Hələ yeni heç nə yoxdur</string>
+    <string name="widget_recent_empty_sub">Yeni başlıqlar burada görünür</string>
+
+    <string name="widget_upcoming_title">Gələcək</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">bu həftə %d</item>
+        <item quantity="other">bu həftə %d</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Heç nə planlaşdırılmayıb</string>
+    <string name="widget_upcoming_empty_sub">Sonarr və Radarr buraxılışları burada görünür</string>
+    <string name="widget_upcoming_downloaded">Endirilib</string>
+    <string name="widget_today">Bu gün</string>
+    <string name="widget_today_at">Bu gün %1$s</string>
+    <string name="widget_tomorrow">Sabah</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d ilişib</item>
+        <item quantity="other">%d ilişib</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktiv</item>
+        <item quantity="other">%d aktiv</item>
+    </plurals>
+    <string name="widget_downloads_empty">Heç nə endirilmir</string>
+    <string name="widget_downloads_empty_sub">Aktiv endirmələr burada görünür</string>
+    <string name="widget_downloads_stalled_label">İlişib</string>
+
+    <string name="widget_preview_live">2 canlı</string>
+    <string name="widget_preview_transcoding">1 transkodlanır</string>
+    <string name="widget_preview_today">bu gün 3</string>
+    <string name="widget_preview_this_week">bu həftə 4</string>
+    <string name="widget_preview_pending">2 gözləyir</string>
+    <string name="widget_preview_active">2 aktiv</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serial · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serial · 2022</string>
+    <string name="widget_preview_today_time">Bu gün 21:00</string>
+    <string name="widget_preview_friday">Cü</string>
+    <string name="widget_preview_movie_release">Film premyerası</string>
+</resources>

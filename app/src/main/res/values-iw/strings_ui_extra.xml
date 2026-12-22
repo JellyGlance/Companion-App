@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">אחסון</string>
+    <string name="widget_storage_description">מקום פנוי בדיסק וכמה זמן עד שיתמלא</string>
+    <string name="widget_storage_title">אחסון</string>
+    <string name="widget_storage_free_pct">%1$d%% פנוי</string>
+    <string name="widget_storage_free_of">פנויים מתוך %1$s</string>
+    <string name="widget_storage_empty">אין עדיין נתוני דיסק</string>
+    <string name="widget_storage_empty_sub">הם יופיעו אחרי הבדיקה הבאה, בחשבונות מחוברים</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% פנוי</string>
+    <string name="widget_preview_storage_of">פנויים מתוך 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">מעט מקום בדיסק</string>
+    <string name="settings_low_space_desc">כשהמקום הפנוי יורד מתחת ל-%1$d%%, או כשהדיסק יתמלא בתוך חודש</string>
+    <string name="storage_alert_title">נותרו רק %1$s פנויים (%2$d%%)</string>
+    <string name="storage_alert_text">מתוך %1$s בסך הכול. הגיע הזמן לפנות מקום.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">יתמלא בעוד יום בערך בקצב הנוכחי</item>
+        <item quantity="two">יתמלא בעוד יומיים בערך בקצב הנוכחי</item>
+        <item quantity="other">יתמלא בעוד כ-%d ימים בקצב הנוכחי</item>
+    </plurals>
+    <string name="storage_alert_headline">המקום בדיסק אוזל</string>
+    <string name="storage_alert_caption">אחסון</string>
+    <string name="storage_free_of">%1$s פנויים מתוך %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">פתיחת הפרופיל של %1$s</string>
+    <string name="profile_watching_now">צופה עכשיו</string>
+    <string name="profile_this_week">השבוע</string>
+    <string name="profile_devices">מכשירים</string>
+    <string name="profile_most_watched">הנצפים ביותר</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">לפי הצפייה האחרונה</item>
+        <item quantity="two">לפי שתי הצפיות האחרונות</item>
+        <item quantity="other">לפי %d הצפיות האחרונות</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">ייצוא הכול ללוח השנה</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">בוצעה פעולה</string>
+    <string name="history_kind_storage">מעט מקום בדיסק</string>
+</resources>

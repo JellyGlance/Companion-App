@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Ma este</string>
+    <string name="widget_tonight_description">Mi kerül adásba ma, és mi került fel éjfél óta</string>
+    <string name="widget_tonight_title">Ma este</string>
+    <string name="widget_tonight_airing">Ma adásban</string>
+    <string name="widget_tonight_added">Ma hozzáadva</string>
+    <string name="widget_tonight_waiting">Még nincs letöltve</string>
+    <string name="widget_tonight_empty">Ma este nincs újdonság</string>
+    <string name="widget_tonight_empty_sub">Ma semmi sem kerül adásba, és még semmi nem került fel</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d kész</item>
+        <item quantity="other">%d kész</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 kész</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">A szerver nem érhető el ekkortól: %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Naptár</string>
+    <string name="stats_tab_compare">Ez a hét</string>
+    <string name="stats_tab_gaps">Hiányzó epizódok</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Előző hónap</string>
+    <string name="calendar_next_month">Következő hónap</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d nap lejátszással</item>
+        <item quantity="other">%d nap lejátszással</item>
+    </plurals>
+    <string name="calendar_no_plays">Ezen a napon nem volt lejátszás.</string>
+    <string name="calendar_too_far">Ez a nap túl régi ahhoz, hogy minden lejátszás listázható legyen. A fenti összesítések így is számolnak vele.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Az elmúlt hét nap, a mai nappal együtt, az azt megelőző héttel szemben.</string>
+    <string name="compare_last_week">Múlt hét: %1$s</string>
+    <string name="compare_new">Új</string>
+    <string name="compare_this_week">Ez a hét</string>
+    <string name="compare_top_viewers">Legaktívabb nézők</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Minden évad ellenőrzése…</string>
+    <string name="gaps_none">Nincs hiányzó epizód. Minden évad teljes.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d sorozatból hiányzik %2$d epizód</item>
+        <item quantity="other">%1$d sorozatból hiányzik %2$d epizód</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Összevetve ezzel: %1$s. A keresés megkéri, hogy keresse meg a hiányzó epizódokat.</string>
+    <string name="gaps_sonarr_off">A Sonarr nincs csatlakoztatva, így a hiányokat az epizódszámozásból állapítjuk meg.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d epizód hiányzik</item>
+        <item quantity="other">%d epizód hiányzik</item>
+    </plurals>
+    <string name="gaps_season">%1$d. évad</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">Hiányzók keresése</string>
+    <string name="gaps_searching">Kérés a Sonarrnak…</string>
+    <string name="gaps_search_started">A Sonarr keres</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Gyorsműveletek szerkesztése</string>
+    <string name="quick_edit_title">Gyorsműveletek</string>
+    <string name="quick_empty">Nincs kiválasztott művelet. Koppints a ceruzára a hozzáadáshoz.</string>
+    <string name="quick_scan_libraries">Könyvtárak vizsgálata</string>
+    <string name="quick_scan_started">Könyvtárvizsgálat elindítva</string>
+    <string name="quick_open_streams">Streamek megnyitása</string>
+    <string name="quick_pinned_jobs">Kitűzött Jellyfin-feladatok</string>
+    <string name="quick_pin_hint">Tűzz ki bármely feladatot itt: Rendszergazda &gt; Jellyfin ütemezett feladatok, és megjelenik itt.</string>
+    <string name="quick_save">Mentés</string>
+    <string name="quick_pin_job">%1$s kitűzése a gyorsműveletekhez</string>
+    <string name="quick_unpin_job">%1$s levétele a gyorsműveletekből</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Mentett keresések</string>
+    <string name="search_recent">Legutóbbiak</string>
+    <string name="search_clear_recent">Törlés</string>
+    <string name="search_forget">%1$s eltávolítása a legutóbbi keresésekből</string>
+    <string name="search_unsave">%1$s eltávolítása a mentett keresésekből</string>
+    <string name="search_save_this">Keresés mentése</string>
+    <string name="search_unsave_this">Eltávolítás a mentett keresésekből</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Csak olvasható mód</string>
+    <string name="readonly_title">Csak olvasható mód</string>
+    <string name="readonly_desc">Nézd, de ne nyúlj hozzá: elrejti a jóváhagyás, leállítás, üzenet és rendszergazdai műveleteket, és megpróbáláskor elutasítja őket. A kikapcsolás a képernyőzárat kéri, ha a telefonon van ilyen.</string>
+    <string name="readonly_on">Csak olvasható</string>
+    <string name="readonly_unlock_title">Csak olvasható mód kikapcsolása</string>
+    <string name="readonly_unlock_sub">Erősítsd meg, hogy te vagy</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Diagnosztika megosztása</string>
+    <string name="diagnostics_building">Kapcsolat tesztelése…</string>
+</resources>

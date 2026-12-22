@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Romanian -->
+<resources>
+    <string name="requests_back">Înapoi</string>
+    <string name="requests_clear">Șterge</string>
+    <string name="requests_cancel">Anulează</string>
+    <string name="requests_close">Închide</string>
+    <string name="requests_done">Gata</string>
+    <string name="requests_all">Toate</string>
+    <string name="requests_kind_series">Serial</string>
+    <string name="requests_kind_movie">Film</string>
+    <string name="requests_request">Solicită</string>
+    <string name="requests_someone">cineva</string>
+    <string name="requests_error">eroare</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Solicitat de %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Deschide în bibliotecă</string>
+    <string name="requests_request_number">Solicitarea #%1$s</string>
+    <string name="requests_request_number_lower">solicitarea #%1$s</string>
+    <string name="requests_something_wrong">Ceva nu a mers bine</string>
+    <string name="requests_action_failed">Eșuat</string>
+
+    <string name="requests_status_pending">În așteptare</string>
+    <string name="requests_status_approved">Aprobat</string>
+    <string name="requests_status_failed">Eșuat</string>
+    <string name="requests_status_declined">Respins</string>
+    <string name="requests_status_in_progress">În curs</string>
+    <string name="requests_status_processing">Se procesează</string>
+    <string name="requests_status_partial">Parțial</string>
+    <string name="requests_status_requested">Solicitat</string>
+
+    <string name="discover_badge_in_library">În bibliotecă</string>
+    <string name="discover_badge_partly_in_library">Parțial în bibliotecă</string>
+
+    <string name="requests_approved_title">%1$s aprobat</string>
+    <string name="requests_declined_title">%1$s respins</string>
+    <string name="requests_retrying_title">Se reîncearcă %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d aprobată</item>
+        <item quantity="few">%d aprobate</item>
+        <item quantity="other">%d de aprobate</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d respinsă</item>
+        <item quantity="few">%d respinse</item>
+        <item quantity="other">%d de respinse</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d reîncercată</item>
+        <item quantity="few">%d reîncercate</item>
+        <item quantity="other">%d de reîncercate</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">Aprobate: %1$d, eșuate: %2$d</string>
+    <string name="requests_bulk_declined_partial">Respinse: %1$d, eșuate: %2$d</string>
+    <string name="requests_bulk_retried_partial">Reîncercate: %1$d, eșuate: %2$d</string>
+
+    <string name="requests_tab_discover">Descoperă</string>
+    <string name="requests_total">Total</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance nu trimite titlurile solicitărilor către cheile API, așa că mai jos este ultima %d solicitare după număr. Deschide pagina web pentru lista completă.</item>
+        <item quantity="few">JellyGlance nu trimite titlurile solicitărilor către cheile API, așa că mai jos sunt ultimele %d solicitări după număr. Deschide pagina web pentru lista completă.</item>
+        <item quantity="other">JellyGlance nu trimite titlurile solicitărilor către cheile API, așa că mai jos sunt ultimele %d de solicitări după număr. Deschide pagina web pentru lista completă.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Deschide solicitările în JellyGlance</string>
+    <string name="requests_latest">ULTIMELE SOLICITĂRI</string>
+    <string name="requests_none">Nicio solicitare</string>
+    <string name="requests_none_pending">Nicio solicitare în așteptare</string>
+    <string name="requests_none_approved">Nicio solicitare aprobată</string>
+    <string name="requests_none_available">Nicio solicitare disponibilă</string>
+    <string name="requests_none_failed">Nicio solicitare eșuată</string>
+    <string name="requests_none_declined">Nicio solicitare respinsă</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d selectată</item>
+        <item quantity="few">%d selectate</item>
+        <item quantity="other">%d de selectate</item>
+    </plurals>
+    <string name="requests_select_all_count">Toate (%1$d)</string>
+    <string name="requests_approve_count">Aprobă %1$d</string>
+    <string name="requests_retry_count">Reîncearcă %1$d</string>
+    <string name="requests_only_pending_hint">Doar solicitările în așteptare pot fi aprobate sau respinse și doar cele eșuate pot fi reîncercate.</string>
+    <string name="requests_pending_approval">Așteaptă aprobare</string>
+    <string name="requests_needs_attention">Necesită atenție</string>
+    <string name="requests_synced">Sincronizat %1$s</string>
+    <string name="requests_read_only">conexiune doar în citire</string>
+    <string name="requests_approve_all_count">Aprobă toate (%1$d)</string>
+    <string name="requests_cancel_select">Anulează selecția</string>
+    <string name="requests_select">Selectează</string>
+    <string name="requests_rules">Reguli</string>
+    <string name="requests_issues">Probleme</string>
+    <string name="requests_search_hint">Caută titluri sau persoane</string>
+    <string name="requests_everyone">Toată lumea</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Cele mai noi</string>
+    <string name="requests_sort_oldest">Cele mai vechi</string>
+    <string name="requests_sort_title">Titlu</string>
+    <string name="requests_sort_requester">Solicitant</string>
+    <string name="requests_sort_status">Stare</string>
+    <string name="requests_none_yet">Încă nicio solicitare</string>
+    <string name="requests_no_matches">Nimic nu corespunde acestor filtre</string>
+    <string name="requests_select_for_details">Selectează o solicitare pentru a vedea detaliile.</string>
+    <string name="requests_confirm_approve_one">Aprobi %1$s?</string>
+    <string name="requests_confirm_decline_one">Respingi %1$s?</string>
+    <string name="requests_confirm_retry_one">Reîncerci %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Aprobi %d solicitare?</item>
+        <item quantity="few">Aprobi %d solicitări?</item>
+        <item quantity="other">Aprobi %d de solicitări?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Respingi %d solicitare?</item>
+        <item quantity="few">Respingi %d solicitări?</item>
+        <item quantity="other">Respingi %d de solicitări?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Reîncerci %d solicitare?</item>
+        <item quantity="few">Reîncerci %d solicitări?</item>
+        <item quantity="other">Reîncerci %d de solicitări?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…și încă %d</item>
+        <item quantity="few">…și încă %d</item>
+        <item quantity="other">…și încă %d</item>
+    </plurals>
+    <string name="requests_decline_note">Solicitările respinse sunt eliminate din coada Seerr.</string>
+    <string name="requests_progress">Progres</string>
+    <string name="requests_in_jellyfin">În Jellyfin: %1$s</string>
+    <string name="requests_edit">Editează</string>
+    <string name="requests_open_in">Deschide în %1$s</string>
+    <string name="requests_choose">Alege…</string>
+
+    <string name="requests_edit_title">Editează solicitarea</string>
+    <string name="requests_service_server">Server %1$s</string>
+    <string name="requests_server">Server</string>
+    <string name="requests_option_default">%1$s (implicit)</string>
+    <string name="requests_quality_profile">Profil de calitate</string>
+    <string name="requests_root_folder">Dosar rădăcină</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s liber</string>
+    <string name="requests_language_profile">Profil de limbă</string>
+    <string name="requests_tags">Etichete</string>
+    <string name="requests_updated_in">Solicitare actualizată în %1$s</string>
+    <string name="requests_saving">Se salvează…</string>
+
+    <string name="requests_rules_title">Reguli pentru solicitări</string>
+    <string name="requests_saved">Salvat</string>
+    <string name="requests_rule_limit">Limitează solicitările</string>
+    <string name="requests_rule_limit_about">Stabilește câte filme și seriale poate solicita fiecare persoană.</string>
+    <string name="requests_rule_series">Seriale</string>
+    <string name="requests_rule_exempt">Administratorii sunt exceptați</string>
+    <string name="requests_rule_exempt_about">Proprietarii și administratorii pot solicita oricând.</string>
+    <string name="requests_rule_auto_all">Aprobă automat totul</string>
+    <string name="requests_rule_auto_all_about">Solicitările noi sar peste coada de aprobare.</string>
+    <string name="requests_rule_as_seerr">Solicită ca utilizator Seerr</string>
+    <string name="requests_rule_as_seerr_about">Trimite solicitările din contul Seerr al fiecărei persoane, dacă există.</string>
+    <string name="requests_usage_period">Utilizare în această perioadă</string>
+    <string name="requests_usage_line">%1$d/%2$d filme · %3$d/%4$d seriale</string>
+    <string name="requests_per_person">Per persoană</string>
+    <string name="requests_person_usage">%1$d filme, %2$d seriale în această perioadă</string>
+    <string name="requests_person_none">Nimic solicitat în această perioadă</string>
+    <string name="requests_limit_label">Limită: %1$s</string>
+    <string name="requests_auto_approve_label">Aprobare automată: %1$s</string>
+    <string name="requests_mode_default">Implicit</string>
+    <string name="requests_mode_custom">Personalizat</string>
+    <string name="requests_mode_unlimited">Fără limită</string>
+    <string name="requests_mode_always">Mereu</string>
+    <string name="requests_mode_never">Niciodată</string>
+    <string name="requests_suffix_movies">filme</string>
+    <string name="requests_suffix_series">seriale</string>
+    <string name="requests_suffix_per">la</string>
+    <string name="requests_suffix_days">zile</string>
+    <string name="requests_smart_routing_note">Rutarea inteligentă rămâne neschimbată; o poți modifica în JellyGlance pe web.</string>
+
+    <string name="requests_load_failed">Nu s-au putut încărca solicitările</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Aprobi toate cele %d?</item>
+        <item quantity="few">Aprobi toate cele %d?</item>
+        <item quantity="other">Aprobi toate cele %d?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Nimic în așteptare.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">%d solicitare aprobată.</item>
+        <item quantity="few">%d solicitări aprobate.</item>
+        <item quantity="other">%d de solicitări aprobate.</item>
+    </plurals>
+    <string name="requests_approved_partial">Aprobate: %1$d, eșuate: %2$d.</string>
+    <string name="requests_approve_failed">Nu s-a putut aproba: %1$s</string>
+    <string name="requests_approve_all">Aprobă toate</string>
+
+    <string name="share_sign_in">Conectează-te la JellyGlance pentru a solicita titluri.</string>
+    <string name="share_shared_title">Titlu partajat</string>
+    <string name="share_year">Anul %1$s</string>
+    <string name="share_edit_hint">Editează și caută dacă nu e corect</string>
+    <string name="share_looking_up">Se caută…</string>
+    <string name="share_nothing_found">Nu s-a găsit nimic. Încearcă un titlu mai scurt.</string>
+
+    <string name="discover_search_hint">Caută filme și seriale</string>
+    <string name="discover_nothing_found">Nu s-a găsit nimic pentru „%1$s”</string>
+    <string name="discover_see_all">Vezi tot</string>
+
+    <string name="search_failed">Căutarea a eșuat</string>
+    <string name="search_hint">Caută titluri, persoane, setări</string>
+    <string name="search_intro">Găsește un film sau un serial (din bibliotecă sau de solicitat), o persoană sau orice ecran ori setare din aplicație.</string>
+    <string name="search_in_app">În aplicație</string>
+    <string name="search_people">Persoane</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d redare</item>
+        <item quantity="few">%d redări</item>
+        <item quantity="other">%d de redări</item>
+    </plurals>
+    <string name="search_searching">Se caută…</string>
+    <string name="search_in_library">În biblioteca ta</string>
+    <string name="search_titles_failed">Nu s-au putut căuta titluri: %1$s</string>
+    <string name="search_nothing_found">Nu s-a găsit nimic pentru „%1$s”.</string>
+
+    <string name="search_place_statistics_about">Redări, rezumat, harta gusturilor, dispozitive</string>
+    <string name="search_place_timeline_about">Tot ce s-a întâmplat, pe zile</string>
+    <string name="search_place_transcodes">Transcodări</string>
+    <string name="search_place_transcodes_about">Ce se transcodează și de ce</string>
+    <string name="search_place_recent_about">Noutăți în bibliotecă</string>
+    <string name="search_place_libraries_about">Toate bibliotecile Jellyfin</string>
+    <string name="search_place_users_about">Persoane, redări și timp de vizionare</string>
+    <string name="search_place_upcoming">Lansări viitoare</string>
+    <string name="search_place_upcoming_about">Calendar Sonarr / Radarr și lipsuri</string>
+    <string name="search_place_issues_about">Probleme ale serverului care necesită atenție</string>
+    <string name="search_place_rules_about">Limite și aprobare automată</string>
+    <string name="search_place_repair">Centru de reparații</string>
+    <string name="search_place_repair_about">Imagini lipsă, seriale goale, sarcini eșuate</string>
+    <string name="search_place_reported">Probleme raportate</string>
+    <string name="search_place_reported_about">Probleme Seerr de rezolvat</string>
+    <string name="search_place_tasks">Sarcini server</string>
+    <string name="search_place_tasks_about">Sincronizări, copii de rezervă și reîmprospătări</string>
+    <string name="search_place_jobs">Sarcini programate Jellyfin</string>
+    <string name="search_place_jobs_about">Scanare bibliotecă, metadate, curățare</string>
+    <string name="search_place_downloads_about">Clienți de descărcare și coadă</string>
+    <string name="search_place_backups_about">Copiere de rezervă și restaurare</string>
+    <string name="search_place_webhooks_about">Notificări trimise</string>
+    <string name="search_place_keys">Chei API</string>
+    <string name="search_place_keys_about">Creează și revocă chei</string>
+    <string name="search_place_logs">Jurnale sarcini</string>
+    <string name="search_place_logs_about">Ce au făcut sincronizările și sarcinile</string>
+    <string name="search_place_appearance">Setări: Aspect</string>
+    <string name="search_place_appearance_about">Temă și culori</string>
+    <string name="search_place_notifications">Setări: Notificări</string>
+    <string name="search_place_notifications_about">Alerte, streamuri, solicitări</string>
+    <string name="search_place_home">Setări: Aspect ecran principal</string>
+    <string name="search_place_home_about">Alege ce afișează ecranul principal</string>
+    <string name="search_place_security">Setări: Confidențialitate și securitate</string>
+    <string name="search_place_security_about">Blocare aplicație, rapoarte de erori</string>
+    <string name="search_place_about">Setări: Despre</string>
+    <string name="search_place_about_about">Versiune, actualizări, linkuri</string>
+</resources>

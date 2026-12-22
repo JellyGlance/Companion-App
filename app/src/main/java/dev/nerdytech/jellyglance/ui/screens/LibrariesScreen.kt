@@ -66,6 +66,9 @@ import dev.nerdytech.jellyglance.data.Models
 import dev.nerdytech.jellyglance.ui.AppViewModel
 import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.LocalBrand
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -80,7 +83,7 @@ fun LibrariesScreen(vm: AppViewModel, openLibrary: (String, String, Int) -> Unit
             .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
     }
     Scaffold(topBar = {
-        TopAppBar(title = { Text("Libraries") }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+        TopAppBar(title = { Text(stringResource(R.string.libraries)) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back)) } })
     }) { pad ->
         LazyColumn(
             contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -109,9 +112,10 @@ fun LibrariesScreen(vm: AppViewModel, openLibrary: (String, String, Int) -> Unit
                             Text(
                                 listOfNotNull(
                                     when (l.type) {
-                                        "tvshows" -> "${Fields.fmtNum(l.synced.toDouble())} shows · ${Fields.fmtNum(l.episodes.toDouble())} episodes"
-                                        "music" -> "${Fields.fmtNum(l.synced.toDouble())} items"
-                                        else -> "${Fields.fmtNum(l.synced.toDouble())} titles"
+                                        "tvshows" -> pluralStringResource(R.plurals.library_shows_count, l.synced, Fields.fmtNum(l.synced.toDouble())) + " · " +
+                                            pluralStringResource(R.plurals.library_episodes_count, l.episodes, Fields.fmtNum(l.episodes.toDouble()))
+                                        "music" -> pluralStringResource(R.plurals.library_items_count, l.synced, Fields.fmtNum(l.synced.toDouble()))
+                                        else -> pluralStringResource(R.plurals.library_titles_count, l.synced, Fields.fmtNum(l.synced.toDouble()))
                                     },
                                     l.sizeLabel.takeIf { it.isNotBlank() },
                                 ).joinToString(" · "),
@@ -119,8 +123,8 @@ fun LibrariesScreen(vm: AppViewModel, openLibrary: (String, String, Int) -> Unit
                             )
                             Text(
                                 listOfNotNull(
-                                    l.playSeconds.takeIf { it > 0 }?.let { "${Fields.fmtDuration(it)} watched" },
-                                    l.lastPlayed.takeIf { it.isNotBlank() }?.let { "last: $it" },
+                                    l.playSeconds.takeIf { it > 0 }?.let { stringResource(R.string.library_time_watched, Fields.fmtDuration(it)) },
+                                    l.lastPlayed.takeIf { it.isNotBlank() }?.let { stringResource(R.string.library_last_played, it) },
                                 ).joinToString(" · "),
                                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis,
                             )
@@ -132,11 +136,11 @@ fun LibrariesScreen(vm: AppViewModel, openLibrary: (String, String, Int) -> Unit
                 var open by remember { mutableStateOf(false) }
                 Column(col) {
                     androidx.compose.material3.TextButton(onClick = { open = !open }) {
-                        Text(if (open) "Hide ${empty.size} empty libraries" else "Show ${empty.size} libraries with nothing synced")
+                        Text(if (open) pluralStringResource(R.plurals.library_hide_empty, empty.size, empty.size) else pluralStringResource(R.plurals.library_show_empty, empty.size, empty.size))
                     }
                     if (open) {
                         Text(
-                            "JellyGlance has no titles stored for these. They may have been removed from Jellyfin, or never synced.",
+                            stringResource(R.string.library_empty_explain),
                             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
                         )
@@ -146,7 +150,7 @@ fun LibrariesScreen(vm: AppViewModel, openLibrary: (String, String, Int) -> Unit
                                 verticalAlignment = Alignment.CenterVertically,
                             ) {
                                 Text(l.name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-                                Text("Jellyfin last reported ${Fields.fmtNum(l.items.toDouble())}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text(stringResource(R.string.library_last_reported, Fields.fmtNum(l.items.toDouble())), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }
@@ -156,7 +160,10 @@ fun LibrariesScreen(vm: AppViewModel, openLibrary: (String, String, Int) -> Unit
     }
 }
 
-private val SORTS = listOf("Date" to "Recently added", "Title" to "Title", "Views" to "Most played", "WatchTime" to "Watch time", "Size" to "Size")
+private val SORTS = listOf(
+    "Date" to R.string.recently_added, "Title" to R.string.library_sort_title, "Views" to R.string.library_sort_most_played,
+    "WatchTime" to R.string.library_sort_watch_time, "Size" to R.string.library_sort_size,
+)
 
 /** One library as a searchable, sortable poster grid. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -185,7 +192,7 @@ fun LibraryScreen(vm: AppViewModel, libraryId: String, name: String, expected: I
     LaunchedEffect(sort, query, reload) { if (query.isNotEmpty()) delay(400); load(true) }
 
     Scaffold(topBar = {
-        TopAppBar(title = { Text(name) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+        TopAppBar(title = { Text(name) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back)) } })
     }) { pad ->
         LazyVerticalGrid(
             columns = GridCells.Adaptive(104.dp), contentPadding = PaddingValues(16.dp),
@@ -195,13 +202,13 @@ fun LibraryScreen(vm: AppViewModel, libraryId: String, name: String, expected: I
             item(span = { GridItemSpan(maxLineSpan) }) {
                 Column {
                     OutlinedTextField(
-                        value = query, onValueChange = { query = it }, singleLine = true, placeholder = { Text("Search $name") },
+                        value = query, onValueChange = { query = it }, singleLine = true, placeholder = { Text(stringResource(R.string.library_search_in, name)) },
                         leadingIcon = { Icon(Icons.Rounded.Search, null) },
-                        trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { query = "" }) { Icon(Icons.Rounded.Clear, "Clear") } },
+                        trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { query = "" }) { Icon(Icons.Rounded.Clear, stringResource(R.string.library_clear)) } },
                         shape = RoundedCornerShape(16.dp), modifier = Modifier.fillMaxWidth(),
                     )
                     Row(Modifier.horizontalScroll(rememberScrollState()).padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        SORTS.forEach { (k, label) -> FilterChip(selected = sort == k, onClick = { sort = k }, label = { Text(label) }) }
+                        SORTS.forEach { (k, label) -> FilterChip(selected = sort == k, onClick = { sort = k }, label = { Text(stringResource(label)) }) }
                     }
                     error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
                 }
@@ -213,7 +220,7 @@ fun LibraryScreen(vm: AppViewModel, libraryId: String, name: String, expected: I
                     Text(e.name, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text(
                         when (sort) {
-                            "Views" -> "${e.plays} play${if (e.plays == 1) "" else "s"}"
+                            "Views" -> pluralStringResource(R.plurals.library_plays_count, e.plays, e.plays)
                             "WatchTime" -> Fields.fmtDuration(e.playSeconds)
                             "Size" -> if (e.size > 0) Fields.fmtBytes(e.size) else "–"
                             "Date" -> e.added?.let { Fields.formatString(it) } ?: ""
@@ -229,7 +236,7 @@ fun LibraryScreen(vm: AppViewModel, libraryId: String, name: String, expected: I
             } else if (items.isEmpty() && !loading && query.isBlank() && expected > 0) item(span = { GridItemSpan(maxLineSpan) }) {
                 NotSynced(vm, name, expected) { vm.library.forget(libraryId); reload++ }
             } else if (items.isEmpty() && !loading) item(span = { GridItemSpan(maxLineSpan) }) {
-                Text(if (query.isBlank()) "This library is empty" else "Nothing matches \"$query\"", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(16.dp))
+                Text(if (query.isBlank()) stringResource(R.string.library_is_empty) else stringResource(R.string.library_no_matches, query), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(16.dp))
             }
         }
     }
@@ -238,6 +245,7 @@ fun LibraryScreen(vm: AppViewModel, libraryId: String, name: String, expected: I
 /** Jellyfin reports items but JellyGlance's database has none under this library: offer a full sync. */
 @Composable
 private fun NotSynced(vm: AppViewModel, name: String, expected: Int, onReload: () -> Unit) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     var state by remember { mutableStateOf<String?>(null) }
     val scope = androidx.compose.runtime.rememberCoroutineScope()
     Card(
@@ -245,25 +253,24 @@ private fun NotSynced(vm: AppViewModel, name: String, expected: Int, onReload: (
         modifier = Modifier.fillMaxWidth(),
     ) {
         Column(Modifier.padding(16.dp)) {
-            Text("Nothing stored for this library", style = MaterialTheme.typography.titleSmall)
+            Text(stringResource(R.string.library_nothing_stored), style = MaterialTheme.typography.titleSmall)
             Spacer(Modifier.height(6.dp))
             Text(
-                "Jellyfin last reported ${Fields.fmtNum(expected.toDouble())} items in $name, but JellyGlance has none stored under it. " +
-                    "If the library still exists in Jellyfin, a full sync brings it back; if it was removed, there's nothing to show.",
+                pluralStringResource(R.plurals.library_not_synced_explain, expected, Fields.fmtNum(expected.toDouble()), name),
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Spacer(Modifier.height(12.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 androidx.compose.material3.Button(onClick = {
-                    state = "Starting…"
+                    state = ctx.getString(R.string.library_starting)
                     scope.launch {
                         state = runCatching { vm.library.startTask("JellyfinSync") }.fold(
-                            { "Full sync started. It can take several minutes; reload when it finishes." },
-                            { e -> (e as? ApiException)?.detail?.ifBlank { null } ?: "Couldn't start the sync: ${e.message}" },
+                            { ctx.getString(R.string.library_sync_started) },
+                            { e -> (e as? ApiException)?.detail?.ifBlank { null } ?: ctx.getString(R.string.library_sync_failed, e.message.orEmpty()) },
                         )
                     }
-                }) { Text("Run full sync") }
-                androidx.compose.material3.OutlinedButton(onClick = onReload) { Text("Reload") }
+                }) { Text(stringResource(R.string.library_run_full_sync)) }
+                androidx.compose.material3.OutlinedButton(onClick = onReload) { Text(stringResource(R.string.library_reload)) }
             }
             state?.let { Spacer(Modifier.height(8.dp)); Text(it, style = MaterialTheme.typography.bodySmall) }
         }

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Tárhely</string>
+    <string name="widget_storage_description">Szabad lemezterület, és mennyi idő múlva telik meg</string>
+    <string name="widget_storage_title">Tárhely</string>
+    <string name="widget_storage_free_pct">%1$d%% szabad</string>
+    <string name="widget_storage_free_of">szabad / %1$s</string>
+    <string name="widget_storage_empty">Még nincsenek lemezadatok</string>
+    <string name="widget_storage_empty_sub">A következő ellenőrzés után jelennek meg, bejelentkezett fiókoknál</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% szabad</string>
+    <string name="widget_preview_storage_of">szabad / 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Kevés lemezterület</string>
+    <string name="settings_low_space_desc">Ha a szabad hely %1$d%% alá csökken, vagy egy hónapon belül megtelik</string>
+    <string name="storage_alert_title">Csak %1$s szabad (%2$d%%)</string>
+    <string name="storage_alert_text">Összesen %1$s. Ideje helyet felszabadítani.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">A jelenlegi ütemben kb. %d nap múlva megtelik</item>
+        <item quantity="other">A jelenlegi ütemben kb. %d nap múlva megtelik</item>
+    </plurals>
+    <string name="storage_alert_headline">Fogy a lemezterület</string>
+    <string name="storage_alert_caption">Tárhely</string>
+    <string name="storage_free_of">%1$s szabad / %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s profiljának megnyitása</string>
+    <string name="profile_watching_now">Most nézi</string>
+    <string name="profile_this_week">Ezen a héten</string>
+    <string name="profile_devices">Eszközök</string>
+    <string name="profile_most_watched">Legtöbbet nézett</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Az utolsó lejátszása alapján</item>
+        <item quantity="other">Az utolsó %d lejátszása alapján</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Összes exportálása a naptárba</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Intézkedés történt</string>
+    <string name="history_kind_storage">Kevés lemezterület</string>
+</resources>

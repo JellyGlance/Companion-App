@@ -53,35 +53,40 @@ import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.Good
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 
 /** Places in the app you can jump to by name. */
-private data class Place(val title: String, val about: String, val route: String, val admin: Boolean = false)
+private data class Place(@androidx.annotation.StringRes val title: Int, @androidx.annotation.StringRes val about: Int, val route: String, val admin: Boolean = false)
 
 private val PLACES = listOf(
-    Place("Statistics", "Plays, recap, taste map, devices", "statistics"),
-    Place("Timeline", "Everything that happened, by day", "timeline"),
-    Place("Transcodes", "What's being transcoded and why", "transcodes"),
-    Place("Recently added", "New in the library", "recent"),
-    Place("Libraries", "Every Jellyfin library", "libraries"),
-    Place("Users", "People, plays and watch time", "users"),
-    Place("Upcoming releases", "Sonarr / Radarr calendar and missing", "upcoming"),
-    Place("Issues", "Server problems that need attention", "issues"),
-    Place("Request rules", "Limits and auto-approve", "request-rules", admin = true),
-    Place("Repair hub", "Missing artwork, empty series, failed tasks", "admin/repair", admin = true),
-    Place("Reported issues", "Seerr issues to resolve", "admin/issues", admin = true),
-    Place("Server tasks", "Syncs, backups and refreshes", "admin/tasks", admin = true),
-    Place("Jellyfin scheduled tasks", "Library scan, metadata, cleanup", "admin/jobs", admin = true),
-    Place("Downloads", "Download clients and queue", "admin/downloads", admin = true),
-    Place("Backups", "Back up and restore", "admin/backups", admin = true),
-    Place("Webhooks", "Outgoing notifications", "admin/webhooks", admin = true),
-    Place("API keys", "Create and revoke keys", "admin/keys", admin = true),
-    Place("Task logs", "What syncs and tasks did", "admin/logs", admin = true),
-    Place("Settings: Appearance", "Theme and colours", "settings/appearance"),
-    Place("Settings: Notifications", "Alerts, streams, requests", "settings/notifications"),
-    Place("Settings: Home layout", "Choose what Home shows", "settings/home"),
-    Place("Settings: Privacy & security", "App lock, crash reports", "settings/security"),
-    Place("Settings: About", "Version, updates, links", "settings/about"),
+    Place(R.string.statistics, R.string.search_place_statistics_about, "statistics"),
+    Place(R.string.timeline, R.string.search_place_timeline_about, "timeline"),
+    Place(R.string.search_place_transcodes, R.string.search_place_transcodes_about, "transcodes"),
+    Place(R.string.recently_added, R.string.search_place_recent_about, "recent"),
+    Place(R.string.libraries, R.string.search_place_libraries_about, "libraries"),
+    Place(R.string.users, R.string.search_place_users_about, "users"),
+    Place(R.string.search_place_upcoming, R.string.search_place_upcoming_about, "upcoming"),
+    Place(R.string.requests_issues, R.string.search_place_issues_about, "issues"),
+    Place(R.string.requests_rules_title, R.string.search_place_rules_about, "request-rules", admin = true),
+    Place(R.string.search_place_repair, R.string.search_place_repair_about, "admin/repair", admin = true),
+    Place(R.string.search_place_reported, R.string.search_place_reported_about, "admin/issues", admin = true),
+    Place(R.string.search_place_tasks, R.string.search_place_tasks_about, "admin/tasks", admin = true),
+    Place(R.string.search_place_jobs, R.string.search_place_jobs_about, "admin/jobs", admin = true),
+    Place(R.string.downloads, R.string.search_place_downloads_about, "admin/downloads", admin = true),
+    Place(R.string.backups, R.string.search_place_backups_about, "admin/backups", admin = true),
+    Place(R.string.webhooks, R.string.search_place_webhooks_about, "admin/webhooks", admin = true),
+    Place(R.string.search_place_keys, R.string.search_place_keys_about, "admin/keys", admin = true),
+    Place(R.string.search_place_logs, R.string.search_place_logs_about, "admin/logs", admin = true),
+    Place(R.string.search_place_appearance, R.string.search_place_appearance_about, "settings/appearance"),
+    Place(R.string.search_place_notifications, R.string.search_place_notifications_about, "settings/notifications"),
+    Place(R.string.search_place_home, R.string.search_place_home_about, "settings/home"),
+    Place(R.string.search_place_security, R.string.search_place_security_about, "settings/security"),
+    Place(R.string.search_place_about, R.string.search_place_about_about, "settings/about"),
 )
+
 
 /**
  * One search for everything: titles (in your library, or to request), people, and the app's
@@ -95,6 +100,7 @@ fun SearchScreen(
 ) {
     val settings by vm.settings.collectAsStateWithLifecycle()
     val isAdmin = settings.signedIn && settings.access.adminTools
+    val ctx = LocalContext.current
     var query by rememberSaveable { mutableStateOf("") }
     var titles by remember { mutableStateOf<List<MediaItem>?>(emptyList()) }
     // A failed title search is shown as such (with Retry), never as "Nothing found".
@@ -118,11 +124,11 @@ fun SearchScreen(
             throw e  // a newer query replaced this one; it reports its own result
         } catch (e: Exception) {
             titles = emptyList()
-            searchError = (e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: e.message ?: "Search failed"
+            searchError = (e as? dev.nerdytech.jellyglance.data.ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: e.message ?: ctx.getString(R.string.search_failed)
         }
     }
     people = if (q.length < 2) emptyList() else everyone.orEmpty().filter { it.name.contains(q, true) }.take(6)
-    val places = if (q.isEmpty()) emptyList() else PLACES.filter { (isAdmin || !it.admin) && (it.title.contains(q, true) || it.about.contains(q, true)) }
+    val places = if (q.isEmpty()) emptyList() else PLACES.filter { (isAdmin || !it.admin) && (ctx.getString(it.title).contains(q, true) || ctx.getString(it.about).contains(q, true)) }
     // Seerr's search knows what's in Jellyfin but doesn't always say which item it is.
     val owned = { m: MediaItem -> m.jellyfinItemId != null || m.inLibrary || m.availability.startsWith("Partially", true) }
     val inLibrary = titles.orEmpty().filter(owned)
@@ -141,13 +147,20 @@ fun SearchScreen(
             title = {
                 OutlinedTextField(
                     query, { query = it }, singleLine = true, shape = RoundedCornerShape(16.dp),
-                    placeholder = { Text("Search titles, people, settings") },
+                    placeholder = { Text(stringResource(R.string.search_hint)) },
                     leadingIcon = { Icon(Icons.Rounded.Search, null) },
-                    trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { query = "" }) { Icon(Icons.Rounded.Close, "Clear") } },
+                    trailingIcon = {
+                        if (query.isNotEmpty()) Row {
+                            if (q.length >= 2) SaveSearchButton(vm.searchHistory, q)
+                            IconButton(onClick = { query = "" }) { Icon(Icons.Rounded.Close, stringResource(R.string.requests_clear)) }
+                        }
+                    },
+                    keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(imeAction = androidx.compose.ui.text.input.ImeAction.Search),
+                    keyboardActions = androidx.compose.foundation.text.KeyboardActions(onSearch = { vm.searchHistory.record(q) }),
                     modifier = Modifier.fillMaxWidth().padding(end = 12.dp).focusRequester(focus),
                 )
             },
-            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } },
+            navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.requests_back)) } },
         )
     }) { pad ->
         LazyColumn(
@@ -158,50 +171,51 @@ fun SearchScreen(
             val col = Modifier.widthIn(max = 720.dp).fillMaxWidth()
             if (q.length < 2) item {
                 Text(
-                    "Find a movie or series (in your library or to request), a person, or any screen or setting in the app.",
+                    stringResource(R.string.search_intro),
                     style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 8.dp),
                 )
             }
+            if (q.length < 2) item { SearchHistoryChips(vm.searchHistory, col) { query = it } }
             if (places.isNotEmpty()) {
-                item { Header("In the app", col) }
-                items(places, key = { "p" + it.route }) { p -> Row(col.clip(RoundedCornerShape(12.dp)).clickable { openRoute(p.route) }.padding(vertical = 10.dp, horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                item { Header(stringResource(R.string.search_in_app), col) }
+                items(places, key = { "p" + it.route }) { p -> Row(col.clip(RoundedCornerShape(12.dp)).clickable { vm.searchHistory.record(q); openRoute(p.route) }.padding(vertical = 10.dp, horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
-                        Text(p.title, style = MaterialTheme.typography.bodyLarge)
-                        Text(p.about, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(stringResource(p.title), style = MaterialTheme.typography.bodyLarge)
+                        Text(stringResource(p.about), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null)
                 } }
             }
             if (people.isNotEmpty()) {
-                item { Header("People", col) }
-                items(people, key = { "u" + it.id }) { u -> Row(col.clip(RoundedCornerShape(12.dp)).clickable { openUser(u) }.padding(vertical = 8.dp, horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                item { Header(stringResource(R.string.search_people), col) }
+                items(people, key = { "u" + it.id }) { u -> Row(col.clip(RoundedCornerShape(12.dp)).clickable { vm.searchHistory.record(q); openUser(u) }.padding(vertical = 8.dp, horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                     Avatar(u.name, 34.dp, Models.userImageUrl(settings.baseUrl, u.id))
                     Spacer(Modifier.width(12.dp))
                     Column(Modifier.weight(1f)) {
                         Text(u.name, style = MaterialTheme.typography.bodyLarge)
-                        Text("${u.plays} plays", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(pluralStringResource(R.plurals.search_plays, u.plays, u.plays), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 } }
             }
-            if (titles == null) item { JellyLoading(Modifier.padding(24.dp), "Searching…", 56.dp) }
+            if (titles == null) item { JellyLoading(Modifier.padding(24.dp), stringResource(R.string.search_searching), 56.dp) }
             if (inLibrary.isNotEmpty()) {
-                item { Header("In your library", col) }
-                items(inLibrary, key = { "l" + it.mediaType + it.mediaId }) { m -> TitleRow(m, col) { openOwned(m) } }
+                item { Header(stringResource(R.string.search_in_library), col) }
+                items(inLibrary, key = { "l" + it.mediaType + it.mediaId }) { m -> TitleRow(m, col) { vm.searchHistory.record(q); openOwned(m) } }
             }
             if (toRequest.isNotEmpty() && settings.signedIn) {
-                item { Header("Request", col) }
-                items(toRequest.take(15), key = { "r" + it.mediaType + it.mediaId }) { m -> TitleRow(m, col) { openMedia(m) } }
+                item { Header(stringResource(R.string.requests_request), col) }
+                items(toRequest.take(15), key = { "r" + it.mediaType + it.mediaId }) { m -> TitleRow(m, col) { vm.searchHistory.record(q); openMedia(m) } }
             }
             searchError?.let { err ->
                 item {
                     Row(col.padding(top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Text("Couldn't search titles: $err", color = MaterialTheme.colorScheme.error, modifier = Modifier.weight(1f))
-                        androidx.compose.material3.TextButton(onClick = { retry++ }) { Text("Retry") }
+                        Text(stringResource(R.string.search_titles_failed, err), color = MaterialTheme.colorScheme.error, modifier = Modifier.weight(1f))
+                        androidx.compose.material3.TextButton(onClick = { retry++ }) { Text(stringResource(R.string.retry)) }
                     }
                 }
             }
             if (q.length >= 2 && searchError == null && titles?.isEmpty() == true && people.isEmpty() && places.isEmpty()) item {
-                Text("Nothing found for “$q”.", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 12.dp))
+                Text(stringResource(R.string.search_nothing_found, q), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 12.dp))
             }
         }
     }
@@ -219,8 +233,8 @@ private fun TitleRow(m: MediaItem, modifier: Modifier, onClick: () -> Unit) {
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
             Text(m.title + if (m.year.isNotBlank()) " (${m.year})" else "", style = MaterialTheme.typography.bodyLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(if (m.mediaType == "tv") "Series" else "Movie", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(requestsKindText(m.mediaType == "tv"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        m.badge?.let { Pill(it, if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
+        m.badge?.let { Pill(discoverBadgeText(it), if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
     }
 }

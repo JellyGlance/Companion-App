@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hungarian -->
+<resources>
+    <string name="channel_alerts_name">Szerverriasztások</string>
+    <string name="channel_alerts_description">Sikertelen állapotellenőrzések, elakadt letöltések és nyitott problémák</string>
+    <string name="channel_streams_name">Új streamek</string>
+    <string name="channel_streams_description">Valaki lejátszást indított a Jellyfinen</string>
+    <string name="channel_requests_name">Új kérések</string>
+    <string name="channel_requests_description">Valaki filmet vagy sorozatot kért (Jóváhagyás / Elutasítás az értesítésből)</string>
+    <string name="channel_updates_name">Alkalmazásfrissítések</string>
+    <string name="channel_updates_description">Megjelent a JellyGlance Companion új verziója</string>
+    <string name="channel_transcodes_name">Átkódolások</string>
+    <string name="channel_transcodes_description">Egy stream elkezdte átalakítani a videót, ami terheli a szervert</string>
+    <string name="channel_episodes_name">Új epizódok</string>
+    <string name="channel_episodes_description">Egy követett sorozatod új epizódja megnézhető</string>
+    <string name="channel_digest_name">Napi összefoglaló</string>
+    <string name="channel_digest_description">Esti összefoglaló a nap lejátszásairól és új címeiről</string>
+    <string name="channel_instant_name">Azonnali riasztások</string>
+    <string name="channel_instant_description">Akkor látható, amikor a JellyGlance élő kapcsolatot tart fenn az azonnali riasztásokhoz</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d további</item>
+        <item quantity="other">+%d további</item>
+    </plurals>
+    <string name="notif_error_fallback">hiba</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d stream fut</item>
+        <item quantity="other">%d stream fut</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s abbahagyta a nézést</string>
+    <string name="notif_stream_paused">Szüneteltetve</string>
+    <string name="notif_stream_on_device">eszköz: %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s · %2$s</string>
+    <string name="notif_stream_follow_live">Követés élőben</string>
+    <string name="notif_stream_message">Üzenet</string>
+    <string name="notif_stream_message_to">Üzenet neki: %1$s</string>
+    <string name="notif_stream_stop">Leállítás</string>
+    <string name="notif_stream_stop_failed">Nem sikerült leállítani: %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Nem sikerült üzenetet küldeni neki: %1$s: %2$s</string>
+    <string name="notif_stream_stopping">%1$s leállítása %2$s számára</string>
+    <string name="notif_stream_message_sent">Üzenet elküldve neki: %1$s</string>
+
+    <string name="notif_follow_live">Követés élőben</string>
+    <string name="notif_follow_stop">Követés leállítása</string>
+
+    <string name="notif_request_series">Sorozat</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d új kérés</item>
+        <item quantity="other">%d új kérés</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Mind a(z) %d jóváhagyása</item>
+        <item quantity="other">Mind a(z) %d jóváhagyása</item>
+    </plurals>
+    <string name="notif_request_by">Kérte: %1$s</string>
+    <string name="notif_request_someone">valaki</string>
+    <string name="notif_request_approve">Jóváhagyás</string>
+    <string name="notif_request_decline">Elutasítás</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d kérés jóváhagyva</item>
+        <item quantity="other">%d kérés jóváhagyva</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d jóváhagyva, %2$d sikertelen</string>
+    <string name="notif_request_approve_failed">Nem sikerült jóváhagyni: %1$s</string>
+    <string name="notif_request_approved">Jóváhagyva: %1$s</string>
+    <string name="notif_request_declined">Elutasítva: %1$s</string>
+    <string name="notif_request_approve_title_failed">Nem sikerült jóváhagyni: %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Nem sikerült elutasítani: %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d kérés megnézhető</item>
+        <item quantity="other">%d kérés megnézhető</item>
+    </plurals>
+    <string name="notif_ready_status">Megnézhető</string>
+
+    <string name="notif_transcode_original">Eredeti</string>
+    <string name="notif_transcode_lower">alacsonyabb minőség</string>
+    <string name="notif_transcode_why">Ok: %1$s</string>
+    <string name="notif_transcode_hardware">Hardver: %1$s</string>
+    <string name="notif_transcode_software">Szoftveres átkódolás (CPU)</string>
+    <string name="notif_transcode_4k">4K átkódolás</string>
+    <string name="notif_transcode_headline">Átkódolás</string>
+    <string name="notif_transcode_title_4k">4K átkódolás: %1$s</string>
+    <string name="notif_transcode_title">Átkódolás: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d ó %2$d p</string>
+    <string name="notif_digest_minutes">%1$d p</string>
+    <string name="notif_digest_watched_by">Nézte: %1$s</string>
+    <string name="notif_digest_watched">%1$s nézés</string>
+    <string name="notif_digest_most_watched">Legnézettebb: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Legnézettebb: %1$s (%2$d lejátszás)</item>
+        <item quantity="other">Legnézettebb: %1$s (%2$d lejátszás)</item>
+    </plurals>
+    <string name="notif_digest_new">Új: %1$s</string>
+    <string name="notif_digest_this_week">Ezen a héten: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Ezen a héten: %1$s · legaktívabb néző: %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d lejátszás</item>
+        <item quantity="other">%d lejátszás</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d új cím</item>
+        <item quantity="other">%d új cím</item>
+    </plurals>
+    <string name="notif_digest_title">Ma: %1$s</string>
+    <string name="notif_digest_quiet">Csendes nap</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">Ma %d lejátszás</item>
+        <item quantity="other">Ma %d lejátszás</item>
+    </plurals>
+    <string name="notif_digest_caption">A napod a JellyGlance-en · %1$s</string>
+
+    <string name="notif_week_total">Összesen %1$s nézés</string>
+    <string name="notif_week_top">Top: %1$s</string>
+    <string name="notif_week_added">Hozzáadva: %1$s</string>
+    <string name="notif_week_busiest">Legforgalmasabb nap: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d lejátszás</item>
+        <item quantity="other">%d lejátszás</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d új</item>
+        <item quantity="other">%d új</item>
+    </plurals>
+    <string name="notif_week_title">A heted: %1$s</string>
+    <string name="notif_week_quiet">Csendes hét</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d lejátszás ezen a héten</item>
+        <item quantity="other">%d lejátszás ezen a héten</item>
+    </plurals>
+    <string name="notif_week_caption">A heted a JellyGlance-en</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d új epizód</item>
+        <item quantity="other">%d új epizód</item>
+    </plurals>
+    <string name="notif_episode_new">Új epizód · %1$s</string>
+
+    <string name="notif_session_sign_in">Bejelentkezés</string>
+    <string name="notif_session_soon_title">Hamarosan lejár a bejelentkezésed</string>
+    <string name="notif_session_soon_text">Jelentkezz be újra, hogy a riasztások, widgetek és Jóváhagyás gombok továbbra is működjenek.</string>
+    <string name="notif_session_soon_headline">Hamarosan lejár a bejelentkezés</string>
+    <string name="notif_session_ends_at">lejár: %1$s</string>
+    <string name="notif_session_soon_row_stop">A riasztások, widgetek és Jóváhagyás gombok a lejáratkor leállnak</string>
+    <string name="notif_session_soon_row_renew">Jelentkezz be újra most, hogy minden működjön tovább</string>
+    <string name="notif_session_out_title">Kijelentkeztettünk</string>
+    <string name="notif_session_out_text">A riasztások, widgetek és Jóváhagyás gombok szünetelnek, amíg újra be nem jelentkezel.</string>
+    <string name="notif_session_out_headline">Kijelentkezve</string>
+    <string name="notif_session_ended">a munkamenet lejárt</string>
+    <string name="notif_session_out_row_paused">A riasztások, widgetek és Jóváhagyás gombok szünetelnek</string>
+    <string name="notif_session_out_row_tap">Koppints a Bejelentkezésre a folytatáshoz</string>
+
+    <string name="notif_update_action">Frissítés</string>
+    <string name="notif_update_skip">Verzió kihagyása</string>
+    <string name="notif_update_title">Frissítés érhető el</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · neked %2$s van</string>
+    <string name="notif_update_caption">JellyGlance Companion frissítés</string>
+
+    <string name="notif_problems_health">%1$s: sikertelen állapotellenőrzés</string>
+    <string name="notif_problems_offline">A JellyGlance nem érhető el</string>
+    <string name="notif_problems_open">Irányítópult megnyitása</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d dolog figyelmet igényel</item>
+        <item quantity="other">%d dolog figyelmet igényel</item>
+    </plurals>
+    <string name="notif_problems_tap">Koppints az irányítópult megnyitásához</string>
+    <string name="notif_problems_headline">Figyelmet igényel</string>
+    <string name="notif_problems_caption">A JellyGlance szervereden</string>
+
+    <string name="notif_instant_title">Az azonnali riasztások be vannak kapcsolva</string>
+    <string name="notif_instant_text">Új streamek és kérések figyelése</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Mind a(z) %d jóváhagyása</item>
+        <item quantity="other">Mind a(z) %d jóváhagyása</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">%d függő kérés jóváhagyása</item>
+        <item quantity="other">Mind a(z) %d függő kérés jóváhagyása</item>
+    </plurals>
+
+    <string name="widget_refresh">Frissítés</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">Rendben</string>
+    <string name="widget_problem">Probléma</string>
+    <string name="widget_streams">Streamek</string>
+    <string name="widget_downloads">Letöltések</string>
+    <string name="widget_requests">Kérések</string>
+    <string name="widget_series">Sorozat</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Nem frissíthető: %1$s</string>
+    <string name="widget_nothing_playing">Nincs lejátszás</string>
+
+    <string name="widget_now_playing">Most megy</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d élő</item>
+        <item quantity="other">%d élő</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Semmi sem megy</string>
+    <string name="widget_nothing_is_playing_sub">A streamek itt jelennek meg, amint elindulnak</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d függőben</item>
+        <item quantity="other">%d függőben</item>
+    </plurals>
+    <string name="widget_admins_only">Csak adminoknak</string>
+    <string name="widget_admins_only_sub">Jelentkezz be JellyGlance adminként az itteni jóváhagyáshoz</string>
+    <string name="widget_caught_up">Minden kész</string>
+    <string name="widget_caught_up_sub">Nincs várakozó kérés</string>
+    <string name="widget_someone">Valaki</string>
+    <string name="widget_approve">Jóváhagyás</string>
+    <string name="widget_decline">Elutasítás</string>
+    <string name="widget_the_request">a kérés</string>
+
+    <string name="widget_load_title">Szerverterhelés</string>
+    <string name="widget_load_idle">Tétlen</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d átkódolás</item>
+        <item quantity="other">%d átkódolás</item>
+    </plurals>
+    <string name="widget_load_all_direct">Mind közvetlen</string>
+    <string name="widget_load_mbps_out">Mbps kimenő</string>
+    <string name="widget_load_chart">Sávszélesség az elmúlt hat órában</string>
+    <string name="widget_load_transcode">Átkódolás</string>
+    <string name="widget_load_transcode_hw">Átkódolás · %1$d HW</string>
+    <string name="widget_load_direct">Közvetlen</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Nemrég hozzáadva</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d ma</item>
+        <item quantity="other">%d ma</item>
+    </plurals>
+    <string name="widget_recent_empty">Még nincs újdonság</string>
+    <string name="widget_recent_empty_sub">Az új címek itt jelennek meg</string>
+
+    <string name="widget_upcoming_title">Hamarosan</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d ezen a héten</item>
+        <item quantity="other">%d ezen a héten</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nincs ütemezett</string>
+    <string name="widget_upcoming_empty_sub">A Sonarr és Radarr megjelenései itt látszanak</string>
+    <string name="widget_upcoming_downloaded">Letöltve</string>
+    <string name="widget_today">Ma</string>
+    <string name="widget_today_at">Ma %1$s</string>
+    <string name="widget_tomorrow">Holnap</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d elakadt</item>
+        <item quantity="other">%d elakadt</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktív</item>
+        <item quantity="other">%d aktív</item>
+    </plurals>
+    <string name="widget_downloads_empty">Nincs letöltés</string>
+    <string name="widget_downloads_empty_sub">Az aktív letöltések itt jelennek meg</string>
+    <string name="widget_downloads_stalled_label">Elakadt</string>
+
+    <string name="widget_preview_live">2 élő</string>
+    <string name="widget_preview_transcoding">1 átkódolás</string>
+    <string name="widget_preview_today">3 ma</string>
+    <string name="widget_preview_this_week">4 ezen a héten</string>
+    <string name="widget_preview_pending">2 függőben</string>
+    <string name="widget_preview_active">2 aktív</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Sorozat · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Sorozat · 2022</string>
+    <string name="widget_preview_today_time">Ma 21:00</string>
+    <string name="widget_preview_friday">P</string>
+    <string name="widget_preview_movie_release">Filmbemutató</string>
+</resources>

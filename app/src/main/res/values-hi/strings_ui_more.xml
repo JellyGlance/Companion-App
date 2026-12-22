@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">आज रात</string>
+    <string name="widget_tonight_description">आज क्या प्रसारित हो रहा है और आधी रात से क्या जोड़ा गया</string>
+    <string name="widget_tonight_title">आज रात</string>
+    <string name="widget_tonight_airing">आज प्रसारित</string>
+    <string name="widget_tonight_added">आज जोड़े गए</string>
+    <string name="widget_tonight_waiting">अभी डाउनलोड नहीं हुआ</string>
+    <string name="widget_tonight_empty">आज रात कुछ नया नहीं</string>
+    <string name="widget_tonight_empty_sub">आज कुछ प्रसारित नहीं हो रहा और अभी तक कुछ नहीं जोड़ा गया</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d तैयार</item>
+        <item quantity="other">%d तैयार</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 तैयार</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">%1$s से सर्वर तक पहुँच नहीं</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">कैलेंडर</string>
+    <string name="stats_tab_compare">इस हफ़्ते</string>
+    <string name="stats_tab_gaps">गायब एपिसोड</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">पिछला महीना</string>
+    <string name="calendar_next_month">अगला महीना</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d दिन जिसमें प्ले हुए</item>
+        <item quantity="other">%d दिन जिनमें प्ले हुए</item>
+    </plurals>
+    <string name="calendar_no_plays">इस दिन कुछ भी नहीं चलाया गया।</string>
+    <string name="calendar_too_far">यह दिन बहुत पुराना है, इसलिए हर प्ले की सूची नहीं दिखाई जा सकती। ऊपर के कुल योग में यह फिर भी गिना जाता है।</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">पिछले सात दिन, आज सहित, उससे पहले के सात दिनों की तुलना में।</string>
+    <string name="compare_last_week">पिछला हफ़्ता: %1$s</string>
+    <string name="compare_new">नया</string>
+    <string name="compare_this_week">इस हफ़्ते</string>
+    <string name="compare_top_viewers">शीर्ष दर्शक</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">हर सीज़न जाँचा जा रहा है…</string>
+    <string name="gaps_none">कोई एपिसोड गायब नहीं। हर सीज़न पूरा है।</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d सीरीज़ में %2$d एपिसोड गायब हैं</item>
+        <item quantity="other">%1$d सीरीज़ में %2$d एपिसोड गायब हैं</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$s से मिलान किया गया। खोजें दबाने पर वह गायब एपिसोड ढूँढेगा।</string>
+    <string name="gaps_sonarr_off">Sonarr कनेक्ट नहीं है, इसलिए कमियाँ एपिसोड नंबरिंग से पता की जाती हैं।</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d एपिसोड गायब</item>
+        <item quantity="other">%d एपिसोड गायब</item>
+    </plurals>
+    <string name="gaps_season">सीज़न %1$d</string>
+    <string name="gaps_have_of">%2$d में से %1$d</string>
+    <string name="gaps_search">गायब एपिसोड खोजें</string>
+    <string name="gaps_searching">Sonarr से पूछा जा रहा है…</string>
+    <string name="gaps_search_started">Sonarr खोज रहा है</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">झटपट कार्रवाइयाँ बदलें</string>
+    <string name="quick_edit_title">झटपट कार्रवाइयाँ</string>
+    <string name="quick_empty">कोई कार्रवाई नहीं चुनी गई। जोड़ने के लिए पेंसिल पर टैप करें।</string>
+    <string name="quick_scan_libraries">लाइब्रेरी स्कैन करें</string>
+    <string name="quick_scan_started">लाइब्रेरी स्कैन शुरू हुआ</string>
+    <string name="quick_open_streams">स्ट्रीम खोलें</string>
+    <string name="quick_pinned_jobs">पिन किए गए Jellyfin टास्क</string>
+    <string name="quick_pin_hint">एडमिन &gt; Jellyfin शेड्यूल्ड टास्क से कोई भी टास्क पिन करें, वह यहाँ जुड़ जाएगा।</string>
+    <string name="quick_save">सहेजें</string>
+    <string name="quick_pin_job">%1$s को झटपट कार्रवाइयों में पिन करें</string>
+    <string name="quick_unpin_job">%1$s को झटपट कार्रवाइयों से अनपिन करें</string>
+
+    <!-- Search history -->
+    <string name="search_saved">सहेजी गई खोजें</string>
+    <string name="search_recent">हाल की</string>
+    <string name="search_clear_recent">साफ़ करें</string>
+    <string name="search_forget">%1$s को हाल की खोजों से हटाएँ</string>
+    <string name="search_unsave">%1$s को सहेजी गई खोजों से हटाएँ</string>
+    <string name="search_save_this">यह खोज सहेजें</string>
+    <string name="search_unsave_this">सहेजी गई खोजों से हटाएँ</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">केवल-पढ़ने वाला मोड</string>
+    <string name="readonly_title">केवल-पढ़ने वाला मोड</string>
+    <string name="readonly_desc">देखें पर छुएँ नहीं: स्वीकृति, रोकने, संदेश और एडमिन कार्रवाइयाँ छिपाता है, और कोशिश करने पर उन्हें मना करता है। इसे बंद करने पर स्क्रीन लॉक माँगा जाता है, अगर फ़ोन में है।</string>
+    <string name="readonly_on">केवल पढ़ने के लिए</string>
+    <string name="readonly_unlock_title">केवल-पढ़ने वाला मोड बंद करें</string>
+    <string name="readonly_unlock_sub">पुष्टि करें कि यह आप हैं</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">डायग्नॉस्टिक्स शेयर करें</string>
+    <string name="diagnostics_building">कनेक्शन जाँचा जा रहा है…</string>
+</resources>

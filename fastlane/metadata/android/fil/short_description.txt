@@ -1,0 +1,1 @@
+Ang Jellyfin server mo sa bulsa: stream, request, stats, alerto, widget.

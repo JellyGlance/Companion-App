@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Korean -->
+<resources>
+    <string name="streamctl_pause">일시정지</string>
+    <string name="streamctl_resume">재개</string>
+    <string name="streamctl_back_30">30초 뒤로</string>
+    <string name="streamctl_forward_30">30초 앞으로</string>
+    <string name="streamctl_seek">재생 위치</string>
+    <string name="streamctl_command_failed">플레이어가 명령을 받지 않았어요</string>
+    <string name="streamctl_more">옵션 더보기</string>
+    <string name="streamctl_message_all">모두에게 메시지</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">스트림 %1$d개</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device}, {time}은(는) 스트림마다 자동으로 채워져요.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">플레이어 %1$d개는 메시지를 표시할 수 없어 건너뜁니다.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">스트림 %1$d개에 보냄</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">%1$d개에 보냄 · 스트림 %2$d개는 받지 못함</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">메시지를 보내지 못했어요: %1$s</string>
+    <string name="streamctl_stop_all">모든 스트림 중지</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">시청 중인 모든 사용자의 스트림 %1$d개를 중지합니다.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">스트림 %1$d개 중지</item>
+    </plurals>
+    <string name="streamctl_unlock_title">본인 확인</string>
+    <string name="streamctl_unlock_subtitle">잠금 해제하여 모든 스트림 중지</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">스트림 %1$d개 중지됨</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">%1$d개 중지됨 · 스트림 %2$d개는 중지하지 못함</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">스트림을 중지하지 못했어요: %1$s</string>
+</resources>

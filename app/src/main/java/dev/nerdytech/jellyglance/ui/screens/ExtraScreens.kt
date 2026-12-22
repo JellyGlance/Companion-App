@@ -70,6 +70,9 @@ import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.Alert
 import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.ui.theme.LocalBrand
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 
 private fun errText(e: Throwable) = (e as? ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: e.message.orEmpty()
@@ -78,7 +81,7 @@ private fun errText(e: Throwable) = (e as? ApiException)?.let { it.detail.ifBlan
 @Composable
 private fun Page(title: String, onBack: () -> Unit, snackbar: SnackbarHostState? = null, content: @Composable (Modifier) -> Unit) {
     Scaffold(
-        topBar = { TopAppBar(title = { Text(title) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } }) },
+        topBar = { TopAppBar(title = { Text(title) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back)) } }) },
         snackbarHost = { snackbar?.let { SnackbarHost(it) } },
     ) { pad -> content(Modifier.fillMaxSize().padding(top = pad.calculateTopPadding())) }
 }
@@ -88,6 +91,7 @@ private fun Page(title: String, onBack: () -> Unit, snackbar: SnackbarHostState?
 fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBack: () -> Unit) {
     val snackbar = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     var data by remember { mutableStateOf<Tdarr?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     var reload by remember { mutableIntStateOf(0) }
@@ -102,7 +106,7 @@ fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
     fun act(label: String, block: suspend () -> Unit) = scope.launch {
         runCatching { block() }.onSuccess { snackbar.showSnackbar(label); reload++ }.onFailure { snackbar.showSnackbar(errText(it)) }
     }
-    Page("Active transcodes", onBack, snackbar) { mod ->
+    Page(stringResource(R.string.library_tdarr_title), onBack, snackbar) { mod ->
         LazyColumn(mod, contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             val col = Modifier.widthIn(max = 720.dp).fillMaxWidth()
             error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, modifier = col) } }
@@ -113,13 +117,13 @@ fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
                         Column(Modifier.padding(16.dp)) {
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Text("Tdarr ${d.version}", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
-                                Pill(if (d.connected) "Online" else "Offline", if (d.connected) Good else Alert)
+                                Pill(if (d.connected) stringResource(R.string.library_tdarr_online) else stringResource(R.string.library_tdarr_offline), if (d.connected) Good else Alert)
                             }
                             Spacer(Modifier.height(8.dp))
                             Row {
                                 listOf(
-                                    "Active" to d.active.size.toString(), "Queue" to Fields.fmtNum(d.queue.toDouble()),
-                                    "Processed" to Fields.fmtNum(d.processed.toDouble()), "Saved" to Fields.fmtBytes(d.savedBytes.coerceAtLeast(0.0)),
+                                    stringResource(R.string.library_tdarr_active) to d.active.size.toString(), stringResource(R.string.library_tdarr_queue) to Fields.fmtNum(d.queue.toDouble()),
+                                    stringResource(R.string.library_tdarr_processed) to Fields.fmtNum(d.processed.toDouble()), stringResource(R.string.library_tdarr_saved) to Fields.fmtBytes(d.savedBytes.coerceAtLeast(0.0)),
                                 ).forEach { (k, v) ->
                                     Column(Modifier.weight(1f)) {
                                         Text(v, style = MaterialTheme.typography.titleMedium)
@@ -127,13 +131,13 @@ fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
                                     }
                                 }
                             }
-                            if (d.errored > 0) Text("${d.errored} errored", color = Alert, style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(top = 6.dp))
+                            if (d.errored > 0) Text(pluralStringResource(R.plurals.library_tdarr_errored, d.errored, d.errored), color = Alert, style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(top = 6.dp))
                             d.nodes.forEach { n ->
                                 Row(Modifier.fillMaxWidth().padding(top = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                                    Text("Node ${n.name.ifBlank { n.id }}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
-                                    TextButton(onClick = { act(if (n.paused) "Node resumed" else "Node paused") { vm.extras.tdarrAction(if (n.paused) "resume" else "pause", nodeId = n.id) } }) {
+                                    Text(stringResource(R.string.library_tdarr_node, n.name.ifBlank { n.id }), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                                    TextButton(onClick = { act(ctx.getString(if (n.paused) R.string.library_tdarr_node_resumed else R.string.library_tdarr_node_paused)) { vm.extras.tdarrAction(if (n.paused) "resume" else "pause", nodeId = n.id) } }) {
                                         Icon(if (n.paused) Icons.Rounded.PlayArrow else Icons.Rounded.Pause, null, Modifier.size(18.dp))
-                                        Text(if (n.paused) " Resume" else " Pause")
+                                        Text(" " + if (n.paused) stringResource(R.string.issues_resume) else stringResource(R.string.issues_pause))
                                     }
                                 }
                             }
@@ -142,13 +146,16 @@ fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
                 }
                 item {
                     SingleChoiceSegmentedButtonRow(col) {
-                        listOf("Active ${d.active.size}", "Queued ${d.queued.size}", "History").forEachIndexed { i, l ->
+                        listOf(
+                            stringResource(R.string.library_tdarr_tab_active, d.active.size), stringResource(R.string.library_tdarr_tab_queued, d.queued.size),
+                            stringResource(R.string.library_tdarr_tab_history),
+                        ).forEachIndexed { i, l ->
                             SegmentedButton(selected = tab == i, onClick = { tab = i }, shape = SegmentedButtonDefaults.itemShape(i, 3)) { Text(l, maxLines = 1) }
                         }
                     }
                 }
                 val jobs = when (tab) { 0 -> d.active; 1 -> d.queued; else -> d.history }
-                if (jobs.isEmpty()) item { Text(if (tab == 0) "Nothing transcoding right now" else "Empty", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(16.dp)) }
+                if (jobs.isEmpty()) item { Text(if (tab == 0) stringResource(R.string.library_tdarr_nothing) else stringResource(R.string.detail_empty), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(16.dp)) }
                 items(jobs) { j ->
                     Card(col, shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
                         Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -156,11 +163,11 @@ fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
                                 Text(j.title, style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
                                 Text(listOf(j.workKind, j.status, j.from).filter { it.isNotBlank() }.joinToString(" · "), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 if (tab == 0) MiniProgress(j.progress / 100f, LocalBrand.current.primary, Modifier.padding(top = 6.dp))
-                                if (tab == 2 && j.savedBytes > 0) Text("Saved ${Fields.fmtBytes(j.savedBytes)} (${j.savedPercent.toInt()}%)", style = MaterialTheme.typography.labelSmall, color = Good)
+                                if (tab == 2 && j.savedBytes > 0) Text(stringResource(R.string.library_tdarr_job_saved, Fields.fmtBytes(j.savedBytes), j.savedPercent.toInt()), style = MaterialTheme.typography.labelSmall, color = Good)
                                 if (j.sizeBefore > 0 && tab != 2) Text(Fields.fmtBytes(j.sizeBefore), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 if (j.reason.isNotBlank()) Text(j.reason, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
-                            if (tab != 2) IconButton(onClick = { skip = j }) { Icon(Icons.Rounded.SkipNext, "Skip") }
+                            if (tab != 2) IconButton(onClick = { skip = j }) { Icon(Icons.Rounded.SkipNext, stringResource(R.string.library_tdarr_skip)) }
                         }
                     }
                 }
@@ -169,10 +176,10 @@ fun TranscodesScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
     }
     skip?.let { j ->
         AlertDialog(
-            onDismissRequest = { skip = null }, title = { Text("Skip this job?") },
-            text = { Text("Tdarr will ${if (j.nodeId.isNotBlank()) "cancel" else "skip"} \"${j.title}\".") },
-            confirmButton = { TextButton(onClick = { skip = null; act("Skipped") { vm.extras.tdarrAction("skip", j.nodeId, j.id, j.workKind) } }) { Text("Skip", color = Alert) } },
-            dismissButton = { TextButton(onClick = { skip = null }) { Text("Cancel") } },
+            onDismissRequest = { skip = null }, title = { Text(stringResource(R.string.library_tdarr_skip_title)) },
+            text = { Text(if (j.nodeId.isNotBlank()) stringResource(R.string.library_tdarr_will_cancel, j.title) else stringResource(R.string.library_tdarr_will_skip, j.title)) },
+            confirmButton = { TextButton(onClick = { skip = null; act(ctx.getString(R.string.library_tdarr_skipped)) { vm.extras.tdarrAction("skip", j.nodeId, j.id, j.workKind) } }) { Text(stringResource(R.string.library_tdarr_skip), color = Alert) } },
+            dismissButton = { TextButton(onClick = { skip = null }) { Text(stringResource(R.string.item_cancel)) } },
         )
     }
 }
@@ -184,7 +191,7 @@ fun RecentlyAddedScreen(vm: AppViewModel, openItem: (String, String) -> Unit, on
     var shelves by remember { mutableStateOf<List<Shelf>?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(Unit) { runCatching { vm.extras.shelves() }.onSuccess { shelves = it }.onFailure { error = errText(it) } }
-    Page("Recently added", onBack) { mod ->
+    Page(stringResource(R.string.recently_added), onBack) { mod ->
         LazyColumn(mod, contentPadding = PaddingValues(vertical = 12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, modifier = Modifier.padding(16.dp)) } }
             if (shelves == null && error == null) item { dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(32.dp)) }
@@ -224,7 +231,7 @@ fun TimelineScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBack:
         rows = null
         runCatching { vm.extras.timeline(user) }.onSuccess { rows = it }.onFailure { error = errText(it) }
     }
-    Page("Timeline", onBack) { mod ->
+    Page(stringResource(R.string.timeline), onBack) { mod ->
         LazyColumn(mod, contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             val col = Modifier.widthIn(max = 720.dp).fillMaxWidth()
             item {
@@ -234,7 +241,7 @@ fun TimelineScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBack:
             }
             error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, modifier = col) } }
             if (rows == null && error == null) item { dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(32.dp)) }
-            if (rows?.isEmpty() == true) item { Text("Nothing watched yet", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col) }
+            if (rows?.isEmpty() == true) item { Text(stringResource(R.string.library_nothing_watched), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col) }
             items(rows ?: emptyList()) { r ->
                 Card(col.clickable { if (r.itemId.isNotBlank()) openItem(r.itemId, r.title) }, shape = RoundedCornerShape(16.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
                     Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -242,7 +249,7 @@ fun TimelineScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBack:
                             Text(r.title, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
                             Text(
                                 listOfNotNull(
-                                    r.season.ifBlank { null }, r.episodes.takeIf { it > 0 }?.let { "$it episode${if (it == 1) "" else "s"}" },
+                                    r.season.ifBlank { null }, r.episodes.takeIf { it > 0 }?.let { pluralStringResource(R.plurals.item_episodes_count, it, it) },
                                     Fields.fmtDuration(r.seconds),
                                 ).joinToString(" · "),
                                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,

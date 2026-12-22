@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="requests_back">Πίσω</string>
+    <string name="requests_clear">Εκκαθάριση</string>
+    <string name="requests_cancel">Ακύρωση</string>
+    <string name="requests_close">Κλείσιμο</string>
+    <string name="requests_done">Τέλος</string>
+    <string name="requests_all">Όλα</string>
+    <string name="requests_kind_series">Σειρά</string>
+    <string name="requests_kind_movie">Ταινία</string>
+    <string name="requests_request">Αίτημα</string>
+    <string name="requests_someone">κάποιος</string>
+    <string name="requests_error">σφάλμα</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Αίτημα από %1$s</string>
+    <string name="requests_runtime_min">%1$d λεπ.</string>
+    <string name="requests_open_in_library">Άνοιγμα στη βιβλιοθήκη</string>
+    <string name="requests_request_number">Αίτημα #%1$s</string>
+    <string name="requests_request_number_lower">αίτημα #%1$s</string>
+    <string name="requests_something_wrong">Κάτι πήγε στραβά</string>
+    <string name="requests_action_failed">Απέτυχε</string>
+
+    <string name="requests_status_pending">Σε αναμονή</string>
+    <string name="requests_status_approved">Εγκρίθηκε</string>
+    <string name="requests_status_failed">Απέτυχε</string>
+    <string name="requests_status_declined">Απορρίφθηκε</string>
+    <string name="requests_status_in_progress">Σε εξέλιξη</string>
+    <string name="requests_status_processing">Σε επεξεργασία</string>
+    <string name="requests_status_partial">Μερικώς</string>
+    <string name="requests_status_requested">Ζητήθηκε</string>
+
+    <string name="discover_badge_in_library">Στη βιβλιοθήκη</string>
+    <string name="discover_badge_partly_in_library">Μερικώς στη βιβλιοθήκη</string>
+
+    <string name="requests_approved_title">Εγκρίθηκε: %1$s</string>
+    <string name="requests_declined_title">Απορρίφθηκε: %1$s</string>
+    <string name="requests_retrying_title">Νέα προσπάθεια: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d εγκρίθηκε</item>
+        <item quantity="other">%d εγκρίθηκαν</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d απορρίφθηκε</item>
+        <item quantity="other">%d απορρίφθηκαν</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d ξαναδοκιμάστηκε</item>
+        <item quantity="other">%d ξαναδοκιμάστηκαν</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d εγκρίθηκαν, %2$d απέτυχαν</string>
+    <string name="requests_bulk_declined_partial">%1$d απορρίφθηκαν, %2$d απέτυχαν</string>
+    <string name="requests_bulk_retried_partial">%1$d ξαναδοκιμάστηκαν, %2$d απέτυχαν</string>
+
+    <string name="requests_tab_discover">Ανακάλυψη</string>
+    <string name="requests_total">Σύνολο</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">Το JellyGlance δεν στέλνει τίτλους αιτημάτων σε κλειδιά API, οπότε παρακάτω είναι το πιο πρόσφατο %d κατά αριθμό. Άνοιξε τη σελίδα web για την πλήρη λίστα.</item>
+        <item quantity="other">Το JellyGlance δεν στέλνει τίτλους αιτημάτων σε κλειδιά API, οπότε παρακάτω είναι τα %d πιο πρόσφατα κατά αριθμό. Άνοιξε τη σελίδα web για την πλήρη λίστα.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Άνοιγμα αιτημάτων στο JellyGlance</string>
+    <string name="requests_latest">ΠΡΟΣΦΑΤΑ ΑΙΤΗΜΑΤΑ</string>
+    <string name="requests_none">Κανένα αίτημα</string>
+    <string name="requests_none_pending">Κανένα αίτημα σε αναμονή</string>
+    <string name="requests_none_approved">Κανένα εγκεκριμένο αίτημα</string>
+    <string name="requests_none_available">Κανένα διαθέσιμο αίτημα</string>
+    <string name="requests_none_failed">Κανένα αποτυχημένο αίτημα</string>
+    <string name="requests_none_declined">Κανένα απορριφθέν αίτημα</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d επιλεγμένο</item>
+        <item quantity="other">%d επιλεγμένα</item>
+    </plurals>
+    <string name="requests_select_all_count">Όλα (%1$d)</string>
+    <string name="requests_approve_count">Έγκριση %1$d</string>
+    <string name="requests_retry_count">Επανάληψη %1$d</string>
+    <string name="requests_only_pending_hint">Μόνο τα αιτήματα σε αναμονή μπορούν να εγκριθούν ή να απορριφθούν, και μόνο τα αποτυχημένα να ξαναδοκιμαστούν.</string>
+    <string name="requests_pending_approval">Αναμονή έγκρισης</string>
+    <string name="requests_needs_attention">Χρειάζεται προσοχή</string>
+    <string name="requests_synced">Συγχρονίστηκε %1$s</string>
+    <string name="requests_read_only">σύνδεση μόνο ανάγνωσης</string>
+    <string name="requests_approve_all_count">Έγκριση όλων (%1$d)</string>
+    <string name="requests_cancel_select">Ακύρωση επιλογής</string>
+    <string name="requests_select">Επιλογή</string>
+    <string name="requests_rules">Κανόνες</string>
+    <string name="requests_issues">Προβλήματα</string>
+    <string name="requests_search_hint">Αναζήτηση τίτλων ή ατόμων</string>
+    <string name="requests_everyone">Όλοι</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Νεότερα</string>
+    <string name="requests_sort_oldest">Παλαιότερα</string>
+    <string name="requests_sort_title">Τίτλος</string>
+    <string name="requests_sort_requester">Αιτών</string>
+    <string name="requests_sort_status">Κατάσταση</string>
+    <string name="requests_none_yet">Δεν υπάρχουν αιτήματα ακόμα</string>
+    <string name="requests_no_matches">Τίποτα δεν ταιριάζει με αυτά τα φίλτρα</string>
+    <string name="requests_select_for_details">Επίλεξε ένα αίτημα για να δεις λεπτομέρειες.</string>
+    <string name="requests_confirm_approve_one">Έγκριση του %1$s;</string>
+    <string name="requests_confirm_decline_one">Απόρριψη του %1$s;</string>
+    <string name="requests_confirm_retry_one">Νέα προσπάθεια για %1$s;</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Έγκριση %d αιτήματος;</item>
+        <item quantity="other">Έγκριση %d αιτημάτων;</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Απόρριψη %d αιτήματος;</item>
+        <item quantity="other">Απόρριψη %d αιτημάτων;</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Νέα προσπάθεια για %d αίτημα;</item>
+        <item quantity="other">Νέα προσπάθεια για %d αιτήματα;</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…και %d ακόμα</item>
+        <item quantity="other">…και %d ακόμα</item>
+    </plurals>
+    <string name="requests_decline_note">Τα απορριφθέντα αιτήματα αφαιρούνται από την ουρά στο Seerr.</string>
+    <string name="requests_progress">Πρόοδος</string>
+    <string name="requests_in_jellyfin">Στο Jellyfin: %1$s</string>
+    <string name="requests_edit">Επεξεργασία</string>
+    <string name="requests_open_in">Άνοιγμα στο %1$s</string>
+    <string name="requests_choose">Επιλογή…</string>
+
+    <string name="requests_edit_title">Επεξεργασία αιτήματος</string>
+    <string name="requests_service_server">Διακομιστής %1$s</string>
+    <string name="requests_server">Διακομιστής</string>
+    <string name="requests_option_default">%1$s (προεπιλογή)</string>
+    <string name="requests_quality_profile">Προφίλ ποιότητας</string>
+    <string name="requests_root_folder">Ριζικός φάκελος</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s ελεύθερα</string>
+    <string name="requests_language_profile">Προφίλ γλώσσας</string>
+    <string name="requests_tags">Ετικέτες</string>
+    <string name="requests_updated_in">Το αίτημα ενημερώθηκε στο %1$s</string>
+    <string name="requests_saving">Αποθήκευση…</string>
+
+    <string name="requests_rules_title">Κανόνες αιτημάτων</string>
+    <string name="requests_saved">Αποθηκεύτηκε</string>
+    <string name="requests_rule_limit">Όριο αιτημάτων</string>
+    <string name="requests_rule_limit_about">Όρισε πόσες ταινίες και σειρές μπορεί να ζητήσει κάθε άτομο.</string>
+    <string name="requests_rule_series">Σειρές</string>
+    <string name="requests_rule_exempt">Οι διαχειριστές εξαιρούνται</string>
+    <string name="requests_rule_exempt_about">Οι ιδιοκτήτες και οι διαχειριστές μπορούν πάντα να κάνουν αιτήματα.</string>
+    <string name="requests_rule_auto_all">Αυτόματη έγκριση όλων</string>
+    <string name="requests_rule_auto_all_about">Τα νέα αιτήματα παρακάμπτουν την ουρά έγκρισης.</string>
+    <string name="requests_rule_as_seerr">Αίτημα ως χρήστης του Seerr</string>
+    <string name="requests_rule_as_seerr_about">Αποστολή αιτημάτων με τον λογαριασμό Seerr κάθε ατόμου, όταν υπάρχει.</string>
+    <string name="requests_usage_period">Χρήση αυτής της περιόδου</string>
+    <string name="requests_usage_line">%1$d/%2$d ταινίες · %3$d/%4$d σειρές</string>
+    <string name="requests_per_person">Ανά άτομο</string>
+    <string name="requests_person_usage">%1$d ταινίες, %2$d σειρές αυτή την περίοδο</string>
+    <string name="requests_person_none">Κανένα αίτημα αυτή την περίοδο</string>
+    <string name="requests_limit_label">Όριο: %1$s</string>
+    <string name="requests_auto_approve_label">Αυτόματη έγκριση: %1$s</string>
+    <string name="requests_mode_default">Προεπιλογή</string>
+    <string name="requests_mode_custom">Προσαρμογή</string>
+    <string name="requests_mode_unlimited">Χωρίς όριο</string>
+    <string name="requests_mode_always">Πάντα</string>
+    <string name="requests_mode_never">Ποτέ</string>
+    <string name="requests_suffix_movies">ταινίες</string>
+    <string name="requests_suffix_series">σειρές</string>
+    <string name="requests_suffix_per">ανά</string>
+    <string name="requests_suffix_days">ημέρες</string>
+    <string name="requests_smart_routing_note">Η έξυπνη δρομολόγηση μένει ως έχει· άλλαξέ την στο JellyGlance στο web.</string>
+
+    <string name="requests_load_failed">Δεν ήταν δυνατή η φόρτωση αιτημάτων</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Έγκριση %d;</item>
+        <item quantity="other">Έγκριση και των %d;</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Δεν περιμένει τίποτα.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Εγκρίθηκε %d αίτημα.</item>
+        <item quantity="other">Εγκρίθηκαν %d αιτήματα.</item>
+    </plurals>
+    <string name="requests_approved_partial">Εγκρίθηκαν %1$d, απέτυχαν %2$d.</string>
+    <string name="requests_approve_failed">Δεν ήταν δυνατή η έγκριση: %1$s</string>
+    <string name="requests_approve_all">Έγκριση όλων</string>
+
+    <string name="share_sign_in">Συνδέσου στο JellyGlance για να ζητάς τίτλους.</string>
+    <string name="share_shared_title">Κοινόχρηστος τίτλος</string>
+    <string name="share_year">Έτος %1$s</string>
+    <string name="share_edit_hint">Επεξεργάσου και αναζήτησε αν δεν είναι σωστό</string>
+    <string name="share_looking_up">Αναζήτηση…</string>
+    <string name="share_nothing_found">Δεν βρέθηκε τίποτα. Δοκίμασε συντομότερο τίτλο.</string>
+
+    <string name="discover_search_hint">Αναζήτηση ταινιών και σειρών</string>
+    <string name="discover_nothing_found">Δεν βρέθηκε τίποτα για «%1$s»</string>
+    <string name="discover_see_all">Προβολή όλων</string>
+
+    <string name="search_failed">Η αναζήτηση απέτυχε</string>
+    <string name="search_hint">Αναζήτηση τίτλων, ατόμων, ρυθμίσεων</string>
+    <string name="search_intro">Βρες ταινία ή σειρά (στη βιβλιοθήκη σου ή για αίτημα), ένα άτομο ή οποιαδήποτε οθόνη ή ρύθμιση της εφαρμογής.</string>
+    <string name="search_in_app">Στην εφαρμογή</string>
+    <string name="search_people">Άτομα</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d αναπαραγωγή</item>
+        <item quantity="other">%d αναπαραγωγές</item>
+    </plurals>
+    <string name="search_searching">Αναζήτηση…</string>
+    <string name="search_in_library">Στη βιβλιοθήκη σου</string>
+    <string name="search_titles_failed">Δεν ήταν δυνατή η αναζήτηση τίτλων: %1$s</string>
+    <string name="search_nothing_found">Δεν βρέθηκε τίποτα για «%1$s».</string>
+
+    <string name="search_place_statistics_about">Αναπαραγωγές, ανασκόπηση, χάρτης προτιμήσεων, συσκευές</string>
+    <string name="search_place_timeline_about">Ό,τι συνέβη, ανά ημέρα</string>
+    <string name="search_place_transcodes">Διακωδικοποιήσεις</string>
+    <string name="search_place_transcodes_about">Τι διακωδικοποιείται και γιατί</string>
+    <string name="search_place_recent_about">Νέα στη βιβλιοθήκη</string>
+    <string name="search_place_libraries_about">Όλες οι βιβλιοθήκες του Jellyfin</string>
+    <string name="search_place_users_about">Άτομα, αναπαραγωγές και χρόνος θέασης</string>
+    <string name="search_place_upcoming">Επερχόμενες κυκλοφορίες</string>
+    <string name="search_place_upcoming_about">Ημερολόγιο Sonarr / Radarr και ελλείποντα</string>
+    <string name="search_place_issues_about">Προβλήματα διακομιστή που χρειάζονται προσοχή</string>
+    <string name="search_place_rules_about">Όρια και αυτόματη έγκριση</string>
+    <string name="search_place_repair">Κέντρο επισκευής</string>
+    <string name="search_place_repair_about">Εικόνες που λείπουν, κενές σειρές, αποτυχημένες εργασίες</string>
+    <string name="search_place_reported">Αναφερθέντα προβλήματα</string>
+    <string name="search_place_reported_about">Προβλήματα Seerr προς επίλυση</string>
+    <string name="search_place_tasks">Εργασίες διακομιστή</string>
+    <string name="search_place_tasks_about">Συγχρονισμοί, αντίγραφα ασφαλείας και ανανεώσεις</string>
+    <string name="search_place_jobs">Προγραμματισμένες εργασίες Jellyfin</string>
+    <string name="search_place_jobs_about">Σάρωση βιβλιοθήκης, μεταδεδομένα, εκκαθάριση</string>
+    <string name="search_place_downloads_about">Προγράμματα λήψης και ουρά</string>
+    <string name="search_place_backups_about">Αντίγραφο ασφαλείας και επαναφορά</string>
+    <string name="search_place_webhooks_about">Εξερχόμενες ειδοποιήσεις</string>
+    <string name="search_place_keys">Κλειδιά API</string>
+    <string name="search_place_keys_about">Δημιουργία και ανάκληση κλειδιών</string>
+    <string name="search_place_logs">Αρχεία καταγραφής εργασιών</string>
+    <string name="search_place_logs_about">Τι έκαναν οι συγχρονισμοί και οι εργασίες</string>
+    <string name="search_place_appearance">Ρυθμίσεις: Εμφάνιση</string>
+    <string name="search_place_appearance_about">Θέμα και χρώματα</string>
+    <string name="search_place_notifications">Ρυθμίσεις: Ειδοποιήσεις</string>
+    <string name="search_place_notifications_about">Ειδοποιήσεις, streams, αιτήματα</string>
+    <string name="search_place_home">Ρυθμίσεις: Διάταξη Αρχικής</string>
+    <string name="search_place_home_about">Επίλεξε τι δείχνει η Αρχική</string>
+    <string name="search_place_security">Ρυθμίσεις: Απόρρητο και ασφάλεια</string>
+    <string name="search_place_security_about">Κλείδωμα εφαρμογής, αναφορές σφαλμάτων</string>
+    <string name="search_place_about">Ρυθμίσεις: Σχετικά</string>
+    <string name="search_place_about_about">Έκδοση, ενημερώσεις, σύνδεσμοι</string>
+</resources>

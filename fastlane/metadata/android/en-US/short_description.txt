@@ -1,0 +1,1 @@
+Your Jellyfin server in your pocket: streams, requests, stats, alerts, widgets.

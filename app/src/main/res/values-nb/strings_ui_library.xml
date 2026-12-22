@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian Bokmål -->
+<resources>
+    <string name="item_in_your_library">I biblioteket ditt</string>
+    <string name="item_plays">Avspillinger</string>
+    <string name="item_stat_watched">Sett</string>
+    <string name="item_on_disk">På disk</string>
+    <string name="item_last_played">Sist spilt av</string>
+    <string name="item_never">Aldri</string>
+    <string name="item_runtime">Spilletid</string>
+    <string name="item_rating">Vurdering</string>
+    <string name="item_genres">Sjangre</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Lyd</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d episode</item>
+        <item quantity="other">%d episoder</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d mangler</item>
+        <item quantity="other">%d mangler</item>
+    </plurals>
+    <string name="item_counting_episodes">Teller episoder…</string>
+    <string name="item_season_options">Sesongvalg</string>
+    <string name="item_play_history">Avspillingshistorikk</string>
+    <string name="item_no_plays">Ingen har spilt av dette ennå.</string>
+    <string name="item_no_plays_episode">Ingen har spilt av denne episoden ennå.</string>
+    <string name="item_loading">Laster inn…</string>
+    <string name="item_transcode">Transkoding</string>
+    <string name="item_direct">Direkte</string>
+    <string name="item_rating_open">Åpne</string>
+    <string name="item_rt_audience">RT-publikum</string>
+    <string name="item_opening_in_jellyfin">Åpner %1$s i Jellyfin</string>
+    <string name="item_jump_title_failed">Kunne ikke gå til tittelen: %1$s</string>
+    <string name="item_jump_episode_failed">Kunne ikke gå til episoden: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Åpne i Jellyfin-appen</string>
+    <string name="item_open_in_jellyfin">Åpne i Jellyfin</string>
+    <string name="item_more_actions">Flere handlinger</string>
+    <string name="item_jellyfin_web">Jellyfin web</string>
+    <string name="item_jellyfin_web_sub">Åpner akkurat denne tittelen i nettleseren</string>
+    <string name="item_open_in_jellyglance">Åpne i JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">Denne tittelen på nettdashbordet</string>
+    <string name="item_play_on_another_device">Spill av på en annen enhet</string>
+    <string name="item_play_on_another_device_sub">Start den på TV-en, i en nettleser eller på en annen telefon</string>
+    <string name="item_refresh_metadata">Oppdater metadata</string>
+    <string name="item_refresh_metadata_sub">Be Jellyfin skanne denne tittelen på nytt</string>
+    <string name="item_unlink_jellyfin">Koble fra Jellyfin</string>
+    <string name="item_unlink_jellyfin_sub">Slutt å hoppe rett til titler i Jellyfin-appen</string>
+    <string name="item_link_jellyfin">Koble til Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Lar knappen åpne titler direkte i Jellyfin-appen</string>
+    <string name="item_code_expired">Koden har utløpt. Hent en ny.</string>
+    <string name="item_link_jellyfin_explain">Jellyfin-appen kan ikke motta en lenke, men Jellyfin kan fortelle den hvilken tittel den skal vise. Koble til én gang med Quick Connect.</string>
+    <string name="item_jellyfin_address">Jellyfin-adresse</string>
+    <string name="item_your_jellyfin_sign_in">Jellyfin-påloggingen din</string>
+    <string name="item_get_quick_connect_code">Hent en Quick Connect-kode</string>
+    <string name="item_quick_connect_steps">I Jellyfin-appen: meny → Innstillinger → Quick Connect, skriv inn denne koden og godkjenn.</string>
+    <string name="item_waiting_for_approval">Venter på godkjenning…</string>
+    <string name="item_jellyfin_address_unknown">Adressen til Jellyfin er ikke kjent ennå</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Kunne ikke gjøre det</string>
+    <string name="item_marked_watched">Merket som sett</string>
+    <string name="item_marked_unwatched">Merket som ikke sett</string>
+    <string name="item_added_to_favourites">Lagt til i favoritter</string>
+    <string name="item_metadata_refresh_started">Oppdatering av metadata startet</string>
+    <string name="item_unwatched">Ikke sett</string>
+    <string name="item_favourite">Favoritt</string>
+    <string name="item_cant_reach_jellyfin">Fikk ikke kontakt med Jellyfin</string>
+    <string name="item_play_on">Spill av på…</string>
+    <string name="item_link_for_play_on">Koble til Jellyfin én gang (Quick Connect) så appen kan starte avspilling på de andre enhetene dine.</string>
+    <string name="item_no_devices">Ingen enheter er klare. Åpne Jellyfin på TV-en, i en nettleser eller på en annen telefon, og prøv igjen. (Jellyfin Roku kan ikke fjernstyres.)</string>
+    <string name="item_playing_on">Spiller av på %1$s</string>
+    <string name="item_device_refused">%1$s godtok det ikke: %2$s</string>
+    <string name="item_refresh_devices">Oppdater enheter</string>
+    <string name="item_mark_watched">Merk som sett</string>
+    <string name="item_mark_unwatched">Merk som ikke sett</string>
+    <string name="item_play_season_on_another_device">Spill av sesongen på en annen enhet</string>
+    <string name="item_missing_episodes">Manglende episoder</string>
+    <string name="item_no_gaps_flagged">JellyGlance har ikke funnet hull i denne serien.</string>
+    <string name="item_nothing_missing_season">Ingenting mangler i denne sesongen.</string>
+    <string name="item_gap_have_of">%1$d av %2$d episoder · mangler %3$s</string>
+    <string name="item_gap_have">%1$d episoder · mangler %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (fra hull i nummereringen; koble til Sonarr for antall sendte)</string>
+    <string name="item_asked_sonarr_search">Ba Sonarr om å søke</string>
+    <string name="item_search_in_sonarr">Søk i Sonarr</string>
+    <string name="item_open_in_sonarr">Åpne i Sonarr</string>
+    <string name="item_add_to_sonarr">Legg til i Sonarr</string>
+    <string name="item_back">Tilbake</string>
+    <string name="item_refreshing_metadata">Jellyfin oppdaterer metadataene</string>
+    <string name="item_refresh_failed">Oppdatering mislyktes</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Forespørsel</string>
+    <string name="item_not_requested">Ikke forespurt via Seerr</string>
+    <string name="item_download">Nedlasting</string>
+    <string name="item_not_in_queue">Ikke i nedlastingskøen</string>
+    <string name="item_release">Utgivelse</string>
+    <string name="item_no_upcoming_release">Ingen kommende utgivelse i Arr-kalenderen</string>
+    <string name="item_missing">Mangler</string>
+    <string name="item_also_connected">Også tilkoblet: %1$s</string>
+    <string name="item_status_approved">Godkjent</string>
+    <string name="item_status_requested">Forespurt</string>
+    <string name="item_requested_and_approved">Forespurt og godkjent: %1$s</string>
+    <string name="item_requested_waiting">Forespurte %1$s. Venter på godkjenning.</string>
+    <string name="item_request_failed">Forespørselen mislyktes</string>
+    <string name="item_type_series">Serie</string>
+    <string name="item_type_movie">Film</string>
+    <string name="item_runtime_minutes">%1$d min</string>
+    <string name="item_request_action">Be om</string>
+    <string name="item_trailer">Trailer</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Du har brukt %1$d av %2$d serieforespørsel de siste %3$d dagene.</item>
+        <item quantity="other">Du har brukt %1$d av %2$d serieforespørsler de siste %3$d dagene.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Du har brukt %1$d av %2$d filmforespørsel de siste %3$d dagene.</item>
+        <item quantity="other">Du har brukt %1$d av %2$d filmforespørsler de siste %3$d dagene.</item>
+    </plurals>
+    <string name="item_cast">Medvirkende</string>
+    <string name="item_request_title">Be om %1$s</string>
+    <string name="item_choose_seasons">Velg sesongene du vil be om.</string>
+    <string name="item_seasons_load_failed">Kunne ikke laste inn sesonglisten fra Seerr.</string>
+    <string name="item_all_seasons">Alle sesonger</string>
+    <string name="item_cancel">Avbryt</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">Be om %d sesong</item>
+        <item quantity="other">Be om %d sesonger</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s serie</item>
+        <item quantity="other">%1$s serier</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s episode</item>
+        <item quantity="other">%1$s episoder</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s element</item>
+        <item quantity="other">%1$s elementer</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s tittel</item>
+        <item quantity="other">%1$s titler</item>
+    </plurals>
+    <string name="library_time_watched">%1$s sett</string>
+    <string name="library_last_played">sist: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">Skjul %d tomt bibliotek</item>
+        <item quantity="other">Skjul %d tomme biblioteker</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Vis %d bibliotek uten synkronisert innhold</item>
+        <item quantity="other">Vis %d biblioteker uten synkronisert innhold</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance har ingen titler lagret for disse. De kan ha blitt fjernet fra Jellyfin, eller aldri blitt synkronisert.</string>
+    <string name="library_last_reported">Jellyfin rapporterte sist %1$s</string>
+    <string name="library_sort_title">Tittel</string>
+    <string name="library_sort_most_played">Mest avspilt</string>
+    <string name="library_sort_watch_time">Visningstid</string>
+    <string name="library_sort_size">Størrelse</string>
+    <string name="library_search_in">Søk i %1$s</string>
+    <string name="library_clear">Tøm</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d avspilling</item>
+        <item quantity="other">%d avspillinger</item>
+    </plurals>
+    <string name="library_is_empty">Dette biblioteket er tomt</string>
+    <string name="library_no_matches">Ingenting samsvarer med \"%1$s\"</string>
+    <string name="library_nothing_stored">Ingenting lagret for dette biblioteket</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin rapporterte sist %1$s element i %2$s, men JellyGlance har ingenting lagret under det. Hvis biblioteket fortsatt finnes i Jellyfin, henter en full synkronisering det tilbake; hvis det er fjernet, er det ingenting å vise.</item>
+        <item quantity="other">Jellyfin rapporterte sist %1$s elementer i %2$s, men JellyGlance har ingenting lagret under det. Hvis biblioteket fortsatt finnes i Jellyfin, henter en full synkronisering dem tilbake; hvis det er fjernet, er det ingenting å vise.</item>
+    </plurals>
+    <string name="library_starting">Starter…</string>
+    <string name="library_sync_started">Full synkronisering startet. Det kan ta flere minutter; last inn på nytt når den er ferdig.</string>
+    <string name="library_sync_failed">Kunne ikke starte synkroniseringen: %1$s</string>
+    <string name="library_run_full_sync">Kjør full synkronisering</string>
+    <string name="library_reload">Last inn på nytt</string>
+
+    <string name="browse_widgets">Moduler</string>
+    <string name="browse_all_widgets">Alle moduler</string>
+    <string name="browse_pinned">Festet</string>
+    <string name="browse_search_widgets">Søk i moduler</string>
+    <string name="browse_remove_from_dashboard">Fjern fra dashbordet</string>
+    <string name="browse_add_to_dashboard">Legg til på dashbordet</string>
+    <string name="browse_custom_route">Egendefinert rute</string>
+    <string name="browse_custom_route_hint">Åpne en hvilken som helst JellyGlance-modulrute, for eksempel /api/widgets/health.</string>
+    <string name="browse_open">Åpne</string>
+    <string name="browse_pinned_hint">Festede moduler vises nederst på Hjem. Endre rekkefølgen her; fest flere fra Alle moduler.</string>
+    <string name="browse_move_up">Flytt opp</string>
+    <string name="browse_move_down">Flytt ned</string>
+
+    <string name="detail_show_fields">Vis felt</string>
+    <string name="detail_show_raw_json">Vis rå JSON</string>
+    <string name="detail_refresh">Oppdater</string>
+    <string name="detail_loading">Laster inn</string>
+    <string name="detail_updated">Oppdatert %1$s</string>
+    <string name="detail_manage_streams">Administrer strømmer</string>
+    <string name="detail_raw_json">Rå JSON</string>
+    <string name="detail_fields_header">Felt · trykk på nålen for å vise ett på kortet</string>
+    <string name="detail_unpin">Løsne</string>
+    <string name="detail_pin">Fest</string>
+    <string name="detail_pin_count">Fest antall</string>
+    <string name="detail_empty">Tom</string>
+
+    <string name="upcoming_title">Kommende utgivelser</string>
+    <string name="upcoming_tab_coming_up">Kommer %1$d</string>
+    <string name="upcoming_tab_missing">Mangler %1$d</string>
+    <string name="upcoming_partial_note">Viser de få utgivelsene kalendermodulen inneholder. En nøkkel med full tilgang viser hele kalenderen.</string>
+    <string name="upcoming_nothing_scheduled">Ingenting planlagt</string>
+    <string name="upcoming_nothing_missing">Ingenting mangler</string>
+    <string name="upcoming_add_to_calendar">Legg til i kalenderen</string>
+    <string name="upcoming_event_source">Fra %1$s via JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Fant ingen kalenderapp</string>
+
+    <string name="issues_title">Trenger oppmerksomhet</string>
+    <string name="issues_test_sent">Testlevering sendt. Webhooken fungerer igjen.</string>
+    <string name="issues_still_failing">Feiler fortsatt. Sjekk feilen nedenfor.</string>
+    <string name="issues_test_failed">Kunne ikke sende en testlevering</string>
+    <string name="issues_dismissed_msg">Avvist. Den kommer tilbake hvis det skjer igjen.</string>
+    <string name="issues_undo">Angre</string>
+    <string name="issues_all_clear">Alt i orden</string>
+    <string name="issues_nothing">Ingenting trenger oppmerksomhet.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d avvist.</item>
+        <item quantity="other">%d avvist.</item>
+    </plurals>
+    <string name="issues_resumed">Gjenopptatt</string>
+    <string name="issues_paused">Satt på pause</string>
+    <string name="issues_failed">Mislyktes</string>
+    <string name="issues_need_full_key">Feildetaljer og testleveringer krever en API-nøkkel med full tilgang.</string>
+    <string name="issues_hide_dismissed">Skjul avviste</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">Vis %d avvist</item>
+        <item quantity="other">Vis %d avviste</item>
+    </plurals>
+    <string name="issues_restore">Gjenopprett</string>
+    <string name="issues_last_seen">sist %1$s</string>
+    <string name="issues_recent_failures">Nylige feil</string>
+    <string name="issues_send_test">Send test</string>
+    <string name="issues_resume">Gjenoppta</string>
+    <string name="issues_pause">Pause</string>
+    <string name="issues_dismiss">Avvis</string>
+
+    <string name="library_tdarr_title">Aktive transkodinger</string>
+    <string name="library_tdarr_online">Tilkoblet</string>
+    <string name="library_tdarr_offline">Frakoblet</string>
+    <string name="library_tdarr_active">Aktive</string>
+    <string name="library_tdarr_queue">Kø</string>
+    <string name="library_tdarr_processed">Behandlet</string>
+    <string name="library_tdarr_saved">Spart</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d med feil</item>
+        <item quantity="other">%d med feil</item>
+    </plurals>
+    <string name="library_tdarr_node">Node %1$s</string>
+    <string name="library_tdarr_node_resumed">Node gjenopptatt</string>
+    <string name="library_tdarr_node_paused">Node satt på pause</string>
+    <string name="library_tdarr_tab_active">Aktive %1$d</string>
+    <string name="library_tdarr_tab_queued">I kø %1$d</string>
+    <string name="library_tdarr_tab_history">Historikk</string>
+    <string name="library_tdarr_nothing">Ingenting transkodes akkurat nå</string>
+    <string name="library_tdarr_job_saved">Sparte %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Hopp over</string>
+    <string name="library_tdarr_skip_title">Hoppe over denne jobben?</string>
+    <string name="library_tdarr_will_cancel">Tdarr avbryter \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr hopper over \"%1$s\".</string>
+    <string name="library_tdarr_skipped">Hoppet over</string>
+    <string name="library_nothing_watched">Ingenting sett ennå</string>
+</resources>

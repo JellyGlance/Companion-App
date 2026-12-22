@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="streamctl_pause">Παύση</string>
+    <string name="streamctl_resume">Συνέχιση</string>
+    <string name="streamctl_back_30">30 δευτερόλεπτα πίσω</string>
+    <string name="streamctl_forward_30">30 δευτερόλεπτα μπροστά</string>
+    <string name="streamctl_seek">Θέση αναπαραγωγής</string>
+    <string name="streamctl_command_failed">Η συσκευή αναπαραγωγής δεν δέχτηκε την εντολή</string>
+    <string name="streamctl_more">Περισσότερες επιλογές</string>
+    <string name="streamctl_message_all">Μήνυμα σε όλους</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d ροή</item>
+        <item quantity="other">%1$d ροές</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">Τα {user}, {title}, {device} και {time} συμπληρώνονται για κάθε ροή.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d συσκευή αναπαραγωγής δεν μπορεί να εμφανίσει μηνύματα και θα παραλειφθεί.</item>
+        <item quantity="other">%1$d συσκευές αναπαραγωγής δεν μπορούν να εμφανίσουν μηνύματα και θα παραλειφθούν.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Στάλθηκε σε %1$d ροή</item>
+        <item quantity="other">Στάλθηκε σε %1$d ροές</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Στάλθηκε σε %1$d · %2$d ροή δεν το έλαβε</item>
+        <item quantity="other">Στάλθηκε σε %1$d · %2$d ροές δεν το έλαβαν</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Δεν ήταν δυνατή η αποστολή του μηνύματος: %1$s</string>
+    <string name="streamctl_stop_all">Διακοπή όλων των ροών</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Αυτό διακόπτει %1$d ροή για το άτομο που την παρακολουθεί.</item>
+        <item quantity="other">Αυτό διακόπτει και τις %1$d ροές για όλους όσοι παρακολουθούν.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Διακοπή %1$d ροής</item>
+        <item quantity="other">Διακοπή %1$d ροών</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Επιβεβαιώστε ότι είστε εσείς</string>
+    <string name="streamctl_unlock_subtitle">Ξεκλειδώστε για διακοπή όλων των ροών</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Διακόπηκε %1$d ροή</item>
+        <item quantity="other">Διακόπηκαν %1$d ροές</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Διακόπηκαν %1$d · %2$d ροή δεν ήταν δυνατό να διακοπεί</item>
+        <item quantity="other">Διακόπηκαν %1$d · %2$d ροές δεν ήταν δυνατό να διακοπούν</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Δεν ήταν δυνατή η διακοπή των ροών: %1$s</string>
+</resources>

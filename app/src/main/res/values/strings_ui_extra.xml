@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Storage</string>
+    <string name="widget_storage_description">Free disk space and how long until it\'s full</string>
+    <string name="widget_storage_title">Storage</string>
+    <string name="widget_storage_free_pct">%1$d%% free</string>
+    <string name="widget_storage_free_of">free of %1$s</string>
+    <string name="widget_storage_empty">No disk figures yet</string>
+    <string name="widget_storage_empty_sub">They appear after the next check, for signed-in accounts</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% free</string>
+    <string name="widget_preview_storage_of">free of 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Low disk space</string>
+    <string name="settings_low_space_desc">When free space drops under %1$d%%, or it will be full within a month</string>
+    <string name="storage_alert_title">Only %1$s free (%2$d%%)</string>
+    <string name="storage_alert_text">Of %1$s in total. Time to make some room.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Full in about %d day at the current rate</item>
+        <item quantity="other">Full in about %d days at the current rate</item>
+    </plurals>
+    <string name="storage_alert_headline">Disk space is running low</string>
+    <string name="storage_alert_caption">Storage</string>
+    <string name="storage_free_of">%1$s free of %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Open %1$s\'s profile</string>
+    <string name="profile_watching_now">Watching now</string>
+    <string name="profile_this_week">This week</string>
+    <string name="profile_devices">Devices</string>
+    <string name="profile_most_watched">Most watched</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">From their last play</item>
+        <item quantity="other">From their last %d plays</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Export all to calendar</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Action taken</string>
+    <string name="history_kind_storage">Low disk space</string>
+</resources>

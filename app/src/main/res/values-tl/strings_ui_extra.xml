@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">Storage</string>
+    <string name="widget_storage_description">Bakanteng disk space at gaano katagal bago ito mapuno</string>
+    <string name="widget_storage_title">Storage</string>
+    <string name="widget_storage_free_pct">%1$d%% bakante</string>
+    <string name="widget_storage_free_of">bakante sa %1$s</string>
+    <string name="widget_storage_empty">Wala pang datos ng disk</string>
+    <string name="widget_storage_empty_sub">Lalabas pagkatapos ng susunod na check, para sa mga naka-sign in na account</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% bakante</string>
+    <string name="widget_preview_storage_of">bakante sa 43.6 TB</string>
+    <string name="settings_low_space">Mababang disk space</string>
+    <string name="settings_low_space_desc">Kapag bumaba sa %1$d%% ang bakanteng espasyo, o mapupuno ito sa loob ng isang buwan</string>
+    <string name="storage_alert_title">%1$s na lang ang bakante (%2$d%%)</string>
+    <string name="storage_alert_text">Sa kabuuang %1$s. Oras na para magbakante.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Mapupuno sa mga %d araw sa kasalukuyang bilis</item>
+        <item quantity="other">Mapupuno sa mga %d araw sa kasalukuyang bilis</item>
+    </plurals>
+    <string name="storage_alert_headline">Paubos na ang disk space</string>
+    <string name="storage_alert_caption">Storage</string>
+    <string name="storage_free_of">%1$s bakante sa %2$s</string>
+    <string name="profile_open">Buksan ang profile ni %1$s</string>
+    <string name="profile_watching_now">Nanonood ngayon</string>
+    <string name="profile_this_week">Ngayong linggo</string>
+    <string name="profile_devices">Mga device</string>
+    <string name="profile_most_watched">Pinakapinanood</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Mula sa huli nilang %d play</item>
+        <item quantity="other">Mula sa huli nilang %d play</item>
+    </plurals>
+    <string name="upcoming_export_all">I-export lahat sa kalendaryo</string>
+    <string name="history_kind_action">May ginawang aksyon</string>
+    <string name="history_kind_storage">Mababang disk space</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hebrew -->
+<resources>
+    <string name="setupshare_row">הגדרת טלפון נוסף</string>
+    <string name="setupshare_row_desc">הצגת קוד QR עם השרת הזה וההעדפות שלך</string>
+    <string name="setupshare_title">הגדרת טלפון נוסף</string>
+    <string name="setupshare_scan">יש לסרוק את הקוד במצלמה של הטלפון השני. JellyGlance ייפתח עם השרת הזה וההעדפות שלך; עדיין צריך להתחבר שם.</string>
+    <string name="setupshare_no_secrets">מפתח ה-API ופרטי ההתחברות שלך אף פעם לא נכללים בקוד.</string>
+    <string name="setupshare_qr_desc">קוד QR להגדרת טלפון נוסף</string>
+    <string name="setupshare_prefilled">שרת והעדפות מהטלפון השני שלך. הם יוחלו כשתמשיך.</string>
+    <string name="setupshare_apply_title">להשתמש בהגדרות מטלפון אחר?</string>
+    <string name="setupshare_apply_text">רק ההעדפות שלך ישתנו. השרת וההתחברות יישארו כפי שהם.</string>
+    <string name="setupshare_nothing">ההעדפות שלך כבר זהות לטלפון השני.</string>
+    <string name="setupshare_apply">שימוש בהן</string>
+    <string name="backup_header">גיבוי הגדרות</string>
+    <string name="backup_save">גיבוי הגדרות</string>
+    <string name="backup_save_desc">שמירת ההעדפות וכתובת השרת בקובץ. ללא מפתחות או פרטי התחברות.</string>
+    <string name="backup_restore">שחזור הגדרות</string>
+    <string name="backup_restore_desc">טעינת העדפות מקובץ גיבוי</string>
+    <string name="backup_saved">ההגדרות נשמרו</string>
+    <string name="backup_save_failed">לא ניתן לשמור את הגיבוי</string>
+    <string name="backup_bad_file">זה לא גיבוי הגדרות של JellyGlance, או שהוא מגרסה חדשה יותר.</string>
+    <string name="backup_restore_title">לשחזר את ההגדרות?</string>
+    <string name="backup_will_change">הפעולה תשנה:</string>
+    <string name="backup_restored">ההגדרות שוחזרו</string>
+    <string name="backup_restore_action">שחזור</string>
+    <string name="backup_switch_title">להחליף גם שרת?</string>
+    <string name="backup_switch_text">הגיבוי מיועד ל-%1$s, אבל הטלפון הזה משתמש ב-%2$s. החלפה תחייב התחברות מחדש.</string>
+    <string name="backup_switch_yes">החלפת שרת</string>
+    <string name="backup_switch_no">השארת השרת הזה</string>
+    <string name="backup_ok">אישור</string>
+    <string name="backup_item_appearance">ערכת נושא וצבעים</string>
+    <string name="backup_item_widgets">מראה הווידג\'טים</string>
+    <string name="backup_item_dashboard">כרטיסי לוח הבקרה</string>
+    <string name="backup_item_home">פריסת דף הבית</string>
+    <string name="backup_item_alerts">התראות</string>
+    <string name="backup_item_quiet">שעות שקטות</string>
+    <string name="backup_item_digest">סיכום יומי ושבועי</string>
+</resources>

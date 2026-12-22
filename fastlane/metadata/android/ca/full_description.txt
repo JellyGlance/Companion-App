@@ -1,0 +1,32 @@
+JellyGlance Companion és l'app oficial d'Android per a JellyGlance, el tauler per a servidors multimèdia Jellyfin. Mira qui està veient què, gestiona sol·licituds, segueix l'estat del servidor i rep alertes, des del mòbil o la pantalla d'inici.
+
+<b>Reproduccions</b>
+• Cada reproducció amb pòster, espectador, dispositiu i progrés
+• Posa en pausa, avança, envia un missatge en pantalla o atura una reproducció
+• Toca un espectador per veure'n el perfil: què està veient, els seus dispositius i preferits
+
+<b>Sol·licituds</b>
+• Descobreix i cerca, sol·licita pel·lícules i temporades
+• Aprova o rebutja des de l'app, una notificació o un widget, d'una en una o totes alhora
+
+<b>Activitat i estadístiques</b>
+• Historial de reproducció, resum, mapa de gustos, salut de la biblioteca i més
+• Un calendari d'activitat, aquesta setmana davant l'anterior i els episodis que falten a les teves sèries
+
+<b>Alertes</b>
+• Problemes del servidor, noves reproduccions, noves sol·licituds, transcodificacions, poc espai al disc, episodis nous de les sèries que segueixes
+• Un resum diari i un de setmanal, hores de silenci i alertes instantànies en segons
+• Un historial d'alertes amb tot el que ha arribat
+
+<b>Widgets</b>
+• D'un cop d'ull, Ara sona, Sol·licituds pendents, Salut del servidor, Càrrega del servidor, Afegit recentment, Properament, Baixades, Aquesta nit i Emmagatzematge
+• Estils fosc, clar o Material You
+
+<b>Per a administradors i famílies</b>
+• Eines d'administració: tasques, baixades, webhooks, integracions, còpies de seguretat, invitacions, tasques programades de Jellyfin i més
+• Diversos servidors amb canvi ràpid, i un codi QR per configurar un altre mòbil
+• Mode només lectura per deixar el mòbil a algú altre, i bloqueig de l'app
+• Continua mostrant les últimes dades quan no es pot accedir al servidor
+• En 54 idiomes, amb els 55 temes de JellyGlance o el teu tema web
+
+JellyGlance Companion necessita un servidor JellyGlance. És de codi obert amb llicència MIT.

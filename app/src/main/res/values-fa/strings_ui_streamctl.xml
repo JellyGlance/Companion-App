@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persian -->
+<resources>
+    <string name="streamctl_pause">توقف</string>
+    <string name="streamctl_resume">ادامه</string>
+    <string name="streamctl_back_30">۳۰ ثانیه عقب</string>
+    <string name="streamctl_forward_30">۳۰ ثانیه جلو</string>
+    <string name="streamctl_seek">موقعیت پخش</string>
+    <string name="streamctl_command_failed">پخش‌کننده این فرمان را نپذیرفت</string>
+    <string name="streamctl_more">گزینه‌های بیشتر</string>
+    <string name="streamctl_message_all">پیام به همه</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d استریم</item>
+        <item quantity="other">%1$d استریم</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}، {title}، {device} و {time} برای هر استریم خودکار پر می‌شوند.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d پخش‌کننده نمی‌تواند پیام نشان دهد و رد می‌شود.</item>
+        <item quantity="other">%1$d پخش‌کننده نمی‌توانند پیام نشان دهند و رد می‌شوند.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">به %1$d استریم ارسال شد</item>
+        <item quantity="other">به %1$d استریم ارسال شد</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">به %1$d ارسال شد · %2$d استریم آن را دریافت نکرد</item>
+        <item quantity="other">به %1$d ارسال شد · %2$d استریم آن را دریافت نکردند</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">ارسال پیام ممکن نشد: %1$s</string>
+    <string name="streamctl_stop_all">توقف همهٔ استریم‌ها</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">این کار %1$d استریم را برای کسی که تماشا می‌کند متوقف می‌کند.</item>
+        <item quantity="other">این کار همهٔ %1$d استریم را برای همهٔ بینندگان متوقف می‌کند.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">توقف %1$d استریم</item>
+        <item quantity="other">توقف %1$d استریم</item>
+    </plurals>
+    <string name="streamctl_unlock_title">تأیید کنید که خودتان هستید</string>
+    <string name="streamctl_unlock_subtitle">برای توقف همهٔ استریم‌ها قفل را باز کنید</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d استریم متوقف شد</item>
+        <item quantity="other">%1$d استریم متوقف شد</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d متوقف شد · %2$d استریم متوقف نشد</item>
+        <item quantity="other">%1$d متوقف شد · %2$d استریم متوقف نشدند</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">توقف استریم‌ها ممکن نشد: %1$s</string>
+</resources>

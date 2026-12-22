@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Server admin hub and sections, About / community cards, app update sheet, crash prompt and lock screen. -->
+<resources>
+    <!-- Admin hub -->
+    <string name="admin_server_admin">Server admin</string>
+    <string name="admin_back">Back</string>
+    <string name="admin_request_rules">Request rules</string>
+    <string name="admin_transcodes">Transcodes</string>
+    <string name="admin_failed">Failed</string>
+    <string name="admin_cancel">Cancel</string>
+
+    <!-- Admin sections -->
+    <string name="admin_section_tasks">Server tasks</string>
+    <string name="admin_section_tasks_about">Run syncs, stats refreshes and backups</string>
+    <string name="admin_section_downloads_about">Pause, resume, remove and add downloads</string>
+    <string name="admin_section_webhooks_about">Enable, test and remove webhooks</string>
+    <string name="admin_section_integrations_about">Health of every connected service</string>
+    <string name="admin_section_backups_about">Back up now and manage backup files</string>
+    <string name="admin_section_invites">Wizarr invites</string>
+    <string name="admin_section_invites_about">Create and share invite links</string>
+    <string name="admin_section_devices">Jellyfin devices</string>
+    <string name="admin_section_devices_about">Clients that have signed in</string>
+    <string name="admin_section_plugins">Jellyfin plugins</string>
+    <string name="admin_section_plugins_about">Installed plugins and versions</string>
+    <string name="admin_section_repair">Repair hub</string>
+    <string name="admin_section_repair_about">Missing artwork, empty series, failed tasks and transcoding clients</string>
+    <string name="admin_section_issues">Reported issues</string>
+    <string name="admin_section_issues_about">Problems people reported in Seerr: resolve, reopen or reply</string>
+    <string name="admin_section_jobs">Jellyfin scheduled tasks</string>
+    <string name="admin_section_jobs_about">Run Jellyfin\'s own tasks (library scan, metadata, cleanup)</string>
+    <string name="admin_section_logs">Task logs</string>
+    <string name="admin_section_logs_about">What JellyGlance\'s syncs and tasks did</string>
+    <string name="admin_section_keys">API keys</string>
+    <string name="admin_section_keys_about">Create and revoke JellyGlance API keys</string>
+    <string name="admin_section_libraries">Library settings</string>
+    <string name="admin_section_libraries_about">Which Jellyfin libraries JellyGlance tracks</string>
+    <string name="admin_section_monitor">Activity monitor</string>
+    <string name="admin_section_monitor_about">How often JellyGlance polls Jellyfin for sessions</string>
+    <string name="admin_section_web">More on the web</string>
+    <string name="admin_section_web_about">Security, kiosk, status page, newsletter, notifications and imports</string>
+
+    <!-- Shared bits -->
+    <string name="admin_name_value">%1$s: %2$s</string>
+    <string name="admin_last">Last: %1$s</string>
+    <string name="admin_ran">ran</string>
+    <string name="admin_started">%1$s started</string>
+    <string name="admin_run">Run</string>
+    <string name="admin_running">Running</string>
+    <string name="admin_deleted">Deleted</string>
+    <string name="admin_someone">someone</string>
+    <string name="admin_create">Create</string>
+    <string name="admin_enabled">Enabled</string>
+    <string name="admin_disabled">Disabled</string>
+
+    <!-- Downloads -->
+    <string name="admin_online">online</string>
+    <string name="admin_no_download_clients">No download clients connected</string>
+    <string name="admin_add">Add</string>
+    <string name="admin_queue_empty">The queue is empty</string>
+    <string name="admin_resumed">Resumed</string>
+    <string name="admin_paused">Paused</string>
+    <string name="admin_resume">Resume</string>
+    <string name="admin_pause">Pause</string>
+    <string name="admin_remove_download_title">Remove download?</string>
+    <string name="admin_remove_download_text">Removes \"%1$s\" from %2$s. Downloaded files are kept.</string>
+    <string name="admin_remove">Remove</string>
+    <string name="admin_removed">Removed</string>
+    <string name="admin_time_left">%1$s left</string>
+    <string name="admin_seeds_peers">%1$d seeds · %2$d peers</string>
+    <string name="admin_magnet_label">Magnet link or .torrent URL</string>
+    <string name="admin_sent_to">Sent to %1$s</string>
+    <string name="admin_add_download">Add download</string>
+
+    <!-- Webhooks -->
+    <string name="admin_no_webhooks">No webhooks set up</string>
+    <string name="admin_webhook_fallback">Webhook %1$s</string>
+    <string name="admin_test_sent_to">Test sent to %1$s</string>
+    <string name="admin_send_test">Send test</string>
+    <string name="admin_delete_webhook_title">Delete webhook?</string>
+    <string name="admin_delete_webhook_text">\"%1$s\" will stop sending notifications. This can\'t be undone.</string>
+
+    <!-- Integrations -->
+    <string name="admin_testing_integrations">Testing every integration; results update shortly</string>
+    <string name="admin_test_all_integrations">Test all integrations</string>
+    <string name="admin_no_integrations">No integrations connected</string>
+    <string name="admin_no_issues">No issues</string>
+
+    <!-- Backups -->
+    <string name="admin_backup_started">Backup started</string>
+    <string name="admin_back_up_now">Back up now</string>
+    <string name="admin_restore_hint">Restoring replaces the whole JellyGlance database, so do that from the web dashboard.</string>
+    <string name="admin_no_backups">No backup files yet</string>
+    <string name="admin_delete_backup_title">Delete backup?</string>
+    <string name="admin_delete_backup_text">%1$s will be deleted from the server. This can\'t be undone.</string>
+
+    <!-- Invites -->
+    <string name="admin_new_invite">New invite</string>
+    <string name="admin_no_invites">No invites</string>
+    <string name="admin_invite_fallback">Invite</string>
+    <string name="admin_used_by">Used by %1$s</string>
+    <string name="admin_expires">Expires %1$s</string>
+    <string name="admin_never_expires">Never expires</string>
+    <string name="admin_share_invite">Share invite</string>
+    <string name="admin_share">Share</string>
+    <string name="admin_delete_invite_title">Delete invite?</string>
+    <string name="admin_delete_invite_text">The link for %1$s will stop working.</string>
+    <string name="admin_new_wizarr_invite">New Wizarr invite</string>
+    <string name="admin_link_expires">Link expires</string>
+    <plurals name="admin_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="admin_never">Never</string>
+    <string name="admin_invite_created">Invite created</string>
+
+    <!-- Devices / plugins -->
+    <string name="admin_no_devices">No devices</string>
+    <string name="admin_no_plugins">No plugins</string>
+
+    <!-- Repair hub -->
+    <string name="admin_repair_missing_posters">Missing posters</string>
+    <string name="admin_repair_missing_logos">Missing logos</string>
+    <string name="admin_repair_missing_runtime">Missing runtime</string>
+    <string name="admin_repair_empty_series">Empty series</string>
+    <string name="admin_repair_task_failures">Task failures</string>
+    <string name="admin_repair_transcode_clients">Clients that transcode</string>
+    <string name="admin_repair_failed_starts">Failed starts</string>
+    <string name="admin_repair_unmatched_imports">Unmatched imported history</string>
+    <string name="admin_repair_orphaned_activity">Orphaned activity</string>
+    <plurals name="admin_repair_attention">
+        <item quantity="one">%1$s item needs attention</item>
+        <item quantity="other">%1$s items need attention</item>
+    </plurals>
+    <string name="admin_checked">Checked %1$s</string>
+    <string name="admin_just_now">just now</string>
+    <string name="admin_scan_started">Library scan started in Jellyfin</string>
+    <string name="admin_scan_libraries">Scan libraries</string>
+    <string name="admin_hide_examples">Tap to hide examples</string>
+    <string name="admin_show_examples">Tap for examples</string>
+    <string name="admin_plays_transcoded">%1$d of %2$s plays transcoded</string>
+
+    <!-- Issues -->
+    <string name="admin_issues_counts">%1$d open · %2$d resolved</string>
+    <string name="admin_hide_resolved">Hide resolved</string>
+    <string name="admin_show_resolved">Show resolved</string>
+    <string name="admin_no_issues_reported">No issues reported</string>
+    <string name="admin_no_open_issues">No open issues</string>
+    <string name="admin_issue_by">by %1$s</string>
+    <string name="admin_reply_fallback">Reply</string>
+    <string name="admin_resolved_title">Resolved %1$s</string>
+    <string name="admin_reopened_title">Reopened %1$s</string>
+    <string name="admin_resolve">Resolve</string>
+    <string name="admin_reopen">Reopen</string>
+    <string name="admin_reply">Reply</string>
+    <string name="admin_delete_issue_title">Delete this issue?</string>
+    <string name="admin_delete_issue_text">It\'s removed from %1$s for everyone.</string>
+    <string name="admin_reply_on">Reply on %1$s</string>
+    <string name="admin_reply_placeholder">Visible to %1$s in %2$s</string>
+    <string name="admin_the_reporter">the reporter</string>
+    <string name="admin_reply_sent">Reply sent</string>
+    <string name="admin_send">Send</string>
+
+    <!-- Jellyfin scheduled tasks -->
+    <string name="admin_other">Other</string>
+    <string name="admin_every_days">every %1$dd</string>
+    <string name="admin_every_hours">every %1$dh</string>
+
+    <!-- Task logs -->
+    <string name="admin_no_task_logs">No task logs yet</string>
+    <string name="admin_done">Done</string>
+    <plurals name="admin_log_lines">
+        <item quantity="one">%1$d line · tap to read</item>
+        <item quantity="other">%1$d lines · tap to read</item>
+    </plurals>
+
+    <!-- API keys -->
+    <string name="admin_keys_hint">Keys let apps and widgets read JellyGlance without signing in.</string>
+    <string name="admin_new_key">New key</string>
+    <string name="admin_unnamed_key">Unnamed key</string>
+    <string name="admin_last_used">last used %1$s</string>
+    <string name="admin_never_lower">never</string>
+    <string name="admin_revoke_title">Revoke %1$s?</string>
+    <string name="admin_this_key">this key</string>
+    <string name="admin_revoke_text">Anything using it (widgets, scripts, other apps) stops working.</string>
+    <string name="admin_revoke">Revoke</string>
+    <string name="admin_key_revoked">Key revoked</string>
+    <string name="admin_new_api_key">New API key</string>
+    <string name="admin_name">Name</string>
+    <string name="admin_access">Access</string>
+    <string name="admin_widgets_only">Widgets only</string>
+    <string name="admin_full_access">Full access</string>
+    <string name="admin_key_created">Key created</string>
+    <string name="admin_your_new_key">Your new key</string>
+    <string name="admin_new_key_text">Copy it now and keep it somewhere safe. Anyone with it can read your JellyGlance.</string>
+    <string name="admin_copy_key">Copy key</string>
+    <string name="admin_close">Close</string>
+
+    <!-- Library settings -->
+    <string name="admin_libraries_hint">Untracked libraries are left out of stats, activity and the dashboard.</string>
+    <string name="admin_lib_tv_shows">TV shows</string>
+    <string name="admin_lib_music">Music</string>
+    <string name="admin_lib_books">Books</string>
+    <string name="admin_lib_home_videos">Home videos</string>
+    <string name="admin_lib_collections">Collections</string>
+    <string name="admin_lib_music_videos">Music videos</string>
+    <string name="admin_lib_playlists">Playlists</string>
+    <string name="admin_lib_untracked">%1$s is no longer tracked</string>
+    <string name="admin_lib_tracking">Tracking %1$s</string>
+
+    <!-- Activity monitor -->
+    <string name="admin_polling_intervals">Polling intervals</string>
+    <string name="admin_polling_hint">How often JellyGlance asks Jellyfin for sessions, in milliseconds.</string>
+    <string name="admin_while_playing">While playing</string>
+    <string name="admin_when_idle">When idle</string>
+    <string name="admin_saved">Saved</string>
+
+    <!-- More on the web -->
+    <string name="admin_web_hint">These are big editors (templates, page builders, sign-in methods) that work best on a bigger screen. They open in JellyGlance on the web.</string>
+    <string name="admin_web_security">Security &amp; sign-in</string>
+    <string name="admin_web_kiosk">Kiosk</string>
+    <string name="admin_web_status_page">Status page</string>
+    <string name="admin_web_newsletter">Newsletter</string>
+    <string name="admin_web_notifications">Notifications &amp; alert rules</string>
+    <string name="admin_web_imports">Imports</string>
+    <string name="admin_web_general">General</string>
+    <string name="admin_web_opens">Opens %1$s</string>
+    <string name="admin_open">Open</string>
+
+    <!-- About / community cards -->
+    <string name="about_tagline">A modern Jellyfin dashboard</string>
+    <string name="about_server_version">Server v%1$s</string>
+    <string name="about_server_update_available">Update available: v%1$s</string>
+    <string name="about_server_up_to_date">Server is up to date</string>
+    <string name="about_releases">Releases</string>
+    <string name="about_website">Website</string>
+    <string name="about_docs">Docs</string>
+    <string name="about_getting_started">Getting started</string>
+    <string name="about_troubleshooting">Troubleshooting</string>
+    <string name="about_report_bug">Report a bug</string>
+    <string name="about_discussions">Discussions</string>
+    <string name="about_live_demo">Live demo</string>
+    <string name="about_app_tagline">Your JellyGlance server in your pocket</string>
+    <string name="about_app_version">App v%1$s</string>
+    <string name="about_app_update_available">App update available: v%1$s</string>
+    <string name="about_app_up_to_date">App is up to date</string>
+    <string name="about_report_app_bug">Report an app bug</string>
+    <string name="about_request_feature">Request a feature</string>
+    <string name="about_app_releases">App releases</string>
+    <string name="about_update_available_lower">update available</string>
+    <string name="about_join_discord">Join Discord</string>
+    <string name="about_stars_on_github">%1$d on GitHub</string>
+    <string name="about_star_on_github">Star on GitHub</string>
+
+    <!-- App update -->
+    <string name="about_update_banner_title">Companion %1$s is available</string>
+    <string name="about_update_banner_text">You have %1$s. Tap to see what\'s new.</string>
+    <string name="about_update">Update</string>
+    <string name="about_installer_failed">Couldn\'t open the installer: %1$s</string>
+    <string name="about_update_to">Update to %1$s</string>
+    <string name="about_you_have">You have %1$s</string>
+    <string name="about_whats_new">What\'s new</string>
+    <string name="about_debug_build">This is a debug build, so it can\'t install release updates. Install the release APK from GitHub instead.</string>
+    <string name="about_install_permission">Android needs your OK for JellyGlance to install updates. Turn on \"Allow from this source\", then come back.</string>
+    <string name="about_open_setting">Open the setting</string>
+    <string name="about_downloading">Downloading %1$d%%</string>
+    <string name="about_downloaded_waiting">Downloaded. Waiting for permission to install.</string>
+    <string name="about_downloaded_verified">Downloaded and verified. Android\'s installer will finish the update.</string>
+    <string name="about_download_failed">Download failed</string>
+    <string name="about_install_update">Install update</string>
+    <string name="about_update_now">Update now</string>
+    <string name="about_skip_version">Skip this version</string>
+    <string name="about_later">Later</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_version_available">Version %1$s is available</string>
+    <string name="about_releases_from">Releases come from github.com/%1$s</string>
+    <string name="about_up_to_date">You\'re up to date</string>
+    <string name="about_checking">Checking…</string>
+    <string name="about_check_now">Check now</string>
+    <string name="about_auto_check">Check for updates automatically</string>
+    <string name="about_auto_check_hint">Daily, with a notification when a new version is out</string>
+
+    <!-- Crash prompt -->
+    <string name="crash_title">JellyGlance closed unexpectedly</string>
+    <string name="crash_text">A crash report was saved on this phone. Sending it helps fix the problem. Server addresses and tokens are removed; you can read it first.</string>
+    <string name="crash_show_report">Show report</string>
+    <string name="crash_no_browser">No app can open the link. Try Share instead.</string>
+    <string name="crash_report_github">Report on GitHub</string>
+    <string name="crash_share_title">Share crash report</string>
+    <string name="crash_share">Share</string>
+    <string name="crash_not_now">Not now</string>
+
+    <!-- Lock screen -->
+    <string name="lock_locked">Locked</string>
+    <string name="lock_unlock">Unlock</string>
+</resources>

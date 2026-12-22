@@ -1,0 +1,32 @@
+JellyGlance Companion on virallinen Android-sovellus JellyGlancelle, Jellyfin-mediapalvelinten hallintapaneelille. Näe, kuka katsoo mitäkin, käsittele pyyntöjä, seuraa palvelimen kuntoa ja saa hälytyksiä puhelimeesi tai aloitusnäytölle.
+
+<b>Toistot</b>
+• Jokainen toisto julisteen, katsojan, laitteen ja edistymisen kera
+• Keskeytä, siirry, lähetä viesti ruudulle tai pysäytä toisto
+• Napauta katsojaa nähdäksesi profiilin: mitä hän katsoo, hänen laitteensa ja suosikkinsa
+
+<b>Pyynnöt</b>
+• Löydä ja hae, pyydä elokuvia ja tuotantokausia
+• Hyväksy tai hylkää sovelluksessa, ilmoituksesta tai widgetistä, yksitellen tai kaikki kerralla
+
+<b>Toiminta ja tilastot</b>
+• Toistohistoria, kooste, makukartta, kirjastojen kunto ja paljon muuta
+• Toimintakalenteri, tämä viikko verrattuna edelliseen ja sarjoistasi puuttuvat jaksot
+
+<b>Hälytykset</b>
+• Palvelinongelmat, uudet toistot, uudet pyynnöt, transkoodaukset, vähissä oleva levytila, seuraamiesi sarjojen uudet jaksot
+• Päivittäinen kooste ja viikkokooste, hiljaiset tunnit ja välittömät hälytykset sekunneissa
+• Hälytyshistoria kaikesta saapuneesta
+
+<b>Widgetit</b>
+• Yhdellä silmäyksellä, Nyt toistossa, Odottavat pyynnöt, Palvelimen kunto, Palvelimen kuorma, Äskettäin lisätyt, Tulossa, Lataukset, Tänä iltana ja Tallennustila
+• Tumma, vaalea tai Material You -tyyli
+
+<b>Ylläpitäjille ja perheille</b>
+• Ylläpitotyökalut: tehtävät, lataukset, webhookit, integraatiot, varmuuskopiot, kutsut, Jellyfinin ajastetut tehtävät ja muuta
+• Useita palvelimia nopealla vaihdolla ja QR-koodi toisen puhelimen määrittämiseen
+• Vain luku -tila, kun annat puhelimen toiselle, sekä sovelluslukitus
+• Näyttää viimeisimmät tiedot, kun palvelinta ei tavoiteta
+• 54 kielellä, kaikilla 55 JellyGlance-teemalla tai verkkoteemallasi
+
+JellyGlance Companion vaatii JellyGlance-palvelimen. Se on avointa lähdekoodia MIT-lisenssillä.

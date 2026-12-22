@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malay -->
+<resources>
+    <string name="history_back">Kembali</string>
+    <string name="history_cancel">Batal</string>
+    <string name="history_today">Hari ini</string>
+    <string name="history_yesterday">Semalam</string>
+    <string name="history_alerts_title">Sejarah amaran</string>
+    <string name="history_alerts_about">Setiap pemberitahuan yang dihantar oleh apl</string>
+    <string name="history_clear">Kosongkan</string>
+    <string name="history_clear_title">Kosongkan sejarah amaran?</string>
+    <string name="history_clear_text">Ini mengalih keluar setiap entri daripada senarai. Pemberitahuan yang masih ada di panel pemberitahuan tidak terjejas.</string>
+    <string name="history_alerts_empty_title">Belum ada amaran</string>
+    <string name="history_alerts_empty_text">Pemberitahuan yang dihantar oleh apl akan disenaraikan di sini, terbaru dahulu, supaya anda boleh menyemak semula apa-apa yang telah anda leret.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d amaran</item>
+    </plurals>
+    <string name="history_kind_stream">Strim bermula</string>
+    <string name="history_kind_stream_ended">Strim tamat</string>
+    <string name="history_kind_transcode">Transkod</string>
+    <string name="history_kind_request">Permintaan baharu</string>
+    <string name="history_kind_ready">Sedia ditonton</string>
+    <string name="history_kind_episode">Episod baharu</string>
+    <string name="history_kind_server">Masalah pelayan</string>
+    <string name="history_kind_signin">Log masuk</string>
+    <string name="history_kind_update">Kemas kini apl</string>
+    <string name="history_kind_digest">Ringkasan harian</string>
+    <string name="history_kind_weekly">Imbasan mingguan</string>
+    <string name="history_kind_other">Amaran</string>
+    <string name="history_health_title">Sejarah kesihatan</string>
+    <string name="history_health_about">Masa aktif dan insiden dalam 7 hari lepas</string>
+    <string name="history_health_week">7 hari lepas</string>
+    <string name="history_health_today_strip">Hari ini, setiap jam</string>
+    <string name="history_health_incidents">Insiden</string>
+    <string name="history_health_no_incidents">Tiada masalah dalam 7 hari lepas.</string>
+    <string name="history_health_uptime">Masa aktif %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">Daripada %d semakan</item>
+    </plurals>
+    <string name="history_health_empty_title">Belum banyak untuk ditunjukkan</string>
+    <string name="history_health_empty_text">Kesihatan pelayan direkodkan pada setiap semakan latar belakang. Kembali dalam beberapa jam untuk gambaran hari ini, dan dalam seminggu untuk carta penuh.</string>
+    <string name="history_health_ongoing">berterusan</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Pelayan tidak dapat dicapai</string>
+    <string name="history_health_failed">Semakan kesihatan gagal</string>
+    <string name="history_health_lasted">Berlangsung %1$s</string>
+    <string name="history_health_for">Selama %1$s setakat ini</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d j %2$d min</string>
+    <string name="history_duration_days">%1$d h %2$d j</string>
+    <string name="history_legend_good">Sihat</string>
+    <string name="history_legend_warn">Sedikit masalah</string>
+    <string name="history_legend_bad">Kebanyakannya henti</string>
+    <string name="history_legend_none">Tiada data</string>
+    <string name="history_day_chart">Masa aktif setiap hari: %1$s</string>
+</resources>

@@ -1,6 +1,8 @@
 package dev.nerdytech.jellyglance.ui.screens
 
 import androidx.compose.foundation.clickable
+import dev.nerdytech.jellyglance.data.displayTip
+import dev.nerdytech.jellyglance.data.displayName
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -66,6 +68,8 @@ import dev.nerdytech.jellyglance.ui.components.IconChip
 import dev.nerdytech.jellyglance.ui.components.SectionHeader
 import dev.nerdytech.jellyglance.ui.components.Sparkline
 import dev.nerdytech.jellyglance.ui.theme.levelColor
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 import org.json.JSONArray
 import org.json.JSONObject
@@ -92,15 +96,15 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(def.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } },
+                title = { Text(def.displayName(), maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back)) } },
                 actions = {
-                    IconButton(onClick = { raw = !raw }) { Icon(Icons.Rounded.Code, if (raw) "Show fields" else "Show raw JSON") }
-                    IconButton(onClick = { vm.refreshAsync(listOf(def.route)) }) { Icon(Icons.Rounded.Refresh, "Refresh") }
+                    IconButton(onClick = { raw = !raw }) { Icon(Icons.Rounded.Code, if (raw) stringResource(R.string.detail_show_fields) else stringResource(R.string.detail_show_raw_json)) }
+                    IconButton(onClick = { vm.refreshAsync(listOf(def.route)) }) { Icon(Icons.Rounded.Refresh, stringResource(R.string.detail_refresh)) }
                     if (!custom) {
                         IconButton(onClick = { vm.toggleDashboard(def.id) }) {
-                            if (def.id in settings.dashboard) Icon(Icons.Rounded.CheckCircle, "Remove from dashboard", tint = MaterialTheme.colorScheme.primary)
-                            else Icon(Icons.Rounded.AddCircleOutline, "Add to dashboard")
+                            if (def.id in settings.dashboard) Icon(Icons.Rounded.CheckCircle, stringResource(R.string.browse_remove_from_dashboard), tint = MaterialTheme.colorScheme.primary)
+                            else Icon(Icons.Rounded.AddCircleOutline, stringResource(R.string.browse_add_to_dashboard))
                         }
                     }
                 },
@@ -124,18 +128,18 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
                                 IconChip(def, accent, 36)
                                 Spacer(Modifier.width(10.dp))
                                 Column(Modifier.weight(1f)) {
-                                    Text(def.tip, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Text(def.displayTip(), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                     Text(def.route, style = MaterialTheme.typography.labelSmall, fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f))
                                 }
                             }
                             Spacer(Modifier.height(16.dp))
                             Text(head?.value ?: "…", style = MaterialTheme.typography.displaySmall, color = if (level == Level.OK) MaterialTheme.colorScheme.onSurface else accent)
-                            Text(head?.caption ?: "Loading", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(head?.caption ?: stringResource(R.string.detail_loading), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             Spacer(Modifier.height(12.dp))
                             Sparkline(head?.path?.let { state.history[it] } ?: emptyList(), accent, Modifier.fillMaxWidth().height(40.dp))
                             if (state != null && state.updatedAt > 0) {
                                 Spacer(Modifier.height(6.dp))
-                                Text("Updated " + Fields.relative(Instant.ofEpochMilli(state.updatedAt)), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text(stringResource(R.string.detail_updated, Fields.relative(Instant.ofEpochMilli(state.updatedAt))), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }
@@ -144,7 +148,7 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
                         FilledTonalButton(onClick = onStreams, modifier = Modifier.fillMaxWidth()) {
                             Icon(Icons.Rounded.PlayCircle, null)
                             Spacer(Modifier.width(8.dp))
-                            Text("Manage streams")
+                            Text(stringResource(R.string.detail_manage_streams))
                         }
                     }
                     state?.error?.let { Spacer(Modifier.height(12.dp)); ErrorBanner(it) }
@@ -152,7 +156,7 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
 
                 if (raw) {
                     item {
-                        SectionHeader("Raw JSON", Modifier.padding(top = 16.dp))
+                        SectionHeader(stringResource(R.string.detail_raw_json), Modifier.padding(top = 16.dp))
                         Text(
                             pretty(state?.data),
                             fontFamily = FontFamily.Monospace, fontSize = 12.sp, lineHeight = 16.sp,
@@ -162,7 +166,7 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
                     }
                 } else if (flat != null) {
                     if (flat.leaves.isNotEmpty()) {
-                        item { SectionHeader("Fields · tap the pin to show one on the card", Modifier.padding(top = 16.dp)) }
+                        item { SectionHeader(stringResource(R.string.detail_fields_header), Modifier.padding(top = 16.dp)) }
                         items(flat.leaves, key = { "l-" + it.path }) { leaf ->
                             val isPinned = pinned == leaf.path
                             val lv = Fields.levelOf(leaf, def)
@@ -180,7 +184,7 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
                                 )
                                 Spacer(Modifier.width(8.dp))
                                 Icon(
-                                    if (isPinned) Icons.Rounded.PushPin else Icons.Outlined.PushPin, if (isPinned) "Unpin" else "Pin",
+                                    if (isPinned) Icons.Rounded.PushPin else Icons.Outlined.PushPin, if (isPinned) stringResource(R.string.detail_unpin) else stringResource(R.string.detail_pin),
                                     tint = if (isPinned) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outline,
                                     modifier = Modifier.size(18.dp),
                                 )
@@ -193,12 +197,12 @@ fun DetailScreen(vm: AppViewModel, def: WidgetDef, onBack: () -> Unit, onStreams
                             SectionHeader("${Fields.humanize(list.key).ifBlank { def.noun }} · ${list.items.size}", Modifier.padding(top = 20.dp)) {
                                 val pinnedList = pinned == list.path
                                 IconButton(onClick = { vm.pin(def.id, if (pinnedList) null else list.path) }, modifier = Modifier.size(28.dp)) {
-                                    Icon(if (pinnedList) Icons.Rounded.PushPin else Icons.Outlined.PushPin, "Pin count", modifier = Modifier.size(16.dp))
+                                    Icon(if (pinnedList) Icons.Rounded.PushPin else Icons.Outlined.PushPin, stringResource(R.string.detail_pin_count), modifier = Modifier.size(16.dp))
                                 }
                             }
                         }
                         if (list.items.isEmpty()) {
-                            item(key = "e-" + list.path) { Text("Empty", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                            item(key = "e-" + list.path) { Text(stringResource(R.string.detail_empty), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
                         }
                         items(list.items.take(100).withIndex().toList(), key = { "i-${list.path}-${it.index}" }) { (_, item) ->
                             ListItemRow(item)

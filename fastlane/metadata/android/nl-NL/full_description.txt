@@ -1,0 +1,32 @@
+JellyGlance Companion is de officiële Android-app voor JellyGlance, het dashboard voor Jellyfin-mediaservers. Zie wie wat kijkt, handel aanvragen af, volg de gezondheid van je server en ontvang meldingen, vanaf je telefoon of startscherm.
+
+<b>Streams</b>
+• Elke stream met poster, kijker, apparaat en voortgang
+• Pauzeer, spoel, stuur een bericht op het scherm of stop een stream
+• Tik op een kijker voor diens profiel: wat diegene kijkt, apparaten en favorieten
+
+<b>Aanvragen</b>
+• Ontdek en zoek, vraag films en seizoenen aan
+• Keur goed of af vanuit de app, een melding of een widget op het startscherm, één voor één of allemaal tegelijk
+
+<b>Activiteit en statistieken</b>
+• Afspeelgeschiedenis, terugblik, smaakkaart, bibliotheekgezondheid en meer
+• Een activiteitenkalender, deze week tegenover vorige week, en de afleveringen die in je series ontbreken
+
+<b>Meldingen</b>
+• Serverproblemen, nieuwe streams, nieuwe aanvragen, transcoderingen, weinig schijfruimte, nieuwe afleveringen van de series die je volgt
+• Een dagelijks overzicht en een weekoverzicht, stille uren, en directe meldingen binnen enkele seconden
+• Een meldingengeschiedenis van alles wat binnenkwam
+
+<b>Widgets</b>
+• In één oogopslag, Nu bezig, Openstaande aanvragen, Servergezondheid, Serverbelasting, Recent toegevoegd, Binnenkort, Downloads, Vanavond en Opslag
+• Donkere, lichte of Material You-stijl
+
+<b>Gemaakt voor beheerders en gezinnen</b>
+• Beheertools: taken, downloads, webhooks, integraties, back-ups, uitnodigingen, geplande Jellyfin-taken en meer
+• Meerdere servers met een snelle wisselaar, en een QR-code om een andere telefoon in te stellen
+• Alleen-lezenmodus om de telefoon aan iemand anders te geven, en een app-vergrendeling
+• Toont de laatste gegevens als de server niet bereikbaar is
+• In 54 talen, met alle 55 JellyGlance-thema's of je webthema
+
+JellyGlance Companion heeft een JellyGlance-server nodig. Het is open source onder de MIT-licentie.

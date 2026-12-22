@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">Сховище</string>
+    <string name="widget_storage_description">Вільне місце на диску й скільки до заповнення</string>
+    <string name="widget_storage_title">Сховище</string>
+    <string name="widget_storage_free_pct">Вільно %1$d%%</string>
+    <string name="widget_storage_free_of">вільно з %1$s</string>
+    <string name="widget_storage_empty">Ще немає даних про диск</string>
+    <string name="widget_storage_empty_sub">Зʼявляться після наступної перевірки для облікових записів із входом</string>
+    <string name="widget_preview_storage_pct" formatted="false">Вільно 58%</string>
+    <string name="widget_preview_storage_of">вільно з 43,6 ТБ</string>
+    <string name="settings_low_space">Мало місця на диску</string>
+    <string name="settings_low_space_desc">Коли вільного місця менше %1$d%% або диск заповниться протягом місяця</string>
+    <string name="storage_alert_title">Вільно лише %1$s (%2$d%%)</string>
+    <string name="storage_alert_text">Із %1$s загалом. Час звільнити місце.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Заповниться приблизно за %d день за поточного темпу</item>
+        <item quantity="few">Заповниться приблизно за %d дні за поточного темпу</item>
+        <item quantity="many">Заповниться приблизно за %d днів за поточного темпу</item>
+        <item quantity="other">Заповниться приблизно за %d дня за поточного темпу</item>
+    </plurals>
+    <string name="storage_alert_headline">Закінчується місце на диску</string>
+    <string name="storage_alert_caption">Сховище</string>
+    <string name="storage_free_of">Вільно %1$s із %2$s</string>
+    <string name="profile_open">Відкрити профіль %1$s</string>
+    <string name="profile_watching_now">Дивиться зараз</string>
+    <string name="profile_this_week">Цього тижня</string>
+    <string name="profile_devices">Пристрої</string>
+    <string name="profile_most_watched">Найпопулярніше</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">За останнім %d відтворенням</item>
+        <item quantity="few">За останніми %d відтвореннями</item>
+        <item quantity="many">За останніми %d відтвореннями</item>
+        <item quantity="other">За останніми %d відтворення</item>
+    </plurals>
+    <string name="upcoming_export_all">Експортувати все в календар</string>
+    <string name="history_kind_action">Дію виконано</string>
+    <string name="history_kind_storage">Мало місця на диску</string>
+</resources>

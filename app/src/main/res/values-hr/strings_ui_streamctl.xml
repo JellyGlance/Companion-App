@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Croatian -->
+<resources>
+    <string name="streamctl_pause">Pauza</string>
+    <string name="streamctl_resume">Nastavi</string>
+    <string name="streamctl_back_30">30 sekundi unatrag</string>
+    <string name="streamctl_forward_30">30 sekundi naprijed</string>
+    <string name="streamctl_seek">Položaj reprodukcije</string>
+    <string name="streamctl_command_failed">Player nije prihvatio tu naredbu</string>
+    <string name="streamctl_more">Više opcija</string>
+    <string name="streamctl_message_all">Poruka svima</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="few">%1$d streama</item>
+        <item quantity="other">%1$d streamova</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} i {time} popunjavaju se za svaki stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d player ne može prikazati poruke i bit će preskočen.</item>
+        <item quantity="few">%1$d playera ne mogu prikazati poruke i bit će preskočeni.</item>
+        <item quantity="other">%1$d playera ne može prikazati poruke i bit će preskočeni.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Poslano na %1$d stream</item>
+        <item quantity="few">Poslano na %1$d streama</item>
+        <item quantity="other">Poslano na %1$d streamova</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Poslano: %1$d · %2$d stream nije primio poruku</item>
+        <item quantity="few">Poslano: %1$d · %2$d streama nisu primila poruku</item>
+        <item quantity="other">Poslano: %1$d · %2$d streamova nije primilo poruku</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Slanje poruke nije uspjelo: %1$s</string>
+    <string name="streamctl_stop_all">Zaustavi sve streamove</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Ovo zaustavlja %1$d stream osobi koja ga gleda.</item>
+        <item quantity="few">Ovo zaustavlja sva %1$d streama svima koji gledaju.</item>
+        <item quantity="other">Ovo zaustavlja svih %1$d streamova svima koji gledaju.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Zaustavi %1$d stream</item>
+        <item quantity="few">Zaustavi %1$d streama</item>
+        <item quantity="other">Zaustavi %1$d streamova</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Potvrdite da ste to vi</string>
+    <string name="streamctl_unlock_subtitle">Otključajte za zaustavljanje svih streamova</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Zaustavljen %1$d stream</item>
+        <item quantity="few">Zaustavljena %1$d streama</item>
+        <item quantity="other">Zaustavljeno %1$d streamova</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Zaustavljeno: %1$d · %2$d stream nije moguće zaustaviti</item>
+        <item quantity="few">Zaustavljeno: %1$d · %2$d streama nije moguće zaustaviti</item>
+        <item quantity="other">Zaustavljeno: %1$d · %2$d streamova nije moguće zaustaviti</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Zaustavljanje streamova nije uspjelo: %1$s</string>
+</resources>

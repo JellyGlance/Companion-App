@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Japanese -->
+<resources>
+    <string name="channel_alerts_name">サーバーアラート</string>
+    <string name="channel_alerts_description">ヘルスチェックの失敗、停止したダウンロード、未解決の問題</string>
+    <string name="channel_streams_name">新しいストリーム</string>
+    <string name="channel_streams_description">誰かが Jellyfin で再生を開始しました</string>
+    <string name="channel_requests_name">新しいリクエスト</string>
+    <string name="channel_requests_description">映画やシリーズがリクエストされました(通知から承認 / 却下)</string>
+    <string name="channel_updates_name">アプリのアップデート</string>
+    <string name="channel_updates_description">JellyGlance Companion の新しいバージョンが公開されました</string>
+    <string name="channel_transcodes_name">トランスコード</string>
+    <string name="channel_transcodes_description">ストリームが動画の変換を開始し、サーバーに負荷がかかっています</string>
+    <string name="channel_episodes_name">新しいエピソード</string>
+    <string name="channel_episodes_description">フォロー中の番組の新しいエピソードが視聴可能になりました</string>
+    <string name="channel_digest_name">デイリーまとめ</string>
+    <string name="channel_digest_description">その日の再生と新着タイトルを夜にまとめてお知らせ</string>
+    <string name="channel_instant_name">即時アラート</string>
+    <string name="channel_instant_description">JellyGlance が即時アラートのために接続を維持している間に表示されます</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="other">他 %d 件</item>
+    </plurals>
+    <string name="notif_error_fallback">エラー</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="other">%d 件のストリームを再生中</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s さんが視聴を終了しました</string>
+    <string name="notif_stream_paused">一時停止中</string>
+    <string name="notif_stream_on_device">%1$s で再生</string>
+    <string name="notif_stream_viewer_on">%1$s・%2$s</string>
+    <string name="notif_stream_follow_live">ライブで追う</string>
+    <string name="notif_stream_message">メッセージ</string>
+    <string name="notif_stream_message_to">%1$s さんへのメッセージ</string>
+    <string name="notif_stream_stop">停止</string>
+    <string name="notif_stream_stop_failed">%1$s を停止できませんでした: %2$s</string>
+    <string name="notif_stream_message_failed">%1$s さんにメッセージを送れませんでした: %2$s</string>
+    <string name="notif_stream_stopping">%2$s さんの %1$s を停止中</string>
+    <string name="notif_stream_message_sent">%1$s さんにメッセージを送信しました</string>
+
+    <string name="notif_follow_live">ライブで追跡中</string>
+    <string name="notif_follow_stop">追跡を停止</string>
+
+    <string name="notif_request_series">シリーズ</string>
+    <string name="notif_request_movie">映画</string>
+    <plurals name="notif_request_summary">
+        <item quantity="other">新しいリクエスト %d 件</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="other">%d 件をすべて承認</item>
+    </plurals>
+    <string name="notif_request_by">リクエスト: %1$s</string>
+    <string name="notif_request_someone">誰か</string>
+    <string name="notif_request_approve">承認</string>
+    <string name="notif_request_decline">却下</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="other">%d 件のリクエストを承認しました</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d 件承認、%2$d 件失敗</string>
+    <string name="notif_request_approve_failed">承認できませんでした: %1$s</string>
+    <string name="notif_request_approved">%1$s を承認しました</string>
+    <string name="notif_request_declined">%1$s を却下しました</string>
+    <string name="notif_request_approve_title_failed">%1$s を承認できませんでした: %2$s</string>
+    <string name="notif_request_decline_title_failed">%1$s を却下できませんでした: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="other">%d 件のリクエストが視聴可能です</item>
+    </plurals>
+    <string name="notif_ready_status">視聴可能</string>
+
+    <string name="notif_transcode_original">オリジナル</string>
+    <string name="notif_transcode_lower">低画質</string>
+    <string name="notif_transcode_why">理由: %1$s</string>
+    <string name="notif_transcode_hardware">ハードウェア: %1$s</string>
+    <string name="notif_transcode_software">ソフトウェアトランスコード(CPU)</string>
+    <string name="notif_transcode_4k">4K トランスコード</string>
+    <string name="notif_transcode_headline">トランスコード中</string>
+    <string name="notif_transcode_title_4k">4K トランスコード: %1$s</string>
+    <string name="notif_transcode_title">トランスコード中: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d時間%2$d分</string>
+    <string name="notif_digest_minutes">%1$d分</string>
+    <string name="notif_digest_watched_by">視聴者: %1$s</string>
+    <string name="notif_digest_watched">%1$s 視聴</string>
+    <string name="notif_digest_most_watched">最多視聴: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="other">最多視聴: %1$s(%2$d 回再生)</item>
+    </plurals>
+    <string name="notif_digest_new">新着: %1$s</string>
+    <string name="notif_digest_this_week">今週: %1$s</string>
+    <string name="notif_digest_this_week_viewer">今週: %1$s · トップ視聴者 %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="other">%d 回再生</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="other">新着 %d 件</item>
+    </plurals>
+    <string name="notif_digest_title">今日: %1$s</string>
+    <string name="notif_digest_quiet">静かな一日</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="other">今日は %d 回再生</item>
+    </plurals>
+    <string name="notif_digest_caption">JellyGlance での一日 · %1$s</string>
+
+    <string name="notif_week_total">合計 %1$s 視聴</string>
+    <string name="notif_week_top">トップ: %1$s</string>
+    <string name="notif_week_added">追加: %1$s</string>
+    <string name="notif_week_busiest">最も活発な日: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="other">%d 回再生</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="other">新着 %d 件</item>
+    </plurals>
+    <string name="notif_week_title">今週: %1$s</string>
+    <string name="notif_week_quiet">静かな一週間</string>
+    <plurals name="notif_week_headline">
+        <item quantity="other">今週は %d 回再生</item>
+    </plurals>
+    <string name="notif_week_caption">JellyGlance での一週間</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="other">新しいエピソード %d 件</item>
+    </plurals>
+    <string name="notif_episode_new">新しいエピソード · %1$s</string>
+
+    <string name="notif_session_sign_in">ログイン</string>
+    <string name="notif_session_soon_title">まもなくログインの有効期限が切れます</string>
+    <string name="notif_session_soon_text">アラート、ウィジェット、承認ボタンを使い続けるには再度ログインしてください。</string>
+    <string name="notif_session_soon_headline">まもなくログイン期限切れ</string>
+    <string name="notif_session_ends_at">%1$s に期限切れ</string>
+    <string name="notif_session_soon_row_stop">期限が切れるとアラート、ウィジェット、承認ボタンが停止します</string>
+    <string name="notif_session_soon_row_renew">今すぐ再ログインして使い続けましょう</string>
+    <string name="notif_session_out_title">ログアウトされました</string>
+    <string name="notif_session_out_text">再度ログインするまで、アラート、ウィジェット、承認ボタンは一時停止されます。</string>
+    <string name="notif_session_out_headline">ログアウト済み</string>
+    <string name="notif_session_ended">セッションが終了しました</string>
+    <string name="notif_session_out_row_paused">アラート、ウィジェット、承認ボタンは一時停止中です</string>
+    <string name="notif_session_out_row_tap">「ログイン」をタップして続きから再開</string>
+
+    <string name="notif_update_action">アップデート</string>
+    <string name="notif_update_skip">このバージョンをスキップ</string>
+    <string name="notif_update_title">アップデートがあります</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · 現在 %2$s</string>
+    <string name="notif_update_caption">JellyGlance Companion のアップデート</string>
+
+    <string name="notif_problems_health">%1$s: ヘルスチェック失敗</string>
+    <string name="notif_problems_offline">JellyGlance に接続できません</string>
+    <string name="notif_problems_open">ダッシュボードを開く</string>
+    <plurals name="notif_problems_count">
+        <item quantity="other">%d 件の項目に対応が必要です</item>
+    </plurals>
+    <string name="notif_problems_tap">タップしてダッシュボードを開く</string>
+    <string name="notif_problems_headline">対応が必要</string>
+    <string name="notif_problems_caption">JellyGlance サーバー上</string>
+
+    <string name="notif_instant_title">即時アラートがオンです</string>
+    <string name="notif_instant_text">新しいストリームとリクエストを監視中</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="other">%d 件をすべて承認</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="other">保留中のリクエスト %d 件をすべて承認</item>
+    </plurals>
+
+    <string name="widget_refresh">更新</string>
+    <string name="widget_offline">オフライン</string>
+    <string name="widget_healthy">正常</string>
+    <string name="widget_problem">問題あり</string>
+    <string name="widget_streams">ストリーム</string>
+    <string name="widget_downloads">ダウンロード</string>
+    <string name="widget_requests">リクエスト</string>
+    <string name="widget_series">シリーズ</string>
+    <string name="widget_movie">映画</string>
+
+    <string name="widget_cant_refresh">更新できません: %1$s</string>
+    <string name="widget_nothing_playing">再生中なし</string>
+
+    <string name="widget_now_playing">再生中</string>
+    <plurals name="widget_live_count">
+        <item quantity="other">%d 件ライブ</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">何も再生されていません</string>
+    <string name="widget_nothing_is_playing_sub">再生が始まるとここに表示されます</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="other">%d 件保留中</item>
+    </plurals>
+    <string name="widget_admins_only">管理者のみ</string>
+    <string name="widget_admins_only_sub">ここで承認するには JellyGlance 管理者としてログインしてください</string>
+    <string name="widget_caught_up">すべて対応済み</string>
+    <string name="widget_caught_up_sub">保留中のリクエストはありません</string>
+    <string name="widget_someone">誰か</string>
+    <string name="widget_approve">承認</string>
+    <string name="widget_decline">却下</string>
+    <string name="widget_the_request">リクエスト</string>
+
+    <string name="widget_load_title">サーバー負荷</string>
+    <string name="widget_load_idle">アイドル</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="other">%d 件トランスコード中</item>
+    </plurals>
+    <string name="widget_load_all_direct">すべてダイレクト</string>
+    <string name="widget_load_mbps_out">Mbps 送信</string>
+    <string name="widget_load_chart">過去 6 時間の帯域幅</string>
+    <string name="widget_load_transcode">トランスコード</string>
+    <string name="widget_load_transcode_hw">トランスコード · HW %1$d</string>
+    <string name="widget_load_direct">ダイレクト</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">最近追加</string>
+    <plurals name="widget_recent_today">
+        <item quantity="other">今日 %d 件</item>
+    </plurals>
+    <string name="widget_recent_empty">まだ新着はありません</string>
+    <string name="widget_recent_empty_sub">新しいタイトルがここに表示されます</string>
+
+    <string name="widget_upcoming_title">今後の予定</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="other">今週 %d 件</item>
+    </plurals>
+    <string name="widget_upcoming_empty">予定なし</string>
+    <string name="widget_upcoming_empty_sub">Sonarr と Radarr のリリースがここに表示されます</string>
+    <string name="widget_upcoming_downloaded">ダウンロード済み</string>
+    <string name="widget_today">今日</string>
+    <string name="widget_today_at">今日 %1$s</string>
+    <string name="widget_tomorrow">明日</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="other">%d 件停止</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="other">%d 件実行中</item>
+    </plurals>
+    <string name="widget_downloads_empty">ダウンロードなし</string>
+    <string name="widget_downloads_empty_sub">実行中のダウンロードがここに表示されます</string>
+    <string name="widget_downloads_stalled_label">停止</string>
+
+    <string name="widget_preview_live">2 件ライブ</string>
+    <string name="widget_preview_transcoding">1 件トランスコード中</string>
+    <string name="widget_preview_today">今日 3 件</string>
+    <string name="widget_preview_this_week">今週 4 件</string>
+    <string name="widget_preview_pending">2 件保留中</string>
+    <string name="widget_preview_active">2 件実行中</string>
+    <string name="widget_preview_movie_year">映画 · 2024</string>
+    <string name="widget_preview_series_year">シリーズ · 2022</string>
+    <string name="widget_preview_request_movie">Sam · 映画 · 2024</string>
+    <string name="widget_preview_request_series">Kim · シリーズ · 2022</string>
+    <string name="widget_preview_today_time">今日 21:00</string>
+    <string name="widget_preview_friday">金</string>
+    <string name="widget_preview_movie_release">映画公開</string>
+</resources>

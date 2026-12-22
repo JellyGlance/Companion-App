@@ -71,7 +71,8 @@ class Repository(
                 _routes.update { it - route }
                 return RouteState(error = e)
             }
-            (_routes.value[route] ?: RouteState()).copy(error = e, loading = false, updatedAt = System.currentTimeMillis())
+            // Keep the time of the last good answer while its data is still shown, so "showing data from" stays true.
+            (_routes.value[route] ?: RouteState()).let { prev -> prev.copy(error = e, loading = false, updatedAt = if (prev.data != null) prev.updatedAt else System.currentTimeMillis()) }
         }
         _routes.update { it + (route to next) }
         return next
@@ -117,8 +118,23 @@ class Repository(
 
     /** Live sessions when the key allows it, otherwise the Now Playing widget. */
     fun nowPlaying(routes: Map<String, RouteState>): NowPlaying? {
-        routes[Catalogue.LIVE_SESSIONS]?.data?.let { Models.liveSessions(it) }?.let { return it }
-        return routes[Catalogue.NOW_PLAYING]?.takeIf { it.flat != null }?.let { Models.nowPlaying(it.data) }
+        val np = routes[Catalogue.LIVE_SESSIONS]?.data?.let { Models.liveSessions(it) }
+            ?: routes[Catalogue.NOW_PLAYING]?.takeIf { it.flat != null }?.let { Models.nowPlaying(it.data) }
+        return np?.let(::steady)
+    }
+
+    /** When each stream was first seen, so the list keeps its order (newest first) as Jellyfin reshuffles sessions by activity. */
+    private val firstSeen = mutableMapOf<String, Long>()
+    private var seenCounter = 0L
+
+    @Synchronized
+    private fun steady(np: NowPlaying): NowPlaying {
+        fun key(s: Stream) = s.sessionId.ifBlank { s.title + "|" + s.viewer }
+        val keys = np.streams.map(::key)
+        firstSeen.keys.retainAll(keys.toSet())
+        // Jellyfin lists the most active first; seeing them in reverse keeps that order on the first load.
+        keys.asReversed().forEach { firstSeen.getOrPut(it) { ++seenCounter } }
+        return np.copy(streams = np.streams.sortedByDescending { firstSeen[key(it)] })
     }
 
     companion object {

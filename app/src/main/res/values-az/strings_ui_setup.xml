@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="setupshare_row">Başqa telefonu qur</string>
+    <string name="setupshare_row_desc">Bu server və tənzimləmələrinlə QR kod göstər</string>
+    <string name="setupshare_title">Başqa telefonu qur</string>
+    <string name="setupshare_scan">Bunu digər telefonun kamerası ilə skan et. JellyGlance bu server və tənzimləmələrinlə açılacaq; girişi isə orada etməlisən.</string>
+    <string name="setupshare_no_secrets">API açarın və girişin heç vaxt koda daxil edilmir.</string>
+    <string name="setupshare_qr_desc">Başqa telefonu qurmaq üçün QR kod</string>
+    <string name="setupshare_prefilled">Digər telefonundan server və tənzimləmələr. Davam etdikdə tətbiq olunacaq.</string>
+    <string name="setupshare_apply_title">Başqa telefonun ayarları istifadə edilsin?</string>
+    <string name="setupshare_apply_text">Bu yalnız tənzimləmələrini dəyişir. Server və girişin olduğu kimi qalır.</string>
+    <string name="setupshare_nothing">Tənzimləmələrin artıq digər telefonla eynidir.</string>
+    <string name="setupshare_apply">İstifadə et</string>
+    <string name="backup_header">Ayarların ehtiyat nüsxəsi</string>
+    <string name="backup_save">Ayarların ehtiyat nüsxəsini çıxar</string>
+    <string name="backup_save_desc">Tənzimləmələri və server ünvanını fayla saxla. Açarlar və giriş olmadan.</string>
+    <string name="backup_restore">Ayarları bərpa et</string>
+    <string name="backup_restore_desc">Tənzimləmələri ehtiyat faylından yüklə</string>
+    <string name="backup_saved">Ayarlar saxlanıldı</string>
+    <string name="backup_save_failed">Ehtiyat nüsxəni saxlamaq olmadı</string>
+    <string name="backup_bad_file">Bu, JellyGlance ayarlarının ehtiyat nüsxəsi deyil və ya daha yeni versiyadandır.</string>
+    <string name="backup_restore_title">Ayarlar bərpa edilsin?</string>
+    <string name="backup_will_change">Bunlar dəyişəcək:</string>
+    <string name="backup_restored">Ayarlar bərpa edildi</string>
+    <string name="backup_restore_action">Bərpa et</string>
+    <string name="backup_switch_title">Server də dəyişdirilsin?</string>
+    <string name="backup_switch_text">Ehtiyat nüsxə %1$s üçündür, bu telefon isə %2$s istifadə edir. Dəyişmək yenidən giriş etmək deməkdir.</string>
+    <string name="backup_switch_yes">Serveri dəyiş</string>
+    <string name="backup_switch_no">Bu serveri saxla</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Mövzu və rənglər</string>
+    <string name="backup_item_widgets">Vidcet görünüşü</string>
+    <string name="backup_item_dashboard">İdarə paneli kartları</string>
+    <string name="backup_item_home">Ana ekran düzəni</string>
+    <string name="backup_item_alerts">Xəbərdarlıqlar</string>
+    <string name="backup_item_quiet">Sakit saatlar</string>
+    <string name="backup_item_digest">Gündəlik və həftəlik xülasə</string>
+</resources>

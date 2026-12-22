@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hungarian -->
+<resources>
+    <string name="servers_row">Szerverek</string>
+    <string name="servers_row_summary_one">Csak ez a szerver. Adj hozzá egy másikat, hogy válthass köztük</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d mentett szerver</item>
+        <item quantity="other">%d mentett szerver</item>
+    </plurals>
+    <string name="servers_title">Szerverek</string>
+    <string name="servers_current">Jelenleg használt</string>
+    <string name="servers_signed_in_as">Bejelentkezve: %1$s</string>
+    <string name="servers_api_key">API-kulccsal csatlakozva</string>
+    <string name="servers_add">Másik szerver hozzáadása</string>
+    <string name="servers_close">Bezárás</string>
+    <string name="servers_cancel">Mégse</string>
+    <string name="servers_switch">Váltás</string>
+    <string name="servers_switch_title">Váltasz erre: %1$s?</string>
+    <string name="servers_switch_text">Az irányítópult, a widgetek és az értesítések ezt a szervert mutatják. A saját bejelentkezése vele jön; ha lejárt, újra be kell jelentkezned.</string>
+    <string name="servers_remove">Eltávolítás</string>
+    <string name="servers_remove_named">%1$s eltávolítása</string>
+    <string name="servers_remove_title">Eltávolítod: %1$s?</string>
+    <string name="servers_remove_text">A mentett bejelentkezése törlődik erről a telefonról. Bármikor újra hozzáadhatod.</string>
+</resources>

@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu -->
+<resources>
+    <string name="channel_alerts_name">سرور الرٹس</string>
+    <string name="channel_alerts_description">ہیلتھ چیک کی ناکامیاں، رکی ہوئی ڈاؤن لوڈز اور حل طلب مسائل</string>
+    <string name="channel_streams_name">نئی اسٹریمز</string>
+    <string name="channel_streams_description">کسی نے Jellyfin پر چلانا شروع کیا</string>
+    <string name="channel_requests_name">نئی درخواستیں</string>
+    <string name="channel_requests_description">کسی نے فلم یا سیریز کی درخواست کی (اطلاع سے منظور / مسترد کریں)</string>
+    <string name="channel_updates_name">ایپ اپ ڈیٹس</string>
+    <string name="channel_updates_description">JellyGlance Companion کا نیا ورژن آ گیا ہے</string>
+    <string name="channel_transcodes_name">ٹرانس کوڈز</string>
+    <string name="channel_transcodes_description">ایک اسٹریم نے ویڈیو کنورٹ کرنا شروع کی، جس سے سرور پر بوجھ پڑتا ہے</string>
+    <string name="channel_episodes_name">نئی اقساط</string>
+    <string name="channel_episodes_description">آپ کے فالو کیے گئے شو کی نئی قسط دیکھنے کے لیے تیار ہے</string>
+    <string name="channel_digest_name">روزانہ خلاصہ</string>
+    <string name="channel_digest_description">دن بھر کی پلے اور نئے ٹائٹلز کا شام کا خلاصہ</string>
+    <string name="channel_instant_name">فوری الرٹس</string>
+    <string name="channel_instant_description">اس وقت دکھایا جاتا ہے جب JellyGlance فوری الرٹس کے لیے لائیو کنکشن کھلا رکھتا ہے</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d مزید</item>
+        <item quantity="other">+%d مزید</item>
+    </plurals>
+    <string name="notif_error_fallback">خرابی</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d اسٹریم چل رہی ہے</item>
+        <item quantity="other">%d اسٹریمز چل رہی ہیں</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s نے دیکھنا بند کر دیا</string>
+    <string name="notif_stream_paused">موقوف</string>
+    <string name="notif_stream_on_device">%1$s پر</string>
+    <string name="notif_stream_viewer_on">%1$s، %2$s پر</string>
+    <string name="notif_stream_follow_live">لائیو فالو کریں</string>
+    <string name="notif_stream_message">پیغام</string>
+    <string name="notif_stream_message_to">%1$s کے لیے پیغام</string>
+    <string name="notif_stream_stop">روکیں</string>
+    <string name="notif_stream_stop_failed">%1$s کو روکا نہیں جا سکا: %2$s</string>
+    <string name="notif_stream_message_failed">%1$s کو پیغام نہیں بھیجا جا سکا: %2$s</string>
+    <string name="notif_stream_stopping">%2$s کے لیے %1$s روکا جا رہا ہے</string>
+    <string name="notif_stream_message_sent">پیغام %1$s کو بھیج دیا گیا</string>
+
+    <string name="notif_follow_live">لائیو فالو ہو رہا ہے</string>
+    <string name="notif_follow_stop">فالو کرنا بند کریں</string>
+
+    <string name="notif_request_series">سیریز</string>
+    <string name="notif_request_movie">فلم</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d نئی درخواست</item>
+        <item quantity="other">%d نئی درخواستیں</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">تمام %d منظور کریں</item>
+        <item quantity="other">تمام %d منظور کریں</item>
+    </plurals>
+    <string name="notif_request_by">درخواست کنندہ: %1$s</string>
+    <string name="notif_request_someone">کوئی</string>
+    <string name="notif_request_approve">منظور کریں</string>
+    <string name="notif_request_decline">مسترد کریں</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d درخواست منظور ہو گئی</item>
+        <item quantity="other">%d درخواستیں منظور ہو گئیں</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d منظور، %2$d ناکام</string>
+    <string name="notif_request_approve_failed">منظور نہیں ہو سکا: %1$s</string>
+    <string name="notif_request_approved">%1$s منظور ہو گیا</string>
+    <string name="notif_request_declined">%1$s مسترد ہو گیا</string>
+    <string name="notif_request_approve_title_failed">%1$s منظور نہیں ہو سکا: %2$s</string>
+    <string name="notif_request_decline_title_failed">%1$s مسترد نہیں ہو سکا: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d درخواست دیکھنے کے لیے تیار ہے</item>
+        <item quantity="other">%d درخواستیں دیکھنے کے لیے تیار ہیں</item>
+    </plurals>
+    <string name="notif_ready_status">دیکھنے کے لیے تیار</string>
+
+    <string name="notif_transcode_original">اصل</string>
+    <string name="notif_transcode_lower">کم کوالٹی</string>
+    <string name="notif_transcode_why">وجہ: %1$s</string>
+    <string name="notif_transcode_hardware">ہارڈ ویئر: %1$s</string>
+    <string name="notif_transcode_software">سافٹ ویئر ٹرانس کوڈ (CPU)</string>
+    <string name="notif_transcode_4k">4K ٹرانس کوڈ</string>
+    <string name="notif_transcode_headline">ٹرانس کوڈ ہو رہا ہے</string>
+    <string name="notif_transcode_title_4k">4K ٹرانس کوڈ: %1$s</string>
+    <string name="notif_transcode_title">ٹرانس کوڈ ہو رہا ہے: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d گھنٹے %2$d منٹ</string>
+    <string name="notif_digest_minutes">%1$d منٹ</string>
+    <string name="notif_digest_watched_by">دیکھنے والے: %1$s</string>
+    <string name="notif_digest_watched">%1$s دیکھا گیا</string>
+    <string name="notif_digest_most_watched">سب سے زیادہ دیکھا گیا: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">سب سے زیادہ دیکھا گیا: %1$s (%2$d پلے)</item>
+        <item quantity="other">سب سے زیادہ دیکھا گیا: %1$s (%2$d پلے)</item>
+    </plurals>
+    <string name="notif_digest_new">نیا: %1$s</string>
+    <string name="notif_digest_this_week">اس ہفتے: %1$s</string>
+    <string name="notif_digest_this_week_viewer">اس ہفتے: %1$s · سب سے زیادہ دیکھنے والے %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d پلے</item>
+        <item quantity="other">%d پلے</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d نیا ٹائٹل</item>
+        <item quantity="other">%d نئے ٹائٹلز</item>
+    </plurals>
+    <string name="notif_digest_title">آج: %1$s</string>
+    <string name="notif_digest_quiet">ایک پرسکون دن</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">آج %d پلے</item>
+        <item quantity="other">آج %d پلے</item>
+    </plurals>
+    <string name="notif_digest_caption">JellyGlance پر آپ کا دن · %1$s</string>
+
+    <string name="notif_week_total">کل %1$s دیکھا گیا</string>
+    <string name="notif_week_top">سرفہرست: %1$s</string>
+    <string name="notif_week_added">شامل کیا گیا: %1$s</string>
+    <string name="notif_week_busiest">مصروف ترین دن: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d پلے</item>
+        <item quantity="other">%d پلے</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d نیا</item>
+        <item quantity="other">%d نئے</item>
+    </plurals>
+    <string name="notif_week_title">آپ کا ہفتہ: %1$s</string>
+    <string name="notif_week_quiet">ایک پرسکون ہفتہ</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">اس ہفتے %d پلے</item>
+        <item quantity="other">اس ہفتے %d پلے</item>
+    </plurals>
+    <string name="notif_week_caption">JellyGlance پر آپ کا ہفتہ</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d نئی قسط</item>
+        <item quantity="other">%d نئی اقساط</item>
+    </plurals>
+    <string name="notif_episode_new">نئی قسط · %1$s</string>
+
+    <string name="notif_session_sign_in">سائن ان کریں</string>
+    <string name="notif_session_soon_title">آپ کا سائن ان جلد ختم ہو رہا ہے</string>
+    <string name="notif_session_soon_text">الرٹس، ویجیٹس اور منظور کریں بٹن چلتے رکھنے کے لیے دوبارہ سائن ان کریں۔</string>
+    <string name="notif_session_soon_headline">سائن ان جلد ختم ہو رہا ہے</string>
+    <string name="notif_session_ends_at">%1$s پر ختم ہو گا</string>
+    <string name="notif_session_soon_row_stop">ختم ہونے پر الرٹس، ویجیٹس اور منظور کریں بٹن رک جائیں گے</string>
+    <string name="notif_session_soon_row_renew">انہیں چلتا رکھنے کے لیے ابھی دوبارہ سائن ان کریں</string>
+    <string name="notif_session_out_title">آپ سائن آؤٹ ہو گئے ہیں</string>
+    <string name="notif_session_out_text">دوبارہ سائن ان کرنے تک الرٹس، ویجیٹس اور منظور کریں بٹن موقوف ہیں۔</string>
+    <string name="notif_session_out_headline">سائن آؤٹ ہو گیا</string>
+    <string name="notif_session_ended">آپ کا سیشن ختم ہو گیا</string>
+    <string name="notif_session_out_row_paused">الرٹس، ویجیٹس اور منظور کریں بٹن موقوف ہیں</string>
+    <string name="notif_session_out_row_tap">جہاں چھوڑا تھا وہیں سے جاری رکھنے کے لیے سائن ان کریں پر تھپتھپائیں</string>
+
+    <string name="notif_update_action">اپ ڈیٹ کریں</string>
+    <string name="notif_update_skip">یہ ورژن چھوڑ دیں</string>
+    <string name="notif_update_title">اپ ڈیٹ دستیاب ہے</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · آپ کے پاس %2$s ہے</string>
+    <string name="notif_update_caption">JellyGlance Companion اپ ڈیٹ</string>
+
+    <string name="notif_problems_health">%1$s: ہیلتھ چیک ناکام ہو رہا ہے</string>
+    <string name="notif_problems_offline">JellyGlance تک رسائی نہیں ہو رہی</string>
+    <string name="notif_problems_open">ڈیش بورڈ کھولیں</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d چیز پر توجہ درکار ہے</item>
+        <item quantity="other">%d چیزوں پر توجہ درکار ہے</item>
+    </plurals>
+    <string name="notif_problems_tap">ڈیش بورڈ کھولنے کے لیے تھپتھپائیں</string>
+    <string name="notif_problems_headline">توجہ درکار ہے</string>
+    <string name="notif_problems_caption">آپ کے JellyGlance سرور پر</string>
+
+    <string name="notif_instant_title">فوری الرٹس آن ہیں</string>
+    <string name="notif_instant_text">نئی اسٹریمز اور درخواستوں پر نظر رکھی جا رہی ہے</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">تمام %d منظور کریں</item>
+        <item quantity="other">تمام %d منظور کریں</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">%d زیر التوا درخواست منظور کریں</item>
+        <item quantity="other">تمام %d زیر التوا درخواستیں منظور کریں</item>
+    </plurals>
+
+    <string name="widget_refresh">ریفریش کریں</string>
+    <string name="widget_offline">آف لائن</string>
+    <string name="widget_healthy">ٹھیک ہے</string>
+    <string name="widget_problem">مسئلہ</string>
+    <string name="widget_streams">اسٹریمز</string>
+    <string name="widget_downloads">ڈاؤن لوڈز</string>
+    <string name="widget_requests">درخواستیں</string>
+    <string name="widget_series">سیریز</string>
+    <string name="widget_movie">فلم</string>
+
+    <string name="widget_cant_refresh">ریفریش نہیں ہو سکا: %1$s</string>
+    <string name="widget_nothing_playing">کچھ نہیں چل رہا</string>
+
+    <string name="widget_now_playing">ابھی چل رہا ہے</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d لائیو</item>
+        <item quantity="other">%d لائیو</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">کچھ بھی نہیں چل رہا</string>
+    <string name="widget_nothing_is_playing_sub">اسٹریمز شروع ہوتے ہی یہاں نظر آئیں گی</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d زیر التوا</item>
+        <item quantity="other">%d زیر التوا</item>
+    </plurals>
+    <string name="widget_admins_only">صرف ایڈمنز کے لیے</string>
+    <string name="widget_admins_only_sub">یہاں منظوری دینے کے لیے JellyGlance ایڈمن کے طور پر سائن ان کریں</string>
+    <string name="widget_caught_up">سب نمٹ گیا</string>
+    <string name="widget_caught_up_sub">کوئی درخواست منتظر نہیں</string>
+    <string name="widget_someone">کوئی</string>
+    <string name="widget_approve">منظور کریں</string>
+    <string name="widget_decline">مسترد کریں</string>
+    <string name="widget_the_request">درخواست</string>
+
+    <string name="widget_load_title">سرور لوڈ</string>
+    <string name="widget_load_idle">فارغ</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d ٹرانس کوڈ ہو رہی ہے</item>
+        <item quantity="other">%d ٹرانس کوڈ ہو رہی ہیں</item>
+    </plurals>
+    <string name="widget_load_all_direct">سب براہ راست</string>
+    <string name="widget_load_mbps_out">Mbps آؤٹ</string>
+    <string name="widget_load_chart">پچھلے چھ گھنٹوں کی بینڈوتھ</string>
+    <string name="widget_load_transcode">ٹرانس کوڈ</string>
+    <string name="widget_load_transcode_hw">ٹرانس کوڈ · %1$d HW</string>
+    <string name="widget_load_direct">براہ راست</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">حال ہی میں شامل</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">آج %d</item>
+        <item quantity="other">آج %d</item>
+    </plurals>
+    <string name="widget_recent_empty">ابھی کچھ نیا نہیں</string>
+    <string name="widget_recent_empty_sub">نئے ٹائٹلز یہاں نظر آئیں گے</string>
+
+    <string name="widget_upcoming_title">آنے والے</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">اس ہفتے %d</item>
+        <item quantity="other">اس ہفتے %d</item>
+    </plurals>
+    <string name="widget_upcoming_empty">کچھ شیڈول نہیں</string>
+    <string name="widget_upcoming_empty_sub">Sonarr اور Radarr کی ریلیزز یہاں نظر آئیں گی</string>
+    <string name="widget_upcoming_downloaded">ڈاؤن لوڈ ہو گیا</string>
+    <string name="widget_today">آج</string>
+    <string name="widget_today_at">آج %1$s</string>
+    <string name="widget_tomorrow">کل</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d رکی ہوئی</item>
+        <item quantity="other">%d رکی ہوئی</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d فعال</item>
+        <item quantity="other">%d فعال</item>
+    </plurals>
+    <string name="widget_downloads_empty">کچھ ڈاؤن لوڈ نہیں ہو رہا</string>
+    <string name="widget_downloads_empty_sub">فعال ڈاؤن لوڈز یہاں نظر آئیں گی</string>
+    <string name="widget_downloads_stalled_label">رکی ہوئی</string>
+
+    <string name="widget_preview_live">2 لائیو</string>
+    <string name="widget_preview_transcoding">1 ٹرانس کوڈ ہو رہی ہے</string>
+    <string name="widget_preview_today">آج 3</string>
+    <string name="widget_preview_this_week">اس ہفتے 4</string>
+    <string name="widget_preview_pending">2 زیر التوا</string>
+    <string name="widget_preview_active">2 فعال</string>
+    <string name="widget_preview_movie_year">فلم · 2024</string>
+    <string name="widget_preview_series_year">سیریز · 2022</string>
+    <string name="widget_preview_request_movie">Sam · فلم · 2024</string>
+    <string name="widget_preview_request_series">Kim · سیریز · 2022</string>
+    <string name="widget_preview_today_time">آج 21:00</string>
+    <string name="widget_preview_friday">جمعہ</string>
+    <string name="widget_preview_movie_release">فلم کی ریلیز</string>
+</resources>

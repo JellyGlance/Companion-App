@@ -1,0 +1,32 @@
+JellyGlance Companion yra oficiali JellyGlance, Jellyfin medijos serverių skydelio, Android programėlė. Matykite, kas ką žiūri, tvarkykite užklausas, stebėkite serverio būklę ir gaukite įspėjimus telefone ar pradžios ekrane.
+
+<b>Srautai</b>
+• Kiekvienas srautas su plakatu, žiūrovu, įrenginiu ir eiga
+• Pristabdykite, persukite, nusiųskite pranešimą į ekraną arba sustabdykite srautą
+• Bakstelėkite žiūrovą ir atidarykite jo profilį: ką jis žiūri, jo įrenginiai ir mėgstamiausi
+
+<b>Užklausos</b>
+• Atraskite ir ieškokite, užsakykite filmus ir sezonus
+• Patvirtinkite arba atmeskite programėlėje, pranešime arba pradžios ekrano valdiklyje, po vieną arba visas iškart
+
+<b>Veikla ir statistika</b>
+• Peržiūrų istorija, apžvalga, skonio žemėlapis, bibliotekos būklė ir dar daugiau
+• Veiklos kalendorius, ši savaitė palyginti su praėjusia ir trūkstamos serialų serijos
+
+<b>Įspėjimai</b>
+• Serverio problemos, nauji srautai, naujos užklausos, perkodavimai, mažai vietos diske, naujos stebimų serialų serijos
+• Dienos suvestinė ir savaitės apžvalga, tylos valandos ir momentiniai įspėjimai per kelias sekundes
+• Visų gautų įspėjimų istorija
+
+<b>Valdikliai</b>
+• Apžvalga, Dabar leidžiama, Laukiančios užklausos, Serverio būklė, Serverio apkrova, Neseniai pridėta, Netrukus, Atsisiuntimai, Šįvakar ir Saugykla
+• Tamsus, šviesus arba Material You stilius
+
+<b>Sukurta administratoriams ir šeimoms</b>
+• Administravimo įrankiai: užduotys, atsisiuntimai, webhook, integracijos, atsarginės kopijos, kvietimai, suplanuotos Jellyfin užduotys ir kt.
+• Keli serveriai su greitu perjungikliu ir QR kodas kitam telefonui nustatyti
+• Tik skaitymo režimas, kai telefoną paduodate kitam, ir programėlės užraktas
+• Rodo paskutinius duomenis, kai serveris nepasiekiamas
+• 54 kalbomis, su visomis 55 JellyGlance temomis arba jūsų žiniatinklio tema
+
+JellyGlance Companion reikia JellyGlance serverio. Tai atvirojo kodo programėlė pagal MIT licenciją.

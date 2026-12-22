@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech -->
+<resources>
+    <string name="channel_alerts_name">Upozornění serveru</string>
+    <string name="channel_alerts_description">Selhané kontroly stavu, zaseknuté stahování a otevřené problémy</string>
+    <string name="channel_streams_name">Nová přehrávání</string>
+    <string name="channel_streams_description">Někdo začal přehrávat na Jellyfin</string>
+    <string name="channel_requests_name">Nové žádosti</string>
+    <string name="channel_requests_description">Někdo požádal o film nebo seriál (Schválit / Odmítnout z oznámení)</string>
+    <string name="channel_updates_name">Aktualizace aplikace</string>
+    <string name="channel_updates_description">Je k dispozici nová verze JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Překódování</string>
+    <string name="channel_transcodes_description">Přehrávání začalo převádět video, což zatěžuje server</string>
+    <string name="channel_episodes_name">Nové díly</string>
+    <string name="channel_episodes_description">Nový díl seriálu, který sleduješ, je připraven ke sledování</string>
+    <string name="channel_digest_name">Denní souhrn</string>
+    <string name="channel_digest_description">Večerní souhrn dnešních přehrání a nových titulů</string>
+    <string name="channel_instant_name">Okamžitá upozornění</string>
+    <string name="channel_instant_description">Zobrazuje se, když JellyGlance udržuje živé připojení pro okamžitá upozornění</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d další</item>
+        <item quantity="few">+%d další</item>
+        <item quantity="many">+%d dalšího</item>
+        <item quantity="other">+%d dalších</item>
+    </plurals>
+    <string name="notif_error_fallback">chyba</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">Přehrává se %d stream</item>
+        <item quantity="few">Přehrávají se %d streamy</item>
+        <item quantity="many">Přehrává se %d streamu</item>
+        <item quantity="other">Přehrává se %d streamů</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s přestal(a) sledovat</string>
+    <string name="notif_stream_paused">Pozastaveno</string>
+    <string name="notif_stream_on_device">na %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s na %2$s</string>
+    <string name="notif_stream_follow_live">Sledovat živě</string>
+    <string name="notif_stream_message">Zpráva</string>
+    <string name="notif_stream_message_to">Zpráva pro %1$s</string>
+    <string name="notif_stream_stop">Zastavit</string>
+    <string name="notif_stream_stop_failed">Nelze zastavit %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Nelze poslat zprávu %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Zastavuji %1$s pro %2$s</string>
+    <string name="notif_stream_message_sent">Zpráva odeslána %1$s</string>
+
+    <string name="notif_follow_live">Sledování živě</string>
+    <string name="notif_follow_stop">Přestat sledovat</string>
+
+    <string name="notif_request_series">Seriál</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d nová žádost</item>
+        <item quantity="few">%d nové žádosti</item>
+        <item quantity="many">%d nové žádosti</item>
+        <item quantity="other">%d nových žádostí</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Schválit %d</item>
+        <item quantity="few">Schválit všechny %d</item>
+        <item quantity="many">Schválit všech %d</item>
+        <item quantity="other">Schválit všech %d</item>
+    </plurals>
+    <string name="notif_request_by">Žádá %1$s</string>
+    <string name="notif_request_someone">někdo</string>
+    <string name="notif_request_approve">Schválit</string>
+    <string name="notif_request_decline">Odmítnout</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Schválena %d žádost</item>
+        <item quantity="few">Schváleny %d žádosti</item>
+        <item quantity="many">Schváleno %d žádosti</item>
+        <item quantity="other">Schváleno %d žádostí</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Schváleno %1$d, selhalo %2$d</string>
+    <string name="notif_request_approve_failed">Nelze schválit: %1$s</string>
+    <string name="notif_request_approved">Schváleno: %1$s</string>
+    <string name="notif_request_declined">Odmítnuto: %1$s</string>
+    <string name="notif_request_approve_title_failed">Nelze schválit %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Nelze odmítnout %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d žádost je připravena ke sledování</item>
+        <item quantity="few">%d žádosti jsou připraveny ke sledování</item>
+        <item quantity="many">%d žádosti je připraveno ke sledování</item>
+        <item quantity="other">%d žádostí je připraveno ke sledování</item>
+    </plurals>
+    <string name="notif_ready_status">Připraveno ke sledování</string>
+
+    <string name="notif_transcode_original">Originál</string>
+    <string name="notif_transcode_lower">nižší kvalita</string>
+    <string name="notif_transcode_why">Důvod: %1$s</string>
+    <string name="notif_transcode_hardware">Hardware: %1$s</string>
+    <string name="notif_transcode_software">Softwarové překódování (CPU)</string>
+    <string name="notif_transcode_4k">Překódování 4K</string>
+    <string name="notif_transcode_headline">Překódování</string>
+    <string name="notif_transcode_title_4k">Překódování 4K: %1$s</string>
+    <string name="notif_transcode_title">Překódování: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d h %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Sledoval(a) %1$s</string>
+    <string name="notif_digest_watched">Zhlédnuto %1$s</string>
+    <string name="notif_digest_most_watched">Nejsledovanější: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Nejsledovanější: %1$s (%2$d přehrání)</item>
+        <item quantity="few">Nejsledovanější: %1$s (%2$d přehrání)</item>
+        <item quantity="many">Nejsledovanější: %1$s (%2$d přehrání)</item>
+        <item quantity="other">Nejsledovanější: %1$s (%2$d přehrání)</item>
+    </plurals>
+    <string name="notif_digest_new">Nové: %1$s</string>
+    <string name="notif_digest_this_week">Tento týden: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Tento týden: %1$s · nejaktivnější %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d přehrání</item>
+        <item quantity="few">%d přehrání</item>
+        <item quantity="many">%d přehrání</item>
+        <item quantity="other">%d přehrání</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d nový titul</item>
+        <item quantity="few">%d nové tituly</item>
+        <item quantity="many">%d nového titulu</item>
+        <item quantity="other">%d nových titulů</item>
+    </plurals>
+    <string name="notif_digest_title">Dnes: %1$s</string>
+    <string name="notif_digest_quiet">Klidný den</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">Dnes %d přehrání</item>
+        <item quantity="few">Dnes %d přehrání</item>
+        <item quantity="many">Dnes %d přehrání</item>
+        <item quantity="other">Dnes %d přehrání</item>
+    </plurals>
+    <string name="notif_digest_caption">Tvůj den v JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Celkem zhlédnuto %1$s</string>
+    <string name="notif_week_top">Nejlepší: %1$s</string>
+    <string name="notif_week_added">Přidáno: %1$s</string>
+    <string name="notif_week_busiest">Nejrušnější den: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d přehrání</item>
+        <item quantity="few">%d přehrání</item>
+        <item quantity="many">%d přehrání</item>
+        <item quantity="other">%d přehrání</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d nový</item>
+        <item quantity="few">%d nové</item>
+        <item quantity="many">%d nového</item>
+        <item quantity="other">%d nových</item>
+    </plurals>
+    <string name="notif_week_title">Tvůj týden: %1$s</string>
+    <string name="notif_week_quiet">Klidný týden</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">Tento týden %d přehrání</item>
+        <item quantity="few">Tento týden %d přehrání</item>
+        <item quantity="many">Tento týden %d přehrání</item>
+        <item quantity="other">Tento týden %d přehrání</item>
+    </plurals>
+    <string name="notif_week_caption">Tvůj týden v JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d nový díl</item>
+        <item quantity="few">%d nové díly</item>
+        <item quantity="many">%d nového dílu</item>
+        <item quantity="other">%d nových dílů</item>
+    </plurals>
+    <string name="notif_episode_new">Nový díl · %1$s</string>
+
+    <string name="notif_session_sign_in">Přihlásit se</string>
+    <string name="notif_session_soon_title">Tvé přihlášení brzy vyprší</string>
+    <string name="notif_session_soon_text">Přihlas se znovu, aby upozornění, widgety a tlačítka Schválit dál fungovaly.</string>
+    <string name="notif_session_soon_headline">Přihlášení brzy vyprší</string>
+    <string name="notif_session_ends_at">vyprší v %1$s</string>
+    <string name="notif_session_soon_row_stop">Upozornění, widgety a tlačítka Schválit pak přestanou fungovat</string>
+    <string name="notif_session_soon_row_renew">Přihlas se znovu teď, aby dál fungovaly</string>
+    <string name="notif_session_out_title">Byl(a) jsi odhlášen(a)</string>
+    <string name="notif_session_out_text">Upozornění, widgety a tlačítka Schválit jsou pozastaveny, dokud se znovu nepřihlásíš.</string>
+    <string name="notif_session_out_headline">Odhlášeno</string>
+    <string name="notif_session_ended">tvá relace vypršela</string>
+    <string name="notif_session_out_row_paused">Upozornění, widgety a tlačítka Schválit jsou pozastaveny</string>
+    <string name="notif_session_out_row_tap">Klepni na Přihlásit se a pokračuj, kde jsi skončil(a)</string>
+
+    <string name="notif_update_action">Aktualizovat</string>
+    <string name="notif_update_skip">Přeskočit tuto verzi</string>
+    <string name="notif_update_title">Je dostupná aktualizace</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · máš %2$s</string>
+    <string name="notif_update_caption">Aktualizace JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: kontrola stavu selhává</string>
+    <string name="notif_problems_offline">JellyGlance není dostupný</string>
+    <string name="notif_problems_open">Otevřít přehled</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d věc vyžaduje pozornost</item>
+        <item quantity="few">%d věci vyžadují pozornost</item>
+        <item quantity="many">%d věci vyžaduje pozornost</item>
+        <item quantity="other">%d věcí vyžaduje pozornost</item>
+    </plurals>
+    <string name="notif_problems_tap">Klepnutím otevřeš přehled</string>
+    <string name="notif_problems_headline">Vyžaduje pozornost</string>
+    <string name="notif_problems_caption">Na tvém serveru JellyGlance</string>
+
+    <string name="notif_instant_title">Okamžitá upozornění jsou zapnutá</string>
+    <string name="notif_instant_text">Hlídám nová přehrávání a žádosti</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Schválit %d</item>
+        <item quantity="few">Schválit všechny %d</item>
+        <item quantity="many">Schválit všech %d</item>
+        <item quantity="other">Schválit všech %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Schválit %d čekající žádost</item>
+        <item quantity="few">Schválit všechny %d čekající žádosti</item>
+        <item quantity="many">Schválit všech %d čekající žádosti</item>
+        <item quantity="other">Schválit všech %d čekajících žádostí</item>
+    </plurals>
+
+    <string name="widget_refresh">Obnovit</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">V pořádku</string>
+    <string name="widget_problem">Problém</string>
+    <string name="widget_streams">Přehrávání</string>
+    <string name="widget_downloads">Stahování</string>
+    <string name="widget_requests">Žádosti</string>
+    <string name="widget_series">Seriál</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Nelze obnovit: %1$s</string>
+    <string name="widget_nothing_playing">Nic se nepřehrává</string>
+
+    <string name="widget_now_playing">Právě hraje</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d živě</item>
+        <item quantity="few">%d živě</item>
+        <item quantity="many">%d živě</item>
+        <item quantity="other">%d živě</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Nic se právě nepřehrává</string>
+    <string name="widget_nothing_is_playing_sub">Přehrávání se tu objeví, jakmile začnou</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d čeká</item>
+        <item quantity="few">%d čekají</item>
+        <item quantity="many">%d čeká</item>
+        <item quantity="other">%d čeká</item>
+    </plurals>
+    <string name="widget_admins_only">Jen pro správce</string>
+    <string name="widget_admins_only_sub">Přihlas se jako správce JellyGlance a schvaluj tady</string>
+    <string name="widget_caught_up">Vše vyřízeno</string>
+    <string name="widget_caught_up_sub">Žádné čekající žádosti</string>
+    <string name="widget_someone">Někdo</string>
+    <string name="widget_approve">Schválit</string>
+    <string name="widget_decline">Odmítnout</string>
+    <string name="widget_the_request">žádost</string>
+
+    <string name="widget_load_title">Zatížení serveru</string>
+    <string name="widget_load_idle">Nečinný</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d se překóduje</item>
+        <item quantity="few">%d se překódují</item>
+        <item quantity="many">%d se překóduje</item>
+        <item quantity="other">%d se překóduje</item>
+    </plurals>
+    <string name="widget_load_all_direct">Vše přímo</string>
+    <string name="widget_load_mbps_out">Mbps ven</string>
+    <string name="widget_load_chart">Šířka pásma za posledních šest hodin</string>
+    <string name="widget_load_transcode">Překódování</string>
+    <string name="widget_load_transcode_hw">Překódování · %1$d HW</string>
+    <string name="widget_load_direct">Přímo</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Nedávno přidáno</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d dnes</item>
+        <item quantity="few">%d dnes</item>
+        <item quantity="many">%d dnes</item>
+        <item quantity="other">%d dnes</item>
+    </plurals>
+    <string name="widget_recent_empty">Zatím nic nového</string>
+    <string name="widget_recent_empty_sub">Nové tituly se objeví tady</string>
+
+    <string name="widget_upcoming_title">Připravované</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d tento týden</item>
+        <item quantity="few">%d tento týden</item>
+        <item quantity="many">%d tento týden</item>
+        <item quantity="other">%d tento týden</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nic naplánováno</string>
+    <string name="widget_upcoming_empty_sub">Vydání ze Sonarr a Radarr se objeví tady</string>
+    <string name="widget_upcoming_downloaded">Staženo</string>
+    <string name="widget_today">Dnes</string>
+    <string name="widget_today_at">Dnes %1$s</string>
+    <string name="widget_tomorrow">Zítra</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d zaseknuté</item>
+        <item quantity="few">%d zaseknutá</item>
+        <item quantity="many">%d zaseknutého</item>
+        <item quantity="other">%d zaseknutých</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktivní</item>
+        <item quantity="few">%d aktivní</item>
+        <item quantity="many">%d aktivního</item>
+        <item quantity="other">%d aktivních</item>
+    </plurals>
+    <string name="widget_downloads_empty">Nic se nestahuje</string>
+    <string name="widget_downloads_empty_sub">Aktivní stahování se objeví tady</string>
+    <string name="widget_downloads_stalled_label">Zaseknuté</string>
+
+    <string name="widget_preview_live">2 živě</string>
+    <string name="widget_preview_transcoding">1 se překóduje</string>
+    <string name="widget_preview_today">3 dnes</string>
+    <string name="widget_preview_this_week">4 tento týden</string>
+    <string name="widget_preview_pending">2 čekají</string>
+    <string name="widget_preview_active">2 aktivní</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Seriál · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Seriál · 2022</string>
+    <string name="widget_preview_today_time">Dnes 21:00</string>
+    <string name="widget_preview_friday">pá</string>
+    <string name="widget_preview_movie_release">Premiéra filmu</string>
+</resources>

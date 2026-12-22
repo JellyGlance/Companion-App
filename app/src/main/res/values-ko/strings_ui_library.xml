@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Korean -->
+<resources>
+    <string name="item_in_your_library">내 라이브러리에 있음</string>
+    <string name="item_plays">재생 수</string>
+    <string name="item_stat_watched">시청함</string>
+    <string name="item_on_disk">디스크 용량</string>
+    <string name="item_last_played">마지막 재생</string>
+    <string name="item_never">없음</string>
+    <string name="item_runtime">재생 시간</string>
+    <string name="item_rating">평점</string>
+    <string name="item_genres">장르</string>
+    <string name="item_video">비디오</string>
+    <string name="item_audio">오디오</string>
+    <plurals name="item_episodes_count">
+        <item quantity="other">에피소드 %d개</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="other">%d개 누락</item>
+    </plurals>
+    <string name="item_counting_episodes">에피소드 세는 중…</string>
+    <string name="item_season_options">시즌 옵션</string>
+    <string name="item_play_history">재생 기록</string>
+    <string name="item_no_plays">아직 아무도 재생하지 않았습니다.</string>
+    <string name="item_no_plays_episode">아직 아무도 이 에피소드를 재생하지 않았습니다.</string>
+    <string name="item_loading">불러오는 중…</string>
+    <string name="item_transcode">트랜스코딩</string>
+    <string name="item_direct">다이렉트</string>
+    <string name="item_rating_open">열기</string>
+    <string name="item_rt_audience">RT 관객</string>
+    <string name="item_opening_in_jellyfin">Jellyfin에서 %1$s 여는 중</string>
+    <string name="item_jump_title_failed">타이틀로 이동할 수 없음: %1$s</string>
+    <string name="item_jump_episode_failed">에피소드로 이동할 수 없음: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Jellyfin 앱에서 열기</string>
+    <string name="item_open_in_jellyfin">Jellyfin에서 열기</string>
+    <string name="item_more_actions">추가 작업</string>
+    <string name="item_jellyfin_web">Jellyfin 웹</string>
+    <string name="item_jellyfin_web_sub">브라우저에서 이 타이틀을 바로 엽니다</string>
+    <string name="item_open_in_jellyglance">JellyGlance에서 열기</string>
+    <string name="item_open_in_jellyglance_sub">웹 대시보드에서 이 타이틀 보기</string>
+    <string name="item_play_on_another_device">다른 기기에서 재생</string>
+    <string name="item_play_on_another_device_sub">TV, 브라우저 또는 다른 휴대폰에서 시작</string>
+    <string name="item_refresh_metadata">메타데이터 새로고침</string>
+    <string name="item_refresh_metadata_sub">Jellyfin에 이 타이틀 재검색 요청</string>
+    <string name="item_unlink_jellyfin">Jellyfin 연결 해제</string>
+    <string name="item_unlink_jellyfin_sub">Jellyfin 앱에서 타이틀로 바로 이동하지 않음</string>
+    <string name="item_link_jellyfin">Jellyfin 연결</string>
+    <string name="item_link_jellyfin_sub">버튼으로 Jellyfin 앱에서 타이틀을 바로 엽니다</string>
+    <string name="item_code_expired">코드가 만료되었습니다. 새 코드를 받으세요.</string>
+    <string name="item_link_jellyfin_explain">Jellyfin 앱에 링크를 보낼 수는 없지만, Jellyfin이 앱에 표시할 타이틀을 알려줄 수 있습니다. Quick Connect로 한 번만 연결하세요.</string>
+    <string name="item_jellyfin_address">Jellyfin 주소</string>
+    <string name="item_your_jellyfin_sign_in">내 Jellyfin 로그인</string>
+    <string name="item_get_quick_connect_code">Quick Connect 코드 받기</string>
+    <string name="item_quick_connect_steps">Jellyfin 앱에서: 메뉴 → 설정 → Quick Connect로 이동해 이 코드를 입력하고 승인하세요.</string>
+    <string name="item_waiting_for_approval">승인 대기 중…</string>
+    <string name="item_jellyfin_address_unknown">아직 Jellyfin 주소를 알 수 없습니다</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">실행할 수 없습니다</string>
+    <string name="item_marked_watched">시청함으로 표시됨</string>
+    <string name="item_marked_unwatched">안 봄으로 표시됨</string>
+    <string name="item_added_to_favourites">즐겨찾기에 추가됨</string>
+    <string name="item_metadata_refresh_started">메타데이터 새로고침 시작됨</string>
+    <string name="item_unwatched">안 봄</string>
+    <string name="item_favourite">즐겨찾기</string>
+    <string name="item_cant_reach_jellyfin">Jellyfin에 연결할 수 없습니다</string>
+    <string name="item_play_on">재생할 기기…</string>
+    <string name="item_link_for_play_on">Jellyfin을 한 번 연결(Quick Connect)하면 앱이 다른 기기에서 재생을 시작할 수 있습니다.</string>
+    <string name="item_no_devices">준비된 기기가 없습니다. TV, 브라우저 또는 다른 휴대폰에서 Jellyfin을 연 다음 다시 시도하세요. (Jellyfin Roku는 원격으로 제어할 수 없습니다.)</string>
+    <string name="item_playing_on">%1$s에서 재생 중</string>
+    <string name="item_device_refused">%1$s에서 수락하지 않음: %2$s</string>
+    <string name="item_refresh_devices">기기 새로고침</string>
+    <string name="item_mark_watched">시청함으로 표시</string>
+    <string name="item_mark_unwatched">안 봄으로 표시</string>
+    <string name="item_play_season_on_another_device">다른 기기에서 시즌 재생</string>
+    <string name="item_missing_episodes">누락된 에피소드</string>
+    <string name="item_no_gaps_flagged">JellyGlance가 이 시리즈에서 누락을 찾지 못했습니다.</string>
+    <string name="item_nothing_missing_season">이 시즌에는 누락된 것이 없습니다.</string>
+    <string name="item_gap_have_of">에피소드 %2$d개 중 %1$d개 · %3$s 누락</string>
+    <string name="item_gap_have">에피소드 %1$d개 · %2$s 누락</string>
+    <string name="item_gap_from_numbering">%1$s (번호 공백 기준. 방영 수를 보려면 Sonarr 연결)</string>
+    <string name="item_asked_sonarr_search">Sonarr에 검색 요청함</string>
+    <string name="item_search_in_sonarr">Sonarr에서 검색</string>
+    <string name="item_open_in_sonarr">Sonarr에서 열기</string>
+    <string name="item_add_to_sonarr">Sonarr에 추가</string>
+    <string name="item_back">뒤로</string>
+    <string name="item_refreshing_metadata">Jellyfin이 메타데이터를 새로고침하는 중</string>
+    <string name="item_refresh_failed">새로고침 실패</string>
+    <string name="item_web">웹</string>
+    <string name="item_request">요청</string>
+    <string name="item_not_requested">Seerr로 요청되지 않음</string>
+    <string name="item_download">다운로드</string>
+    <string name="item_not_in_queue">다운로드 대기열에 없음</string>
+    <string name="item_release">출시</string>
+    <string name="item_no_upcoming_release">Arr 캘린더에 예정된 출시 없음</string>
+    <string name="item_missing">누락</string>
+    <string name="item_also_connected">함께 연결됨: %1$s</string>
+    <string name="item_status_approved">승인됨</string>
+    <string name="item_status_requested">요청됨</string>
+    <string name="item_requested_and_approved">요청 및 승인됨: %1$s</string>
+    <string name="item_requested_waiting">%1$s 요청됨. 승인 대기 중입니다.</string>
+    <string name="item_request_failed">요청 실패</string>
+    <string name="item_type_series">시리즈</string>
+    <string name="item_type_movie">영화</string>
+    <string name="item_runtime_minutes">%1$d분</string>
+    <string name="item_request_action">요청</string>
+    <string name="item_trailer">예고편</string>
+    <plurals name="item_quota_tv">
+        <item quantity="other">최근 %3$d일 동안 시리즈 요청 %2$d개 중 %1$d개를 사용했습니다.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="other">최근 %3$d일 동안 영화 요청 %2$d개 중 %1$d개를 사용했습니다.</item>
+    </plurals>
+    <string name="item_cast">출연진</string>
+    <string name="item_request_title">%1$s 요청</string>
+    <string name="item_choose_seasons">요청할 시즌을 선택하세요.</string>
+    <string name="item_seasons_load_failed">Seerr에서 시즌 목록을 불러올 수 없습니다.</string>
+    <string name="item_all_seasons">모든 시즌</string>
+    <string name="item_cancel">취소</string>
+    <plurals name="item_request_seasons">
+        <item quantity="other">시즌 %d개 요청</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="other">시리즈 %1$s개</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="other">에피소드 %1$s개</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="other">항목 %1$s개</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="other">타이틀 %1$s개</item>
+    </plurals>
+    <string name="library_time_watched">%1$s 시청</string>
+    <string name="library_last_played">마지막: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="other">빈 라이브러리 %d개 숨기기</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="other">동기화된 항목이 없는 라이브러리 %d개 표시</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance에 이 라이브러리의 타이틀이 저장되어 있지 않습니다. Jellyfin에서 삭제되었거나 동기화된 적이 없을 수 있습니다.</string>
+    <string name="library_last_reported">Jellyfin 마지막 보고: %1$s</string>
+    <string name="library_sort_title">제목</string>
+    <string name="library_sort_most_played">최다 재생</string>
+    <string name="library_sort_watch_time">시청 시간</string>
+    <string name="library_sort_size">크기</string>
+    <string name="library_search_in">%1$s 검색</string>
+    <string name="library_clear">지우기</string>
+    <plurals name="library_plays_count">
+        <item quantity="other">%d회 재생</item>
+    </plurals>
+    <string name="library_is_empty">이 라이브러리는 비어 있습니다</string>
+    <string name="library_no_matches">\"%1$s\"와(과) 일치하는 항목 없음</string>
+    <string name="library_nothing_stored">이 라이브러리에 저장된 항목 없음</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="other">Jellyfin은 마지막으로 %2$s에 항목 %1$s개가 있다고 보고했지만 JellyGlance에는 저장된 항목이 없습니다. Jellyfin에 라이브러리가 아직 있다면 전체 동기화로 다시 가져올 수 있고, 삭제되었다면 표시할 것이 없습니다.</item>
+    </plurals>
+    <string name="library_starting">시작하는 중…</string>
+    <string name="library_sync_started">전체 동기화를 시작했습니다. 몇 분 걸릴 수 있으니 완료되면 다시 불러오세요.</string>
+    <string name="library_sync_failed">동기화를 시작할 수 없음: %1$s</string>
+    <string name="library_run_full_sync">전체 동기화 실행</string>
+    <string name="library_reload">다시 불러오기</string>
+
+    <string name="browse_widgets">위젯</string>
+    <string name="browse_all_widgets">모든 위젯</string>
+    <string name="browse_pinned">고정됨</string>
+    <string name="browse_search_widgets">위젯 검색</string>
+    <string name="browse_remove_from_dashboard">대시보드에서 제거</string>
+    <string name="browse_add_to_dashboard">대시보드에 추가</string>
+    <string name="browse_custom_route">사용자 지정 경로</string>
+    <string name="browse_custom_route_hint">JellyGlance 위젯 경로를 직접 엽니다. 예: /api/widgets/health</string>
+    <string name="browse_open">열기</string>
+    <string name="browse_pinned_hint">고정된 위젯은 홈 하단에 표시됩니다. 여기서 순서를 바꾸고, 모든 위젯에서 더 고정하세요.</string>
+    <string name="browse_move_up">위로 이동</string>
+    <string name="browse_move_down">아래로 이동</string>
+
+    <string name="detail_show_fields">필드 보기</string>
+    <string name="detail_show_raw_json">원본 JSON 보기</string>
+    <string name="detail_refresh">새로고침</string>
+    <string name="detail_loading">불러오는 중</string>
+    <string name="detail_updated">%1$s 업데이트됨</string>
+    <string name="detail_manage_streams">스트림 관리</string>
+    <string name="detail_raw_json">원본 JSON</string>
+    <string name="detail_fields_header">필드 · 핀을 탭하면 카드에 표시됩니다</string>
+    <string name="detail_unpin">고정 해제</string>
+    <string name="detail_pin">고정</string>
+    <string name="detail_pin_count">개수 고정</string>
+    <string name="detail_empty">비어 있음</string>
+
+    <string name="upcoming_title">출시 예정</string>
+    <string name="upcoming_tab_coming_up">예정 %1$d</string>
+    <string name="upcoming_tab_missing">누락 %1$d</string>
+    <string name="upcoming_partial_note">캘린더 위젯에 포함된 일부 출시만 표시합니다. 전체 액세스 키를 사용하면 전체 캘린더가 표시됩니다.</string>
+    <string name="upcoming_nothing_scheduled">예정된 항목 없음</string>
+    <string name="upcoming_nothing_missing">누락된 항목 없음</string>
+    <string name="upcoming_add_to_calendar">캘린더에 추가</string>
+    <string name="upcoming_event_source">JellyGlance를 통해 %1$s에서 가져옴</string>
+    <string name="upcoming_no_calendar_app">캘린더 앱을 찾을 수 없음</string>
+
+    <string name="issues_title">확인 필요</string>
+    <string name="issues_test_sent">테스트 전송을 보냈습니다. 웹훅이 다시 작동합니다.</string>
+    <string name="issues_still_failing">여전히 실패합니다. 아래 오류를 확인하세요.</string>
+    <string name="issues_test_failed">테스트 전송을 보낼 수 없습니다</string>
+    <string name="issues_dismissed_msg">무시됨. 다시 발생하면 돌아옵니다.</string>
+    <string name="issues_undo">실행 취소</string>
+    <string name="issues_all_clear">모두 정상</string>
+    <string name="issues_nothing">확인이 필요한 항목이 없습니다.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="other">%d개 무시됨.</item>
+    </plurals>
+    <string name="issues_resumed">재개됨</string>
+    <string name="issues_paused">일시중지됨</string>
+    <string name="issues_failed">실패</string>
+    <string name="issues_need_full_key">오류 세부 정보와 테스트 전송에는 전체 액세스 API 키가 필요합니다.</string>
+    <string name="issues_hide_dismissed">무시한 항목 숨기기</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="other">무시한 항목 %d개 보기</item>
+    </plurals>
+    <string name="issues_restore">복원</string>
+    <string name="issues_last_seen">마지막 %1$s</string>
+    <string name="issues_recent_failures">최근 실패</string>
+    <string name="issues_send_test">테스트 보내기</string>
+    <string name="issues_resume">재개</string>
+    <string name="issues_pause">일시중지</string>
+    <string name="issues_dismiss">무시</string>
+
+    <string name="library_tdarr_title">진행 중인 트랜스코딩</string>
+    <string name="library_tdarr_online">온라인</string>
+    <string name="library_tdarr_offline">오프라인</string>
+    <string name="library_tdarr_active">진행 중</string>
+    <string name="library_tdarr_queue">대기열</string>
+    <string name="library_tdarr_processed">처리됨</string>
+    <string name="library_tdarr_saved">절약됨</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="other">%d개 오류</item>
+    </plurals>
+    <string name="library_tdarr_node">노드 %1$s</string>
+    <string name="library_tdarr_node_resumed">노드 재개됨</string>
+    <string name="library_tdarr_node_paused">노드 일시중지됨</string>
+    <string name="library_tdarr_tab_active">진행 중 %1$d</string>
+    <string name="library_tdarr_tab_queued">대기 중 %1$d</string>
+    <string name="library_tdarr_tab_history">기록</string>
+    <string name="library_tdarr_nothing">지금 트랜스코딩 중인 항목 없음</string>
+    <string name="library_tdarr_job_saved">%1$s 절약 (%2$d%%)</string>
+    <string name="library_tdarr_skip">건너뛰기</string>
+    <string name="library_tdarr_skip_title">이 작업을 건너뛸까요?</string>
+    <string name="library_tdarr_will_cancel">Tdarr가 \"%1$s\"을(를) 취소합니다.</string>
+    <string name="library_tdarr_will_skip">Tdarr가 \"%1$s\"을(를) 건너뜁니다.</string>
+    <string name="library_tdarr_skipped">건너뜀</string>
+    <string name="library_nothing_watched">아직 시청한 항목 없음</string>
+</resources>

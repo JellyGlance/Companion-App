@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Сегодня вечером</string>
+    <string name="widget_tonight_description">Что выходит сегодня и что добавлено с полуночи</string>
+    <string name="widget_tonight_title">Сегодня вечером</string>
+    <string name="widget_tonight_airing">Выходит сегодня</string>
+    <string name="widget_tonight_added">Добавлено сегодня</string>
+    <string name="widget_tonight_waiting">Ещё не загружено</string>
+    <string name="widget_tonight_empty">Сегодня ничего нового</string>
+    <string name="widget_tonight_empty_sub">Сегодня ничего не выходит и ничего не добавлено</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">Готово: %d</item>
+        <item quantity="few">Готово: %d</item>
+        <item quantity="many">Готово: %d</item>
+        <item quantity="other">Готово: %d</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">Готово: 2</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Нет связи с сервером с %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Календарь</string>
+    <string name="stats_tab_compare">Эта неделя</string>
+    <string name="stats_tab_gaps">Пропущенные серии</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Предыдущий месяц</string>
+    <string name="calendar_next_month">Следующий месяц</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d день с просмотрами</item>
+        <item quantity="few">%d дня с просмотрами</item>
+        <item quantity="many">%d дней с просмотрами</item>
+        <item quantity="other">%d дня с просмотрами</item>
+    </plurals>
+    <string name="calendar_no_plays">В этот день ничего не смотрели.</string>
+    <string name="calendar_too_far">Этот день слишком давно, чтобы показать каждый просмотр. Итоги выше его учитывают.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Последние семь дней, включая сегодня, против семи предыдущих.</string>
+    <string name="compare_last_week">Прошлая неделя: %1$s</string>
+    <string name="compare_new">Новое</string>
+    <string name="compare_this_week">Эта неделя</string>
+    <string name="compare_top_viewers">Топ зрителей</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Проверяем каждый сезон…</string>
+    <string name="gaps_none">Пропущенных серий нет. Все сезоны полные.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">В %1$d сериале не хватает серий: %2$d</item>
+        <item quantity="few">В %1$d сериалах не хватает серий: %2$d</item>
+        <item quantity="many">В %1$d сериалах не хватает серий: %2$d</item>
+        <item quantity="other">В %1$d сериала не хватает серий: %2$d</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Сверено с %1$s. Поиск попросит его найти пропущенные серии.</string>
+    <string name="gaps_sonarr_off">Sonarr не подключён, поэтому пропуски определяются по нумерации серий.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Не хватает %d серии</item>
+        <item quantity="few">Не хватает %d серий</item>
+        <item quantity="many">Не хватает %d серий</item>
+        <item quantity="other">Не хватает %d серии</item>
+    </plurals>
+    <string name="gaps_season">Сезон %1$d</string>
+    <string name="gaps_have_of">%1$d из %2$d</string>
+    <string name="gaps_search">Найти пропущенные</string>
+    <string name="gaps_searching">Запрос к Sonarr…</string>
+    <string name="gaps_search_started">Sonarr ищет</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Изменить быстрые действия</string>
+    <string name="quick_edit_title">Быстрые действия</string>
+    <string name="quick_empty">Действия не выбраны. Нажмите на карандаш, чтобы добавить.</string>
+    <string name="quick_scan_libraries">Сканировать медиатеки</string>
+    <string name="quick_scan_started">Сканирование медиатеки запущено</string>
+    <string name="quick_open_streams">Открыть потоки</string>
+    <string name="quick_pinned_jobs">Закреплённые задачи Jellyfin</string>
+    <string name="quick_pin_hint">Закрепите любую задачу в Админ &gt; Запланированные задачи Jellyfin, чтобы добавить её сюда.</string>
+    <string name="quick_save">Сохранить</string>
+    <string name="quick_pin_job">Закрепить %1$s в быстрых действиях</string>
+    <string name="quick_unpin_job">Открепить %1$s от быстрых действий</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Сохранённые поиски</string>
+    <string name="search_recent">Недавние</string>
+    <string name="search_clear_recent">Очистить</string>
+    <string name="search_forget">Удалить %1$s из недавних поисков</string>
+    <string name="search_unsave">Удалить %1$s из сохранённых поисков</string>
+    <string name="search_save_this">Сохранить этот поиск</string>
+    <string name="search_unsave_this">Удалить из сохранённых поисков</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Режим только для чтения</string>
+    <string name="readonly_title">Режим только для чтения</string>
+    <string name="readonly_desc">Только смотреть: скрывает действия одобрения, остановки, сообщений и администрирования и отклоняет их при попытке. Для отключения нужна блокировка экрана, если она есть на телефоне.</string>
+    <string name="readonly_on">Только чтение</string>
+    <string name="readonly_unlock_title">Отключить режим только для чтения</string>
+    <string name="readonly_unlock_sub">Подтвердите, что это вы</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Поделиться диагностикой</string>
+    <string name="diagnostics_building">Проверка подключения…</string>
+</resources>

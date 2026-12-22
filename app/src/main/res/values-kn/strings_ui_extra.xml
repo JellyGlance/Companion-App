@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">ಸಂಗ್ರಹಣೆ</string>
+    <string name="widget_storage_description">ಖಾಲಿ ಡಿಸ್ಕ್ ಸ್ಥಳ ಮತ್ತು ತುಂಬಲು ಎಷ್ಟು ಸಮಯ ಬಾಕಿ</string>
+    <string name="widget_storage_title">ಸಂಗ್ರಹಣೆ</string>
+    <string name="widget_storage_free_pct">%1$d%% ಖಾಲಿ</string>
+    <string name="widget_storage_free_of">%1$s ರಲ್ಲಿ ಖಾಲಿ</string>
+    <string name="widget_storage_empty">ಇನ್ನೂ ಡಿಸ್ಕ್ ಅಂಕಿಅಂಶಗಳಿಲ್ಲ</string>
+    <string name="widget_storage_empty_sub">ಸೈನ್ ಇನ್ ಆದ ಖಾತೆಗಳಿಗೆ, ಮುಂದಿನ ಪರಿಶೀಲನೆಯ ನಂತರ ಕಾಣಿಸುತ್ತವೆ</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ಖಾಲಿ</string>
+    <string name="widget_preview_storage_of">43.6 TB ರಲ್ಲಿ ಖಾಲಿ</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">ಕಡಿಮೆ ಡಿಸ್ಕ್ ಸ್ಥಳ</string>
+    <string name="settings_low_space_desc">ಖಾಲಿ ಸ್ಥಳ %1$d%% ಕ್ಕಿಂತ ಕಡಿಮೆಯಾದಾಗ, ಅಥವಾ ಒಂದು ತಿಂಗಳೊಳಗೆ ತುಂಬಲಿರುವಾಗ</string>
+    <string name="storage_alert_title">ಕೇವಲ %1$s ಖಾಲಿ (%2$d%%)</string>
+    <string name="storage_alert_text">ಒಟ್ಟು %1$s ರಲ್ಲಿ. ಸ್ವಲ್ಪ ಸ್ಥಳ ಮಾಡುವ ಸಮಯ.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">ಈಗಿನ ವೇಗದಲ್ಲಿ ಸುಮಾರು %d ದಿನದಲ್ಲಿ ತುಂಬುತ್ತದೆ</item>
+        <item quantity="other">ಈಗಿನ ವೇಗದಲ್ಲಿ ಸುಮಾರು %d ದಿನಗಳಲ್ಲಿ ತುಂಬುತ್ತದೆ</item>
+    </plurals>
+    <string name="storage_alert_headline">ಡಿಸ್ಕ್ ಸ್ಥಳ ಕಡಿಮೆಯಾಗುತ್ತಿದೆ</string>
+    <string name="storage_alert_caption">ಸಂಗ್ರಹಣೆ</string>
+    <string name="storage_free_of">%2$s ರಲ್ಲಿ %1$s ಖಾಲಿ</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s ಅವರ ಪ್ರೊಫೈಲ್ ತೆರೆಯಿರಿ</string>
+    <string name="profile_watching_now">ಈಗ ವೀಕ್ಷಿಸುತ್ತಿದ್ದಾರೆ</string>
+    <string name="profile_this_week">ಈ ವಾರ</string>
+    <string name="profile_devices">ಸಾಧನಗಳು</string>
+    <string name="profile_most_watched">ಹೆಚ್ಚು ವೀಕ್ಷಿಸಿದ್ದು</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">ಅವರ ಕೊನೆಯ %d ಪ್ಲೇ ಆಧರಿಸಿ</item>
+        <item quantity="other">ಅವರ ಕೊನೆಯ %d ಪ್ಲೇಗಳನ್ನು ಆಧರಿಸಿ</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">ಎಲ್ಲವನ್ನೂ ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ರಫ್ತು ಮಾಡಿ</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">ಕ್ರಮ ಕೈಗೊಳ್ಳಲಾಗಿದೆ</string>
+    <string name="history_kind_storage">ಕಡಿಮೆ ಡಿಸ್ಕ್ ಸ್ಥಳ</string>
+</resources>

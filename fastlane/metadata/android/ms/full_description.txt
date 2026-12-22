@@ -1,0 +1,32 @@
+JellyGlance Companion ialah apl Android rasmi untuk JellyGlance, papan pemuka untuk pelayan media Jellyfin. Lihat siapa menonton apa, uruskan permintaan, pantau kesihatan pelayan anda dan terima amaran, dari telefon atau skrin utama anda.
+
+<b>Strim</b>
+• Setiap strim dengan poster, penonton, peranti dan kemajuan
+• Jeda, cari kedudukan, hantar mesej pada skrin atau hentikan strim
+• Ketik penonton untuk profilnya: apa yang ditonton, perantinya dan kegemarannya
+
+<b>Permintaan</b>
+• Teroka dan cari, minta filem dan musim
+• Luluskan atau tolak daripada apl, pemberitahuan atau widget skrin utama, satu demi satu atau semua sekali gus
+
+<b>Aktiviti dan statistik</b>
+• Sejarah main balik, imbasan, peta citarasa, kesihatan pustaka dan banyak lagi
+• Kalendar aktiviti, minggu ini berbanding minggu lalu, dan episod yang tiada dalam siri anda
+
+<b>Amaran</b>
+• Masalah pelayan, strim baharu, permintaan baharu, transkod, ruang cakera rendah, episod baharu rancangan yang anda ikuti
+• Ringkasan harian dan imbasan mingguan, waktu senyap, dan amaran segera dalam beberapa saat
+• Sejarah amaran untuk semua yang diterima
+
+<b>Widget</b>
+• Sekilas pandang, Sedang dimainkan, Permintaan tertunda, Kesihatan pelayan, Beban pelayan, Baru ditambah, Akan datang, Muat turun, Malam ini dan Storan
+• Gaya gelap, cerah atau Material You
+
+<b>Dibina untuk pentadbir dan keluarga</b>
+• Alat pentadbir: tugas, muat turun, webhook, integrasi, sandaran, jemputan, tugas berjadual Jellyfin dan banyak lagi
+• Beberapa pelayan dengan penukar pantas, dan kod QR untuk menyediakan telefon lain
+• Mod baca sahaja apabila menyerahkan telefon kepada orang lain, dan kunci apl
+• Terus memaparkan data terakhir apabila pelayan tidak dapat dicapai
+• Dalam 54 bahasa, dengan kesemua 55 tema JellyGlance atau tema web anda
+
+JellyGlance Companion memerlukan pelayan JellyGlance. Ia sumber terbuka di bawah lesen MIT.

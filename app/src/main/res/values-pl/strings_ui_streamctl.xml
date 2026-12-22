@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Polish -->
+<resources>
+    <string name="streamctl_pause">Wstrzymaj</string>
+    <string name="streamctl_resume">Wznów</string>
+    <string name="streamctl_back_30">Cofnij o 30 sekund</string>
+    <string name="streamctl_forward_30">Do przodu o 30 sekund</string>
+    <string name="streamctl_seek">Pozycja odtwarzania</string>
+    <string name="streamctl_command_failed">Odtwarzacz nie przyjął tego polecenia</string>
+    <string name="streamctl_more">Więcej opcji</string>
+    <string name="streamctl_message_all">Wiadomość do wszystkich</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d strumień</item>
+        <item quantity="few">%1$d strumienie</item>
+        <item quantity="many">%1$d strumieni</item>
+        <item quantity="other">%1$d strumienia</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} i {time} są uzupełniane dla każdego strumienia.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d odtwarzacz nie wyświetla wiadomości i zostanie pominięty.</item>
+        <item quantity="few">%1$d odtwarzacze nie wyświetlają wiadomości i zostaną pominięte.</item>
+        <item quantity="many">%1$d odtwarzaczy nie wyświetla wiadomości i zostanie pominiętych.</item>
+        <item quantity="other">%1$d odtwarzacza nie wyświetla wiadomości i zostanie pominięte.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Wysłano do %1$d strumienia</item>
+        <item quantity="few">Wysłano do %1$d strumieni</item>
+        <item quantity="many">Wysłano do %1$d strumieni</item>
+        <item quantity="other">Wysłano do %1$d strumienia</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Wysłano: %1$d · %2$d strumień nie otrzymał wiadomości</item>
+        <item quantity="few">Wysłano: %1$d · %2$d strumienie nie otrzymały wiadomości</item>
+        <item quantity="many">Wysłano: %1$d · %2$d strumieni nie otrzymało wiadomości</item>
+        <item quantity="other">Wysłano: %1$d · %2$d strumienia nie otrzymało wiadomości</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Nie udało się wysłać wiadomości: %1$s</string>
+    <string name="streamctl_stop_all">Zatrzymaj wszystkie strumienie</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">To zatrzyma %1$d strumień osobie, która go ogląda.</item>
+        <item quantity="few">To zatrzyma wszystkie %1$d strumienie wszystkim oglądającym.</item>
+        <item quantity="many">To zatrzyma wszystkie %1$d strumieni wszystkim oglądającym.</item>
+        <item quantity="other">To zatrzyma wszystkie %1$d strumienia wszystkim oglądającym.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Zatrzymaj %1$d strumień</item>
+        <item quantity="few">Zatrzymaj %1$d strumienie</item>
+        <item quantity="many">Zatrzymaj %1$d strumieni</item>
+        <item quantity="other">Zatrzymaj %1$d strumienia</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Potwierdź, że to Ty</string>
+    <string name="streamctl_unlock_subtitle">Odblokuj, aby zatrzymać wszystkie strumienie</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Zatrzymano %1$d strumień</item>
+        <item quantity="few">Zatrzymano %1$d strumienie</item>
+        <item quantity="many">Zatrzymano %1$d strumieni</item>
+        <item quantity="other">Zatrzymano %1$d strumienia</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Zatrzymano: %1$d · nie udało się zatrzymać %2$d strumienia</item>
+        <item quantity="few">Zatrzymano: %1$d · nie udało się zatrzymać %2$d strumieni</item>
+        <item quantity="many">Zatrzymano: %1$d · nie udało się zatrzymać %2$d strumieni</item>
+        <item quantity="other">Zatrzymano: %1$d · nie udało się zatrzymać %2$d strumienia</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Nie udało się zatrzymać strumieni: %1$s</string>
+</resources>

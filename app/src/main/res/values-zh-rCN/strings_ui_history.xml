@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Simplified) -->
+<resources>
+    <string name="history_back">返回</string>
+    <string name="history_cancel">取消</string>
+    <string name="history_today">今天</string>
+    <string name="history_yesterday">昨天</string>
+    <string name="history_alerts_title">通知历史</string>
+    <string name="history_alerts_about">应用发送过的所有通知</string>
+    <string name="history_clear">清除</string>
+    <string name="history_clear_title">清除通知历史？</string>
+    <string name="history_clear_text">这会删除列表中的所有条目。通知栏中的通知不受影响。</string>
+    <string name="history_alerts_empty_title">暂无通知</string>
+    <string name="history_alerts_empty_text">应用发送的通知会按从新到旧列在这里，方便你回看已划掉的内容。</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d 条通知</item>
+    </plurals>
+    <string name="history_kind_stream">开始播放</string>
+    <string name="history_kind_stream_ended">播放结束</string>
+    <string name="history_kind_transcode">转码</string>
+    <string name="history_kind_request">新请求</string>
+    <string name="history_kind_ready">可以观看</string>
+    <string name="history_kind_episode">新剧集</string>
+    <string name="history_kind_server">服务器问题</string>
+    <string name="history_kind_signin">登录</string>
+    <string name="history_kind_update">应用更新</string>
+    <string name="history_kind_digest">每日摘要</string>
+    <string name="history_kind_weekly">每周回顾</string>
+    <string name="history_kind_other">通知</string>
+    <string name="history_health_title">健康历史</string>
+    <string name="history_health_about">过去 7 天的在线时间和故障</string>
+    <string name="history_health_week">过去 7 天</string>
+    <string name="history_health_today_strip">今天，按小时</string>
+    <string name="history_health_incidents">故障</string>
+    <string name="history_health_no_incidents">过去 7 天没有问题。</string>
+    <string name="history_health_uptime">在线率 %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">基于 %d 次检查</item>
+    </plurals>
+    <string name="history_health_empty_title">暂无足够数据</string>
+    <string name="history_health_empty_text">每次后台检查都会记录服务器健康状况。几小时后回来可查看当天概况，一周后可查看完整图表。</string>
+    <string name="history_health_ongoing">进行中</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">无法连接服务器</string>
+    <string name="history_health_failed">健康检查失败</string>
+    <string name="history_health_lasted">持续 %1$s</string>
+    <string name="history_health_for">已持续 %1$s</string>
+    <string name="history_duration_minutes">%1$d 分钟</string>
+    <string name="history_duration_hours">%1$d 小时 %2$d 分钟</string>
+    <string name="history_duration_days">%1$d 天 %2$d 小时</string>
+    <string name="history_legend_good">正常</string>
+    <string name="history_legend_warn">部分问题</string>
+    <string name="history_legend_bad">大部分时间离线</string>
+    <string name="history_legend_none">无数据</string>
+    <string name="history_day_chart">每日在线率：%1$s</string>
+</resources>

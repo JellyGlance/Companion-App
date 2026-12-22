@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bulgarian -->
+<resources>
+    <string name="servers_row">Сървъри</string>
+    <string name="servers_row_summary_one">Само този сървър. Добавете още един, за да превключвате</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d запазен сървър</item>
+        <item quantity="other">%d запазени сървъра</item>
+    </plurals>
+    <string name="servers_title">Сървъри</string>
+    <string name="servers_current">Използва се сега</string>
+    <string name="servers_signed_in_as">Вход като %1$s</string>
+    <string name="servers_api_key">Свързан с API ключ</string>
+    <string name="servers_add">Добавяне на още един сървър</string>
+    <string name="servers_close">Затвори</string>
+    <string name="servers_cancel">Отказ</string>
+    <string name="servers_switch">Превключи</string>
+    <string name="servers_switch_title">Превключване към %1$s?</string>
+    <string name="servers_switch_text">Таблото, уиджетите и сигналите ще показват този сървър. Собственият му вход идва с него; ако е изтекъл, ще трябва да влезете отново.</string>
+    <string name="servers_remove">Премахни</string>
+    <string name="servers_remove_named">Премахни %1$s</string>
+    <string name="servers_remove_title">Премахване на %1$s?</string>
+    <string name="servers_remove_text">Запазеният вход се изтрива от този телефон. Можете да го добавите отново по всяко време.</string>
+</resources>

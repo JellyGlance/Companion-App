@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Απόψε</string>
+    <string name="widget_tonight_description">Τι προβάλλεται σήμερα και τι προστέθηκε από τα μεσάνυχτα</string>
+    <string name="widget_tonight_title">Απόψε</string>
+    <string name="widget_tonight_airing">Προβάλλεται σήμερα</string>
+    <string name="widget_tonight_added">Προστέθηκαν σήμερα</string>
+    <string name="widget_tonight_waiting">Δεν έχει ληφθεί ακόμη</string>
+    <string name="widget_tonight_empty">Τίποτα νέο απόψε</string>
+    <string name="widget_tonight_empty_sub">Τίποτα δεν προβάλλεται σήμερα και τίποτα δεν έχει προστεθεί ακόμη</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d έτοιμο</item>
+        <item quantity="other">%d έτοιμα</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 έτοιμα</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Ο διακομιστής δεν απαντά από %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Ημερολόγιο</string>
+    <string name="stats_tab_compare">Αυτή την εβδομάδα</string>
+    <string name="stats_tab_gaps">Επεισόδια που λείπουν</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Προηγούμενος μήνας</string>
+    <string name="calendar_next_month">Επόμενος μήνας</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d ημέρα με αναπαραγωγές</item>
+        <item quantity="other">%d ημέρες με αναπαραγωγές</item>
+    </plurals>
+    <string name="calendar_no_plays">Δεν αναπαράχθηκε τίποτα αυτή την ημέρα.</string>
+    <string name="calendar_too_far">Η ημέρα αυτή είναι πολύ παλιά για να εμφανιστεί κάθε αναπαραγωγή. Τα σύνολα παραπάνω μετρούν κανονικά.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Οι τελευταίες επτά ημέρες, μαζί με σήμερα, σε σύγκριση με τις επτά προηγούμενες.</string>
+    <string name="compare_last_week">Προηγούμενη εβδομάδα: %1$s</string>
+    <string name="compare_new">Νέο</string>
+    <string name="compare_this_week">Αυτή την εβδομάδα</string>
+    <string name="compare_top_viewers">Κορυφαίοι θεατές</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Έλεγχος κάθε σεζόν…</string>
+    <string name="gaps_none">Δεν λείπουν επεισόδια. Κάθε σεζόν είναι πλήρης.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">Σε %1$d σειρά λείπουν %2$d επεισόδια</item>
+        <item quantity="other">Σε %1$d σειρές λείπουν %2$d επεισόδια</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Σε σύγκριση με %1$s. Η αναζήτηση του ζητά να βρει τα επεισόδια που λείπουν.</string>
+    <string name="gaps_sonarr_off">Το Sonarr δεν είναι συνδεδεμένο, οπότε τα κενά βρίσκονται από την αρίθμηση των επεισοδίων.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Λείπει %d επεισόδιο</item>
+        <item quantity="other">Λείπουν %d επεισόδια</item>
+    </plurals>
+    <string name="gaps_season">Σεζόν %1$d</string>
+    <string name="gaps_have_of">%1$d από %2$d</string>
+    <string name="gaps_search">Αναζήτηση όσων λείπουν</string>
+    <string name="gaps_searching">Ερώτημα στο Sonarr…</string>
+    <string name="gaps_search_started">Το Sonarr αναζητά</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Επεξεργασία γρήγορων ενεργειών</string>
+    <string name="quick_edit_title">Γρήγορες ενέργειες</string>
+    <string name="quick_empty">Δεν έχουν επιλεγεί ενέργειες. Πατήστε το μολύβι για να προσθέσετε.</string>
+    <string name="quick_scan_libraries">Σάρωση βιβλιοθηκών</string>
+    <string name="quick_scan_started">Η σάρωση βιβλιοθήκης ξεκίνησε</string>
+    <string name="quick_open_streams">Άνοιγμα ροών</string>
+    <string name="quick_pinned_jobs">Καρφιτσωμένες εργασίες Jellyfin</string>
+    <string name="quick_pin_hint">Καρφιτσώστε οποιαδήποτε εργασία από Διαχειριστής &gt; Προγραμματισμένες εργασίες Jellyfin για να την προσθέσετε εδώ.</string>
+    <string name="quick_save">Αποθήκευση</string>
+    <string name="quick_pin_job">Καρφίτσωμα %1$s στις γρήγορες ενέργειες</string>
+    <string name="quick_unpin_job">Ξεκαρφίτσωμα %1$s από τις γρήγορες ενέργειες</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Αποθηκευμένες αναζητήσεις</string>
+    <string name="search_recent">Πρόσφατες</string>
+    <string name="search_clear_recent">Εκκαθάριση</string>
+    <string name="search_forget">Αφαίρεση %1$s από τις πρόσφατες αναζητήσεις</string>
+    <string name="search_unsave">Αφαίρεση %1$s από τις αποθηκευμένες αναζητήσεις</string>
+    <string name="search_save_this">Αποθήκευση αναζήτησης</string>
+    <string name="search_unsave_this">Αφαίρεση από τις αποθηκευμένες</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Λειτουργία μόνο ανάγνωσης</string>
+    <string name="readonly_title">Λειτουργία μόνο ανάγνωσης</string>
+    <string name="readonly_desc">Βλέπετε χωρίς να αγγίζετε: κρύβει τις ενέργειες έγκρισης, διακοπής, μηνυμάτων και διαχείρισης και τις απορρίπτει αν επιχειρηθούν. Η απενεργοποίηση ζητά το κλείδωμα οθόνης, αν το τηλέφωνο έχει.</string>
+    <string name="readonly_on">Μόνο ανάγνωση</string>
+    <string name="readonly_unlock_title">Απενεργοποίηση μόνο ανάγνωσης</string>
+    <string name="readonly_unlock_sub">Επιβεβαιώστε ότι είστε εσείς</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Κοινοποίηση διαγνωστικών</string>
+    <string name="diagnostics_building">Έλεγχος σύνδεσης…</string>
+</resources>

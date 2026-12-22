@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Hoje à noite</string>
+    <string name="widget_tonight_description">O que vai ao ar hoje e o que foi adicionado desde a meia-noite</string>
+    <string name="widget_tonight_title">Hoje à noite</string>
+    <string name="widget_tonight_airing">No ar hoje</string>
+    <string name="widget_tonight_added">Adicionados hoje</string>
+    <string name="widget_tonight_waiting">Ainda não baixado</string>
+    <string name="widget_tonight_empty">Nada novo hoje à noite</string>
+    <string name="widget_tonight_empty_sub">Nada vai ao ar hoje e nada foi adicionado ainda</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d pronto</item>
+        <item quantity="many">%d prontos</item>
+        <item quantity="other">%d prontos</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 prontos</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Sem acesso ao servidor desde %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Calendário</string>
+    <string name="stats_tab_compare">Esta semana</string>
+    <string name="stats_tab_gaps">Episódios faltantes</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Mês anterior</string>
+    <string name="calendar_next_month">Próximo mês</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dia com reproduções</item>
+        <item quantity="many">%d dias com reproduções</item>
+        <item quantity="other">%d dias com reproduções</item>
+    </plurals>
+    <string name="calendar_no_plays">Nada foi reproduzido neste dia.</string>
+    <string name="calendar_too_far">Esse dia é antigo demais para listar cada reprodução. Os totais acima ainda contam.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Os últimos sete dias, incluindo hoje, comparados aos sete anteriores.</string>
+    <string name="compare_last_week">Semana passada: %1$s</string>
+    <string name="compare_new">Novo</string>
+    <string name="compare_this_week">Esta semana</string>
+    <string name="compare_top_viewers">Principais espectadores</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Verificando cada temporada…</string>
+    <string name="gaps_none">Nenhum episódio faltando. Todas as temporadas estão completas.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d série tem %2$d episódios faltando</item>
+        <item quantity="many">%1$d séries têm %2$d episódios faltando</item>
+        <item quantity="other">%1$d séries têm %2$d episódios faltando</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Comparado com %1$s. Buscar pede a ele que procure os episódios faltantes.</string>
+    <string name="gaps_sonarr_off">O Sonarr não está conectado, então as lacunas vêm da numeração dos episódios.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d episódio faltando</item>
+        <item quantity="many">%d episódios faltando</item>
+        <item quantity="other">%d episódios faltando</item>
+    </plurals>
+    <string name="gaps_season">Temporada %1$d</string>
+    <string name="gaps_have_of">%1$d de %2$d</string>
+    <string name="gaps_search">Buscar faltantes</string>
+    <string name="gaps_searching">Consultando o Sonarr…</string>
+    <string name="gaps_search_started">O Sonarr está buscando</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Editar Ações rápidas</string>
+    <string name="quick_edit_title">Ações rápidas</string>
+    <string name="quick_empty">Nenhuma ação escolhida. Toque no lápis para adicionar.</string>
+    <string name="quick_scan_libraries">Varrer bibliotecas</string>
+    <string name="quick_scan_started">Varredura da biblioteca iniciada</string>
+    <string name="quick_open_streams">Abrir transmissões</string>
+    <string name="quick_pinned_jobs">Tarefas do Jellyfin fixadas</string>
+    <string name="quick_pin_hint">Fixe qualquer tarefa em Admin &gt; Tarefas agendadas do Jellyfin para adicioná-la aqui.</string>
+    <string name="quick_save">Salvar</string>
+    <string name="quick_pin_job">Fixar %1$s nas Ações rápidas</string>
+    <string name="quick_unpin_job">Desafixar %1$s das Ações rápidas</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Buscas salvas</string>
+    <string name="search_recent">Recentes</string>
+    <string name="search_clear_recent">Limpar</string>
+    <string name="search_forget">Remover %1$s das buscas recentes</string>
+    <string name="search_unsave">Remover %1$s das buscas salvas</string>
+    <string name="search_save_this">Salvar esta busca</string>
+    <string name="search_unsave_this">Remover das buscas salvas</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Modo somente leitura</string>
+    <string name="readonly_title">Modo somente leitura</string>
+    <string name="readonly_desc">Só olhar: oculta as ações de aprovar, parar, mensagem e admin, e as recusa se forem tentadas. Desativar pede o bloqueio de tela, se o celular tiver um.</string>
+    <string name="readonly_on">Somente leitura</string>
+    <string name="readonly_unlock_title">Desativar modo somente leitura</string>
+    <string name="readonly_unlock_sub">Confirme que é você</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Compartilhar diagnóstico</string>
+    <string name="diagnostics_building">Testando a conexão…</string>
+</resources>

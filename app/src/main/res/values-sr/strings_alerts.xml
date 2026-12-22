@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serbian (Cyrillic) -->
+<resources>
+    <string name="channel_alerts_name">Упозорења сервера</string>
+    <string name="channel_alerts_description">Неуспеле провере стања, заглављена преузимања и отворени проблеми</string>
+    <string name="channel_streams_name">Нови стримови</string>
+    <string name="channel_streams_description">Неко је почео репродукцију на Jellyfin-у</string>
+    <string name="channel_requests_name">Нови захтеви</string>
+    <string name="channel_requests_description">Неко је затражио филм или серију (Одобри / Одбиј из обавештења)</string>
+    <string name="channel_updates_name">Ажурирања апликације</string>
+    <string name="channel_updates_description">Изашла је нова верзија JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Транскодирања</string>
+    <string name="channel_transcodes_description">Стрим је почео да конвертује видео, што оптерећује сервер</string>
+    <string name="channel_episodes_name">Нове епизоде</string>
+    <string name="channel_episodes_description">Нова епизода серије коју пратиш спремна је за гледање</string>
+    <string name="channel_digest_name">Дневни преглед</string>
+    <string name="channel_digest_description">Вечерњи преглед репродукција и нових наслова тог дана</string>
+    <string name="channel_instant_name">Тренутна упозорења</string>
+    <string name="channel_instant_description">Приказује се док JellyGlance одржава живу везу за тренутна упозорења</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+још %d</item>
+        <item quantity="few">+још %d</item>
+        <item quantity="other">+још %d</item>
+    </plurals>
+    <string name="notif_error_fallback">грешка</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d активан стрим</item>
+        <item quantity="few">%d активна стрима</item>
+        <item quantity="other">%d активних стримова</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s је престао/ла да гледа</string>
+    <string name="notif_stream_paused">Паузирано</string>
+    <string name="notif_stream_on_device">на %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s на %2$s</string>
+    <string name="notif_stream_follow_live">Прати уживо</string>
+    <string name="notif_stream_message">Порука</string>
+    <string name="notif_stream_message_to">Порука за %1$s</string>
+    <string name="notif_stream_stop">Заустави</string>
+    <string name="notif_stream_stop_failed">Није могуће зауставити %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Није могуће послати поруку за %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Заустављање %1$s за %2$s</string>
+    <string name="notif_stream_message_sent">Порука послата за %1$s</string>
+
+    <string name="notif_follow_live">Праћење уживо</string>
+    <string name="notif_follow_stop">Престани да пратиш</string>
+
+    <string name="notif_request_series">Серија</string>
+    <string name="notif_request_movie">Филм</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d нови захтев</item>
+        <item quantity="few">%d нова захтева</item>
+        <item quantity="other">%d нових захтева</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Одобри %d</item>
+        <item quantity="few">Одобри сва %d</item>
+        <item quantity="other">Одобри свих %d</item>
+    </plurals>
+    <string name="notif_request_by">Затражио/ла: %1$s</string>
+    <string name="notif_request_someone">неко</string>
+    <string name="notif_request_approve">Одобри</string>
+    <string name="notif_request_decline">Одбиј</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Одобрен %d захтев</item>
+        <item quantity="few">Одобрена %d захтева</item>
+        <item quantity="other">Одобрено %d захтева</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Одобрено: %1$d, неуспешно: %2$d</string>
+    <string name="notif_request_approve_failed">Одобравање није успело: %1$s</string>
+    <string name="notif_request_approved">Одобрено: %1$s</string>
+    <string name="notif_request_declined">Одбијено: %1$s</string>
+    <string name="notif_request_approve_title_failed">Није могуће одобрити %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Није могуће одбити %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d захтев је спреман за гледање</item>
+        <item quantity="few">%d захтева су спремна за гледање</item>
+        <item quantity="other">%d захтева је спремно за гледање</item>
+    </plurals>
+    <string name="notif_ready_status">Спремно за гледање</string>
+
+    <string name="notif_transcode_original">Оригинал</string>
+    <string name="notif_transcode_lower">нижи квалитет</string>
+    <string name="notif_transcode_why">Разлог: %1$s</string>
+    <string name="notif_transcode_hardware">Хардвер: %1$s</string>
+    <string name="notif_transcode_software">Софтверско транскодирање (CPU)</string>
+    <string name="notif_transcode_4k">Транскодирање 4K</string>
+    <string name="notif_transcode_headline">Транскодирање</string>
+    <string name="notif_transcode_title_4k">Транскодирање 4K: %1$s</string>
+    <string name="notif_transcode_title">Транскодирање: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="notif_digest_minutes">%1$d мин</string>
+    <string name="notif_digest_watched_by">Гледао/ла: %1$s</string>
+    <string name="notif_digest_watched">Одгледано: %1$s</string>
+    <string name="notif_digest_most_watched">Најгледаније: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Најгледаније: %1$s (%2$d репродукција)</item>
+        <item quantity="few">Најгледаније: %1$s (%2$d репродукције)</item>
+        <item quantity="other">Најгледаније: %1$s (%2$d репродукција)</item>
+    </plurals>
+    <string name="notif_digest_new">Ново: %1$s</string>
+    <string name="notif_digest_this_week">Ове недеље: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Ове недеље: %1$s · најактивнији гледалац %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d репродукција</item>
+        <item quantity="few">%d репродукције</item>
+        <item quantity="other">%d репродукција</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d нови наслов</item>
+        <item quantity="few">%d нова наслова</item>
+        <item quantity="other">%d нових наслова</item>
+    </plurals>
+    <string name="notif_digest_title">Данас: %1$s</string>
+    <string name="notif_digest_quiet">Миран дан</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d репродукција данас</item>
+        <item quantity="few">%d репродукције данас</item>
+        <item quantity="other">%d репродукција данас</item>
+    </plurals>
+    <string name="notif_digest_caption">Твој дан на JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Укупно одгледано: %1$s</string>
+    <string name="notif_week_top">Најгледаније: %1$s</string>
+    <string name="notif_week_added">Додато: %1$s</string>
+    <string name="notif_week_busiest">Најактивнији дан: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d репродукција</item>
+        <item quantity="few">%d репродукције</item>
+        <item quantity="other">%d репродукција</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d ново</item>
+        <item quantity="few">%d нова</item>
+        <item quantity="other">%d нових</item>
+    </plurals>
+    <string name="notif_week_title">Твоја недеља: %1$s</string>
+    <string name="notif_week_quiet">Мирна недеља</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d репродукција ове недеље</item>
+        <item quantity="few">%d репродукције ове недеље</item>
+        <item quantity="other">%d репродукција ове недеље</item>
+    </plurals>
+    <string name="notif_week_caption">Твоја недеља на JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d нова епизода</item>
+        <item quantity="few">%d нове епизоде</item>
+        <item quantity="other">%d нових епизода</item>
+    </plurals>
+    <string name="notif_episode_new">Нова епизода · %1$s</string>
+
+    <string name="notif_session_sign_in">Пријави се</string>
+    <string name="notif_session_soon_title">Твоја пријава ускоро истиче</string>
+    <string name="notif_session_soon_text">Пријави се поново да би упозорења, виџети и дугмад Одобри наставили да раде.</string>
+    <string name="notif_session_soon_headline">Пријава ускоро истиче</string>
+    <string name="notif_session_ends_at">истиче у %1$s</string>
+    <string name="notif_session_soon_row_stop">Упозорења, виџети и дугмад Одобри престају да раде када истекне</string>
+    <string name="notif_session_soon_row_renew">Пријави се поново сада да би све наставило да ради</string>
+    <string name="notif_session_out_title">Одјављен/а си</string>
+    <string name="notif_session_out_text">Упозорења, виџети и дугмад Одобри су паузирани док се поново не пријавиш.</string>
+    <string name="notif_session_out_headline">Одјављено</string>
+    <string name="notif_session_ended">твоја сесија је истекла</string>
+    <string name="notif_session_out_row_paused">Упозорења, виџети и дугмад Одобри су паузирани</string>
+    <string name="notif_session_out_row_tap">Додирни Пријави се да наставиш где си стао/ла</string>
+
+    <string name="notif_update_action">Ажурирај</string>
+    <string name="notif_update_skip">Прескочи ову верзију</string>
+    <string name="notif_update_title">Доступно ажурирање</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · имаш %2$s</string>
+    <string name="notif_update_caption">Ажурирање JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: провера стања не пролази</string>
+    <string name="notif_problems_offline">JellyGlance није доступан</string>
+    <string name="notif_problems_open">Отвори контролну таблу</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d ствар захтева пажњу</item>
+        <item quantity="few">%d ствари захтевају пажњу</item>
+        <item quantity="other">%d ствари захтева пажњу</item>
+    </plurals>
+    <string name="notif_problems_tap">Додирни да отвориш контролну таблу</string>
+    <string name="notif_problems_headline">Захтева пажњу</string>
+    <string name="notif_problems_caption">На твом JellyGlance серверу</string>
+
+    <string name="notif_instant_title">Тренутна упозорења су укључена</string>
+    <string name="notif_instant_text">Праћење нових стримова и захтева</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Одобри %d</item>
+        <item quantity="few">Одобри сва %d</item>
+        <item quantity="other">Одобри свих %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Одобри %d захтев на чекању</item>
+        <item quantity="few">Одобри сва %d захтева на чекању</item>
+        <item quantity="other">Одобри свих %d захтева на чекању</item>
+    </plurals>
+
+    <string name="widget_refresh">Освежи</string>
+    <string name="widget_offline">Ван мреже</string>
+    <string name="widget_healthy">Исправно</string>
+    <string name="widget_problem">Проблем</string>
+    <string name="widget_streams">Стримови</string>
+    <string name="widget_downloads">Преузимања</string>
+    <string name="widget_requests">Захтеви</string>
+    <string name="widget_series">Серија</string>
+    <string name="widget_movie">Филм</string>
+
+    <string name="widget_cant_refresh">Освежавање није могуће: %1$s</string>
+    <string name="widget_nothing_playing">Ништа се не репродукује</string>
+
+    <string name="widget_now_playing">Тренутно се репродукује</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d уживо</item>
+        <item quantity="few">%d уживо</item>
+        <item quantity="other">%d уживо</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Ништа се не репродукује</string>
+    <string name="widget_nothing_is_playing_sub">Стримови се појављују овде када почну</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d на чекању</item>
+        <item quantity="few">%d на чекању</item>
+        <item quantity="other">%d на чекању</item>
+    </plurals>
+    <string name="widget_admins_only">Само за администраторе</string>
+    <string name="widget_admins_only_sub">Пријави се као JellyGlance администратор да би одобравао/ла овде</string>
+    <string name="widget_caught_up">Све је решено</string>
+    <string name="widget_caught_up_sub">Нема захтева на чекању</string>
+    <string name="widget_someone">Неко</string>
+    <string name="widget_approve">Одобри</string>
+    <string name="widget_decline">Одбиј</string>
+    <string name="widget_the_request">захтев</string>
+
+    <string name="widget_load_title">Оптерећење сервера</string>
+    <string name="widget_load_idle">Неактиван</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d се транскодира</item>
+        <item quantity="few">%d се транскодирају</item>
+        <item quantity="other">%d се транскодира</item>
+    </plurals>
+    <string name="widget_load_all_direct">Све директно</string>
+    <string name="widget_load_mbps_out">Mbps одлазно</string>
+    <string name="widget_load_chart">Пропусни опсег у последњих шест сати</string>
+    <string name="widget_load_transcode">Транскодирање</string>
+    <string name="widget_load_transcode_hw">Транскодирање · %1$d HW</string>
+    <string name="widget_load_direct">Директно</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Недавно додато</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d данас</item>
+        <item quantity="few">%d данас</item>
+        <item quantity="other">%d данас</item>
+    </plurals>
+    <string name="widget_recent_empty">Још ништа ново</string>
+    <string name="widget_recent_empty_sub">Нови наслови се појављују овде</string>
+
+    <string name="widget_upcoming_title">Ускоро</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d ове недеље</item>
+        <item quantity="few">%d ове недеље</item>
+        <item quantity="other">%d ове недеље</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Ништа није заказано</string>
+    <string name="widget_upcoming_empty_sub">Издања из Sonarr-а и Radarr-а појављују се овде</string>
+    <string name="widget_upcoming_downloaded">Преузето</string>
+    <string name="widget_today">Данас</string>
+    <string name="widget_today_at">Данас %1$s</string>
+    <string name="widget_tomorrow">Сутра</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d заглављено</item>
+        <item quantity="few">%d заглављена</item>
+        <item quantity="other">%d заглављених</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d активно</item>
+        <item quantity="few">%d активна</item>
+        <item quantity="other">%d активних</item>
+    </plurals>
+    <string name="widget_downloads_empty">Ништа се не преузима</string>
+    <string name="widget_downloads_empty_sub">Активна преузимања се појављују овде</string>
+    <string name="widget_downloads_stalled_label">Заглављено</string>
+
+    <string name="widget_preview_live">2 уживо</string>
+    <string name="widget_preview_transcoding">1 се транскодира</string>
+    <string name="widget_preview_today">3 данас</string>
+    <string name="widget_preview_this_week">4 ове недеље</string>
+    <string name="widget_preview_pending">2 на чекању</string>
+    <string name="widget_preview_active">2 активна</string>
+    <string name="widget_preview_movie_year">Филм · 2024</string>
+    <string name="widget_preview_series_year">Серија · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Филм · 2024</string>
+    <string name="widget_preview_request_series">Kim · Серија · 2022</string>
+    <string name="widget_preview_today_time">Данас 21:00</string>
+    <string name="widget_preview_friday">Пет</string>
+    <string name="widget_preview_movie_release">Излазак филма</string>
+</resources>

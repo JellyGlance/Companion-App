@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Úložisko</string>
+    <string name="widget_storage_description">Voľné miesto na disku a za ako dlho sa zaplní</string>
+    <string name="widget_storage_title">Úložisko</string>
+    <string name="widget_storage_free_pct">%1$d%% voľné</string>
+    <string name="widget_storage_free_of">voľné z %1$s</string>
+    <string name="widget_storage_empty">Zatiaľ žiadne údaje o diskoch</string>
+    <string name="widget_storage_empty_sub">Zobrazia sa po ďalšej kontrole, pre prihlásené účty</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% voľné</string>
+    <string name="widget_preview_storage_of">voľné z 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Málo miesta na disku</string>
+    <string name="settings_low_space_desc">Keď voľné miesto klesne pod %1$d%% alebo sa disk zaplní do mesiaca</string>
+    <string name="storage_alert_title">Voľné len %1$s (%2$d%%)</string>
+    <string name="storage_alert_text">Z celkových %1$s. Je čas uvoľniť miesto.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Plný asi o %d deň pri súčasnom tempe</item>
+        <item quantity="few">Plný asi o %d dni pri súčasnom tempe</item>
+        <item quantity="many">Plný asi o %d dňa pri súčasnom tempe</item>
+        <item quantity="other">Plný asi o %d dní pri súčasnom tempe</item>
+    </plurals>
+    <string name="storage_alert_headline">Dochádza miesto na disku</string>
+    <string name="storage_alert_caption">Úložisko</string>
+    <string name="storage_free_of">%1$s voľné z %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Otvoriť profil: %1$s</string>
+    <string name="profile_watching_now">Práve sleduje</string>
+    <string name="profile_this_week">Tento týždeň</string>
+    <string name="profile_devices">Zariadenia</string>
+    <string name="profile_most_watched">Najsledovanejšie</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Z posledného prehrania</item>
+        <item quantity="few">Z posledných %d prehraní</item>
+        <item quantity="many">Z posledných %d prehrania</item>
+        <item quantity="other">Z posledných %d prehraní</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Exportovať všetko do kalendára</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Vykonaná akcia</string>
+    <string name="history_kind_storage">Málo miesta na disku</string>
+</resources>

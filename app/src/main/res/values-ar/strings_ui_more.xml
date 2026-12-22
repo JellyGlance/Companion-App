@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">الليلة</string>
+    <string name="widget_tonight_description">ما يُعرض اليوم وما أُضيف منذ منتصف الليل</string>
+    <string name="widget_tonight_title">الليلة</string>
+    <string name="widget_tonight_airing">يُعرض اليوم</string>
+    <string name="widget_tonight_added">أُضيف اليوم</string>
+    <string name="widget_tonight_waiting">لم يُنزَّل بعد</string>
+    <string name="widget_tonight_empty">لا جديد الليلة</string>
+    <string name="widget_tonight_empty_sub">لا شيء يُعرض اليوم ولم يُضف شيء بعد</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="zero">لا شيء جاهز</item>
+        <item quantity="one">واحد جاهز</item>
+        <item quantity="two">اثنان جاهزان</item>
+        <item quantity="few">%d جاهزة</item>
+        <item quantity="many">%d جاهزًا</item>
+        <item quantity="other">%d جاهز</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 جاهز</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">تعذّر الوصول إلى الخادم منذ %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">التقويم</string>
+    <string name="stats_tab_compare">هذا الأسبوع</string>
+    <string name="stats_tab_gaps">الحلقات الناقصة</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">الشهر السابق</string>
+    <string name="calendar_next_month">الشهر التالي</string>
+    <plurals name="calendar_active_days">
+        <item quantity="zero">لا أيام فيها تشغيل</item>
+        <item quantity="one">يوم واحد فيه تشغيل</item>
+        <item quantity="two">يومان فيهما تشغيل</item>
+        <item quantity="few">%d أيام فيها تشغيل</item>
+        <item quantity="many">%d يومًا فيها تشغيل</item>
+        <item quantity="other">%d يوم فيها تشغيل</item>
+    </plurals>
+    <string name="calendar_no_plays">لم يُشغَّل شيء في هذا اليوم.</string>
+    <string name="calendar_too_far">هذا اليوم بعيد جدًا لعرض كل تشغيل. الإجماليات أعلاه ما زالت تُحتسب.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">آخر سبعة أيام، بما فيها اليوم، مقارنةً بالسبعة التي قبلها.</string>
+    <string name="compare_last_week">الأسبوع الماضي: %1$s</string>
+    <string name="compare_new">جديد</string>
+    <string name="compare_this_week">هذا الأسبوع</string>
+    <string name="compare_top_viewers">أكثر المشاهدين</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">جارٍ فحص كل موسم…</string>
+    <string name="gaps_none">لا توجد حلقات ناقصة. كل المواسم مكتملة.</string>
+    <plurals name="gaps_summary">
+        <item quantity="zero">%1$d مسلسل تنقصه %2$d حلقة</item>
+        <item quantity="one">مسلسل واحد تنقصه %2$d حلقة</item>
+        <item quantity="two">مسلسلان تنقصهما %2$d حلقة</item>
+        <item quantity="few">%1$d مسلسلات تنقصها %2$d حلقة</item>
+        <item quantity="many">%1$d مسلسلًا تنقصها %2$d حلقة</item>
+        <item quantity="other">%1$d مسلسل تنقصها %2$d حلقة</item>
+    </plurals>
+    <string name="gaps_sonarr_on">تمت المقارنة مع %1$s. البحث يطلب منه البحث عن الحلقات الناقصة.</string>
+    <string name="gaps_sonarr_off">Sonarr غير متصل، لذا تُكتشف الفجوات من ترقيم الحلقات.</string>
+    <plurals name="gaps_missing">
+        <item quantity="zero">لا حلقات ناقصة</item>
+        <item quantity="one">تنقص حلقة واحدة</item>
+        <item quantity="two">تنقص حلقتان</item>
+        <item quantity="few">تنقص %d حلقات</item>
+        <item quantity="many">تنقص %d حلقة</item>
+        <item quantity="other">تنقص %d حلقة</item>
+    </plurals>
+    <string name="gaps_season">الموسم %1$d</string>
+    <string name="gaps_have_of">%1$d من %2$d</string>
+    <string name="gaps_search">ابحث عن الناقص</string>
+    <string name="gaps_searching">جارٍ سؤال Sonarr…</string>
+    <string name="gaps_search_started">Sonarr يبحث</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">تعديل الإجراءات السريعة</string>
+    <string name="quick_edit_title">إجراءات سريعة</string>
+    <string name="quick_empty">لم تُختر أي إجراءات. اضغط على القلم لإضافة بعضها.</string>
+    <string name="quick_scan_libraries">فحص المكتبات</string>
+    <string name="quick_scan_started">بدأ فحص المكتبة</string>
+    <string name="quick_open_streams">فتح البث</string>
+    <string name="quick_pinned_jobs">مهام Jellyfin المثبتة</string>
+    <string name="quick_pin_hint">ثبّت أي مهمة من مسؤول &gt; مهام Jellyfin المجدولة لإضافتها هنا.</string>
+    <string name="quick_save">حفظ</string>
+    <string name="quick_pin_job">تثبيت %1$s في الإجراءات السريعة</string>
+    <string name="quick_unpin_job">إلغاء تثبيت %1$s من الإجراءات السريعة</string>
+
+    <!-- Search history -->
+    <string name="search_saved">عمليات البحث المحفوظة</string>
+    <string name="search_recent">الأخيرة</string>
+    <string name="search_clear_recent">مسح</string>
+    <string name="search_forget">إزالة %1$s من عمليات البحث الأخيرة</string>
+    <string name="search_unsave">إزالة %1$s من عمليات البحث المحفوظة</string>
+    <string name="search_save_this">حفظ هذا البحث</string>
+    <string name="search_unsave_this">إزالة من عمليات البحث المحفوظة</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">وضع القراءة فقط</string>
+    <string name="readonly_title">وضع القراءة فقط</string>
+    <string name="readonly_desc">شاهد دون لمس: يخفي إجراءات الموافقة والإيقاف والمراسلة والإدارة ويرفضها عند محاولتها. إيقافه يطلب قفل الشاشة إن كان الهاتف يملك واحدًا.</string>
+    <string name="readonly_on">قراءة فقط</string>
+    <string name="readonly_unlock_title">إيقاف وضع القراءة فقط</string>
+    <string name="readonly_unlock_sub">أكّد أنك أنت</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">مشاركة التشخيص</string>
+    <string name="diagnostics_building">جارٍ اختبار الاتصال…</string>
+</resources>

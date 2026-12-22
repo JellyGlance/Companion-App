@@ -1,5 +1,6 @@
 package dev.nerdytech.jellyglance.ui.screens
 
+import androidx.compose.material.icons.rounded.NotificationsActive
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -40,6 +41,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.Catalogue
 import dev.nerdytech.jellyglance.data.Category
 import dev.nerdytech.jellyglance.data.Fields
@@ -88,7 +92,16 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
 
     Scaffold(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
-        topBar = { LargeTopAppBar(title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_activity)) }, scrollBehavior = scroll) },
+        topBar = {
+            LargeTopAppBar(
+                title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_activity)) }, scrollBehavior = scroll,
+                actions = {
+                    androidx.compose.material3.IconButton(onClick = { open("alert-history") }) {
+                        androidx.compose.material3.Icon(androidx.compose.material.icons.Icons.Rounded.NotificationsActive, stringResource(R.string.history_alerts_title))
+                    }
+                },
+            )
+        },
     ) { pad ->
         PullToRefreshBox(
             isRefreshing = refreshing,
@@ -105,28 +118,28 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
                 error?.let { e -> item { ErrorBanner(e, col) } }
 
                 item {
-                    Row(col, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Big(watch?.let { Fields.fmtDuration(it.secondsWeek) }, "Watched this week", Modifier.weight(1f))
-                        Big(watch?.let { Fields.fmtNum(Math.round(it.secondsAll / 3600.0).toDouble()) + " h" }, "Watched all time", Modifier.weight(1f))
-                        Big(playback?.last24h?.let { Fields.fmtNum(it.toDouble()) }, "Plays in 24h", Modifier.weight(1f))
+                    Row(col.height(androidx.compose.foundation.layout.IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Big(watch?.let { Fields.fmtDuration(it.secondsWeek) }, stringResource(R.string.activity_watched_this_week), Modifier.weight(1f))
+                        Big(watch?.let { stringResource(R.string.activity_hours_value, Fields.fmtNum(Math.round(it.secondsAll / 3600.0).toDouble())) }, stringResource(R.string.activity_watched_all_time), Modifier.weight(1f))
+                        Big(playback?.last24h?.let { Fields.fmtNum(it.toDouble()) }, stringResource(R.string.activity_plays_24h), Modifier.weight(1f))
                     }
                 }
 
                 if (settings.signedIn) item { Column(col) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        androidx.compose.material3.FilledTonalButton(onClick = onStatistics, modifier = Modifier.weight(1f)) { Text("Statistics", maxLines = 1) }
-                        androidx.compose.material3.FilledTonalButton(onClick = onUsers, modifier = Modifier.weight(1f)) { Text("Users", maxLines = 1) }
-                        androidx.compose.material3.FilledTonalButton(onClick = onLibraries, modifier = Modifier.weight(1f)) { Text("Libraries", maxLines = 1) }
+                        androidx.compose.material3.FilledTonalButton(onClick = onStatistics, modifier = Modifier.weight(1f)) { Text(stringResource(R.string.statistics), maxLines = 1) }
+                        androidx.compose.material3.FilledTonalButton(onClick = onUsers, modifier = Modifier.weight(1f)) { Text(stringResource(R.string.users), maxLines = 1) }
+                        androidx.compose.material3.FilledTonalButton(onClick = onLibraries, modifier = Modifier.weight(1f)) { Text(stringResource(R.string.libraries), maxLines = 1) }
                     }
                     Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        androidx.compose.material3.OutlinedButton(onClick = { open("timeline") }, modifier = Modifier.weight(1f)) { Text("Timeline", maxLines = 1) }
-                        androidx.compose.material3.OutlinedButton(onClick = { open("transcodes") }, modifier = Modifier.weight(1f)) { Text("Transcodes", maxLines = 1) }
-                        androidx.compose.material3.OutlinedButton(onClick = { open("recent") }, modifier = Modifier.weight(1f)) { Text("New", maxLines = 1) }
+                        androidx.compose.material3.OutlinedButton(onClick = { open("timeline") }, modifier = Modifier.weight(1f)) { Text(stringResource(R.string.timeline), maxLines = 1) }
+                        androidx.compose.material3.OutlinedButton(onClick = { open("transcodes") }, modifier = Modifier.weight(1f)) { Text(stringResource(R.string.activity_transcodes), maxLines = 1) }
+                        androidx.compose.material3.OutlinedButton(onClick = { open("recent") }, modifier = Modifier.weight(1f)) { Text(stringResource(R.string.activity_new), maxLines = 1) }
                     }
                 } }
                 item {
-                    Block("Recent plays", col) {
-                        if (plays.isEmpty()) Muted("No playback recorded yet")
+                    Block(stringResource(R.string.activity_recent_plays), col) {
+                        if (plays.isEmpty()) Muted(stringResource(R.string.activity_no_playback_yet))
                         plays.forEach { p ->
                             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Avatar(p.viewer, 32.dp)
@@ -142,7 +155,7 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
                                     Text(p.playedAt?.let { Fields.formatString(it) } ?: "", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                     if (p.method.isNotBlank()) {
                                         val trans = p.method.contains("transcode", true)
-                                        Pill(if (trans) "Transcode" else "Direct", if (trans) Warn else accent)
+                                        Pill(stringResource(if (trans) R.string.stats_transcode else R.string.activity_direct), if (trans) Warn else accent)
                                     }
                                 }
                             }
@@ -151,29 +164,29 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
                 }
 
                 if (stats != null) item {
-                    Block("Top titles this week", col) {
-                        if (stats.titles.isEmpty()) Muted("Not enough plays yet")
+                    Block(stringResource(R.string.activity_top_titles_week), col) {
+                        if (stats.titles.isEmpty()) Muted(stringResource(R.string.activity_not_enough_plays))
                         val max = stats.titles.maxOfOrNull { it.viewers }?.coerceAtLeast(1) ?: 1
-                        stats.titles.forEachIndexed { i, t -> Bar(i + 1, t.title, t.viewers, max, "viewer", accent) }
+                        stats.titles.forEachIndexed { i, t -> Bar(i + 1, t.title, t.viewers, max, R.plurals.stats_viewers_count, accent) }
                     }
                 }
 
                 if (stats != null && stats.people.isNotEmpty()) item {
-                    Block("Top viewers this week", col) {
+                    Block(stringResource(R.string.activity_top_viewers_week), col) {
                         val max = stats.people.maxOf { it.plays }.coerceAtLeast(1)
-                        stats.people.forEachIndexed { i, p -> Bar(i + 1, p.name, p.plays, max, "play", Color(Category.LIBRARY.color)) }
+                        stats.people.forEachIndexed { i, p -> Bar(i + 1, p.name, p.plays, max, R.plurals.stats_plays_count, Color(Category.LIBRARY.color)) }
                     }
                 }
 
                 if (users != null) item {
-                    Block("Users", col, trailing = "${users.activeToday} active today · ${users.total} total") {
+                    Block(stringResource(R.string.users), col, trailing = stringResource(R.string.activity_users_trailing, users.activeToday, users.total)) {
                         users.items.forEach { u ->
                             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Avatar(u.name, 32.dp)
                                 Spacer(Modifier.width(12.dp))
                                 Text(u.name, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
-                                if (u.admin) { Pill("Admin", MaterialTheme.colorScheme.primary); Spacer(Modifier.width(8.dp)) }
-                                Text(u.lastAt?.let { Fields.formatString(it) } ?: "Never", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                if (u.admin) { Pill(stringResource(R.string.tab_admin), MaterialTheme.colorScheme.primary); Spacer(Modifier.width(8.dp)) }
+                                Text(u.lastAt?.let { Fields.formatString(it) } ?: stringResource(R.string.common_never), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }
@@ -185,7 +198,7 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
 
 @Composable
 private fun Big(value: String?, label: String, modifier: Modifier) {
-    Card(modifier, shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
+    Card(modifier.fillMaxHeight(), shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
         Column(Modifier.padding(12.dp)) {
             Text(value ?: "–", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, maxLines = 1)
             Text(label, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 2)
@@ -208,7 +221,7 @@ private fun Block(title: String, modifier: Modifier, trailing: String? = null, c
 }
 
 @Composable
-private fun Bar(rank: Int, label: String, value: Int, max: Int, unit: String, color: Color) {
+private fun Bar(rank: Int, label: String, value: Int, max: Int, @androidx.annotation.PluralsRes unit: Int, color: Color) {
     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Text("$rank", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(20.dp))
         Box(Modifier.weight(1f).height(30.dp).clip(RoundedCornerShape(8.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh)) {
@@ -219,7 +232,7 @@ private fun Bar(rank: Int, label: String, value: Int, max: Int, unit: String, co
             )
         }
         Spacer(Modifier.width(10.dp))
-        Text("$value $unit${if (value == 1) "" else "s"}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(64.dp))
+        Text(pluralStringResource(unit, value, value), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(64.dp))
     }
 }
 

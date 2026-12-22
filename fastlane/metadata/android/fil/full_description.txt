@@ -1,0 +1,32 @@
+Ang JellyGlance Companion ang opisyal na Android app ng JellyGlance, ang dashboard para sa mga Jellyfin media server. Tingnan kung sino ang nanonood ng ano, asikasuhin ang mga request, subaybayan ang kalagayan ng server at makatanggap ng mga alerto, mula sa iyong phone o home screen.
+
+<b>Mga stream</b>
+• Bawat stream na may poster, manonood, device at progreso
+• I-pause, i-seek, magpadala ng mensahe sa screen o ihinto ang stream
+• I-tap ang manonood para sa profile niya: ang pinapanood niya, mga device niya at mga paborito
+
+<b>Mga request</b>
+• Mag-discover at maghanap, mag-request ng mga pelikula at season
+• Aprubahan o tanggihan mula sa app, notification o home-screen widget, isa-isa o lahat nang sabay
+
+<b>Aktibidad at statistics</b>
+• History ng play, recap, taste map, kalusugan ng library at iba pa
+• Kalendaryo ng aktibidad, ngayong linggo laban sa nakaraang linggo, at mga episode na kulang sa iyong mga serye
+
+<b>Mga alerto</b>
+• Problema sa server, bagong stream, bagong request, transcode, mababang disk space, bagong episode ng mga palabas na sinusubaybayan mo
+• Araw-araw na digest at lingguhang recap, quiet hours, at mga instant na alerto sa loob ng ilang segundo
+• History ng lahat ng alertong dumating
+
+<b>Mga widget</b>
+• At a glance, Now playing, Mga nakabinbing request, Kalusugan ng server, Load ng server, Bagong dagdag, Paparating, Mga download, Ngayong gabi at Storage
+• Madilim, maliwanag o Material You na estilo
+
+<b>Para sa mga admin at pamilya</b>
+• Mga tool ng admin: mga task, download, webhook, integration, backup, imbitasyon, mga naka-iskedyul na task ng Jellyfin at iba pa
+• Ilang server na may mabilis na switcher, at QR code para i-set up ang isa pang phone
+• Read-only mode kapag ipapahiram ang phone sa iba, at app lock
+• Patuloy na ipinapakita ang huling data kapag hindi maabot ang server
+• Sa 54 na wika, kasama ang lahat ng 55 JellyGlance theme o ang iyong web theme
+
+Kailangan ng JellyGlance Companion ng JellyGlance server. Open source ito sa ilalim ng MIT licence.

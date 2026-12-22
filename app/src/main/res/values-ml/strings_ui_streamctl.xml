@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam -->
+<resources>
+    <string name="streamctl_pause">താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="streamctl_resume">തുടരുക</string>
+    <string name="streamctl_back_30">30 സെക്കൻഡ് പിന്നോട്ട്</string>
+    <string name="streamctl_forward_30">30 സെക്കൻഡ് മുന്നോട്ട്</string>
+    <string name="streamctl_seek">പ്ലേബാക്ക് സ്ഥാനം</string>
+    <string name="streamctl_command_failed">പ്ലേയർ ആ കമാൻഡ് സ്വീകരിച്ചില്ല</string>
+    <string name="streamctl_more">കൂടുതൽ ഓപ്ഷനുകൾ</string>
+    <string name="streamctl_message_all">എല്ലാവർക്കും സന്ദേശം</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d സ്ട്രീം</item>
+        <item quantity="other">%1$d സ്ട്രീമുകൾ</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">ഓരോ സ്ട്രീമിനും {user}, {title}, {device}, {time} എന്നിവ സ്വയം പൂരിപ്പിക്കും.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d പ്ലേയറിന് സന്ദേശങ്ങൾ കാണിക്കാനാവില്ല, അത് ഒഴിവാക്കും.</item>
+        <item quantity="other">%1$d പ്ലേയറുകൾക്ക് സന്ദേശങ്ങൾ കാണിക്കാനാവില്ല, അവ ഒഴിവാക്കും.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d സ്ട്രീമിലേക്ക് അയച്ചു</item>
+        <item quantity="other">%1$d സ്ട്രീമുകളിലേക്ക് അയച്ചു</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d എണ്ണത്തിലേക്ക് അയച്ചു · %2$d സ്ട്രീമിന് ലഭിച്ചില്ല</item>
+        <item quantity="other">%1$d എണ്ണത്തിലേക്ക് അയച്ചു · %2$d സ്ട്രീമുകൾക്ക് ലഭിച്ചില്ല</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">സന്ദേശം അയയ്ക്കാനായില്ല: %1$s</string>
+    <string name="streamctl_stop_all">എല്ലാ സ്ട്രീമുകളും നിർത്തുക</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">ഇത് കാണുന്നയാൾക്കായി %1$d സ്ട്രീം നിർത്തും.</item>
+        <item quantity="other">ഇത് കാണുന്ന എല്ലാവർക്കുമായി %1$d സ്ട്രീമുകളും നിർത്തും.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d സ്ട്രീം നിർത്തുക</item>
+        <item quantity="other">%1$d സ്ട്രീമുകൾ നിർത്തുക</item>
+    </plurals>
+    <string name="streamctl_unlock_title">ഇത് നിങ്ങളാണെന്ന് സ്ഥിരീകരിക്കുക</string>
+    <string name="streamctl_unlock_subtitle">എല്ലാ സ്ട്രീമുകളും നിർത്താൻ അൺലോക്ക് ചെയ്യുക</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d സ്ട്രീം നിർത്തി</item>
+        <item quantity="other">%1$d സ്ട്രീമുകൾ നിർത്തി</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d എണ്ണം നിർത്തി · %2$d സ്ട്രീം നിർത്താനായില്ല</item>
+        <item quantity="other">%1$d എണ്ണം നിർത്തി · %2$d സ്ട്രീമുകൾ നിർത്താനായില്ല</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">സ്ട്രീമുകൾ നിർത്താനായില്ല: %1$s</string>
+</resources>

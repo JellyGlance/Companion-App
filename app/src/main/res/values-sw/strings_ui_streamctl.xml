@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swahili -->
+<resources>
+    <string name="streamctl_pause">Sitisha</string>
+    <string name="streamctl_resume">Endelea</string>
+    <string name="streamctl_back_30">Rudi nyuma sekunde 30</string>
+    <string name="streamctl_forward_30">Songa mbele sekunde 30</string>
+    <string name="streamctl_seek">Mahali pa uchezaji</string>
+    <string name="streamctl_command_failed">Kicheza hakikukubali amri hiyo</string>
+    <string name="streamctl_more">Chaguo zaidi</string>
+    <string name="streamctl_message_all">Tuma ujumbe kwa wote</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">Mtiririko %1$d</item>
+        <item quantity="other">Mitiririko %1$d</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} na {time} hujazwa kwa kila mtiririko.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">Kicheza %1$d hakiwezi kuonyesha ujumbe na kitarukwa.</item>
+        <item quantity="other">Vicheza %1$d haviwezi kuonyesha ujumbe na vitarukwa.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Imetumwa kwa mtiririko %1$d</item>
+        <item quantity="other">Imetumwa kwa mitiririko %1$d</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Imetumwa kwa %1$d · mtiririko %2$d haukuupata</item>
+        <item quantity="other">Imetumwa kwa %1$d · mitiririko %2$d haikuupata</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Imeshindwa kutuma ujumbe: %1$s</string>
+    <string name="streamctl_stop_all">Simamisha mitiririko yote</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Hii inasimamisha mtiririko %1$d kwa mtu anayeutazama.</item>
+        <item quantity="other">Hii inasimamisha mitiririko yote %1$d kwa kila anayetazama.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Simamisha mtiririko %1$d</item>
+        <item quantity="other">Simamisha mitiririko %1$d</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Thibitisha kuwa ni wewe</string>
+    <string name="streamctl_unlock_subtitle">Fungua ili usimamishe kila mtiririko</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Mtiririko %1$d umesimamishwa</item>
+        <item quantity="other">Mitiririko %1$d imesimamishwa</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Imesimamishwa %1$d · mtiririko %2$d haukuweza kusimamishwa</item>
+        <item quantity="other">Imesimamishwa %1$d · mitiririko %2$d haikuweza kusimamishwa</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Imeshindwa kusimamisha mitiririko: %1$s</string>
+</resources>

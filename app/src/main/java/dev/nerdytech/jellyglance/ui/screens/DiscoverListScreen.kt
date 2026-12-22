@@ -32,6 +32,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import dev.nerdytech.jellyglance.data.MediaItem
 import dev.nerdytech.jellyglance.ui.AppViewModel
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 
 /** Every title in one discover row or genre/studio/network, loaded a page at a time. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -53,7 +55,7 @@ fun DiscoverListScreen(vm: AppViewModel, sourceId: String, key: String, chipId: 
     LaunchedEffect(Unit) { loadNext() }
 
     Scaffold(topBar = {
-        TopAppBar(title = { Text(title) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+        TopAppBar(title = { Text(title) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.requests_back)) } })
     }) { pad ->
         LazyVerticalGrid(
             columns = GridCells.Adaptive(104.dp),

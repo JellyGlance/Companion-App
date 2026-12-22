@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Tonight</string>
+    <string name="widget_tonight_description">What airs today and what has been added since midnight</string>
+    <string name="widget_tonight_title">Tonight</string>
+    <string name="widget_tonight_airing">Airing today</string>
+    <string name="widget_tonight_added">Added today</string>
+    <string name="widget_tonight_waiting">Not downloaded yet</string>
+    <string name="widget_tonight_empty">Nothing new tonight</string>
+    <string name="widget_tonight_empty_sub">Nothing airs today and nothing has been added yet</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d ready</item>
+        <item quantity="other">%d ready</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 ready</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Can\'t reach server since %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Calendar</string>
+    <string name="stats_tab_compare">This week</string>
+    <string name="stats_tab_gaps">Missing episodes</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d day with plays</item>
+        <item quantity="other">%d days with plays</item>
+    </plurals>
+    <string name="calendar_no_plays">Nothing was played this day.</string>
+    <string name="calendar_too_far">That day is too far back to list each play. The totals above still count.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">The last seven days, today included, against the seven before.</string>
+    <string name="compare_last_week">Last week: %1$s</string>
+    <string name="compare_new">New</string>
+    <string name="compare_this_week">This week</string>
+    <string name="compare_top_viewers">Top viewers</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Checking every season…</string>
+    <string name="gaps_none">No missing episodes. Every season is complete.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d series is missing %2$d episodes</item>
+        <item quantity="other">%1$d series are missing %2$d episodes</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Counted against %1$s. Search asks it to look for the missing episodes.</string>
+    <string name="gaps_sonarr_off">Sonarr isn\'t connected, so gaps are found from the episode numbering.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d episode missing</item>
+        <item quantity="other">%d episodes missing</item>
+    </plurals>
+    <string name="gaps_season">Season %1$d</string>
+    <string name="gaps_have_of">%1$d of %2$d</string>
+    <string name="gaps_search">Search for missing</string>
+    <string name="gaps_searching">Asking Sonarr…</string>
+    <string name="gaps_search_started">Sonarr is searching</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Edit Quick actions</string>
+    <string name="quick_edit_title">Quick actions</string>
+    <string name="quick_empty">No actions chosen. Tap the pencil to add some.</string>
+    <string name="quick_scan_libraries">Scan libraries</string>
+    <string name="quick_scan_started">Library scan started</string>
+    <string name="quick_open_streams">Open streams</string>
+    <string name="quick_pinned_jobs">Pinned Jellyfin tasks</string>
+    <string name="quick_pin_hint">Pin any task from Admin &gt; Jellyfin scheduled tasks to add it here.</string>
+    <string name="quick_save">Save</string>
+    <string name="quick_pin_job">Pin %1$s to Quick actions</string>
+    <string name="quick_unpin_job">Unpin %1$s from Quick actions</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Saved searches</string>
+    <string name="search_recent">Recent</string>
+    <string name="search_clear_recent">Clear</string>
+    <string name="search_forget">Remove %1$s from recent searches</string>
+    <string name="search_unsave">Remove %1$s from saved searches</string>
+    <string name="search_save_this">Save this search</string>
+    <string name="search_unsave_this">Remove from saved searches</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Read-only mode</string>
+    <string name="readonly_title">Read-only mode</string>
+    <string name="readonly_desc">Look but don\'t touch: hides approve, stop, message and admin actions, and refuses them if tried. Turning it off asks for your screen lock, if the phone has one.</string>
+    <string name="readonly_on">Read-only</string>
+    <string name="readonly_unlock_title">Turn off read-only mode</string>
+    <string name="readonly_unlock_sub">Confirm it\'s you</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Share diagnostics</string>
+    <string name="diagnostics_building">Testing the connection…</string>
+</resources>

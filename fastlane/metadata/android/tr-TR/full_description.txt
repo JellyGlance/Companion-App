@@ -1,0 +1,32 @@
+JellyGlance Companion, Jellyfin medya sunucuları için pano olan JellyGlance'in resmi Android uygulamasıdır. Kimin ne izlediğini gör, istekleri yönet, sunucunun durumunu takip et ve uyarılar al; telefonundan ya da ana ekranından.
+
+<b>Yayınlar</b>
+• Her yayın afiş, izleyici, cihaz ve ilerlemeyle
+• Duraklat, sar, ekrana mesaj gönder veya yayını durdur
+• Bir izleyiciye dokunarak profilini aç: ne izlediği, cihazları ve favorileri
+
+<b>İstekler</b>
+• Keşfet ve ara, film ve sezon iste
+• Uygulamadan, bildirimden veya ana ekran widget'ından tek tek ya da hepsini birden onayla veya reddet
+
+<b>Etkinlik ve istatistikler</b>
+• Oynatma geçmişi, özet, zevk haritası, kitaplık sağlığı ve daha fazlası
+• Etkinlik takvimi, bu hafta ile geçen haftanın karşılaştırması ve dizilerindeki eksik bölümler
+
+<b>Uyarılar</b>
+• Sunucu sorunları, yeni yayınlar, yeni istekler, dönüştürmeler, düşük disk alanı, takip ettiğin dizilerin yeni bölümleri
+• Günlük özet ve haftalık özet, sessiz saatler ve saniyeler içinde gelen anlık uyarılar
+• Gelen her şeyin uyarı geçmişi
+
+<b>Widget'lar</b>
+• Bir bakışta, Şimdi oynatılıyor, Bekleyen istekler, Sunucu sağlığı, Sunucu yükü, Son eklenenler, Yaklaşanlar, İndirmeler, Bu gece ve Depolama
+• Koyu, açık veya Material You stilleri
+
+<b>Yöneticiler ve aileler için</b>
+• Yönetici araçları: görevler, indirmeler, webhook'lar, entegrasyonlar, yedekler, davetler, Jellyfin zamanlanmış görevleri ve daha fazlası
+• Hızlı geçişle birden fazla sunucu ve başka bir telefonu kurmak için QR kodu
+• Telefonu başkasına verirken salt okunur mod ve uygulama kilidi
+• Sunucuya ulaşılamadığında son verileri göstermeye devam eder
+• 54 dilde, 55 JellyGlance temasının tamamıyla ya da web temanla
+
+JellyGlance Companion bir JellyGlance sunucusu gerektirir. MIT lisansı altında açık kaynaklıdır.

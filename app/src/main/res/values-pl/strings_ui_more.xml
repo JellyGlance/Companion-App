@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Dziś wieczorem</string>
+    <string name="widget_tonight_description">Co leci dziś i co dodano od północy</string>
+    <string name="widget_tonight_title">Dziś wieczorem</string>
+    <string name="widget_tonight_airing">Emisja dziś</string>
+    <string name="widget_tonight_added">Dodane dziś</string>
+    <string name="widget_tonight_waiting">Jeszcze nie pobrane</string>
+    <string name="widget_tonight_empty">Nic nowego dziś</string>
+    <string name="widget_tonight_empty_sub">Dziś nic nie leci i nic jeszcze nie dodano</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d gotowy</item>
+        <item quantity="few">%d gotowe</item>
+        <item quantity="many">%d gotowych</item>
+        <item quantity="other">%d gotowych</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 gotowe</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Brak połączenia z serwerem od %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalendarz</string>
+    <string name="stats_tab_compare">Ten tydzień</string>
+    <string name="stats_tab_gaps">Brakujące odcinki</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Poprzedni miesiąc</string>
+    <string name="calendar_next_month">Następny miesiąc</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dzień z odtworzeniami</item>
+        <item quantity="few">%d dni z odtworzeniami</item>
+        <item quantity="many">%d dni z odtworzeniami</item>
+        <item quantity="other">%d dnia z odtworzeniami</item>
+    </plurals>
+    <string name="calendar_no_plays">Tego dnia nic nie odtwarzano.</string>
+    <string name="calendar_too_far">Ten dzień jest zbyt odległy, by pokazać każde odtworzenie. Sumy powyżej nadal go uwzględniają.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Ostatnie siedem dni, łącznie z dziś, w porównaniu z poprzednimi siedmioma.</string>
+    <string name="compare_last_week">Poprzedni tydzień: %1$s</string>
+    <string name="compare_new">Nowe</string>
+    <string name="compare_this_week">Ten tydzień</string>
+    <string name="compare_top_viewers">Najaktywniejsi widzowie</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Sprawdzanie każdego sezonu…</string>
+    <string name="gaps_none">Brak brakujących odcinków. Każdy sezon jest kompletny.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">W %1$d serialu brakuje %2$d odcinków</item>
+        <item quantity="few">W %1$d serialach brakuje %2$d odcinków</item>
+        <item quantity="many">W %1$d serialach brakuje %2$d odcinków</item>
+        <item quantity="other">W %1$d serialu brakuje %2$d odcinków</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Porównano z %1$s. Wyszukiwanie poprosi o znalezienie brakujących odcinków.</string>
+    <string name="gaps_sonarr_off">Sonarr nie jest połączony, więc braki są wykrywane z numeracji odcinków.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Brak %d odcinka</item>
+        <item quantity="few">Brak %d odcinków</item>
+        <item quantity="many">Brak %d odcinków</item>
+        <item quantity="other">Brak %d odcinka</item>
+    </plurals>
+    <string name="gaps_season">Sezon %1$d</string>
+    <string name="gaps_have_of">%1$d z %2$d</string>
+    <string name="gaps_search">Szukaj brakujących</string>
+    <string name="gaps_searching">Pytanie Sonarr…</string>
+    <string name="gaps_search_started">Sonarr szuka</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Edytuj Szybkie akcje</string>
+    <string name="quick_edit_title">Szybkie akcje</string>
+    <string name="quick_empty">Nie wybrano akcji. Stuknij ołówek, aby je dodać.</string>
+    <string name="quick_scan_libraries">Skanuj biblioteki</string>
+    <string name="quick_scan_started">Rozpoczęto skanowanie biblioteki</string>
+    <string name="quick_open_streams">Otwórz strumienie</string>
+    <string name="quick_pinned_jobs">Przypięte zadania Jellyfin</string>
+    <string name="quick_pin_hint">Przypnij dowolne zadanie z Admin &gt; Zaplanowane zadania Jellyfin, aby dodać je tutaj.</string>
+    <string name="quick_save">Zapisz</string>
+    <string name="quick_pin_job">Przypnij %1$s do Szybkich akcji</string>
+    <string name="quick_unpin_job">Odepnij %1$s od Szybkich akcji</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Zapisane wyszukiwania</string>
+    <string name="search_recent">Ostatnie</string>
+    <string name="search_clear_recent">Wyczyść</string>
+    <string name="search_forget">Usuń %1$s z ostatnich wyszukiwań</string>
+    <string name="search_unsave">Usuń %1$s z zapisanych wyszukiwań</string>
+    <string name="search_save_this">Zapisz to wyszukiwanie</string>
+    <string name="search_unsave_this">Usuń z zapisanych wyszukiwań</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Tryb tylko do odczytu</string>
+    <string name="readonly_title">Tryb tylko do odczytu</string>
+    <string name="readonly_desc">Tylko podgląd: ukrywa akcje zatwierdzania, zatrzymywania, wiadomości i administracji oraz odrzuca je przy próbie. Wyłączenie wymaga blokady ekranu, jeśli telefon ją ma.</string>
+    <string name="readonly_on">Tylko do odczytu</string>
+    <string name="readonly_unlock_title">Wyłącz tryb tylko do odczytu</string>
+    <string name="readonly_unlock_sub">Potwierdź, że to Ty</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Udostępnij diagnostykę</string>
+    <string name="diagnostics_building">Testowanie połączenia…</string>
+</resources>

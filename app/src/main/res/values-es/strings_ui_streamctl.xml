@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spanish -->
+<resources>
+    <string name="streamctl_pause">Pausar</string>
+    <string name="streamctl_resume">Reanudar</string>
+    <string name="streamctl_back_30">Retroceder 30 segundos</string>
+    <string name="streamctl_forward_30">Avanzar 30 segundos</string>
+    <string name="streamctl_seek">Posición de reproducción</string>
+    <string name="streamctl_command_failed">El reproductor no aceptó ese comando</string>
+    <string name="streamctl_more">Más opciones</string>
+    <string name="streamctl_message_all">Mensaje a todos</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d reproducción</item>
+        <item quantity="many">%1$d reproducciones</item>
+        <item quantity="other">%1$d reproducciones</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} y {time} se rellenan para cada reproducción.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d reproductor no puede mostrar mensajes y se omitirá.</item>
+        <item quantity="many">%1$d reproductores no pueden mostrar mensajes y se omitirán.</item>
+        <item quantity="other">%1$d reproductores no pueden mostrar mensajes y se omitirán.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Enviado a %1$d reproducción</item>
+        <item quantity="many">Enviado a %1$d reproducciones</item>
+        <item quantity="other">Enviado a %1$d reproducciones</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Enviado a %1$d · %2$d reproducción no lo recibió</item>
+        <item quantity="many">Enviado a %1$d · %2$d reproducciones no lo recibieron</item>
+        <item quantity="other">Enviado a %1$d · %2$d reproducciones no lo recibieron</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">No se pudo enviar el mensaje: %1$s</string>
+    <string name="streamctl_stop_all">Detener todas las reproducciones</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Esto detiene %1$d reproducción para la persona que la está viendo.</item>
+        <item quantity="many">Esto detiene las %1$d reproducciones para todos los que están viendo.</item>
+        <item quantity="other">Esto detiene las %1$d reproducciones para todos los que están viendo.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Detener %1$d reproducción</item>
+        <item quantity="many">Detener %1$d reproducciones</item>
+        <item quantity="other">Detener %1$d reproducciones</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Confirma que eres tú</string>
+    <string name="streamctl_unlock_subtitle">Desbloquea para detener todas las reproducciones</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d reproducción detenida</item>
+        <item quantity="many">%1$d reproducciones detenidas</item>
+        <item quantity="other">%1$d reproducciones detenidas</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Detenidas %1$d · %2$d reproducción no se pudo detener</item>
+        <item quantity="many">Detenidas %1$d · %2$d reproducciones no se pudieron detener</item>
+        <item quantity="other">Detenidas %1$d · %2$d reproducciones no se pudieron detener</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">No se pudieron detener las reproducciones: %1$s</string>
+</resources>

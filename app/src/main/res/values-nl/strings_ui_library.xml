@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch -->
+<resources>
+    <string name="item_in_your_library">In je bibliotheek</string>
+    <string name="item_plays">Afspeelbeurten</string>
+    <string name="item_stat_watched">Bekeken</string>
+    <string name="item_on_disk">Op schijf</string>
+    <string name="item_last_played">Laatst afgespeeld</string>
+    <string name="item_never">Nooit</string>
+    <string name="item_runtime">Speelduur</string>
+    <string name="item_rating">Beoordeling</string>
+    <string name="item_genres">Genres</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Audio</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d aflevering</item>
+        <item quantity="other">%d afleveringen</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d ontbreekt</item>
+        <item quantity="other">%d ontbreken</item>
+    </plurals>
+    <string name="item_counting_episodes">Afleveringen tellen…</string>
+    <string name="item_season_options">Seizoensopties</string>
+    <string name="item_play_history">Afspeelgeschiedenis</string>
+    <string name="item_no_plays">Niemand heeft dit nog afgespeeld.</string>
+    <string name="item_no_plays_episode">Niemand heeft deze aflevering nog afgespeeld.</string>
+    <string name="item_loading">Laden…</string>
+    <string name="item_transcode">Transcoderen</string>
+    <string name="item_direct">Direct</string>
+    <string name="item_rating_open">Openen</string>
+    <string name="item_rt_audience">RT-publiek</string>
+    <string name="item_opening_in_jellyfin">%1$s openen in Jellyfin</string>
+    <string name="item_jump_title_failed">Kan niet naar de titel springen: %1$s</string>
+    <string name="item_jump_episode_failed">Kan niet naar de aflevering springen: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Openen in Jellyfin-app</string>
+    <string name="item_open_in_jellyfin">Openen in Jellyfin</string>
+    <string name="item_more_actions">Meer acties</string>
+    <string name="item_jellyfin_web">Jellyfin web</string>
+    <string name="item_jellyfin_web_sub">Opent precies deze titel in de browser</string>
+    <string name="item_open_in_jellyglance">Openen in JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">Deze titel op het webdashboard</string>
+    <string name="item_play_on_another_device">Afspelen op ander apparaat</string>
+    <string name="item_play_on_another_device_sub">Start het op je tv, een browser of een andere telefoon</string>
+    <string name="item_refresh_metadata">Metadata vernieuwen</string>
+    <string name="item_refresh_metadata_sub">Laat Jellyfin deze titel opnieuw scannen</string>
+    <string name="item_unlink_jellyfin">Jellyfin ontkoppelen</string>
+    <string name="item_unlink_jellyfin_sub">Niet meer direct naar titels springen in de Jellyfin-app</string>
+    <string name="item_link_jellyfin">Jellyfin koppelen</string>
+    <string name="item_link_jellyfin_sub">Laat de knop titels direct openen in de Jellyfin-app</string>
+    <string name="item_code_expired">De code is verlopen. Vraag een nieuwe aan.</string>
+    <string name="item_link_jellyfin_explain">De Jellyfin-app kan geen link ontvangen, maar Jellyfin kan de app vertellen welke titel getoond moet worden. Koppel één keer met Quick Connect.</string>
+    <string name="item_jellyfin_address">Jellyfin-adres</string>
+    <string name="item_your_jellyfin_sign_in">je Jellyfin-login</string>
+    <string name="item_get_quick_connect_code">Quick Connect-code ophalen</string>
+    <string name="item_quick_connect_steps">In de Jellyfin-app: menu → Instellingen → Quick Connect, voer deze code in en geef toestemming.</string>
+    <string name="item_waiting_for_approval">Wachten op goedkeuring…</string>
+    <string name="item_jellyfin_address_unknown">Het adres van Jellyfin is nog niet bekend</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Dat lukte niet</string>
+    <string name="item_marked_watched">Gemarkeerd als bekeken</string>
+    <string name="item_marked_unwatched">Gemarkeerd als niet bekeken</string>
+    <string name="item_added_to_favourites">Toegevoegd aan favorieten</string>
+    <string name="item_metadata_refresh_started">Metadata vernieuwen gestart</string>
+    <string name="item_unwatched">Niet bekeken</string>
+    <string name="item_favourite">Favoriet</string>
+    <string name="item_cant_reach_jellyfin">Kan Jellyfin niet bereiken</string>
+    <string name="item_play_on">Afspelen op…</string>
+    <string name="item_link_for_play_on">Koppel Jellyfin één keer (Quick Connect) zodat de app afspelen kan starten op je andere apparaten.</string>
+    <string name="item_no_devices">Geen apparaten gereed. Open Jellyfin op je tv, een browser of een andere telefoon en probeer het opnieuw. (Jellyfin Roku kan niet op afstand worden bediend.)</string>
+    <string name="item_playing_on">Speelt af op %1$s</string>
+    <string name="item_device_refused">%1$s accepteerde het niet: %2$s</string>
+    <string name="item_refresh_devices">Apparaten vernieuwen</string>
+    <string name="item_mark_watched">Markeren als bekeken</string>
+    <string name="item_mark_unwatched">Markeren als niet bekeken</string>
+    <string name="item_play_season_on_another_device">Seizoen afspelen op ander apparaat</string>
+    <string name="item_missing_episodes">Ontbrekende afleveringen</string>
+    <string name="item_no_gaps_flagged">JellyGlance heeft geen gaten in deze serie gevonden.</string>
+    <string name="item_nothing_missing_season">Niets ontbreekt in dit seizoen.</string>
+    <string name="item_gap_have_of">%1$d van %2$d afleveringen · ontbreekt %3$s</string>
+    <string name="item_gap_have">%1$d afleveringen · ontbreekt %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (op basis van gaten in de nummering; koppel Sonarr voor uitgezonden aantallen)</string>
+    <string name="item_asked_sonarr_search">Sonarr gevraagd te zoeken</string>
+    <string name="item_search_in_sonarr">Zoeken in Sonarr</string>
+    <string name="item_open_in_sonarr">Openen in Sonarr</string>
+    <string name="item_add_to_sonarr">Toevoegen aan Sonarr</string>
+    <string name="item_back">Terug</string>
+    <string name="item_refreshing_metadata">Jellyfin vernieuwt de metadata</string>
+    <string name="item_refresh_failed">Vernieuwen mislukt</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Aanvraag</string>
+    <string name="item_not_requested">Niet aangevraagd via Seerr</string>
+    <string name="item_download">Download</string>
+    <string name="item_not_in_queue">Niet in de downloadwachtrij</string>
+    <string name="item_release">Release</string>
+    <string name="item_no_upcoming_release">Geen komende release in de Arr-kalender</string>
+    <string name="item_missing">Ontbreekt</string>
+    <string name="item_also_connected">Ook gekoppeld: %1$s</string>
+    <string name="item_status_approved">Goedgekeurd</string>
+    <string name="item_status_requested">Aangevraagd</string>
+    <string name="item_requested_and_approved">Aangevraagd en goedgekeurd: %1$s</string>
+    <string name="item_requested_waiting">%1$s aangevraagd. Wachten op goedkeuring.</string>
+    <string name="item_request_failed">Aanvraag mislukt</string>
+    <string name="item_type_series">Serie</string>
+    <string name="item_type_movie">Film</string>
+    <string name="item_runtime_minutes">%1$d min</string>
+    <string name="item_request_action">Aanvragen</string>
+    <string name="item_trailer">Trailer</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Je hebt %1$d van %2$d serie-aanvraag gebruikt in de afgelopen %3$d dagen.</item>
+        <item quantity="other">Je hebt %1$d van %2$d serie-aanvragen gebruikt in de afgelopen %3$d dagen.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Je hebt %1$d van %2$d filmaanvraag gebruikt in de afgelopen %3$d dagen.</item>
+        <item quantity="other">Je hebt %1$d van %2$d filmaanvragen gebruikt in de afgelopen %3$d dagen.</item>
+    </plurals>
+    <string name="item_cast">Cast</string>
+    <string name="item_request_title">%1$s aanvragen</string>
+    <string name="item_choose_seasons">Kies de seizoenen die je wilt aanvragen.</string>
+    <string name="item_seasons_load_failed">Kan de seizoenslijst niet laden uit Seerr.</string>
+    <string name="item_all_seasons">Alle seizoenen</string>
+    <string name="item_cancel">Annuleren</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">%d seizoen aanvragen</item>
+        <item quantity="other">%d seizoenen aanvragen</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s serie</item>
+        <item quantity="other">%1$s series</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s aflevering</item>
+        <item quantity="other">%1$s afleveringen</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s titel</item>
+        <item quantity="other">%1$s titels</item>
+    </plurals>
+    <string name="library_time_watched">%1$s bekeken</string>
+    <string name="library_last_played">laatst: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">%d lege bibliotheek verbergen</item>
+        <item quantity="other">%d lege bibliotheken verbergen</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">%d bibliotheek zonder gesynchroniseerde inhoud tonen</item>
+        <item quantity="other">%d bibliotheken zonder gesynchroniseerde inhoud tonen</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance heeft hiervoor geen titels opgeslagen. Ze zijn mogelijk verwijderd uit Jellyfin of nooit gesynchroniseerd.</string>
+    <string name="library_last_reported">Jellyfin meldde laatst %1$s</string>
+    <string name="library_sort_title">Titel</string>
+    <string name="library_sort_most_played">Meest afgespeeld</string>
+    <string name="library_sort_watch_time">Kijktijd</string>
+    <string name="library_sort_size">Grootte</string>
+    <string name="library_search_in">Zoeken in %1$s</string>
+    <string name="library_clear">Wissen</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d keer afgespeeld</item>
+        <item quantity="other">%d keer afgespeeld</item>
+    </plurals>
+    <string name="library_is_empty">Deze bibliotheek is leeg</string>
+    <string name="library_no_matches">Niets komt overeen met \"%1$s\"</string>
+    <string name="library_nothing_stored">Niets opgeslagen voor deze bibliotheek</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin meldde laatst %1$s item in %2$s, maar JellyGlance heeft er niets onder opgeslagen. Als de bibliotheek nog bestaat in Jellyfin, haalt een volledige synchronisatie het terug; als ze is verwijderd, is er niets te tonen.</item>
+        <item quantity="other">Jellyfin meldde laatst %1$s items in %2$s, maar JellyGlance heeft er niets onder opgeslagen. Als de bibliotheek nog bestaat in Jellyfin, haalt een volledige synchronisatie ze terug; als ze is verwijderd, is er niets te tonen.</item>
+    </plurals>
+    <string name="library_starting">Starten…</string>
+    <string name="library_sync_started">Volledige synchronisatie gestart. Dit kan enkele minuten duren; laad opnieuw als het klaar is.</string>
+    <string name="library_sync_failed">Kan de synchronisatie niet starten: %1$s</string>
+    <string name="library_run_full_sync">Volledige synchronisatie</string>
+    <string name="library_reload">Opnieuw laden</string>
+
+    <string name="browse_widgets">Widgets</string>
+    <string name="browse_all_widgets">Alle widgets</string>
+    <string name="browse_pinned">Vastgezet</string>
+    <string name="browse_search_widgets">Widgets zoeken</string>
+    <string name="browse_remove_from_dashboard">Verwijderen van dashboard</string>
+    <string name="browse_add_to_dashboard">Toevoegen aan dashboard</string>
+    <string name="browse_custom_route">Aangepaste route</string>
+    <string name="browse_custom_route_hint">Open elke JellyGlance-widgetroute, bijvoorbeeld /api/widgets/health.</string>
+    <string name="browse_open">Openen</string>
+    <string name="browse_pinned_hint">Vastgezette widgets verschijnen onderaan Home. Wijzig hier de volgorde; zet meer vast via Alle widgets.</string>
+    <string name="browse_move_up">Omhoog</string>
+    <string name="browse_move_down">Omlaag</string>
+
+    <string name="detail_show_fields">Velden tonen</string>
+    <string name="detail_show_raw_json">Ruwe JSON tonen</string>
+    <string name="detail_refresh">Vernieuwen</string>
+    <string name="detail_loading">Laden</string>
+    <string name="detail_updated">Bijgewerkt %1$s</string>
+    <string name="detail_manage_streams">Streams beheren</string>
+    <string name="detail_raw_json">Ruwe JSON</string>
+    <string name="detail_fields_header">Velden · tik op de pin om er een op de kaart te tonen</string>
+    <string name="detail_unpin">Losmaken</string>
+    <string name="detail_pin">Vastzetten</string>
+    <string name="detail_pin_count">Aantal vastzetten</string>
+    <string name="detail_empty">Leeg</string>
+
+    <string name="upcoming_title">Komende releases</string>
+    <string name="upcoming_tab_coming_up">Binnenkort %1$d</string>
+    <string name="upcoming_tab_missing">Ontbreekt %1$d</string>
+    <string name="upcoming_partial_note">Toont de paar releases die de kalenderwidget bevat. Een sleutel met volledige toegang toont de hele kalender.</string>
+    <string name="upcoming_nothing_scheduled">Niets gepland</string>
+    <string name="upcoming_nothing_missing">Niets ontbreekt</string>
+    <string name="upcoming_add_to_calendar">Toevoegen aan agenda</string>
+    <string name="upcoming_event_source">Van %1$s via JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Geen agenda-app gevonden</string>
+
+    <string name="issues_title">Vraagt aandacht</string>
+    <string name="issues_test_sent">Testbericht verzonden. De webhook werkt weer.</string>
+    <string name="issues_still_failing">Mislukt nog steeds. Bekijk de fout hieronder.</string>
+    <string name="issues_test_failed">Kan geen testbericht verzenden</string>
+    <string name="issues_dismissed_msg">Genegeerd. Het komt terug als het opnieuw gebeurt.</string>
+    <string name="issues_undo">Ongedaan maken</string>
+    <string name="issues_all_clear">Alles in orde</string>
+    <string name="issues_nothing">Niets vraagt aandacht.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d genegeerd.</item>
+        <item quantity="other">%d genegeerd.</item>
+    </plurals>
+    <string name="issues_resumed">Hervat</string>
+    <string name="issues_paused">Gepauzeerd</string>
+    <string name="issues_failed">Mislukt</string>
+    <string name="issues_need_full_key">Foutdetails en testberichten vereisen een API-sleutel met volledige toegang.</string>
+    <string name="issues_hide_dismissed">Genegeerde verbergen</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">%d genegeerde tonen</item>
+        <item quantity="other">%d genegeerde tonen</item>
+    </plurals>
+    <string name="issues_restore">Herstellen</string>
+    <string name="issues_last_seen">laatst %1$s</string>
+    <string name="issues_recent_failures">Recente fouten</string>
+    <string name="issues_send_test">Test verzenden</string>
+    <string name="issues_resume">Hervatten</string>
+    <string name="issues_pause">Pauzeren</string>
+    <string name="issues_dismiss">Negeren</string>
+
+    <string name="library_tdarr_title">Actieve transcodes</string>
+    <string name="library_tdarr_online">Online</string>
+    <string name="library_tdarr_offline">Offline</string>
+    <string name="library_tdarr_active">Actief</string>
+    <string name="library_tdarr_queue">Wachtrij</string>
+    <string name="library_tdarr_processed">Verwerkt</string>
+    <string name="library_tdarr_saved">Bespaard</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d met fout</item>
+        <item quantity="other">%d met fout</item>
+    </plurals>
+    <string name="library_tdarr_node">Node %1$s</string>
+    <string name="library_tdarr_node_resumed">Node hervat</string>
+    <string name="library_tdarr_node_paused">Node gepauzeerd</string>
+    <string name="library_tdarr_tab_active">Actief %1$d</string>
+    <string name="library_tdarr_tab_queued">In wachtrij %1$d</string>
+    <string name="library_tdarr_tab_history">Geschiedenis</string>
+    <string name="library_tdarr_nothing">Er wordt nu niets getranscodeerd</string>
+    <string name="library_tdarr_job_saved">%1$s bespaard (%2$d%%)</string>
+    <string name="library_tdarr_skip">Overslaan</string>
+    <string name="library_tdarr_skip_title">Deze taak overslaan?</string>
+    <string name="library_tdarr_will_cancel">Tdarr annuleert \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr slaat \"%1$s\" over.</string>
+    <string name="library_tdarr_skipped">Overgeslagen</string>
+    <string name="library_nothing_watched">Nog niets bekeken</string>
+</resources>

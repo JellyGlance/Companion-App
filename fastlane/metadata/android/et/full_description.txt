@@ -1,0 +1,32 @@
+JellyGlance Companion on JellyGlance'i ametlik Androidi rakendus. JellyGlance on Jellyfini meediaserverite juhtpaneel. Vaata, kes mida vaatab, halda taotlusi, jälgi serveri seisundit ja saa hoiatusi, telefonis või avakuval.
+
+<b>Vood</b>
+• Iga voog koos plakati, vaataja, seadme ja edenemisega
+• Peata, keri, saada ekraanisõnum või lõpeta voog
+• Puuduta vaatajat, et näha tema profiili: mida ta vaatab, tema seadmed ja lemmikud
+
+<b>Taotlused</b>
+• Avasta ja otsi, taotle filme ja hooaegu
+• Kinnita või keeldu rakenduses, teavituses või vidinas, ükshaaval või kõik korraga
+
+<b>Tegevus ja statistika</b>
+• Esitusajalugu, kokkuvõte, maitsekaart, meediakogu seisund ja muud
+• Tegevuskalender, see nädal võrreldes eelmisega ja sinu sarjadest puuduvad osad
+
+<b>Hoiatused</b>
+• Serveri probleemid, uued vood, uued taotlused, transkodeerimised, vähe kettaruumi, uued osad sarjadest, mida jälgid
+• Päeva ja nädala kokkuvõte, vaiksed tunnid ja kiirhoiatused sekundite jooksul
+• Hoiatuste ajalugu kõigest, mis on saabunud
+
+<b>Vidinad</b>
+• Ülevaade, Praegu mängib, Ootel taotlused, Serveri seisund, Serveri koormus, Hiljuti lisatud, Tulekul, Allalaadimised, Täna õhtul ja Salvestusruum
+• Tume, hele või Material You stiil
+
+<b>Loodud administraatoritele ja peredele</b>
+• Halduse tööriistad: ülesanded, allalaadimised, veebikonksud, integratsioonid, varukoopiad, kutsed, Jellyfini ajastatud ülesanded ja muud
+• Mitu serverit kiire vahetusega ja QR-kood teise telefoni seadistamiseks
+• Kirjutuskaitstud režiim, kui annad telefoni kellelegi teisele, ja rakenduse lukk
+• Näitab edasi viimaseid andmeid, kui server pole kättesaadav
+• 54 keeles, kõigi 55 JellyGlance'i teemaga või sinu veebiteemaga
+
+JellyGlance Companion vajab JellyGlance'i serverit. See on avatud lähtekoodiga MIT-litsentsi all.

@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Catalan -->
+<resources>
+    <string name="requests_back">Enrere</string>
+    <string name="requests_clear">Esborra</string>
+    <string name="requests_cancel">Cancel·la</string>
+    <string name="requests_close">Tanca</string>
+    <string name="requests_done">Fet</string>
+    <string name="requests_all">Tot</string>
+    <string name="requests_kind_series">Sèrie</string>
+    <string name="requests_kind_movie">Pel·lícula</string>
+    <string name="requests_request">Sol·licita</string>
+    <string name="requests_someone">algú</string>
+    <string name="requests_error">error</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Sol·licitat per %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Obre a la biblioteca</string>
+    <string name="requests_request_number">Sol·licitud núm. %1$s</string>
+    <string name="requests_request_number_lower">sol·licitud núm. %1$s</string>
+    <string name="requests_something_wrong">Alguna cosa ha anat malament</string>
+    <string name="requests_action_failed">Error</string>
+
+    <string name="requests_status_pending">Pendent</string>
+    <string name="requests_status_approved">Aprovada</string>
+    <string name="requests_status_failed">Fallida</string>
+    <string name="requests_status_declined">Rebutjada</string>
+    <string name="requests_status_in_progress">En curs</string>
+    <string name="requests_status_processing">Processant</string>
+    <string name="requests_status_partial">Parcial</string>
+    <string name="requests_status_requested">Sol·licitada</string>
+
+    <string name="discover_badge_in_library">A la biblioteca</string>
+    <string name="discover_badge_partly_in_library">En part a la biblioteca</string>
+
+    <string name="requests_approved_title">%1$s aprovada</string>
+    <string name="requests_declined_title">%1$s rebutjada</string>
+    <string name="requests_retrying_title">Tornant a provar %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d aprovada</item>
+        <item quantity="many">%d aprovades</item>
+        <item quantity="other">%d aprovades</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d rebutjada</item>
+        <item quantity="many">%d rebutjades</item>
+        <item quantity="other">%d rebutjades</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d reintentada</item>
+        <item quantity="many">%d reintentades</item>
+        <item quantity="other">%d reintentades</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d aprovades, %2$d fallides</string>
+    <string name="requests_bulk_declined_partial">%1$d rebutjades, %2$d fallides</string>
+    <string name="requests_bulk_retried_partial">%1$d reintentades, %2$d fallides</string>
+
+    <string name="requests_tab_discover">Descobreix</string>
+    <string name="requests_total">Total</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance no envia els títols de les sol·licituds a les claus API, així que a sota hi ha l\'última %d per número. Obre la web per veure la llista completa.</item>
+        <item quantity="many">JellyGlance no envia els títols de les sol·licituds a les claus API, així que a sota hi ha les últimes %d per número. Obre la web per veure la llista completa.</item>
+        <item quantity="other">JellyGlance no envia els títols de les sol·licituds a les claus API, així que a sota hi ha les últimes %d per número. Obre la web per veure la llista completa.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Obre les sol·licituds a JellyGlance</string>
+    <string name="requests_latest">ÚLTIMES SOL·LICITUDS</string>
+    <string name="requests_none">No hi ha sol·licituds</string>
+    <string name="requests_none_pending">No hi ha sol·licituds pendents</string>
+    <string name="requests_none_approved">No hi ha sol·licituds aprovades</string>
+    <string name="requests_none_available">No hi ha sol·licituds disponibles</string>
+    <string name="requests_none_failed">No hi ha sol·licituds fallides</string>
+    <string name="requests_none_declined">No hi ha sol·licituds rebutjades</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d seleccionada</item>
+        <item quantity="many">%d seleccionades</item>
+        <item quantity="other">%d seleccionades</item>
+    </plurals>
+    <string name="requests_select_all_count">Totes (%1$d)</string>
+    <string name="requests_approve_count">Aprova\'n %1$d</string>
+    <string name="requests_retry_count">Torna a provar-ne %1$d</string>
+    <string name="requests_only_pending_hint">Només es poden aprovar o rebutjar les sol·licituds pendents, i només tornar a provar les fallides.</string>
+    <string name="requests_pending_approval">Pendent d\'aprovació</string>
+    <string name="requests_needs_attention">Requereix atenció</string>
+    <string name="requests_synced">Sincronitzat %1$s</string>
+    <string name="requests_read_only">connexió només de lectura</string>
+    <string name="requests_approve_all_count">Aprova-les totes (%1$d)</string>
+    <string name="requests_cancel_select">Cancel·la la selecció</string>
+    <string name="requests_select">Selecciona</string>
+    <string name="requests_rules">Regles</string>
+    <string name="requests_issues">Incidències</string>
+    <string name="requests_search_hint">Cerca títols o persones</string>
+    <string name="requests_everyone">Tothom</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Més recents</string>
+    <string name="requests_sort_oldest">Més antigues</string>
+    <string name="requests_sort_title">Títol</string>
+    <string name="requests_sort_requester">Sol·licitant</string>
+    <string name="requests_sort_status">Estat</string>
+    <string name="requests_none_yet">Encara no hi ha sol·licituds</string>
+    <string name="requests_no_matches">Res no coincideix amb aquests filtres</string>
+    <string name="requests_select_for_details">Selecciona una sol·licitud per veure\'n els detalls.</string>
+    <string name="requests_confirm_approve_one">Vols aprovar %1$s?</string>
+    <string name="requests_confirm_decline_one">Vols rebutjar %1$s?</string>
+    <string name="requests_confirm_retry_one">Vols tornar a provar %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Vols aprovar %d sol·licitud?</item>
+        <item quantity="many">Vols aprovar %d sol·licituds?</item>
+        <item quantity="other">Vols aprovar %d sol·licituds?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Vols rebutjar %d sol·licitud?</item>
+        <item quantity="many">Vols rebutjar %d sol·licituds?</item>
+        <item quantity="other">Vols rebutjar %d sol·licituds?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Vols tornar a provar %d sol·licitud?</item>
+        <item quantity="many">Vols tornar a provar %d sol·licituds?</item>
+        <item quantity="other">Vols tornar a provar %d sol·licituds?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…i %d més</item>
+        <item quantity="many">…i %d més</item>
+        <item quantity="other">…i %d més</item>
+    </plurals>
+    <string name="requests_decline_note">Les sol·licituds rebutjades se suprimeixen de la cua de Seerr.</string>
+    <string name="requests_progress">Progrés</string>
+    <string name="requests_in_jellyfin">A Jellyfin: %1$s</string>
+    <string name="requests_edit">Edita</string>
+    <string name="requests_open_in">Obre a %1$s</string>
+    <string name="requests_choose">Tria…</string>
+
+    <string name="requests_edit_title">Edita la sol·licitud</string>
+    <string name="requests_service_server">Servidor de %1$s</string>
+    <string name="requests_server">Servidor</string>
+    <string name="requests_option_default">%1$s (per defecte)</string>
+    <string name="requests_quality_profile">Perfil de qualitat</string>
+    <string name="requests_root_folder">Carpeta arrel</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s lliures</string>
+    <string name="requests_language_profile">Perfil d\'idioma</string>
+    <string name="requests_tags">Etiquetes</string>
+    <string name="requests_updated_in">Sol·licitud actualitzada a %1$s</string>
+    <string name="requests_saving">S\'està desant…</string>
+
+    <string name="requests_rules_title">Regles de sol·licituds</string>
+    <string name="requests_saved">Desat</string>
+    <string name="requests_rule_limit">Limita les sol·licituds</string>
+    <string name="requests_rule_limit_about">Limita quantes pel·lícules i sèries pot sol·licitar cada persona.</string>
+    <string name="requests_rule_series">Sèries</string>
+    <string name="requests_rule_exempt">Els administradors n\'estan exempts</string>
+    <string name="requests_rule_exempt_about">Els propietaris i administradors sempre poden sol·licitar.</string>
+    <string name="requests_rule_auto_all">Aprova-ho tot automàticament</string>
+    <string name="requests_rule_auto_all_about">Les sol·licituds noves se salten la cua d\'aprovació.</string>
+    <string name="requests_rule_as_seerr">Sol·licita com a usuari de Seerr</string>
+    <string name="requests_rule_as_seerr_about">Envia les sol·licituds amb el compte de Seerr de cada persona quan existeixi.</string>
+    <string name="requests_usage_period">Ús en aquest període</string>
+    <string name="requests_usage_line">%1$d/%2$d pel·lícules · %3$d/%4$d sèries</string>
+    <string name="requests_per_person">Per persona</string>
+    <string name="requests_person_usage">%1$d pel·lícules, %2$d sèries en aquest període</string>
+    <string name="requests_person_none">Res sol·licitat en aquest període</string>
+    <string name="requests_limit_label">Límit: %1$s</string>
+    <string name="requests_auto_approve_label">Aprovació automàtica: %1$s</string>
+    <string name="requests_mode_default">Per defecte</string>
+    <string name="requests_mode_custom">Personalitzat</string>
+    <string name="requests_mode_unlimited">Sense límit</string>
+    <string name="requests_mode_always">Sempre</string>
+    <string name="requests_mode_never">Mai</string>
+    <string name="requests_suffix_movies">pel·lícules</string>
+    <string name="requests_suffix_series">sèries</string>
+    <string name="requests_suffix_per">cada</string>
+    <string name="requests_suffix_days">dies</string>
+    <string name="requests_smart_routing_note">L\'encaminament intel·ligent es manté tal com està; canvia\'l a JellyGlance a la web.</string>
+
+    <string name="requests_load_failed">No s\'han pogut carregar les sol·licituds</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Vols aprovar-ne %d?</item>
+        <item quantity="many">Vols aprovar-les totes (%d)?</item>
+        <item quantity="other">Vols aprovar-les totes (%d)?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">No hi ha res en espera.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">%d sol·licitud aprovada.</item>
+        <item quantity="many">%d sol·licituds aprovades.</item>
+        <item quantity="other">%d sol·licituds aprovades.</item>
+    </plurals>
+    <string name="requests_approved_partial">%1$d aprovades, %2$d fallides.</string>
+    <string name="requests_approve_failed">No s\'ha pogut aprovar: %1$s</string>
+    <string name="requests_approve_all">Aprova-ho tot</string>
+
+    <string name="share_sign_in">Inicia la sessió a JellyGlance per sol·licitar títols.</string>
+    <string name="share_shared_title">Títol compartit</string>
+    <string name="share_year">Any %1$s</string>
+    <string name="share_edit_hint">Edita i cerca si no és correcte</string>
+    <string name="share_looking_up">S\'està cercant…</string>
+    <string name="share_nothing_found">No s\'ha trobat res. Prova un títol més curt.</string>
+
+    <string name="discover_search_hint">Cerca pel·lícules i sèries</string>
+    <string name="discover_nothing_found">No s\'ha trobat res per a «%1$s»</string>
+    <string name="discover_see_all">Mostra-ho tot</string>
+
+    <string name="search_failed">La cerca ha fallat</string>
+    <string name="search_hint">Cerca títols, persones, configuració</string>
+    <string name="search_intro">Troba una pel·lícula o sèrie (a la biblioteca o per sol·licitar), una persona o qualsevol pantalla o opció de l\'app.</string>
+    <string name="search_in_app">A l\'app</string>
+    <string name="search_people">Persones</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d reproducció</item>
+        <item quantity="many">%d reproduccions</item>
+        <item quantity="other">%d reproduccions</item>
+    </plurals>
+    <string name="search_searching">S\'està cercant…</string>
+    <string name="search_in_library">A la teva biblioteca</string>
+    <string name="search_titles_failed">No s\'han pogut cercar títols: %1$s</string>
+    <string name="search_nothing_found">No s\'ha trobat res per a «%1$s».</string>
+
+    <string name="search_place_statistics_about">Reproduccions, resum, mapa de gustos, dispositius</string>
+    <string name="search_place_timeline_about">Tot el que ha passat, per dia</string>
+    <string name="search_place_transcodes">Transcodificacions</string>
+    <string name="search_place_transcodes_about">Què s\'està transcodificant i per què</string>
+    <string name="search_place_recent_about">Novetats a la biblioteca</string>
+    <string name="search_place_libraries_about">Totes les biblioteques de Jellyfin</string>
+    <string name="search_place_users_about">Persones, reproduccions i temps de visualització</string>
+    <string name="search_place_upcoming">Properes estrenes</string>
+    <string name="search_place_upcoming_about">Calendari de Sonarr / Radarr i el que falta</string>
+    <string name="search_place_issues_about">Problemes del servidor que requereixen atenció</string>
+    <string name="search_place_rules_about">Límits i aprovació automàtica</string>
+    <string name="search_place_repair">Centre de reparació</string>
+    <string name="search_place_repair_about">Imatges que falten, sèries buides, tasques fallides</string>
+    <string name="search_place_reported">Incidències informades</string>
+    <string name="search_place_reported_about">Incidències de Seerr per resoldre</string>
+    <string name="search_place_tasks">Tasques del servidor</string>
+    <string name="search_place_tasks_about">Sincronitzacions, còpies de seguretat i actualitzacions</string>
+    <string name="search_place_jobs">Tasques programades de Jellyfin</string>
+    <string name="search_place_jobs_about">Escaneig de la biblioteca, metadades, neteja</string>
+    <string name="search_place_downloads_about">Clients de baixada i cua</string>
+    <string name="search_place_backups_about">Còpia de seguretat i restauració</string>
+    <string name="search_place_webhooks_about">Notificacions sortints</string>
+    <string name="search_place_keys">Claus API</string>
+    <string name="search_place_keys_about">Crea i revoca claus</string>
+    <string name="search_place_logs">Registres de tasques</string>
+    <string name="search_place_logs_about">Què han fet les sincronitzacions i tasques</string>
+    <string name="search_place_appearance">Configuració: Aparença</string>
+    <string name="search_place_appearance_about">Tema i colors</string>
+    <string name="search_place_notifications">Configuració: Notificacions</string>
+    <string name="search_place_notifications_about">Alertes, reproduccions en curs, sol·licituds</string>
+    <string name="search_place_home">Configuració: Disseny d\'Inici</string>
+    <string name="search_place_home_about">Tria què mostra Inici</string>
+    <string name="search_place_security">Configuració: Privadesa i seguretat</string>
+    <string name="search_place_security_about">Bloqueig de l\'app, informes d\'errors</string>
+    <string name="search_place_about">Configuració: Quant a</string>
+    <string name="search_place_about_about">Versió, actualitzacions, enllaços</string>
+</resources>

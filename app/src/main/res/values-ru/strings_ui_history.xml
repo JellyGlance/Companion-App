@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian -->
+<resources>
+    <string name="history_back">Назад</string>
+    <string name="history_cancel">Отмена</string>
+    <string name="history_today">Сегодня</string>
+    <string name="history_yesterday">Вчера</string>
+    <string name="history_alerts_title">История оповещений</string>
+    <string name="history_alerts_about">Все уведомления, отправленные приложением</string>
+    <string name="history_clear">Очистить</string>
+    <string name="history_clear_title">Очистить историю оповещений?</string>
+    <string name="history_clear_text">Все записи будут удалены из списка. Уведомления в шторке останутся на месте.</string>
+    <string name="history_alerts_empty_title">Оповещений пока нет</string>
+    <string name="history_alerts_empty_text">Здесь будут уведомления, отправленные приложением, сначала новые, — чтобы можно было вернуться к тому, что вы смахнули.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d оповещение</item>
+        <item quantity="few">%d оповещения</item>
+        <item quantity="many">%d оповещений</item>
+        <item quantity="other">%d оповещения</item>
+    </plurals>
+    <string name="history_kind_stream">Начат поток</string>
+    <string name="history_kind_stream_ended">Поток завершён</string>
+    <string name="history_kind_transcode">Перекодирование</string>
+    <string name="history_kind_request">Новый запрос</string>
+    <string name="history_kind_ready">Можно смотреть</string>
+    <string name="history_kind_episode">Новая серия</string>
+    <string name="history_kind_server">Проблема с сервером</string>
+    <string name="history_kind_signin">Вход</string>
+    <string name="history_kind_update">Обновление приложения</string>
+    <string name="history_kind_digest">Ежедневная сводка</string>
+    <string name="history_kind_weekly">Итоги недели</string>
+    <string name="history_kind_other">Оповещение</string>
+    <string name="history_health_title">История состояния</string>
+    <string name="history_health_about">Доступность и инциденты за последние 7 дней</string>
+    <string name="history_health_week">Последние 7 дней</string>
+    <string name="history_health_today_strip">Сегодня, по часам</string>
+    <string name="history_health_incidents">Инциденты</string>
+    <string name="history_health_no_incidents">За последние 7 дней проблем не было.</string>
+    <string name="history_health_uptime">Доступность: %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">По %d проверке</item>
+        <item quantity="few">По %d проверкам</item>
+        <item quantity="many">По %d проверкам</item>
+        <item quantity="other">По %d проверки</item>
+    </plurals>
+    <string name="history_health_empty_title">Пока мало данных</string>
+    <string name="history_health_empty_text">Состояние сервера записывается при каждой фоновой проверке. Загляните через несколько часов, чтобы увидеть картину дня, а через неделю — полный график.</string>
+    <string name="history_health_ongoing">продолжается</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Сервер недоступен</string>
+    <string name="history_health_failed">Проверки состояния не прошли</string>
+    <string name="history_health_lasted">Длилось %1$s</string>
+    <string name="history_health_for">Уже %1$s</string>
+    <string name="history_duration_minutes">%1$d мин</string>
+    <string name="history_duration_hours">%1$d ч %2$d мин</string>
+    <string name="history_duration_days">%1$d д %2$d ч</string>
+    <string name="history_legend_good">В норме</string>
+    <string name="history_legend_warn">Есть проблемы</string>
+    <string name="history_legend_bad">Почти не работал</string>
+    <string name="history_legend_none">Нет данных</string>
+    <string name="history_day_chart">Доступность по дням: %1$s</string>
+</resources>

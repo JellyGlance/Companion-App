@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Catalan -->
+<resources>
+    <string name="servers_row">Servidors</string>
+    <string name="servers_row_summary_one">Només aquest servidor. Afegeix-ne un altre per canviar entre ells</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d servidor desat</item>
+        <item quantity="many">%d servidors desats</item>
+        <item quantity="other">%d servidors desats</item>
+    </plurals>
+    <string name="servers_title">Servidors</string>
+    <string name="servers_current">En ús ara</string>
+    <string name="servers_signed_in_as">Sessió iniciada com a %1$s</string>
+    <string name="servers_api_key">Connectat amb una clau d\'API</string>
+    <string name="servers_add">Afegeix un altre servidor</string>
+    <string name="servers_close">Tanca</string>
+    <string name="servers_cancel">Cancel·la</string>
+    <string name="servers_switch">Canvia</string>
+    <string name="servers_switch_title">Vols canviar a %1$s?</string>
+    <string name="servers_switch_text">El tauler, els widgets i les alertes mostraran aquest servidor. La seva pròpia sessió també hi va; si ha caducat, se\'t demanarà que tornis a iniciar la sessió.</string>
+    <string name="servers_remove">Elimina</string>
+    <string name="servers_remove_named">Elimina %1$s</string>
+    <string name="servers_remove_title">Vols eliminar %1$s?</string>
+    <string name="servers_remove_text">La sessió desada s\'esborra d\'aquest telèfon. Pots tornar-lo a afegir quan vulguis.</string>
+</resources>

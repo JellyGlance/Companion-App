@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="item_in_your_library">Στη βιβλιοθήκη σου</string>
+    <string name="item_plays">Αναπαραγωγές</string>
+    <string name="item_stat_watched">Προβλήθηκε</string>
+    <string name="item_on_disk">Στον δίσκο</string>
+    <string name="item_last_played">Τελευταία αναπαραγωγή</string>
+    <string name="item_never">Ποτέ</string>
+    <string name="item_runtime">Διάρκεια</string>
+    <string name="item_rating">Βαθμολογία</string>
+    <string name="item_genres">Είδη</string>
+    <string name="item_video">Βίντεο</string>
+    <string name="item_audio">Ήχος</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d επεισόδιο</item>
+        <item quantity="other">%d επεισόδια</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d λείπει</item>
+        <item quantity="other">%d λείπουν</item>
+    </plurals>
+    <string name="item_counting_episodes">Καταμέτρηση επεισοδίων…</string>
+    <string name="item_season_options">Επιλογές σεζόν</string>
+    <string name="item_play_history">Ιστορικό αναπαραγωγής</string>
+    <string name="item_no_plays">Κανείς δεν το έχει αναπαραγάγει ακόμα.</string>
+    <string name="item_no_plays_episode">Κανείς δεν έχει αναπαραγάγει αυτό το επεισόδιο ακόμα.</string>
+    <string name="item_loading">Φόρτωση…</string>
+    <string name="item_transcode">Διακωδικοποίηση</string>
+    <string name="item_direct">Απευθείας</string>
+    <string name="item_rating_open">Άνοιγμα</string>
+    <string name="item_rt_audience">Κοινό RT</string>
+    <string name="item_opening_in_jellyfin">Άνοιγμα του %1$s στο Jellyfin</string>
+    <string name="item_jump_title_failed">Δεν ήταν δυνατή η μετάβαση στον τίτλο: %1$s</string>
+    <string name="item_jump_episode_failed">Δεν ήταν δυνατή η μετάβαση στο επεισόδιο: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Άνοιγμα στην εφαρμογή Jellyfin</string>
+    <string name="item_open_in_jellyfin">Άνοιγμα στο Jellyfin</string>
+    <string name="item_more_actions">Περισσότερες ενέργειες</string>
+    <string name="item_jellyfin_web">Jellyfin web</string>
+    <string name="item_jellyfin_web_sub">Ανοίγει αυτόν ακριβώς τον τίτλο στο πρόγραμμα περιήγησης</string>
+    <string name="item_open_in_jellyglance">Άνοιγμα στο JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">Αυτός ο τίτλος στον πίνακα ελέγχου web</string>
+    <string name="item_play_on_another_device">Αναπαραγωγή σε άλλη συσκευή</string>
+    <string name="item_play_on_another_device_sub">Ξεκίνησέ το στην τηλεόραση, σε πρόγραμμα περιήγησης ή σε άλλο κινητό</string>
+    <string name="item_refresh_metadata">Ανανέωση μεταδεδομένων</string>
+    <string name="item_refresh_metadata_sub">Ζήτα από το Jellyfin να σαρώσει ξανά αυτόν τον τίτλο</string>
+    <string name="item_unlink_jellyfin">Αποσύνδεση Jellyfin</string>
+    <string name="item_unlink_jellyfin_sub">Διακοπή απευθείας ανοίγματος τίτλων στην εφαρμογή Jellyfin</string>
+    <string name="item_link_jellyfin">Σύνδεση Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Το κουμπί ανοίγει τίτλους απευθείας στην εφαρμογή Jellyfin</string>
+    <string name="item_code_expired">Ο κωδικός έληξε. Πάρε νέο.</string>
+    <string name="item_link_jellyfin_explain">Η εφαρμογή Jellyfin δεν μπορεί να λάβει σύνδεσμο, αλλά το Jellyfin μπορεί να της πει ποιον τίτλο να δείξει. Σύνδεσέ την μία φορά με Quick Connect.</string>
+    <string name="item_jellyfin_address">Διεύθυνση Jellyfin</string>
+    <string name="item_your_jellyfin_sign_in">η σύνδεσή σου στο Jellyfin</string>
+    <string name="item_get_quick_connect_code">Λήψη κωδικού Quick Connect</string>
+    <string name="item_quick_connect_steps">Στην εφαρμογή Jellyfin: μενού → Ρυθμίσεις → Quick Connect, εισήγαγε αυτόν τον κωδικό και εξουσιοδότησε.</string>
+    <string name="item_waiting_for_approval">Αναμονή για έγκριση…</string>
+    <string name="item_jellyfin_address_unknown">Η διεύθυνση του Jellyfin δεν είναι ακόμα γνωστή</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Δεν ήταν δυνατό</string>
+    <string name="item_marked_watched">Σημειώθηκε ως προβληθέν</string>
+    <string name="item_marked_unwatched">Σημειώθηκε ως μη προβληθέν</string>
+    <string name="item_added_to_favourites">Προστέθηκε στα αγαπημένα</string>
+    <string name="item_metadata_refresh_started">Η ανανέωση μεταδεδομένων ξεκίνησε</string>
+    <string name="item_unwatched">Μη προβληθέν</string>
+    <string name="item_favourite">Αγαπημένο</string>
+    <string name="item_cant_reach_jellyfin">Δεν ήταν δυνατή η σύνδεση με το Jellyfin</string>
+    <string name="item_play_on">Αναπαραγωγή σε…</string>
+    <string name="item_link_for_play_on">Σύνδεσε το Jellyfin μία φορά (Quick Connect) ώστε η εφαρμογή να ξεκινά αναπαραγωγή στις άλλες συσκευές σου.</string>
+    <string name="item_no_devices">Καμία συσκευή δεν είναι έτοιμη. Άνοιξε το Jellyfin στην τηλεόραση, σε πρόγραμμα περιήγησης ή σε άλλο κινητό και δοκίμασε ξανά. (Το Jellyfin για Roku δεν ελέγχεται απομακρυσμένα.)</string>
+    <string name="item_playing_on">Αναπαραγωγή σε %1$s</string>
+    <string name="item_device_refused">Το %1$s δεν το αποδέχτηκε: %2$s</string>
+    <string name="item_refresh_devices">Ανανέωση συσκευών</string>
+    <string name="item_mark_watched">Σήμανση ως προβληθέν</string>
+    <string name="item_mark_unwatched">Σήμανση ως μη προβληθέν</string>
+    <string name="item_play_season_on_another_device">Αναπαραγωγή σεζόν σε άλλη συσκευή</string>
+    <string name="item_missing_episodes">Επεισόδια που λείπουν</string>
+    <string name="item_no_gaps_flagged">Το JellyGlance δεν έχει εντοπίσει κενά σε αυτή τη σειρά.</string>
+    <string name="item_nothing_missing_season">Δεν λείπει τίποτα σε αυτή τη σεζόν.</string>
+    <string name="item_gap_have_of">%1$d από %2$d επεισόδια · λείπουν %3$s</string>
+    <string name="item_gap_have">%1$d επεισόδια · λείπουν %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (από κενά στην αρίθμηση· σύνδεσε το Sonarr για τα προβληθέντα)</string>
+    <string name="item_asked_sonarr_search">Ζητήθηκε αναζήτηση από το Sonarr</string>
+    <string name="item_search_in_sonarr">Αναζήτηση στο Sonarr</string>
+    <string name="item_open_in_sonarr">Άνοιγμα στο Sonarr</string>
+    <string name="item_add_to_sonarr">Προσθήκη στο Sonarr</string>
+    <string name="item_back">Πίσω</string>
+    <string name="item_refreshing_metadata">Το Jellyfin ανανεώνει τα μεταδεδομένα</string>
+    <string name="item_refresh_failed">Η ανανέωση απέτυχε</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Αίτημα</string>
+    <string name="item_not_requested">Δεν ζητήθηκε μέσω Seerr</string>
+    <string name="item_download">Λήψη</string>
+    <string name="item_not_in_queue">Δεν είναι στην ουρά λήψεων</string>
+    <string name="item_release">Κυκλοφορία</string>
+    <string name="item_no_upcoming_release">Καμία επερχόμενη κυκλοφορία στο ημερολόγιο Arr</string>
+    <string name="item_missing">Λείπει</string>
+    <string name="item_also_connected">Επίσης συνδεδεμένα: %1$s</string>
+    <string name="item_status_approved">Εγκρίθηκε</string>
+    <string name="item_status_requested">Ζητήθηκε</string>
+    <string name="item_requested_and_approved">Ζητήθηκε και εγκρίθηκε: %1$s</string>
+    <string name="item_requested_waiting">Ζητήθηκε %1$s. Αναμονή για έγκριση.</string>
+    <string name="item_request_failed">Το αίτημα απέτυχε</string>
+    <string name="item_type_series">Σειρά</string>
+    <string name="item_type_movie">Ταινία</string>
+    <string name="item_runtime_minutes">%1$d λεπ.</string>
+    <string name="item_request_action">Αίτημα</string>
+    <string name="item_trailer">Τρέιλερ</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Έχεις χρησιμοποιήσει %1$d από %2$d αίτημα σειράς τις τελευταίες %3$d ημέρες.</item>
+        <item quantity="other">Έχεις χρησιμοποιήσει %1$d από %2$d αιτήματα σειρών τις τελευταίες %3$d ημέρες.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Έχεις χρησιμοποιήσει %1$d από %2$d αίτημα ταινίας τις τελευταίες %3$d ημέρες.</item>
+        <item quantity="other">Έχεις χρησιμοποιήσει %1$d από %2$d αιτήματα ταινιών τις τελευταίες %3$d ημέρες.</item>
+    </plurals>
+    <string name="item_cast">Ηθοποιοί</string>
+    <string name="item_request_title">Αίτημα για %1$s</string>
+    <string name="item_choose_seasons">Διάλεξε τις σεζόν που θέλεις να ζητήσεις.</string>
+    <string name="item_seasons_load_failed">Δεν ήταν δυνατή η φόρτωση της λίστας σεζόν από το Seerr.</string>
+    <string name="item_all_seasons">Όλες οι σεζόν</string>
+    <string name="item_cancel">Ακύρωση</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">Αίτημα για %d σεζόν</item>
+        <item quantity="other">Αίτημα για %d σεζόν</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s σειρά</item>
+        <item quantity="other">%1$s σειρές</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s επεισόδιο</item>
+        <item quantity="other">%1$s επεισόδια</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s στοιχείο</item>
+        <item quantity="other">%1$s στοιχεία</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s τίτλος</item>
+        <item quantity="other">%1$s τίτλοι</item>
+    </plurals>
+    <string name="library_time_watched">%1$s προβολής</string>
+    <string name="library_last_played">τελευταία: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">Απόκρυψη %d κενής βιβλιοθήκης</item>
+        <item quantity="other">Απόκρυψη %d κενών βιβλιοθηκών</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Εμφάνιση %d βιβλιοθήκης χωρίς συγχρονισμένο περιεχόμενο</item>
+        <item quantity="other">Εμφάνιση %d βιβλιοθηκών χωρίς συγχρονισμένο περιεχόμενο</item>
+    </plurals>
+    <string name="library_empty_explain">Το JellyGlance δεν έχει αποθηκευμένους τίτλους για αυτές. Ίσως αφαιρέθηκαν από το Jellyfin ή δεν συγχρονίστηκαν ποτέ.</string>
+    <string name="library_last_reported">Τελευταία αναφορά Jellyfin: %1$s</string>
+    <string name="library_sort_title">Τίτλος</string>
+    <string name="library_sort_most_played">Περισσότερες αναπαραγωγές</string>
+    <string name="library_sort_watch_time">Χρόνος προβολής</string>
+    <string name="library_sort_size">Μέγεθος</string>
+    <string name="library_search_in">Αναζήτηση σε %1$s</string>
+    <string name="library_clear">Εκκαθάριση</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d αναπαραγωγή</item>
+        <item quantity="other">%d αναπαραγωγές</item>
+    </plurals>
+    <string name="library_is_empty">Αυτή η βιβλιοθήκη είναι κενή</string>
+    <string name="library_no_matches">Τίποτα δεν ταιριάζει με \"%1$s\"</string>
+    <string name="library_nothing_stored">Δεν υπάρχει τίποτα αποθηκευμένο για αυτή τη βιβλιοθήκη</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Το Jellyfin ανέφερε τελευταία %1$s στοιχείο στο %2$s, αλλά το JellyGlance δεν έχει τίποτα αποθηκευμένο εκεί. Αν η βιβλιοθήκη υπάρχει ακόμα στο Jellyfin, ένας πλήρης συγχρονισμός θα την επαναφέρει· αν αφαιρέθηκε, δεν υπάρχει τίποτα για εμφάνιση.</item>
+        <item quantity="other">Το Jellyfin ανέφερε τελευταία %1$s στοιχεία στο %2$s, αλλά το JellyGlance δεν έχει τίποτα αποθηκευμένο εκεί. Αν η βιβλιοθήκη υπάρχει ακόμα στο Jellyfin, ένας πλήρης συγχρονισμός θα την επαναφέρει· αν αφαιρέθηκε, δεν υπάρχει τίποτα για εμφάνιση.</item>
+    </plurals>
+    <string name="library_starting">Έναρξη…</string>
+    <string name="library_sync_started">Ο πλήρης συγχρονισμός ξεκίνησε. Μπορεί να πάρει αρκετά λεπτά· κάνε επαναφόρτωση όταν τελειώσει.</string>
+    <string name="library_sync_failed">Δεν ήταν δυνατή η έναρξη του συγχρονισμού: %1$s</string>
+    <string name="library_run_full_sync">Πλήρης συγχρονισμός</string>
+    <string name="library_reload">Επαναφόρτωση</string>
+
+    <string name="browse_widgets">Widget</string>
+    <string name="browse_all_widgets">Όλα τα widget</string>
+    <string name="browse_pinned">Καρφιτσωμένα</string>
+    <string name="browse_search_widgets">Αναζήτηση widget</string>
+    <string name="browse_remove_from_dashboard">Αφαίρεση από τον πίνακα ελέγχου</string>
+    <string name="browse_add_to_dashboard">Προσθήκη στον πίνακα ελέγχου</string>
+    <string name="browse_custom_route">Προσαρμοσμένη διαδρομή</string>
+    <string name="browse_custom_route_hint">Άνοιξε οποιαδήποτε διαδρομή widget του JellyGlance, π.χ. /api/widgets/health.</string>
+    <string name="browse_open">Άνοιγμα</string>
+    <string name="browse_pinned_hint">Τα καρφιτσωμένα widget εμφανίζονται στο κάτω μέρος της Αρχικής. Άλλαξε τη σειρά τους εδώ· καρφίτσωσε κι άλλα από το Όλα τα widget.</string>
+    <string name="browse_move_up">Μετακίνηση πάνω</string>
+    <string name="browse_move_down">Μετακίνηση κάτω</string>
+
+    <string name="detail_show_fields">Εμφάνιση πεδίων</string>
+    <string name="detail_show_raw_json">Εμφάνιση ακατέργαστου JSON</string>
+    <string name="detail_refresh">Ανανέωση</string>
+    <string name="detail_loading">Φόρτωση</string>
+    <string name="detail_updated">Ενημερώθηκε %1$s</string>
+    <string name="detail_manage_streams">Διαχείριση streams</string>
+    <string name="detail_raw_json">Ακατέργαστο JSON</string>
+    <string name="detail_fields_header">Πεδία · πάτα την πινέζα για να εμφανιστεί ένα στην κάρτα</string>
+    <string name="detail_unpin">Ξεκαρφίτσωμα</string>
+    <string name="detail_pin">Καρφίτσωμα</string>
+    <string name="detail_pin_count">Καρφίτσωμα πλήθους</string>
+    <string name="detail_empty">Κενό</string>
+
+    <string name="upcoming_title">Επερχόμενες κυκλοφορίες</string>
+    <string name="upcoming_tab_coming_up">Έρχονται %1$d</string>
+    <string name="upcoming_tab_missing">Λείπουν %1$d</string>
+    <string name="upcoming_partial_note">Εμφανίζονται οι λίγες κυκλοφορίες που περιλαμβάνει το widget ημερολογίου. Ένα κλειδί πλήρους πρόσβασης δείχνει όλο το ημερολόγιο.</string>
+    <string name="upcoming_nothing_scheduled">Τίποτα προγραμματισμένο</string>
+    <string name="upcoming_nothing_missing">Δεν λείπει τίποτα</string>
+    <string name="upcoming_add_to_calendar">Προσθήκη στο ημερολόγιο</string>
+    <string name="upcoming_event_source">Από %1$s μέσω JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Δεν βρέθηκε εφαρμογή ημερολογίου</string>
+
+    <string name="issues_title">Χρειάζεται προσοχή</string>
+    <string name="issues_test_sent">Η δοκιμαστική αποστολή στάλθηκε. Το webhook λειτουργεί ξανά.</string>
+    <string name="issues_still_failing">Εξακολουθεί να αποτυγχάνει. Δες το σφάλμα παρακάτω.</string>
+    <string name="issues_test_failed">Δεν ήταν δυνατή η δοκιμαστική αποστολή</string>
+    <string name="issues_dismissed_msg">Απορρίφθηκε. Θα επανέλθει αν συμβεί ξανά.</string>
+    <string name="issues_undo">Αναίρεση</string>
+    <string name="issues_all_clear">Όλα εντάξει</string>
+    <string name="issues_nothing">Τίποτα δεν χρειάζεται προσοχή.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d απορρίφθηκε.</item>
+        <item quantity="other">%d απορρίφθηκαν.</item>
+    </plurals>
+    <string name="issues_resumed">Συνεχίστηκε</string>
+    <string name="issues_paused">Σε παύση</string>
+    <string name="issues_failed">Απέτυχε</string>
+    <string name="issues_need_full_key">Οι λεπτομέρειες σφαλμάτων και οι δοκιμαστικές αποστολές απαιτούν κλειδί API πλήρους πρόσβασης.</string>
+    <string name="issues_hide_dismissed">Απόκρυψη απορριφθέντων</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">Εμφάνιση %d απορριφθέντος</item>
+        <item quantity="other">Εμφάνιση %d απορριφθέντων</item>
+    </plurals>
+    <string name="issues_restore">Επαναφορά</string>
+    <string name="issues_last_seen">τελευταία %1$s</string>
+    <string name="issues_recent_failures">Πρόσφατες αποτυχίες</string>
+    <string name="issues_send_test">Δοκιμαστική αποστολή</string>
+    <string name="issues_resume">Συνέχιση</string>
+    <string name="issues_pause">Παύση</string>
+    <string name="issues_dismiss">Απόρριψη</string>
+
+    <string name="library_tdarr_title">Ενεργές διακωδικοποιήσεις</string>
+    <string name="library_tdarr_online">Σε σύνδεση</string>
+    <string name="library_tdarr_offline">Εκτός σύνδεσης</string>
+    <string name="library_tdarr_active">Ενεργές</string>
+    <string name="library_tdarr_queue">Ουρά</string>
+    <string name="library_tdarr_processed">Επεξεργάστηκαν</string>
+    <string name="library_tdarr_saved">Εξοικονόμηση</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d με σφάλμα</item>
+        <item quantity="other">%d με σφάλμα</item>
+    </plurals>
+    <string name="library_tdarr_node">Κόμβος %1$s</string>
+    <string name="library_tdarr_node_resumed">Ο κόμβος συνεχίζει</string>
+    <string name="library_tdarr_node_paused">Ο κόμβος σε παύση</string>
+    <string name="library_tdarr_tab_active">Ενεργές %1$d</string>
+    <string name="library_tdarr_tab_queued">Σε ουρά %1$d</string>
+    <string name="library_tdarr_tab_history">Ιστορικό</string>
+    <string name="library_tdarr_nothing">Καμία διακωδικοποίηση αυτή τη στιγμή</string>
+    <string name="library_tdarr_job_saved">Εξοικονομήθηκαν %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Παράλειψη</string>
+    <string name="library_tdarr_skip_title">Παράλειψη αυτής της εργασίας;</string>
+    <string name="library_tdarr_will_cancel">Το Tdarr θα ακυρώσει το \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Το Tdarr θα παραλείψει το \"%1$s\".</string>
+    <string name="library_tdarr_skipped">Παραλείφθηκε</string>
+    <string name="library_nothing_watched">Δεν έχει προβληθεί τίποτα ακόμα</string>
+</resources>

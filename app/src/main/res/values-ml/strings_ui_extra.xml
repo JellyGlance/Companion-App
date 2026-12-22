@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">സംഭരണം</string>
+    <string name="widget_storage_description">ശൂന്യമായ ഡിസ്ക് സ്ഥലവും നിറയാൻ എത്ര സമയം ബാക്കിയെന്നും</string>
+    <string name="widget_storage_title">സംഭരണം</string>
+    <string name="widget_storage_free_pct">%1$d%% ശൂന്യം</string>
+    <string name="widget_storage_free_of">%1$s-ൽ ശൂന്യം</string>
+    <string name="widget_storage_empty">ഇതുവരെ ഡിസ്ക് കണക്കുകളില്ല</string>
+    <string name="widget_storage_empty_sub">സൈൻ ഇൻ ചെയ്ത അക്കൗണ്ടുകൾക്ക്, അടുത്ത പരിശോധനയ്ക്ക് ശേഷം ദൃശ്യമാകും</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ശൂന്യം</string>
+    <string name="widget_preview_storage_of">43.6 TB-ൽ ശൂന്യം</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">ഡിസ്ക് സ്ഥലം കുറവ്</string>
+    <string name="settings_low_space_desc">ശൂന്യ സ്ഥലം %1$d%%-ൽ താഴെയാകുമ്പോൾ, അല്ലെങ്കിൽ ഒരു മാസത്തിനുള്ളിൽ നിറയുമ്പോൾ</string>
+    <string name="storage_alert_title">%1$s മാത്രം ശൂന്യം (%2$d%%)</string>
+    <string name="storage_alert_text">ആകെ %1$s-ൽ. കുറച്ച് സ്ഥലം ഒഴിവാക്കാൻ സമയമായി.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">നിലവിലെ നിരക്കിൽ ഏകദേശം %d ദിവസത്തിനുള്ളിൽ നിറയും</item>
+        <item quantity="other">നിലവിലെ നിരക്കിൽ ഏകദേശം %d ദിവസത്തിനുള്ളിൽ നിറയും</item>
+    </plurals>
+    <string name="storage_alert_headline">ഡിസ്ക് സ്ഥലം കുറയുന്നു</string>
+    <string name="storage_alert_caption">സംഭരണം</string>
+    <string name="storage_free_of">%2$s-ൽ %1$s ശൂന്യം</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s-ന്റെ പ്രൊഫൈൽ തുറക്കുക</string>
+    <string name="profile_watching_now">ഇപ്പോൾ കാണുന്നു</string>
+    <string name="profile_this_week">ഈ ആഴ്ച</string>
+    <string name="profile_devices">ഉപകരണങ്ങൾ</string>
+    <string name="profile_most_watched">ഏറ്റവും കൂടുതൽ കണ്ടത്</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">അവരുടെ അവസാന പ്ലേയിൽ നിന്ന്</item>
+        <item quantity="other">അവരുടെ അവസാന %d പ്ലേകളിൽ നിന്ന്</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">എല്ലാം കലണ്ടറിലേക്ക് എക്സ്പോർട്ട് ചെയ്യുക</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">നടപടി എടുത്തു</string>
+    <string name="history_kind_storage">ഡിസ്ക് സ്ഥലം കുറവ്</string>
+</resources>

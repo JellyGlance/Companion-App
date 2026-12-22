@@ -1,0 +1,32 @@
+JellyGlance Companion službena je Android aplikacija za JellyGlance, nadzornu ploču za Jellyfin medijske poslužitelje. Pogledajte tko što gleda, obradite zahtjeve, pratite stanje poslužitelja i primajte upozorenja na telefonu ili početnom zaslonu.
+
+<b>Strujanja</b>
+• Svako strujanje s posterom, gledateljem, uređajem i napretkom
+• Pauzirajte, premotajte, pošaljite poruku na zaslon ili zaustavite strujanje
+• Dodirnite gledatelja za njegov profil: što gleda, njegovi uređaji i favoriti
+
+<b>Zahtjevi</b>
+• Otkrivajte i pretražujte, zatražite filmove i sezone
+• Odobrite ili odbijte iz aplikacije, obavijesti ili widgeta, jedan po jedan ili sve odjednom
+
+<b>Aktivnost i statistika</b>
+• Povijest reprodukcije, sažetak, karta ukusa, stanje knjižnice i još mnogo toga
+• Kalendar aktivnosti, ovaj tjedan u odnosu na prošli i epizode koje nedostaju u vašim serijama
+
+<b>Upozorenja</b>
+• Problemi poslužitelja, nova strujanja, novi zahtjevi, transkodiranja, malo prostora na disku, nove epizode serija koje pratite
+• Dnevni i tjedni sažetak, tihi sati i trenutačna upozorenja u nekoliko sekundi
+• Povijest svih primljenih upozorenja
+
+<b>Widgeti</b>
+• Na prvi pogled, Sada se reproducira, Zahtjevi na čekanju, Stanje poslužitelja, Opterećenje poslužitelja, Nedavno dodano, Uskoro, Preuzimanja, Večeras i Pohrana
+• Tamni, svijetli ili Material You stil
+
+<b>Za administratore i obitelji</b>
+• Administratorski alati: zadaci, preuzimanja, webhookovi, integracije, sigurnosne kopije, pozivnice, zakazani zadaci Jellyfina i još mnogo toga
+• Više poslužitelja s brzim prebacivanjem i QR kod za postavljanje drugog telefona
+• Način samo za čitanje kad telefon dajete nekom drugom te zaključavanje aplikacije
+• Prikazuje posljednje podatke kad poslužitelj nije dostupan
+• Na 54 jezika, sa svih 55 JellyGlance tema ili vašom web temom
+
+JellyGlance Companion zahtijeva JellyGlance poslužitelj. Otvorenog je koda pod licencom MIT.

@@ -50,6 +50,9 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil.compose.AsyncImage
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.ApiException
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.HistoryRow
@@ -78,7 +81,7 @@ fun UsersScreen(vm: AppViewModel, openUser: (UserRow) -> Unit, onBack: () -> Uni
             .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
     }
     Scaffold(topBar = {
-        TopAppBar(title = { Text("Users") }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+        TopAppBar(title = { Text(stringResource(R.string.users)) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.common_back)) } })
     }) { pad ->
         LazyColumn(
             contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -98,14 +101,14 @@ fun UsersScreen(vm: AppViewModel, openUser: (UserRow) -> Unit, onBack: () -> Uni
                         Column(Modifier.weight(1f)) {
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Text(u.name, style = MaterialTheme.typography.titleSmall)
-                                if (u.admin) { Spacer(Modifier.width(8.dp)); Pill("Admin", MaterialTheme.colorScheme.primary) }
+                                if (u.admin) { Spacer(Modifier.width(8.dp)); Pill(stringResource(R.string.tab_admin), MaterialTheme.colorScheme.primary) }
                             }
                             Text(
-                                "${Fields.fmtNum(u.plays.toDouble())} plays · ${Fields.fmtDuration(u.watchSeconds)} watched",
+                                pluralStringResource(R.plurals.users_plays_watched, u.plays.toInt(), Fields.fmtNum(u.plays.toDouble()), Fields.fmtDuration(u.watchSeconds)),
                                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                             if (u.lastWatched.isNotBlank()) Text(
-                                "Last: ${u.lastWatched}" + if (u.lastClient.isNotBlank()) " · ${u.lastClient}" else "",
+                                stringResource(R.string.users_last_watched, u.lastWatched) + if (u.lastClient.isNotBlank()) " · ${u.lastClient}" else "",
                                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis,
                             )
                         }
@@ -126,17 +129,22 @@ fun UserScreen(vm: AppViewModel, user: UserRow, onBack: () -> Unit) {
     var pages by remember { mutableIntStateOf(1) }
     var loading by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
-    fun more() {
+    suspend fun load() {
         if (loading || page >= pages) return
         loading = true
-        scope.launch {
-            runCatching { vm.library.userHistory(user.id, page + 1) }.onSuccess { r -> page += 1; pages = r.pages; rows.addAll(r.items) }.onFailure { pages = 0 }
-            loading = false
-        }
+        runCatching { vm.library.userHistory(user.id, page + 1) }.onSuccess { r -> page += 1; pages = r.pages; rows.addAll(r.items) }.onFailure { pages = 0 }
+        loading = false
     }
-    LaunchedEffect(user.id) { more() }
-    Scaffold(topBar = {
-        TopAppBar(title = { Text(user.name) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+    fun more() { scope.launch { load() } }
+    // Two pages up front, so the devices and favourites below have something to go on.
+    LaunchedEffect(user.id) { load(); load() }
+    val settings by vm.settings.collectAsStateWithLifecycle()
+    val routes by vm.routes.collectAsStateWithLifecycle()
+    val live = vm.nowPlaying(routes)?.streams.orEmpty().filter { it.viewer.equals(user.name, true) }
+    var messaging by remember { mutableStateOf<dev.nerdytech.jellyglance.data.Stream?>(null) }
+    val snackbar = remember { androidx.compose.material3.SnackbarHostState() }
+    Scaffold(snackbarHost = { androidx.compose.material3.SnackbarHost(snackbar) }, topBar = {
+        TopAppBar(title = { Text(user.name) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.common_back)) } })
     }) { pad ->
         LazyColumn(
             contentPadding = PaddingValues(16.dp), horizontalAlignment = Alignment.CenterHorizontally,
@@ -148,34 +156,83 @@ fun UserScreen(vm: AppViewModel, user: UserRow, onBack: () -> Unit) {
                     UserAvatar(vm, user.id, user.name, 88.dp)
                     Spacer(Modifier.height(10.dp))
                     Text(user.name, style = MaterialTheme.typography.headlineSmall)
-                    if (user.admin) Pill("Admin", MaterialTheme.colorScheme.primary)
+                    if (user.admin) Pill(stringResource(R.string.tab_admin), MaterialTheme.colorScheme.primary)
                     Spacer(Modifier.height(14.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(Fields.fmtNum(user.plays.toDouble()), style = MaterialTheme.typography.titleLarge)
-                            Text("Plays", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(stringResource(R.string.home_plays), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(Fields.fmtDuration(user.watchSeconds), style = MaterialTheme.typography.titleLarge)
-                            Text("Watched", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(stringResource(R.string.watched), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(user.lastSeen?.let { Fields.formatString(it) } ?: "–", style = MaterialTheme.typography.titleLarge)
-                            Text("Last seen", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(stringResource(R.string.users_last_seen), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
-                    Spacer(Modifier.height(18.dp))
-                    Text("Watch history", style = MaterialTheme.typography.titleMedium, modifier = Modifier.fillMaxWidth())
                 }
+            }
+            // What they're watching right now, with Message for admins.
+            live.forEach { s ->
+                item(key = "live-${s.sessionId}") {
+                    androidx.compose.material3.Card(
+                        col.padding(top = 16.dp), shape = androidx.compose.foundation.shape.RoundedCornerShape(18.dp),
+                        colors = androidx.compose.material3.CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f)),
+                    ) {
+                        Column(Modifier.padding(14.dp)) {
+                            Text(stringResource(R.string.profile_watching_now), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                            Text(s.title, style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+                            Text(listOf(s.device, s.client).filter { it.isNotBlank() }.distinct().joinToString(" · "), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            if (settings.signedIn && settings.access.isAdmin && !settings.readOnly && s.sessionId.isNotBlank() && s.canMessage != false) {
+                                androidx.compose.material3.FilledTonalButton(onClick = { messaging = s }, modifier = Modifier.padding(top = 8.dp)) {
+                                    Text(stringResource(R.string.streams_message))
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            // Habits from the history loaded so far: where they watch and what they come back to.
+            if (rows.isNotEmpty()) item {
+                val zone = java.time.ZoneId.systemDefault()
+                val weekStart = java.time.LocalDate.now(zone).minusDays(6).atStartOfDay(zone).toInstant()
+                fun at(r: HistoryRow) = r.at?.let { t -> runCatching { java.time.Instant.parse(t) }.recoverCatching { java.time.OffsetDateTime.parse(t).toInstant() }.getOrNull() }
+                val week = rows.filter { at(it)?.isAfter(weekStart) == true }
+                val devices = rows.groupingBy { it.device.ifBlank { it.client } }.eachCount().filterKeys { it.isNotBlank() }.entries.sortedByDescending { it.value }.take(3)
+                val favourites = rows.groupingBy { it.series.ifBlank { it.title } }.eachCount().filterKeys { it.isNotBlank() }.entries.sortedByDescending { it.value }.take(3)
+                Column(col.padding(top = 16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    ProfileFacts(stringResource(R.string.profile_this_week), listOf(
+                        pluralStringResource(R.plurals.stats_plays_count, week.size, week.size) + " · " + Fields.fmtDuration(week.sumOf { it.seconds }),
+                    ))
+                    if (devices.isNotEmpty()) ProfileFacts(stringResource(R.string.profile_devices), devices.map { "${it.key} · ${pluralStringResource(R.plurals.stats_plays_count, it.value, it.value)}" })
+                    if (favourites.isNotEmpty()) ProfileFacts(stringResource(R.string.profile_most_watched), favourites.map { "${it.key} · ${pluralStringResource(R.plurals.stats_plays_count, it.value, it.value)}" })
+                    Text(pluralStringResource(R.plurals.profile_based_on, rows.size, rows.size), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+            item {
+                Text(stringResource(R.string.users_watch_history), style = MaterialTheme.typography.titleMedium, modifier = col.padding(top = 18.dp))
             }
             items(rows.size) { i -> Box(col) { HistoryLine(rows[i], showTitle = true, showUser = false) } }
             item {
                 when {
                     loading -> dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(16.dp))
-                    page < pages -> TextButton(onClick = ::more) { Text("Load more") }
-                    rows.isEmpty() -> Text("No plays recorded.", color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(16.dp))
+                    page < pages -> TextButton(onClick = ::more) { Text(stringResource(R.string.common_load_more)) }
+                    rows.isEmpty() -> Text(stringResource(R.string.users_no_plays), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(16.dp))
                 }
             }
         }
+    }
+    messaging?.let { s ->
+        MessageSheet(vm, s, onDismiss = { messaging = null }) { msg -> messaging = null; scope.launch { snackbar.showSnackbar(msg) } }
+    }
+}
+
+@Composable
+private fun ProfileFacts(title: String, lines: List<String>) {
+    Column {
+        Text(title, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+        lines.forEach { Text(it, style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis) }
     }
 }

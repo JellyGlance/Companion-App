@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu -->
+<resources>
+    <string name="streamctl_pause">పాజ్ చేయి</string>
+    <string name="streamctl_resume">కొనసాగించు</string>
+    <string name="streamctl_back_30">30 సెకన్లు వెనక్కి</string>
+    <string name="streamctl_forward_30">30 సెకన్లు ముందుకు</string>
+    <string name="streamctl_seek">ప్లేబ్యాక్ స్థానం</string>
+    <string name="streamctl_command_failed">ప్లేయర్ ఆ కమాండ్‌ను అంగీకరించలేదు</string>
+    <string name="streamctl_more">మరిన్ని ఎంపికలు</string>
+    <string name="streamctl_message_all">అందరికీ మెసేజ్</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d స్ట్రీమ్</item>
+        <item quantity="other">%1$d స్ట్రీమ్‌లు</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device}, {time} ప్రతి స్ట్రీమ్‌కు ఆటోమేటిక్‌గా నింపబడతాయి.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d ప్లేయర్ మెసేజ్‌లను చూపలేదు, దాన్ని దాటవేస్తాం.</item>
+        <item quantity="other">%1$d ప్లేయర్‌లు మెసేజ్‌లను చూపలేవు, వాటిని దాటవేస్తాం.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d స్ట్రీమ్‌కు పంపబడింది</item>
+        <item quantity="other">%1$d స్ట్రీమ్‌లకు పంపబడింది</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$dకి పంపబడింది · %2$d స్ట్రీమ్‌కు అందలేదు</item>
+        <item quantity="other">%1$dకి పంపబడింది · %2$d స్ట్రీమ్‌లకు అందలేదు</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">మెసేజ్ పంపలేకపోయాం: %1$s</string>
+    <string name="streamctl_stop_all">అన్ని స్ట్రీమ్‌లను ఆపు</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">చూస్తున్న వ్యక్తికి %1$d స్ట్రీమ్ ఆగిపోతుంది.</item>
+        <item quantity="other">చూస్తున్న అందరికీ మొత్తం %1$d స్ట్రీమ్‌లు ఆగిపోతాయి.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d స్ట్రీమ్‌ను ఆపు</item>
+        <item quantity="other">%1$d స్ట్రీమ్‌లను ఆపు</item>
+    </plurals>
+    <string name="streamctl_unlock_title">ఇది మీరేనని నిర్ధారించండి</string>
+    <string name="streamctl_unlock_subtitle">అన్ని స్ట్రీమ్‌లను ఆపడానికి అన్‌లాక్ చేయండి</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d స్ట్రీమ్ ఆపబడింది</item>
+        <item quantity="other">%1$d స్ట్రీమ్‌లు ఆపబడ్డాయి</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d ఆపబడింది · %2$d స్ట్రీమ్‌ను ఆపలేకపోయాం</item>
+        <item quantity="other">%1$d ఆపబడ్డాయి · %2$d స్ట్రీమ్‌లను ఆపలేకపోయాం</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">స్ట్రీమ్‌లను ఆపలేకపోయాం: %1$s</string>
+</resources>

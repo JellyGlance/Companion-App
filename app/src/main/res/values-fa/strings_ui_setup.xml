@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persian -->
+<resources>
+    <string name="setupshare_row">راه‌اندازی گوشی دیگر</string>
+    <string name="setupshare_row_desc">نمایش کد QR با این سرور و ترجیحات شما</string>
+    <string name="setupshare_title">راه‌اندازی گوشی دیگر</string>
+    <string name="setupshare_scan">این را با دوربین گوشی دیگر اسکن کنید. JellyGlance با این سرور و ترجیحات شما باز می‌شود؛ ورود را همچنان باید آنجا انجام دهید.</string>
+    <string name="setupshare_no_secrets">کلید API و اطلاعات ورود شما هرگز در کد نیست.</string>
+    <string name="setupshare_qr_desc">کد QR برای راه‌اندازی گوشی دیگر</string>
+    <string name="setupshare_prefilled">سرور و ترجیحات از گوشی دیگرتان. با ادامه دادن اعمال می‌شوند.</string>
+    <string name="setupshare_apply_title">از تنظیمات گوشی دیگر استفاده شود؟</string>
+    <string name="setupshare_apply_text">فقط ترجیحات شما تغییر می‌کند. سرور و ورود شما همان‌طور می‌مانند.</string>
+    <string name="setupshare_nothing">ترجیحات شما از قبل با گوشی دیگر یکسان است.</string>
+    <string name="setupshare_apply">استفاده کن</string>
+    <string name="backup_header">پشتیبان تنظیمات</string>
+    <string name="backup_save">پشتیبان‌گیری از تنظیمات</string>
+    <string name="backup_save_desc">ترجیحات و نشانی سرور را در یک فایل ذخیره کنید. بدون کلید یا اطلاعات ورود.</string>
+    <string name="backup_restore">بازیابی تنظیمات</string>
+    <string name="backup_restore_desc">بارگیری ترجیحات از فایل پشتیبان</string>
+    <string name="backup_saved">تنظیمات ذخیره شد</string>
+    <string name="backup_save_failed">ذخیرهٔ پشتیبان ممکن نشد</string>
+    <string name="backup_bad_file">این فایل پشتیبان تنظیمات JellyGlance نیست، یا مربوط به نسخهٔ جدیدتری است.</string>
+    <string name="backup_restore_title">تنظیمات بازیابی شود؟</string>
+    <string name="backup_will_change">این موارد تغییر می‌کند:</string>
+    <string name="backup_restored">تنظیمات بازیابی شد</string>
+    <string name="backup_restore_action">بازیابی</string>
+    <string name="backup_switch_title">سرور هم عوض شود؟</string>
+    <string name="backup_switch_text">این پشتیبان برای %1$s است، اما این گوشی از %2$s استفاده می‌کند. تعویض یعنی ورود دوباره.</string>
+    <string name="backup_switch_yes">تعویض سرور</string>
+    <string name="backup_switch_no">نگه داشتن این سرور</string>
+    <string name="backup_ok">باشه</string>
+    <string name="backup_item_appearance">پوسته و رنگ‌ها</string>
+    <string name="backup_item_widgets">ظاهر ویجت</string>
+    <string name="backup_item_dashboard">کارت‌های داشبورد</string>
+    <string name="backup_item_home">چیدمان خانه</string>
+    <string name="backup_item_alerts">هشدارها</string>
+    <string name="backup_item_quiet">ساعات سکوت</string>
+    <string name="backup_item_digest">خلاصه و مرور هفتگی</string>
+</resources>

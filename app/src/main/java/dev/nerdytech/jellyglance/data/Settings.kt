@@ -61,6 +61,29 @@ data class AppSettings(
     val language: String = "",
     /** A release version the user chose to skip. */
     val skippedUpdate: String = "",
+    /** Admins: tell me when a stream starts converting video. */
+    val transcodeAlerts: Boolean = false,
+    /** One evening summary of the day's plays and additions. */
+    val digest: Boolean = false,
+    /** Hour of the day (0-23) the digest goes out. */
+    val digestHour: Int = 20,
+    /** Series (by title) whose new episodes get a notification once downloaded. */
+    val followedShows: Set<String> = emptySet(),
+    /** A Sunday summary of the week, at the digest hour. */
+    val weeklyRecap: Boolean = false,
+    /** Quiet hours: alerts (except server problems and sign-in) arrive silently between these hours. */
+    val quietHours: Boolean = false,
+    val quietStart: Int = 22,
+    val quietEnd: Int = 7,
+    /** Home-screen widget look: "dark", "light" or "you" (wallpaper colours, Android 12+). */
+    val widgetTheme: String = "dark",
+    /** Hides and refuses anything that changes the server (approve, stop, message, admin actions). Turning it off needs the phone's unlock. */
+    val readOnly: Boolean = false,
+    /** Notify when free disk space drops under [lowSpacePercent] (or the forecast says it fills within a month). */
+    val lowSpaceAlert: Boolean = false,
+    val lowSpacePercent: Int = 10,
+    /** The buttons on the home Quick actions card, in order: built-in keys, or "job:<id>|<name>" for a Jellyfin task. */
+    val quickActions: List<String> = DEFAULT_QUICK_ACTIONS,
     /** Permissions JellyGlance reported for the signed-in account; null until it has said (see Access). */
     val sessionPermissions: Set<String>? = null,
 ) {
@@ -70,6 +93,9 @@ data class AppSettings(
     val configured: Boolean get() = baseUrl.isNotBlank() && (apiKey.isNotBlank() || sessionToken.isNotBlank())
     val signedIn: Boolean get() = sessionToken.isNotBlank() && (sessionExp == 0L || sessionExp * 1000 > System.currentTimeMillis())
 }
+
+/** The Quick actions card until it's customised. */
+val DEFAULT_QUICK_ACTIONS = listOf("sync", "test", "backup", "requests")
 
 /** SharedPreferences-backed settings exposed as a StateFlow so Compose and workers see one copy. */
 class SettingsStore(context: Context) {
@@ -128,6 +154,19 @@ class SettingsStore(context: Context) {
             language = prefs.getString("language", "") ?: "",
             skippedUpdate = prefs.getString("skippedUpdate", "") ?: "",
             sessionPermissions = prefs.getStringSet("sessionPermissions", null)?.toSet(),
+            transcodeAlerts = prefs.getBoolean("transcodeAlerts", false),
+            digest = prefs.getBoolean("digest", false),
+            digestHour = prefs.getInt("digestHour", 20),
+            widgetTheme = prefs.getString("widgetTheme", "dark") ?: "dark",
+            quietHours = prefs.getBoolean("quietHours", false),
+            followedShows = prefs.getStringSet("followedShows", emptySet())?.toSet() ?: emptySet(),
+            weeklyRecap = prefs.getBoolean("weeklyRecap", false),
+            quietStart = prefs.getInt("quietStart", 22),
+            quietEnd = prefs.getInt("quietEnd", 7),
+            readOnly = prefs.getBoolean("readOnly", false),
+            lowSpaceAlert = prefs.getBoolean("lowSpaceAlert", false),
+            lowSpacePercent = prefs.getInt("lowSpacePercent", 10),
+            quickActions = prefs.getString("quickActions", null)?.split('\n')?.filter { it.isNotBlank() } ?: DEFAULT_QUICK_ACTIONS,
             jellyfinDeviceId = prefs.getString("jellyfinDeviceId", null) ?: java.util.UUID.randomUUID().toString().also { prefs.edit().putString("jellyfinDeviceId", it).apply() },
             dismissed = (prefs.getStringSet("dismissed", emptySet()) ?: emptySet()).mapNotNull {
                 val i = it.lastIndexOf('@')
@@ -138,12 +177,19 @@ class SettingsStore(context: Context) {
 
     // Synchronized: the network thread saves a newly seen certificate while the UI may be editing.
     @Synchronized
-    fun update(transform: (AppSettings) -> AppSettings) {
+    fun update(transform: (AppSettings) -> AppSettings) = update(keepPin = false, transform)
+
+    /**
+     * [keepPin]: switching to a saved server brings that server's remembered certificate along;
+     * any other change of server or of the option forgets it.
+     */
+    @Synchronized
+    fun update(keepPin: Boolean, transform: (AppSettings) -> AppSettings) {
         val old = state.value
         val s = transform(old).let {
             // A new server, or the option switched off or on, forgets the remembered certificate.
             val sameServer = it.baseUrl.trim().trimEnd('/') == old.baseUrl.trim().trimEnd('/')
-            if (it.insecure && old.insecure && sameServer) it else it.copy(certPin = "")
+            if (keepPin || (it.insecure && old.insecure && sameServer)) it else it.copy(certPin = "")
         }
         if (s.baseUrl.trim().trimEnd('/') != old.baseUrl.trim().trimEnd('/') || s.insecure != old.insecure) PinnedTrust.forget()
         prefs.edit()
@@ -180,6 +226,19 @@ class SettingsStore(context: Context) {
             .putString("homeLayout", s.homeLayout.joinToString(","))
             .putString("language", s.language)
             .putString("skippedUpdate", s.skippedUpdate)
+            .putBoolean("transcodeAlerts", s.transcodeAlerts)
+            .putBoolean("digest", s.digest)
+            .putInt("digestHour", s.digestHour)
+            .putString("widgetTheme", s.widgetTheme)
+            .putBoolean("quietHours", s.quietHours)
+            .putStringSet("followedShows", s.followedShows)
+            .putBoolean("weeklyRecap", s.weeklyRecap)
+            .putInt("quietStart", s.quietStart)
+            .putInt("quietEnd", s.quietEnd)
+            .putBoolean("readOnly", s.readOnly)
+            .putBoolean("lowSpaceAlert", s.lowSpaceAlert)
+            .putInt("lowSpacePercent", s.lowSpacePercent)
+            .putString("quickActions", s.quickActions.joinToString("\n"))
             .also { e -> if (s.sessionPermissions == null) e.remove("sessionPermissions") else e.putStringSet("sessionPermissions", s.sessionPermissions) }
             .putStringSet("dismissed", s.dismissed.map { (k, v) -> "$k@$v" }.toSet())
             .apply()
@@ -191,5 +250,6 @@ class SettingsStore(context: Context) {
         val SECRET_KEYS = listOf("apiKey", "sessionToken", "jellyfinToken")
     }
 
-    fun clearServer() = update { AppSettings(theme = it.theme, themeName = it.themeName, serverTheme = it.serverTheme, dynamicColor = it.dynamicColor) }
+    // Read-only stays on through a disconnect, so disconnecting isn't a way around it.
+    fun clearServer() = update { AppSettings(theme = it.theme, themeName = it.themeName, serverTheme = it.serverTheme, dynamicColor = it.dynamicColor, readOnly = it.readOnly) }
 }

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hungarian -->
+<resources>
+    <string name="setupshare_row">Másik telefon beállítása</string>
+    <string name="setupshare_row_desc">QR-kód megjelenítése ezzel a szerverrel és a beállításaiddal</string>
+    <string name="setupshare_title">Másik telefon beállítása</string>
+    <string name="setupshare_scan">Olvasd be a másik telefon kamerájával. A JellyGlance ezzel a szerverrel és a beállításaiddal nyílik meg; ott még be kell jelentkezned.</string>
+    <string name="setupshare_no_secrets">Az API-kulcsod és a bejelentkezésed sosem része a kódnak.</string>
+    <string name="setupshare_qr_desc">QR-kód másik telefon beállításához</string>
+    <string name="setupshare_prefilled">Szerver és beállítások a másik telefonodról. Folytatáskor lépnek életbe.</string>
+    <string name="setupshare_apply_title">Használod egy másik telefon beállításait?</string>
+    <string name="setupshare_apply_text">Csak a beállításaid változnak. A szerver és a bejelentkezésed változatlan marad.</string>
+    <string name="setupshare_nothing">A beállításaid már megegyeznek a másik telefonéval.</string>
+    <string name="setupshare_apply">Használat</string>
+    <string name="backup_header">Beállítások mentése</string>
+    <string name="backup_save">Beállítások mentése</string>
+    <string name="backup_save_desc">Mentsd fájlba a beállításaidat és a szerver címét. Kulcsok és bejelentkezés nélkül.</string>
+    <string name="backup_restore">Beállítások visszaállítása</string>
+    <string name="backup_restore_desc">Beállítások betöltése mentésfájlból</string>
+    <string name="backup_saved">Beállítások mentve</string>
+    <string name="backup_save_failed">Nem sikerült menteni</string>
+    <string name="backup_bad_file">Ez nem JellyGlance beállításmentés, vagy egy újabb verzióból származik.</string>
+    <string name="backup_restore_title">Visszaállítod a beállításokat?</string>
+    <string name="backup_will_change">Ez megváltozik:</string>
+    <string name="backup_restored">Beállítások visszaállítva</string>
+    <string name="backup_restore_action">Visszaállítás</string>
+    <string name="backup_switch_title">A szervert is váltod?</string>
+    <string name="backup_switch_text">A mentés ehhez tartozik: %1$s, de ez a telefon ezt használja: %2$s. Váltáskor újra be kell jelentkezned.</string>
+    <string name="backup_switch_yes">Szerver váltása</string>
+    <string name="backup_switch_no">Szerver megtartása</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Téma és színek</string>
+    <string name="backup_item_widgets">Widgetek megjelenése</string>
+    <string name="backup_item_dashboard">Irányítópult kártyái</string>
+    <string name="backup_item_home">Kezdőlap elrendezése</string>
+    <string name="backup_item_alerts">Értesítések</string>
+    <string name="backup_item_quiet">Csendes órák</string>
+    <string name="backup_item_digest">Napi és heti összefoglaló</string>
+</resources>

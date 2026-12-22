@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Dnes večer</string>
+    <string name="widget_tonight_description">Co se dnes vysílá a co přibylo od půlnoci</string>
+    <string name="widget_tonight_title">Dnes večer</string>
+    <string name="widget_tonight_airing">Dnes se vysílá</string>
+    <string name="widget_tonight_added">Dnes přidáno</string>
+    <string name="widget_tonight_waiting">Zatím nestaženo</string>
+    <string name="widget_tonight_empty">Dnes večer nic nového</string>
+    <string name="widget_tonight_empty_sub">Dnes se nic nevysílá a zatím nic nepřibylo</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d připraven</item>
+        <item quantity="few">%d připraveny</item>
+        <item quantity="many">%d připraveno</item>
+        <item quantity="other">%d připraveno</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 připraveny</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Server nedostupný od %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalendář</string>
+    <string name="stats_tab_compare">Tento týden</string>
+    <string name="stats_tab_gaps">Chybějící díly</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Předchozí měsíc</string>
+    <string name="calendar_next_month">Další měsíc</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d den s přehráváním</item>
+        <item quantity="few">%d dny s přehráváním</item>
+        <item quantity="many">%d dne s přehráváním</item>
+        <item quantity="other">%d dní s přehráváním</item>
+    </plurals>
+    <string name="calendar_no_plays">Tento den se nic nepřehrávalo.</string>
+    <string name="calendar_too_far">Tento den je příliš daleko, aby šlo vypsat každé přehrání. Součty výše se ale počítají.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Posledních sedm dní včetně dneška oproti sedmi předchozím.</string>
+    <string name="compare_last_week">Minulý týden: %1$s</string>
+    <string name="compare_new">Nové</string>
+    <string name="compare_this_week">Tento týden</string>
+    <string name="compare_top_viewers">Nejaktivnější diváci</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Kontroluji všechny řady…</string>
+    <string name="gaps_none">Žádné chybějící díly. Všechny řady jsou kompletní.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d seriálu chybí %2$d dílů</item>
+        <item quantity="few">%1$d seriálům chybí %2$d dílů</item>
+        <item quantity="many">%1$d seriálu chybí %2$d dílů</item>
+        <item quantity="other">%1$d seriálům chybí %2$d dílů</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Porovnáno s %1$s. Hledání ho požádá o vyhledání chybějících dílů.</string>
+    <string name="gaps_sonarr_off">Sonarr není připojen, mezery se proto hledají podle číslování dílů.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Chybí %d díl</item>
+        <item quantity="few">Chybí %d díly</item>
+        <item quantity="many">Chybí %d dílu</item>
+        <item quantity="other">Chybí %d dílů</item>
+    </plurals>
+    <string name="gaps_season">Řada %1$d</string>
+    <string name="gaps_have_of">%1$d z %2$d</string>
+    <string name="gaps_search">Hledat chybějící</string>
+    <string name="gaps_searching">Ptám se Sonarru…</string>
+    <string name="gaps_search_started">Sonarr hledá</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Upravit rychlé akce</string>
+    <string name="quick_edit_title">Rychlé akce</string>
+    <string name="quick_empty">Nejsou vybrány žádné akce. Klepnutím na tužku nějaké přidáte.</string>
+    <string name="quick_scan_libraries">Prohledat knihovny</string>
+    <string name="quick_scan_started">Prohledávání knihovny spuštěno</string>
+    <string name="quick_open_streams">Otevřít přehrávání</string>
+    <string name="quick_pinned_jobs">Připnuté úlohy Jellyfin</string>
+    <string name="quick_pin_hint">Připněte libovolnou úlohu v Správce &gt; Plánované úlohy Jellyfin a přidáte ji sem.</string>
+    <string name="quick_save">Uložit</string>
+    <string name="quick_pin_job">Připnout %1$s do rychlých akcí</string>
+    <string name="quick_unpin_job">Odepnout %1$s z rychlých akcí</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Uložená hledání</string>
+    <string name="search_recent">Nedávné</string>
+    <string name="search_clear_recent">Vymazat</string>
+    <string name="search_forget">Odebrat %1$s z nedávných hledání</string>
+    <string name="search_unsave">Odebrat %1$s z uložených hledání</string>
+    <string name="search_save_this">Uložit toto hledání</string>
+    <string name="search_unsave_this">Odebrat z uložených hledání</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Režim jen pro čtení</string>
+    <string name="readonly_title">Režim jen pro čtení</string>
+    <string name="readonly_desc">Dívat se, nesahat: skryje schvalování, zastavení, zprávy a akce správce a při pokusu je odmítne. Vypnutí vyžaduje zámek obrazovky, pokud ho telefon má.</string>
+    <string name="readonly_on">Jen pro čtení</string>
+    <string name="readonly_unlock_title">Vypnout režim jen pro čtení</string>
+    <string name="readonly_unlock_sub">Potvrďte, že jste to vy</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Sdílet diagnostiku</string>
+    <string name="diagnostics_building">Testuji připojení…</string>
+</resources>

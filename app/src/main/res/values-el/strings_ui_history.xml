@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="history_back">Πίσω</string>
+    <string name="history_cancel">Ακύρωση</string>
+    <string name="history_today">Σήμερα</string>
+    <string name="history_yesterday">Χθες</string>
+    <string name="history_alerts_title">Ιστορικό ειδοποιήσεων</string>
+    <string name="history_alerts_about">Κάθε ειδοποίηση που έχει στείλει η εφαρμογή</string>
+    <string name="history_clear">Εκκαθάριση</string>
+    <string name="history_clear_title">Εκκαθάριση ιστορικού ειδοποιήσεων;</string>
+    <string name="history_clear_text">Αφαιρούνται όλες οι καταχωρίσεις από τη λίστα. Οι ειδοποιήσεις που είναι ακόμα στο πλαίσιο δεν επηρεάζονται.</string>
+    <string name="history_alerts_empty_title">Δεν υπάρχουν ειδοποιήσεις ακόμα</string>
+    <string name="history_alerts_empty_text">Οι ειδοποιήσεις της εφαρμογής θα εμφανίζονται εδώ, οι νεότερες πρώτες, για να βρίσκετε ό,τι απορρίψατε.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d ειδοποίηση</item>
+        <item quantity="other">%d ειδοποιήσεις</item>
+    </plurals>
+    <string name="history_kind_stream">Έναρξη ροής</string>
+    <string name="history_kind_stream_ended">Τέλος ροής</string>
+    <string name="history_kind_transcode">Διακωδικοποίηση</string>
+    <string name="history_kind_request">Νέο αίτημα</string>
+    <string name="history_kind_ready">Έτοιμο για προβολή</string>
+    <string name="history_kind_episode">Νέο επεισόδιο</string>
+    <string name="history_kind_server">Πρόβλημα διακομιστή</string>
+    <string name="history_kind_signin">Σύνδεση</string>
+    <string name="history_kind_update">Ενημέρωση εφαρμογής</string>
+    <string name="history_kind_digest">Ημερήσια σύνοψη</string>
+    <string name="history_kind_weekly">Εβδομαδιαία ανασκόπηση</string>
+    <string name="history_kind_other">Ειδοποίηση</string>
+    <string name="history_health_title">Ιστορικό κατάστασης</string>
+    <string name="history_health_about">Διαθεσιμότητα και συμβάντα τις τελευταίες 7 ημέρες</string>
+    <string name="history_health_week">Τελευταίες 7 ημέρες</string>
+    <string name="history_health_today_strip">Σήμερα, ανά ώρα</string>
+    <string name="history_health_incidents">Συμβάντα</string>
+    <string name="history_health_no_incidents">Κανένα πρόβλημα τις τελευταίες 7 ημέρες.</string>
+    <string name="history_health_uptime">Διαθεσιμότητα %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Από %d έλεγχο</item>
+        <item quantity="other">Από %d ελέγχους</item>
+    </plurals>
+    <string name="history_health_empty_title">Δεν υπάρχουν πολλά ακόμα</string>
+    <string name="history_health_empty_text">Η κατάσταση του διακομιστή καταγράφεται σε κάθε έλεγχο στο παρασκήνιο. Ελάτε ξανά σε λίγες ώρες για εικόνα της ημέρας και σε μια εβδομάδα για το πλήρες γράφημα.</string>
+    <string name="history_health_ongoing">σε εξέλιξη</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Ο διακομιστής δεν είναι προσβάσιμος</string>
+    <string name="history_health_failed">Οι έλεγχοι κατάστασης απέτυχαν</string>
+    <string name="history_health_lasted">Διάρκεια %1$s</string>
+    <string name="history_health_for">Επί %1$s μέχρι στιγμής</string>
+    <string name="history_duration_minutes">%1$d λεπ.</string>
+    <string name="history_duration_hours">%1$d ώ. %2$d λεπ.</string>
+    <string name="history_duration_days">%1$d ημ. %2$d ώ.</string>
+    <string name="history_legend_good">Υγιής</string>
+    <string name="history_legend_warn">Κάποια προβλήματα</string>
+    <string name="history_legend_bad">Κυρίως εκτός λειτουργίας</string>
+    <string name="history_legend_none">Χωρίς δεδομένα</string>
+    <string name="history_day_chart">Διαθεσιμότητα ανά ημέρα: %1$s</string>
+</resources>

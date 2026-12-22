@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Brazil) -->
+<resources>
+    <string name="setupshare_row">Configurar outro celular</string>
+    <string name="setupshare_row_desc">Mostrar um QR code com este servidor e suas preferências</string>
+    <string name="setupshare_title">Configurar outro celular</string>
+    <string name="setupshare_scan">Escaneie com a câmera do outro celular. Ele abre o JellyGlance com este servidor e suas preferências; você ainda precisa fazer login lá.</string>
+    <string name="setupshare_no_secrets">Sua chave de API e seu login nunca fazem parte do código.</string>
+    <string name="setupshare_qr_desc">QR code para configurar outro celular</string>
+    <string name="setupshare_prefilled">Servidor e preferências do seu outro celular. Eles serão aplicados quando você continuar.</string>
+    <string name="setupshare_apply_title">Usar configurações de outro celular?</string>
+    <string name="setupshare_apply_text">Isso muda apenas suas preferências. O servidor e o login continuam como estão.</string>
+    <string name="setupshare_nothing">Suas preferências já são iguais às do outro celular.</string>
+    <string name="setupshare_apply">Usar</string>
+    <string name="backup_header">Backup das configurações</string>
+    <string name="backup_save">Fazer backup das configurações</string>
+    <string name="backup_save_desc">Salve suas preferências e o endereço do servidor em um arquivo. Sem chaves nem login.</string>
+    <string name="backup_restore">Restaurar configurações</string>
+    <string name="backup_restore_desc">Carregar preferências de um arquivo de backup</string>
+    <string name="backup_saved">Configurações salvas</string>
+    <string name="backup_save_failed">Não foi possível salvar o backup</string>
+    <string name="backup_bad_file">Este não é um backup de configurações do JellyGlance, ou é de uma versão mais recente.</string>
+    <string name="backup_restore_title">Restaurar configurações?</string>
+    <string name="backup_will_change">Isto vai mudar:</string>
+    <string name="backup_restored">Configurações restauradas</string>
+    <string name="backup_restore_action">Restaurar</string>
+    <string name="backup_switch_title">Trocar de servidor também?</string>
+    <string name="backup_switch_text">O backup é de %1$s, mas este celular usa %2$s. Trocar significa fazer login de novo.</string>
+    <string name="backup_switch_yes">Trocar servidor</string>
+    <string name="backup_switch_no">Manter este servidor</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema e cores</string>
+    <string name="backup_item_widgets">Aparência dos widgets</string>
+    <string name="backup_item_dashboard">Cards do painel</string>
+    <string name="backup_item_home">Layout da tela inicial</string>
+    <string name="backup_item_alerts">Alertas</string>
+    <string name="backup_item_quiet">Horário silencioso</string>
+    <string name="backup_item_digest">Resumo diário e semanal</string>
+</resources>

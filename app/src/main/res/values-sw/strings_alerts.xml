@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swahili -->
+<resources>
+    <string name="channel_alerts_name">Arifa za seva</string>
+    <string name="channel_alerts_description">Ukaguzi wa hali ulioshindwa, vipakuliwa vilivyokwama na matatizo yaliyo wazi</string>
+    <string name="channel_streams_name">Mitiririko mipya</string>
+    <string name="channel_streams_description">Mtu ameanza kucheza kwenye Jellyfin</string>
+    <string name="channel_requests_name">Maombi mapya</string>
+    <string name="channel_requests_description">Mtu ameomba filamu au mfululizo (Idhinisha / Kataa kutoka kwenye arifa)</string>
+    <string name="channel_updates_name">Masasisho ya programu</string>
+    <string name="channel_updates_description">Toleo jipya la JellyGlance Companion limetoka</string>
+    <string name="channel_transcodes_name">Ubadilishaji wa video</string>
+    <string name="channel_transcodes_description">Mtiririko umeanza kubadilisha video, jambo linaloongeza mzigo kwenye seva</string>
+    <string name="channel_episodes_name">Vipindi vipya</string>
+    <string name="channel_episodes_description">Kipindi kipya cha mfululizo unaofuatilia kiko tayari kutazamwa</string>
+    <string name="channel_digest_name">Muhtasari wa kila siku</string>
+    <string name="channel_digest_description">Muhtasari wa jioni wa uchezaji na mada mpya za siku</string>
+    <string name="channel_instant_name">Arifa za papo hapo</string>
+    <string name="channel_instant_description">Huonyeshwa wakati JellyGlance inadumisha muunganisho hai kwa arifa za papo hapo</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d zaidi</item>
+        <item quantity="other">+%d zaidi</item>
+    </plurals>
+    <string name="notif_error_fallback">hitilafu</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">Mtiririko %d unacheza</item>
+        <item quantity="other">Mitiririko %d inacheza</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s ameacha kutazama</string>
+    <string name="notif_stream_paused">Imesitishwa</string>
+    <string name="notif_stream_on_device">kwenye %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s kwenye %2$s</string>
+    <string name="notif_stream_follow_live">Fuatilia moja kwa moja</string>
+    <string name="notif_stream_message">Ujumbe</string>
+    <string name="notif_stream_message_to">Ujumbe kwa %1$s</string>
+    <string name="notif_stream_stop">Simamisha</string>
+    <string name="notif_stream_stop_failed">Imeshindwa kusimamisha %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Imeshindwa kumtumia %1$s ujumbe: %2$s</string>
+    <string name="notif_stream_stopping">Inasimamisha %1$s kwa %2$s</string>
+    <string name="notif_stream_message_sent">Ujumbe umetumwa kwa %1$s</string>
+
+    <string name="notif_follow_live">Unafuatilia moja kwa moja</string>
+    <string name="notif_follow_stop">Acha kufuatilia</string>
+
+    <string name="notif_request_series">Mfululizo</string>
+    <string name="notif_request_movie">Filamu</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">Ombi %d jipya</item>
+        <item quantity="other">Maombi %d mapya</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Idhinisha %d</item>
+        <item quantity="other">Idhinisha yote %d</item>
+    </plurals>
+    <string name="notif_request_by">Imeombwa na %1$s</string>
+    <string name="notif_request_someone">mtu fulani</string>
+    <string name="notif_request_approve">Idhinisha</string>
+    <string name="notif_request_decline">Kataa</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Ombi %d limeidhinishwa</item>
+        <item quantity="other">Maombi %d yameidhinishwa</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d yameidhinishwa, %2$d yameshindwa</string>
+    <string name="notif_request_approve_failed">Imeshindwa kuidhinisha: %1$s</string>
+    <string name="notif_request_approved">%1$s imeidhinishwa</string>
+    <string name="notif_request_declined">%1$s imekataliwa</string>
+    <string name="notif_request_approve_title_failed">Imeshindwa kuidhinisha %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Imeshindwa kukataa %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">Ombi %d liko tayari kutazamwa</item>
+        <item quantity="other">Maombi %d yako tayari kutazamwa</item>
+    </plurals>
+    <string name="notif_ready_status">Tayari kutazamwa</string>
+
+    <string name="notif_transcode_original">Asili</string>
+    <string name="notif_transcode_lower">ubora wa chini</string>
+    <string name="notif_transcode_why">Sababu: %1$s</string>
+    <string name="notif_transcode_hardware">Maunzi: %1$s</string>
+    <string name="notif_transcode_software">Ubadilishaji kwa programu (CPU)</string>
+    <string name="notif_transcode_4k">Ubadilishaji wa 4K</string>
+    <string name="notif_transcode_headline">Inabadilisha video</string>
+    <string name="notif_transcode_title_4k">Ubadilishaji wa 4K: %1$s</string>
+    <string name="notif_transcode_title">Inabadilisha: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">Saa %1$d dak %2$d</string>
+    <string name="notif_digest_minutes">Dak %1$d</string>
+    <string name="notif_digest_watched_by">Imetazamwa na %1$s</string>
+    <string name="notif_digest_watched">%1$s zimetazamwa</string>
+    <string name="notif_digest_most_watched">Iliyotazamwa zaidi: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Iliyotazamwa zaidi: %1$s (mara %2$d)</item>
+        <item quantity="other">Iliyotazamwa zaidi: %1$s (mara %2$d)</item>
+    </plurals>
+    <string name="notif_digest_new">Mpya: %1$s</string>
+    <string name="notif_digest_this_week">Wiki hii: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Wiki hii: %1$s · mtazamaji mkuu %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">Mara %d za kucheza</item>
+        <item quantity="other">Mara %d za kucheza</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">Mada %d mpya</item>
+        <item quantity="other">Mada %d mpya</item>
+    </plurals>
+    <string name="notif_digest_title">Leo: %1$s</string>
+    <string name="notif_digest_quiet">Siku tulivu</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">Mara %d za kucheza leo</item>
+        <item quantity="other">Mara %d za kucheza leo</item>
+    </plurals>
+    <string name="notif_digest_caption">Siku yako kwenye JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s zimetazamwa kwa jumla</string>
+    <string name="notif_week_top">Bora: %1$s</string>
+    <string name="notif_week_added">Zilizoongezwa: %1$s</string>
+    <string name="notif_week_busiest">Siku yenye shughuli nyingi: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">Mara %d za kucheza</item>
+        <item quantity="other">Mara %d za kucheza</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d mpya</item>
+        <item quantity="other">%d mpya</item>
+    </plurals>
+    <string name="notif_week_title">Wiki yako: %1$s</string>
+    <string name="notif_week_quiet">Wiki tulivu</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">Mara %d za kucheza wiki hii</item>
+        <item quantity="other">Mara %d za kucheza wiki hii</item>
+    </plurals>
+    <string name="notif_week_caption">Wiki yako kwenye JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">Kipindi %d kipya</item>
+        <item quantity="other">Vipindi %d vipya</item>
+    </plurals>
+    <string name="notif_episode_new">Kipindi kipya · %1$s</string>
+
+    <string name="notif_session_sign_in">Ingia</string>
+    <string name="notif_session_soon_title">Muda wako wa kuingia unaisha hivi karibuni</string>
+    <string name="notif_session_soon_text">Ingia tena ili arifa, wijeti na vitufe vya Idhinisha viendelee kufanya kazi.</string>
+    <string name="notif_session_soon_headline">Muda wa kuingia unaisha karibuni</string>
+    <string name="notif_session_ends_at">unaisha saa %1$s</string>
+    <string name="notif_session_soon_row_stop">Arifa, wijeti na vitufe vya Idhinisha vitaacha kufanya kazi muda ukiisha</string>
+    <string name="notif_session_soon_row_renew">Ingia tena sasa ili viendelee kufanya kazi</string>
+    <string name="notif_session_out_title">Umetolewa kwenye akaunti</string>
+    <string name="notif_session_out_text">Arifa, wijeti na vitufe vya Idhinisha vimesitishwa hadi uingie tena.</string>
+    <string name="notif_session_out_headline">Umetolewa</string>
+    <string name="notif_session_ended">kipindi chako kimeisha</string>
+    <string name="notif_session_out_row_paused">Arifa, wijeti na vitufe vya Idhinisha vimesitishwa</string>
+    <string name="notif_session_out_row_tap">Gusa Ingia ili uendelee ulipoishia</string>
+
+    <string name="notif_update_action">Sasisha</string>
+    <string name="notif_update_skip">Ruka toleo hili</string>
+    <string name="notif_update_title">Sasisho linapatikana</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · una %2$s</string>
+    <string name="notif_update_caption">Sasisho la JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: ukaguzi wa hali unashindwa</string>
+    <string name="notif_problems_offline">JellyGlance haipatikani</string>
+    <string name="notif_problems_open">Fungua dashibodi</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">Jambo %d linahitaji kushughulikiwa</item>
+        <item quantity="other">Mambo %d yanahitaji kushughulikiwa</item>
+    </plurals>
+    <string name="notif_problems_tap">Gusa ili kufungua dashibodi</string>
+    <string name="notif_problems_headline">Inahitaji kushughulikiwa</string>
+    <string name="notif_problems_caption">Kwenye seva yako ya JellyGlance</string>
+
+    <string name="notif_instant_title">Arifa za papo hapo zimewashwa</string>
+    <string name="notif_instant_text">Inafuatilia mitiririko na maombi mapya</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Idhinisha %d</item>
+        <item quantity="other">Idhinisha yote %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Idhinisha ombi %d linalosubiri</item>
+        <item quantity="other">Idhinisha maombi yote %d yanayosubiri</item>
+    </plurals>
+
+    <string name="widget_refresh">Onyesha upya</string>
+    <string name="widget_offline">Nje ya mtandao</string>
+    <string name="widget_healthy">Iko sawa</string>
+    <string name="widget_problem">Tatizo</string>
+    <string name="widget_streams">Mitiririko</string>
+    <string name="widget_downloads">Vipakuliwa</string>
+    <string name="widget_requests">Maombi</string>
+    <string name="widget_series">Mfululizo</string>
+    <string name="widget_movie">Filamu</string>
+
+    <string name="widget_cant_refresh">Haiwezi kuonyesha upya: %1$s</string>
+    <string name="widget_nothing_playing">Hakuna kinachocheza</string>
+
+    <string name="widget_now_playing">Inacheza sasa</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d moja kwa moja</item>
+        <item quantity="other">%d moja kwa moja</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Hakuna kinachocheza</string>
+    <string name="widget_nothing_is_playing_sub">Mitiririko huonekana hapa inapoanza</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d linasubiri</item>
+        <item quantity="other">%d yanasubiri</item>
+    </plurals>
+    <string name="widget_admins_only">Wasimamizi pekee</string>
+    <string name="widget_admins_only_sub">Ingia kama msimamizi wa JellyGlance ili kuidhinisha hapa</string>
+    <string name="widget_caught_up">Kila kitu kimeshughulikiwa</string>
+    <string name="widget_caught_up_sub">Hakuna maombi yanayosubiri</string>
+    <string name="widget_someone">Mtu fulani</string>
+    <string name="widget_approve">Idhinisha</string>
+    <string name="widget_decline">Kataa</string>
+    <string name="widget_the_request">ombi</string>
+
+    <string name="widget_load_title">Mzigo wa seva</string>
+    <string name="widget_load_idle">Haitumiki</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d inabadilishwa</item>
+        <item quantity="other">%d zinabadilishwa</item>
+    </plurals>
+    <string name="widget_load_all_direct">Yote moja kwa moja</string>
+    <string name="widget_load_mbps_out">Mbps zinazotoka</string>
+    <string name="widget_load_chart">Kipimo data katika saa sita zilizopita</string>
+    <string name="widget_load_transcode">Ubadilishaji</string>
+    <string name="widget_load_transcode_hw">Ubadilishaji · %1$d HW</string>
+    <string name="widget_load_direct">Moja kwa moja</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Zilizoongezwa hivi karibuni</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d leo</item>
+        <item quantity="other">%d leo</item>
+    </plurals>
+    <string name="widget_recent_empty">Bado hakuna kipya</string>
+    <string name="widget_recent_empty_sub">Mada mpya huonekana hapa</string>
+
+    <string name="widget_upcoming_title">Zinazokuja</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d wiki hii</item>
+        <item quantity="other">%d wiki hii</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Hakuna kilichoratibiwa</string>
+    <string name="widget_upcoming_empty_sub">Matoleo kutoka Sonarr na Radarr huonekana hapa</string>
+    <string name="widget_upcoming_downloaded">Imepakuliwa</string>
+    <string name="widget_today">Leo</string>
+    <string name="widget_today_at">Leo %1$s</string>
+    <string name="widget_tomorrow">Kesho</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d kimekwama</item>
+        <item quantity="other">%d vimekwama</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d kinaendelea</item>
+        <item quantity="other">%d vinaendelea</item>
+    </plurals>
+    <string name="widget_downloads_empty">Hakuna kinachopakuliwa</string>
+    <string name="widget_downloads_empty_sub">Vipakuliwa vinavyoendelea huonekana hapa</string>
+    <string name="widget_downloads_stalled_label">Kimekwama</string>
+
+    <string name="widget_preview_live">2 moja kwa moja</string>
+    <string name="widget_preview_transcoding">1 inabadilishwa</string>
+    <string name="widget_preview_today">3 leo</string>
+    <string name="widget_preview_this_week">4 wiki hii</string>
+    <string name="widget_preview_pending">2 yanasubiri</string>
+    <string name="widget_preview_active">2 vinaendelea</string>
+    <string name="widget_preview_movie_year">Filamu · 2024</string>
+    <string name="widget_preview_series_year">Mfululizo · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Filamu · 2024</string>
+    <string name="widget_preview_request_series">Kim · Mfululizo · 2022</string>
+    <string name="widget_preview_today_time">Leo 21:00</string>
+    <string name="widget_preview_friday">Ijm</string>
+    <string name="widget_preview_movie_release">Filamu inatoka</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Hifadhi</string>
+    <string name="widget_storage_description">Nafasi wazi ya diski na muda hadi ijae</string>
+    <string name="widget_storage_title">Hifadhi</string>
+    <string name="widget_storage_free_pct">%1$d%% wazi</string>
+    <string name="widget_storage_free_of">wazi kati ya %1$s</string>
+    <string name="widget_storage_empty">Bado hakuna takwimu za diski</string>
+    <string name="widget_storage_empty_sub">Zitaonekana baada ya ukaguzi ujao, kwa akaunti zilizoingia</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% wazi</string>
+    <string name="widget_preview_storage_of">wazi kati ya 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Nafasi ndogo ya diski</string>
+    <string name="settings_low_space_desc">Nafasi wazi ikishuka chini ya %1$d%%, au diski ikitarajiwa kujaa ndani ya mwezi mmoja</string>
+    <string name="storage_alert_title">%1$s tu wazi (%2$d%%)</string>
+    <string name="storage_alert_text">Kati ya jumla ya %1$s. Ni wakati wa kupata nafasi.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Itajaa baada ya takriban siku %d kwa kasi ya sasa</item>
+        <item quantity="other">Itajaa baada ya takriban siku %d kwa kasi ya sasa</item>
+    </plurals>
+    <string name="storage_alert_headline">Nafasi ya diski inaisha</string>
+    <string name="storage_alert_caption">Hifadhi</string>
+    <string name="storage_free_of">%1$s wazi kati ya %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Fungua wasifu wa %1$s</string>
+    <string name="profile_watching_now">Anatazama sasa</string>
+    <string name="profile_this_week">Wiki hii</string>
+    <string name="profile_devices">Vifaa</string>
+    <string name="profile_most_watched">Vilivyotazamwa zaidi</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Kutoka uchezaji wao wa mwisho</item>
+        <item quantity="other">Kutoka uchezaji wao %d wa mwisho</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Hamisha zote kwenye kalenda</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Hatua imechukuliwa</string>
+    <string name="history_kind_storage">Nafasi ndogo ya diski</string>
+</resources>

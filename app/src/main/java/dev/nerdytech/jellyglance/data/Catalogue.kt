@@ -1,13 +1,20 @@
 package dev.nerdytech.jellyglance.data
 
-enum class Category(val label: String, val color: Long) {
-    PLAYBACK("Playback", 0xFF7C5CE8),
-    LIBRARY("Library", 0xFF1597C6),
-    DOWNLOADS("Downloads", 0xFF3B7EE0),
-    REQUESTS("Requests", 0xFFC2549F),
-    CALENDAR("Calendar", 0xFFD9822F),
-    HEALTH("Health", 0xFF23A85E),
-    OPS("Ops", 0xFF5B7C9C),
+import android.content.Context
+import androidx.annotation.StringRes
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
+
+/** [label] is the English name; show [labelRes]. */
+enum class Category(val label: String, val color: Long, @StringRes val labelRes: Int) {
+    PLAYBACK("Playback", 0xFF7C5CE8, R.string.card_category_playback),
+    LIBRARY("Library", 0xFF1597C6, R.string.card_category_library),
+    DOWNLOADS("Downloads", 0xFF3B7EE0, R.string.card_category_downloads),
+    REQUESTS("Requests", 0xFFC2549F, R.string.card_category_requests),
+    CALENDAR("Calendar", 0xFFD9822F, R.string.card_category_calendar),
+    HEALTH("Health", 0xFF23A85E, R.string.card_category_health),
+    OPS("Ops", 0xFF5B7C9C, R.string.card_category_ops),
 }
 
 /**
@@ -24,7 +31,17 @@ data class WidgetDef(
     val main: List<String> = emptyList(),
     val noun: String = "items",
     val warnPositive: Boolean = false,
-)
+) {
+    /** Translated name, or 0 for brand names and custom routes (show [name] as is). */
+    @get:StringRes val nameRes: Int get() = Catalogue.nameRes(id)
+    @get:StringRes val tipRes: Int get() = Catalogue.tipRes(id)
+
+    fun displayName(ctx: Context): String = if (nameRes != 0) ctx.getString(nameRes) else name
+    fun displayTip(ctx: Context): String = if (tipRes != 0) ctx.getString(tipRes) else tip
+}
+
+@Composable fun WidgetDef.displayName(): String = if (nameRes != 0) stringResource(nameRes) else name
+@Composable fun WidgetDef.displayTip(): String = if (tipRes != 0) stringResource(tipRes) else tip
 
 object Catalogue {
     val all: List<WidgetDef> = listOf(
@@ -74,6 +91,80 @@ object Catalogue {
     )
 
     private val byId = all.associateBy { it.id }
+
+    @StringRes fun nameRes(id: String): Int = when (id) {
+        "nowplaying" -> R.string.card_nowplaying_name
+        "sessions" -> R.string.card_sessions_name
+        "viewers" -> R.string.card_viewers_name
+        "watch" -> R.string.card_watch_name
+        "activity" -> R.string.card_activity_name
+        "statistics" -> R.string.card_statistics_name
+        "users" -> R.string.card_users_name
+        "devices" -> R.string.card_devices_name
+        "catalog" -> R.string.card_catalog_name
+        "recent" -> R.string.card_recent_name
+        "libraries" -> R.string.card_libraries_name
+        "storage" -> R.string.card_storage_name
+        "downloads" -> R.string.card_downloads_name
+        "stalled" -> R.string.card_stalled_name
+        "stitched" -> R.string.card_stitched_name
+        "requests" -> R.string.card_requests_name
+        "issues" -> R.string.card_issues_name
+        "calendar" -> R.string.card_calendar_name
+        "today" -> R.string.card_today_name
+        "health" -> R.string.card_health_name
+        "digest" -> R.string.card_digest_name
+        "repair" -> R.string.card_repair_name
+        "invites" -> R.string.card_invites_name
+        "automation" -> R.string.card_automation_name
+        "webhooks" -> R.string.card_webhooks_name
+        "jobs" -> R.string.card_jobs_name
+        "jellyfinjobs" -> R.string.card_jellyfinjobs_name
+        "newsletter" -> R.string.card_newsletter_name
+        "backup" -> R.string.card_backup_name
+        "homepage" -> R.string.card_homepage_name
+        else -> 0
+    }
+
+    @StringRes fun tipRes(id: String): Int = when (id) {
+        "nowplaying" -> R.string.card_nowplaying_tip
+        "sessions" -> R.string.card_sessions_tip
+        "viewers" -> R.string.card_viewers_tip
+        "watch" -> R.string.card_watch_tip
+        "activity" -> R.string.card_activity_tip
+        "statistics" -> R.string.card_statistics_tip
+        "users" -> R.string.card_users_tip
+        "devices" -> R.string.card_devices_tip
+        "catalog" -> R.string.card_catalog_tip
+        "recent" -> R.string.card_recent_tip
+        "libraries" -> R.string.card_libraries_tip
+        "storage" -> R.string.card_storage_tip
+        "downloads" -> R.string.card_downloads_tip
+        "stalled" -> R.string.card_stalled_tip
+        "stitched" -> R.string.card_stitched_tip
+        "requests" -> R.string.card_requests_tip
+        "issues" -> R.string.card_issues_tip
+        "calendar" -> R.string.card_calendar_tip
+        "today" -> R.string.card_today_tip
+        "health" -> R.string.card_health_tip
+        "jellyfinstatus" -> R.string.card_jellyfinstatus_tip
+        "transcodes" -> R.string.card_transcodes_tip
+        "maintainerr" -> R.string.card_maintainerr_tip
+        "digest" -> R.string.card_digest_tip
+        "repair" -> R.string.card_repair_tip
+        "invites" -> R.string.card_invites_tip
+        "autobrr" -> R.string.card_autobrr_tip
+        "automation" -> R.string.card_automation_tip
+        "webhooks" -> R.string.card_webhooks_tip
+        "jobs" -> R.string.card_jobs_tip
+        "jellyfinjobs" -> R.string.card_jellyfinjobs_tip
+        "newsletter" -> R.string.card_newsletter_tip
+        "backup" -> R.string.card_backup_tip
+        "cleanuparr" -> R.string.card_cleanuparr_tip
+        "homepage" -> R.string.card_homepage_tip
+        "custom" -> R.string.card_custom_tip
+        else -> 0
+    }
     fun get(id: String): WidgetDef? = byId[id]
 
     /** A widget definition for an arbitrary route the user typed in. */

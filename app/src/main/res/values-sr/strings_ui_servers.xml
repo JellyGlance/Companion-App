@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serbian (Cyrillic) -->
+<resources>
+    <string name="servers_row">Сервери</string>
+    <string name="servers_row_summary_one">Само овај сервер. Додајте још један да бисте прелазили између њих</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d сачуван сервер</item>
+        <item quantity="few">%d сачувана сервера</item>
+        <item quantity="other">%d сачуваних сервера</item>
+    </plurals>
+    <string name="servers_title">Сервери</string>
+    <string name="servers_current">Тренутно у употреби</string>
+    <string name="servers_signed_in_as">Пријављени сте као %1$s</string>
+    <string name="servers_api_key">Повезано помоћу API кључа</string>
+    <string name="servers_add">Додај још један сервер</string>
+    <string name="servers_close">Затвори</string>
+    <string name="servers_cancel">Откажи</string>
+    <string name="servers_switch">Пребаци</string>
+    <string name="servers_switch_title">Пребацити на %1$s?</string>
+    <string name="servers_switch_text">Контролна табла, виџети и обавештења ће приказивати овај сервер. Његова пријава иде уз њега; ако је истекла, бићете замољени да се поново пријавите.</string>
+    <string name="servers_remove">Уклони</string>
+    <string name="servers_remove_named">Уклони %1$s</string>
+    <string name="servers_remove_title">Уклонити %1$s?</string>
+    <string name="servers_remove_text">Сачувана пријава се брише са овог телефона. Можете га поново додати у било ком тренутку.</string>
+</resources>

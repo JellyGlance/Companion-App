@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="channel_alerts_name">Ειδοποιήσεις διακομιστή</string>
+    <string name="channel_alerts_description">Αποτυχίες ελέγχων, κολλημένες λήψεις και ανοιχτά ζητήματα</string>
+    <string name="channel_streams_name">Νέες αναπαραγωγές</string>
+    <string name="channel_streams_description">Κάποιος ξεκίνησε αναπαραγωγή στο Jellyfin</string>
+    <string name="channel_requests_name">Νέα αιτήματα</string>
+    <string name="channel_requests_description">Κάποιος ζήτησε ταινία ή σειρά (Έγκριση / Απόρριψη από την ειδοποίηση)</string>
+    <string name="channel_updates_name">Ενημερώσεις εφαρμογής</string>
+    <string name="channel_updates_description">Κυκλοφόρησε νέα έκδοση του JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Διακωδικοποιήσεις</string>
+    <string name="channel_transcodes_description">Μια αναπαραγωγή άρχισε να μετατρέπει βίντεο, κάτι που επιβαρύνει τον διακομιστή</string>
+    <string name="channel_episodes_name">Νέα επεισόδια</string>
+    <string name="channel_episodes_description">Ένα νέο επεισόδιο σειράς που ακολουθείς είναι έτοιμο για προβολή</string>
+    <string name="channel_digest_name">Ημερήσια σύνοψη</string>
+    <string name="channel_digest_description">Βραδινή σύνοψη με τις αναπαραγωγές και τους νέους τίτλους της ημέρας</string>
+    <string name="channel_instant_name">Άμεσες ειδοποιήσεις</string>
+    <string name="channel_instant_description">Εμφανίζεται όσο το JellyGlance κρατά ανοιχτή ζωντανή σύνδεση για άμεσες ειδοποιήσεις</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d ακόμη</item>
+        <item quantity="other">+%d ακόμη</item>
+    </plurals>
+    <string name="notif_error_fallback">σφάλμα</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d αναπαραγωγή σε εξέλιξη</item>
+        <item quantity="other">%d αναπαραγωγές σε εξέλιξη</item>
+    </plurals>
+    <string name="notif_stream_stopped">Ο/Η %1$s σταμάτησε να βλέπει</string>
+    <string name="notif_stream_paused">Σε παύση</string>
+    <string name="notif_stream_on_device">σε %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s σε %2$s</string>
+    <string name="notif_stream_follow_live">Ζωντανή παρακολούθηση</string>
+    <string name="notif_stream_message">Μήνυμα</string>
+    <string name="notif_stream_message_to">Μήνυμα προς %1$s</string>
+    <string name="notif_stream_stop">Διακοπή</string>
+    <string name="notif_stream_stop_failed">Δεν ήταν δυνατή η διακοπή για %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Δεν ήταν δυνατή η αποστολή μηνύματος σε %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Διακοπή του %1$s για %2$s</string>
+    <string name="notif_stream_message_sent">Το μήνυμα στάλθηκε σε %1$s</string>
+
+    <string name="notif_follow_live">Ζωντανή παρακολούθηση</string>
+    <string name="notif_follow_stop">Διακοπή παρακολούθησης</string>
+
+    <string name="notif_request_series">Σειρά</string>
+    <string name="notif_request_movie">Ταινία</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d νέο αίτημα</item>
+        <item quantity="other">%d νέα αιτήματα</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Έγκριση %d</item>
+        <item quantity="other">Έγκριση και των %d</item>
+    </plurals>
+    <string name="notif_request_by">Αίτημα από %1$s</string>
+    <string name="notif_request_someone">κάποιον</string>
+    <string name="notif_request_approve">Έγκριση</string>
+    <string name="notif_request_decline">Απόρριψη</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Εγκρίθηκε %d αίτημα</item>
+        <item quantity="other">Εγκρίθηκαν %d αιτήματα</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Εγκρίθηκαν %1$d, απέτυχαν %2$d</string>
+    <string name="notif_request_approve_failed">Δεν ήταν δυνατή η έγκριση: %1$s</string>
+    <string name="notif_request_approved">Εγκρίθηκε: %1$s</string>
+    <string name="notif_request_declined">Απορρίφθηκε: %1$s</string>
+    <string name="notif_request_approve_title_failed">Δεν ήταν δυνατή η έγκριση του %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Δεν ήταν δυνατή η απόρριψη του %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d αίτημα είναι έτοιμο για προβολή</item>
+        <item quantity="other">%d αιτήματα είναι έτοιμα για προβολή</item>
+    </plurals>
+    <string name="notif_ready_status">Έτοιμο για προβολή</string>
+
+    <string name="notif_transcode_original">Αρχικό</string>
+    <string name="notif_transcode_lower">χαμηλότερη ποιότητα</string>
+    <string name="notif_transcode_why">Αιτία: %1$s</string>
+    <string name="notif_transcode_hardware">Υλικό: %1$s</string>
+    <string name="notif_transcode_software">Διακωδικοποίηση λογισμικού (CPU)</string>
+    <string name="notif_transcode_4k">Διακωδικοποίηση 4K</string>
+    <string name="notif_transcode_headline">Διακωδικοποίηση</string>
+    <string name="notif_transcode_title_4k">Διακωδικοποίηση 4K: %1$s</string>
+    <string name="notif_transcode_title">Διακωδικοποίηση: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d ώ %2$d λ</string>
+    <string name="notif_digest_minutes">%1$d λ</string>
+    <string name="notif_digest_watched_by">Το είδε: %1$s</string>
+    <string name="notif_digest_watched">%1$s προβολής</string>
+    <string name="notif_digest_most_watched">Πιο δημοφιλές: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Πιο δημοφιλές: %1$s (%2$d αναπαραγωγή)</item>
+        <item quantity="other">Πιο δημοφιλές: %1$s (%2$d αναπαραγωγές)</item>
+    </plurals>
+    <string name="notif_digest_new">Νέο: %1$s</string>
+    <string name="notif_digest_this_week">Αυτή την εβδομάδα: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Αυτή την εβδομάδα: %1$s · κορυφαίος θεατής %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d αναπαραγωγή</item>
+        <item quantity="other">%d αναπαραγωγές</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d νέος τίτλος</item>
+        <item quantity="other">%d νέοι τίτλοι</item>
+    </plurals>
+    <string name="notif_digest_title">Σήμερα: %1$s</string>
+    <string name="notif_digest_quiet">Μια ήσυχη μέρα</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d αναπαραγωγή σήμερα</item>
+        <item quantity="other">%d αναπαραγωγές σήμερα</item>
+    </plurals>
+    <string name="notif_digest_caption">Η μέρα σου στο JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s προβολής συνολικά</string>
+    <string name="notif_week_top">Κορυφαίο: %1$s</string>
+    <string name="notif_week_added">Προστέθηκαν: %1$s</string>
+    <string name="notif_week_busiest">Πιο πολυάσχολη μέρα: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d αναπαραγωγή</item>
+        <item quantity="other">%d αναπαραγωγές</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d νέο</item>
+        <item quantity="other">%d νέα</item>
+    </plurals>
+    <string name="notif_week_title">Η εβδομάδα σου: %1$s</string>
+    <string name="notif_week_quiet">Μια ήσυχη εβδομάδα</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d αναπαραγωγή αυτή την εβδομάδα</item>
+        <item quantity="other">%d αναπαραγωγές αυτή την εβδομάδα</item>
+    </plurals>
+    <string name="notif_week_caption">Η εβδομάδα σου στο JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d νέο επεισόδιο</item>
+        <item quantity="other">%d νέα επεισόδια</item>
+    </plurals>
+    <string name="notif_episode_new">Νέο επεισόδιο · %1$s</string>
+
+    <string name="notif_session_sign_in">Σύνδεση</string>
+    <string name="notif_session_soon_title">Η σύνδεσή σου λήγει σύντομα</string>
+    <string name="notif_session_soon_text">Συνδέσου ξανά για να συνεχίσουν να λειτουργούν οι ειδοποιήσεις, τα widget και τα κουμπιά Έγκρισης.</string>
+    <string name="notif_session_soon_headline">Η σύνδεση λήγει σύντομα</string>
+    <string name="notif_session_ends_at">λήγει στις %1$s</string>
+    <string name="notif_session_soon_row_stop">Οι ειδοποιήσεις, τα widget και τα κουμπιά Έγκρισης σταματούν όταν λήξει</string>
+    <string name="notif_session_soon_row_renew">Συνδέσου ξανά τώρα για να συνεχίσουν να λειτουργούν</string>
+    <string name="notif_session_out_title">Αποσυνδέθηκες</string>
+    <string name="notif_session_out_text">Οι ειδοποιήσεις, τα widget και τα κουμπιά Έγκρισης είναι σε παύση μέχρι να συνδεθείς ξανά.</string>
+    <string name="notif_session_out_headline">Αποσυνδέθηκες</string>
+    <string name="notif_session_ended">η συνεδρία σου έληξε</string>
+    <string name="notif_session_out_row_paused">Οι ειδοποιήσεις, τα widget και τα κουμπιά Έγκρισης είναι σε παύση</string>
+    <string name="notif_session_out_row_tap">Πάτησε Σύνδεση για να συνεχίσεις από εκεί που σταμάτησες</string>
+
+    <string name="notif_update_action">Ενημέρωση</string>
+    <string name="notif_update_skip">Παράλειψη αυτής της έκδοσης</string>
+    <string name="notif_update_title">Διαθέσιμη ενημέρωση</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · έχεις την %2$s</string>
+    <string name="notif_update_caption">Ενημέρωση JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: ο έλεγχος υγείας αποτυγχάνει</string>
+    <string name="notif_problems_offline">Το JellyGlance δεν είναι προσβάσιμο</string>
+    <string name="notif_problems_open">Άνοιγμα πίνακα</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d θέμα χρειάζεται προσοχή</item>
+        <item quantity="other">%d θέματα χρειάζονται προσοχή</item>
+    </plurals>
+    <string name="notif_problems_tap">Πάτησε για να ανοίξεις τον πίνακα</string>
+    <string name="notif_problems_headline">Χρειάζεται προσοχή</string>
+    <string name="notif_problems_caption">Στον διακομιστή σου JellyGlance</string>
+
+    <string name="notif_instant_title">Οι άμεσες ειδοποιήσεις είναι ενεργές</string>
+    <string name="notif_instant_text">Παρακολούθηση για νέες αναπαραγωγές και αιτήματα</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Έγκριση %d</item>
+        <item quantity="other">Έγκριση και των %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Έγκριση %d εκκρεμούς αιτήματος</item>
+        <item quantity="other">Έγκριση και των %d εκκρεμών αιτημάτων</item>
+    </plurals>
+
+    <string name="widget_refresh">Ανανέωση</string>
+    <string name="widget_offline">Εκτός σύνδεσης</string>
+    <string name="widget_healthy">Εντάξει</string>
+    <string name="widget_problem">Πρόβλημα</string>
+    <string name="widget_streams">Αναπαραγωγές</string>
+    <string name="widget_downloads">Λήψεις</string>
+    <string name="widget_requests">Αιτήματα</string>
+    <string name="widget_series">Σειρά</string>
+    <string name="widget_movie">Ταινία</string>
+
+    <string name="widget_cant_refresh">Αδυναμία ανανέωσης: %1$s</string>
+    <string name="widget_nothing_playing">Δεν παίζει τίποτα</string>
+
+    <string name="widget_now_playing">Παίζει τώρα</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d ζωντανά</item>
+        <item quantity="other">%d ζωντανά</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Δεν παίζει τίποτα αυτή τη στιγμή</string>
+    <string name="widget_nothing_is_playing_sub">Οι αναπαραγωγές εμφανίζονται εδώ μόλις ξεκινήσουν</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d σε εκκρεμότητα</item>
+        <item quantity="other">%d σε εκκρεμότητα</item>
+    </plurals>
+    <string name="widget_admins_only">Μόνο για διαχειριστές</string>
+    <string name="widget_admins_only_sub">Συνδέσου ως διαχειριστής του JellyGlance για να εγκρίνεις εδώ</string>
+    <string name="widget_caught_up">Όλα ενημερωμένα</string>
+    <string name="widget_caught_up_sub">Κανένα αίτημα σε αναμονή</string>
+    <string name="widget_someone">Κάποιος</string>
+    <string name="widget_approve">Έγκριση</string>
+    <string name="widget_decline">Απόρριψη</string>
+    <string name="widget_the_request">το αίτημα</string>
+
+    <string name="widget_load_title">Φόρτος διακομιστή</string>
+    <string name="widget_load_idle">Αδρανής</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d σε διακωδικοποίηση</item>
+        <item quantity="other">%d σε διακωδικοποίηση</item>
+    </plurals>
+    <string name="widget_load_all_direct">Όλα απευθείας</string>
+    <string name="widget_load_mbps_out">Mbps εξερχόμενα</string>
+    <string name="widget_load_chart">Εύρος ζώνης τις τελευταίες έξι ώρες</string>
+    <string name="widget_load_transcode">Διακωδικοποίηση</string>
+    <string name="widget_load_transcode_hw">Διακωδικοποίηση · %1$d HW</string>
+    <string name="widget_load_direct">Απευθείας</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Προστέθηκαν πρόσφατα</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d σήμερα</item>
+        <item quantity="other">%d σήμερα</item>
+    </plurals>
+    <string name="widget_recent_empty">Τίποτα νέο ακόμη</string>
+    <string name="widget_recent_empty_sub">Οι νέοι τίτλοι εμφανίζονται εδώ</string>
+
+    <string name="widget_upcoming_title">Προσεχώς</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d αυτή την εβδομάδα</item>
+        <item quantity="other">%d αυτή την εβδομάδα</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Τίποτα προγραμματισμένο</string>
+    <string name="widget_upcoming_empty_sub">Οι κυκλοφορίες από Sonarr και Radarr εμφανίζονται εδώ</string>
+    <string name="widget_upcoming_downloaded">Έγινε λήψη</string>
+    <string name="widget_today">Σήμερα</string>
+    <string name="widget_today_at">Σήμερα %1$s</string>
+    <string name="widget_tomorrow">Αύριο</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d κολλημένη</item>
+        <item quantity="other">%d κολλημένες</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d ενεργή</item>
+        <item quantity="other">%d ενεργές</item>
+    </plurals>
+    <string name="widget_downloads_empty">Καμία λήψη</string>
+    <string name="widget_downloads_empty_sub">Οι ενεργές λήψεις εμφανίζονται εδώ</string>
+    <string name="widget_downloads_stalled_label">Κολλημένη</string>
+
+    <string name="widget_preview_live">2 ζωντανά</string>
+    <string name="widget_preview_transcoding">1 σε διακωδικοποίηση</string>
+    <string name="widget_preview_today">3 σήμερα</string>
+    <string name="widget_preview_this_week">4 αυτή την εβδομάδα</string>
+    <string name="widget_preview_pending">2 σε εκκρεμότητα</string>
+    <string name="widget_preview_active">2 ενεργές</string>
+    <string name="widget_preview_movie_year">Ταινία · 2024</string>
+    <string name="widget_preview_series_year">Σειρά · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Ταινία · 2024</string>
+    <string name="widget_preview_request_series">Kim · Σειρά · 2022</string>
+    <string name="widget_preview_today_time">Σήμερα 21:00</string>
+    <string name="widget_preview_friday">Παρ</string>
+    <string name="widget_preview_movie_release">Κυκλοφορία ταινίας</string>
+</resources>

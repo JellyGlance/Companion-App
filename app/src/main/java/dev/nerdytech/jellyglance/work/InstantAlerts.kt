@@ -68,8 +68,8 @@ class InstantAlerts : Service() {
 
     private fun notification() = NotificationCompat.Builder(this, JellyGlanceApp.CHANNEL_INSTANT)
         .setSmallIcon(R.drawable.ic_stat_jelly).setColor(0xFF8B5CF8.toInt())
-        .setContentTitle("Instant alerts are on")
-        .setContentText("Watching for new streams and requests")
+        .setContentTitle(getString(R.string.notif_instant_title))
+        .setContentText(getString(R.string.notif_instant_text))
         .setOngoing(true).setShowWhen(false)
         .setPriority(NotificationCompat.PRIORITY_MIN)
         .setContentIntent(

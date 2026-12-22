@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Alert history (every notification the app has posted) and server health history. -->
+<resources>
+    <string name="history_back">Back</string>
+    <string name="history_cancel">Cancel</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+
+    <!-- Alert history -->
+    <string name="history_alerts_title">Alert history</string>
+    <string name="history_alerts_about">Every notification the app has sent</string>
+    <string name="history_clear">Clear</string>
+    <string name="history_clear_title">Clear alert history?</string>
+    <string name="history_clear_text">This removes every entry from the list. Notifications still in the shade aren\'t touched.</string>
+    <string name="history_alerts_empty_title">No alerts yet</string>
+    <string name="history_alerts_empty_text">Notifications the app sends will be listed here, newest first, so you can look back at anything you swiped away.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d alert</item>
+        <item quantity="other">%d alerts</item>
+    </plurals>
+    <string name="history_kind_stream">Stream started</string>
+    <string name="history_kind_stream_ended">Stream ended</string>
+    <string name="history_kind_transcode">Transcode</string>
+    <string name="history_kind_request">New request</string>
+    <string name="history_kind_ready">Ready to watch</string>
+    <string name="history_kind_episode">New episode</string>
+    <string name="history_kind_server">Server problem</string>
+    <string name="history_kind_signin">Sign-in</string>
+    <string name="history_kind_update">App update</string>
+    <string name="history_kind_digest">Daily digest</string>
+    <string name="history_kind_weekly">Weekly recap</string>
+    <string name="history_kind_other">Alert</string>
+
+    <!-- Health history -->
+    <string name="history_health_title">Health history</string>
+    <string name="history_health_about">Uptime and incidents over the last 7 days</string>
+    <string name="history_health_week">Last 7 days</string>
+    <string name="history_health_today_strip">Today, hour by hour</string>
+    <string name="history_health_incidents">Incidents</string>
+    <string name="history_health_no_incidents">No problems in the last 7 days.</string>
+    <string name="history_health_uptime">%1$s uptime</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">From %d check</item>
+        <item quantity="other">From %d checks</item>
+    </plurals>
+    <string name="history_health_empty_title">Not much to show yet</string>
+    <string name="history_health_empty_text">Server health is recorded with each background check. Come back in a few hours for a picture of the day, and in a week for the full chart.</string>
+    <string name="history_health_ongoing">ongoing</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server unreachable</string>
+    <string name="history_health_failed">Health checks failed</string>
+    <string name="history_health_lasted">Lasted %1$s</string>
+    <string name="history_health_for">For %1$s so far</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">Healthy</string>
+    <string name="history_legend_warn">Some problems</string>
+    <string name="history_legend_bad">Mostly down</string>
+    <string name="history_legend_none">No data</string>
+    <string name="history_day_chart">Uptime per day: %1$s</string>
+</resources>

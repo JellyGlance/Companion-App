@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German -->
+<resources>
+    <string name="setupshare_row">Anderes Handy einrichten</string>
+    <string name="setupshare_row_desc">QR-Code mit diesem Server und deinen Einstellungen anzeigen</string>
+    <string name="setupshare_title">Anderes Handy einrichten</string>
+    <string name="setupshare_scan">Scanne ihn mit der Kamera des anderen Handys. JellyGlance öffnet sich mit diesem Server und deinen Einstellungen; anmelden musst du dich dort trotzdem.</string>
+    <string name="setupshare_no_secrets">Dein API-Schlüssel und deine Anmeldung sind nie im Code enthalten.</string>
+    <string name="setupshare_qr_desc">QR-Code zum Einrichten eines anderen Handys</string>
+    <string name="setupshare_prefilled">Server und Einstellungen von deinem anderen Handy. Sie werden beim Fortfahren übernommen.</string>
+    <string name="setupshare_apply_title">Einstellungen vom anderen Handy übernehmen?</string>
+    <string name="setupshare_apply_text">Nur deine Einstellungen werden geändert. Server und Anmeldung bleiben, wie sie sind.</string>
+    <string name="setupshare_nothing">Deine Einstellungen entsprechen bereits denen des anderen Handys.</string>
+    <string name="setupshare_apply">Übernehmen</string>
+    <string name="backup_header">Einstellungssicherung</string>
+    <string name="backup_save">Einstellungen sichern</string>
+    <string name="backup_save_desc">Einstellungen und Serveradresse in einer Datei speichern. Ohne Schlüssel und Anmeldung.</string>
+    <string name="backup_restore">Einstellungen wiederherstellen</string>
+    <string name="backup_restore_desc">Einstellungen aus einer Sicherungsdatei laden</string>
+    <string name="backup_saved">Einstellungen gespeichert</string>
+    <string name="backup_save_failed">Sicherung konnte nicht gespeichert werden</string>
+    <string name="backup_bad_file">Das ist keine JellyGlance-Einstellungssicherung, oder sie stammt aus einer neueren Version.</string>
+    <string name="backup_restore_title">Einstellungen wiederherstellen?</string>
+    <string name="backup_will_change">Folgendes wird geändert:</string>
+    <string name="backup_restored">Einstellungen wiederhergestellt</string>
+    <string name="backup_restore_action">Wiederherstellen</string>
+    <string name="backup_switch_title">Auch den Server wechseln?</string>
+    <string name="backup_switch_text">Die Sicherung gehört zu %1$s, dieses Handy nutzt aber %2$s. Beim Wechseln musst du dich neu anmelden.</string>
+    <string name="backup_switch_yes">Server wechseln</string>
+    <string name="backup_switch_no">Diesen Server behalten</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Design und Farben</string>
+    <string name="backup_item_widgets">Widget-Aussehen</string>
+    <string name="backup_item_dashboard">Dashboard-Karten</string>
+    <string name="backup_item_home">Startseiten-Layout</string>
+    <string name="backup_item_alerts">Warnungen</string>
+    <string name="backup_item_quiet">Ruhezeiten</string>
+    <string name="backup_item_digest">Übersicht und Wochenrückblick</string>
+</resources>

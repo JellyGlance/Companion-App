@@ -1,5 +1,8 @@
 package dev.nerdytech.jellyglance.ui.theme
 
+import androidx.annotation.StringRes
+import dev.nerdytech.jellyglance.R
+
 /**
  * JellyGlance's own theme presets (apps/web/src/lib/theme.js in the JellyGlance server), so the
  * app can match whatever the web dashboard uses.
@@ -7,7 +10,17 @@ package dev.nerdytech.jellyglance.ui.theme
 data class ThemePreset(val name: String, val group: String, val primary: Long, val secondary: Long, val background: Long, val surface: Long)
 
 object ThemePresets {
+    /** Group ids (English, matched in logic); show [groupRes]. Preset names are brand-like and stay as they are. */
     val groups = listOf("Signature", "Cool", "Warm", "Neon", "Classic")
+
+    @StringRes fun groupRes(group: String): Int = when (group) {
+        "Signature" -> R.string.theme_group_signature
+        "Cool" -> R.string.theme_group_cool
+        "Warm" -> R.string.theme_group_warm
+        "Neon" -> R.string.theme_group_neon
+        "Classic" -> R.string.theme_group_classic
+        else -> R.string.theme_group_custom
+    }
 
     val all = listOf(
         ThemePreset("JellyGlance", "Signature", 0xFF9B6AC8, 0xFF4AA8BC, 0xFF0B0D12, 0xFF131820),

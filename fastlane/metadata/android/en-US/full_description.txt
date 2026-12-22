@@ -1,0 +1,32 @@
+JellyGlance Companion is the official Android app for JellyGlance, the dashboard for Jellyfin media servers. See who's watching what, handle requests, follow your server's health and get alerts, from your phone or home screen.
+
+<b>Streams</b>
+• Every stream with poster, viewer, device and progress
+• Pause, seek, send an on-screen message or stop a stream
+• Tap a viewer for their profile: what they're watching, their devices and favourites
+
+<b>Requests</b>
+• Discover and search, request movies and seasons
+• Approve or decline from the app, a notification or a home-screen widget, one at a time or all at once
+
+<b>Activity and statistics</b>
+• Play history, recap, taste map, library health and more
+• An activity calendar, this week against last week, and the episodes missing from your series
+
+<b>Alerts</b>
+• Server problems, new streams, new requests, transcodes, low disk space, new episodes of the shows you follow
+• A daily digest and a weekly recap, quiet hours, and instant alerts within seconds
+• An alert history of everything that came in
+
+<b>Widgets</b>
+• At a glance, Now playing, Pending requests, Server health, Server load, Recently added, Upcoming, Downloads, Tonight and Storage
+• Dark, light or Material You styles
+
+<b>Built for admins and families</b>
+• Admin tools: tasks, downloads, webhooks, integrations, backups, invites, Jellyfin scheduled tasks and more
+• Several servers with a quick switcher, and a QR code to set up another phone
+• Read-only mode for handing the phone to someone else, and an app lock
+• Keeps showing the last data when the server can't be reached
+• In 54 languages, with all 55 JellyGlance themes or your web theme
+
+JellyGlance Companion needs a JellyGlance server. It is open source under the MIT licence.

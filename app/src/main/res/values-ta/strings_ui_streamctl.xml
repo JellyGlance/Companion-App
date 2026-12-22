@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tamil -->
+<resources>
+    <string name="streamctl_pause">இடைநிறுத்து</string>
+    <string name="streamctl_resume">தொடர்</string>
+    <string name="streamctl_back_30">30 விநாடிகள் பின்னால்</string>
+    <string name="streamctl_forward_30">30 விநாடிகள் முன்னால்</string>
+    <string name="streamctl_seek">இயக்க நிலை</string>
+    <string name="streamctl_command_failed">பிளேயர் அந்தக் கட்டளையை ஏற்கவில்லை</string>
+    <string name="streamctl_more">மேலும் விருப்பங்கள்</string>
+    <string name="streamctl_message_all">அனைவருக்கும் செய்தி</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d ஸ்ட்ரீம்</item>
+        <item quantity="other">%1$d ஸ்ட்ரீம்கள்</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device}, {time} ஆகியவை ஒவ்வொரு ஸ்ட்ரீமுக்கும் தானாக நிரப்பப்படும்.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d பிளேயரால் செய்திகளைக் காட்ட முடியாது, அது தவிர்க்கப்படும்.</item>
+        <item quantity="other">%1$d பிளேயர்களால் செய்திகளைக் காட்ட முடியாது, அவை தவிர்க்கப்படும்.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d ஸ்ட்ரீமுக்கு அனுப்பப்பட்டது</item>
+        <item quantity="other">%1$d ஸ்ட்ரீம்களுக்கு அனுப்பப்பட்டது</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d-க்கு அனுப்பப்பட்டது · %2$d ஸ்ட்ரீமுக்குக் கிடைக்கவில்லை</item>
+        <item quantity="other">%1$d-க்கு அனுப்பப்பட்டது · %2$d ஸ்ட்ரீம்களுக்குக் கிடைக்கவில்லை</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">செய்தியை அனுப்ப முடியவில்லை: %1$s</string>
+    <string name="streamctl_stop_all">எல்லா ஸ்ட்ரீம்களையும் நிறுத்து</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">பார்ப்பவருக்கு %1$d ஸ்ட்ரீம் நிறுத்தப்படும்.</item>
+        <item quantity="other">பார்க்கும் அனைவருக்கும் %1$d ஸ்ட்ரீம்களும் நிறுத்தப்படும்.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d ஸ்ட்ரீமை நிறுத்து</item>
+        <item quantity="other">%1$d ஸ்ட்ரீம்களை நிறுத்து</item>
+    </plurals>
+    <string name="streamctl_unlock_title">நீங்கள்தான் என உறுதிசெய்யவும்</string>
+    <string name="streamctl_unlock_subtitle">எல்லா ஸ்ட்ரீம்களையும் நிறுத்த அன்லாக் செய்யவும்</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d ஸ்ட்ரீம் நிறுத்தப்பட்டது</item>
+        <item quantity="other">%1$d ஸ்ட்ரீம்கள் நிறுத்தப்பட்டன</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d நிறுத்தப்பட்டது · %2$d ஸ்ட்ரீமை நிறுத்த முடியவில்லை</item>
+        <item quantity="other">%1$d நிறுத்தப்பட்டன · %2$d ஸ்ட்ரீம்களை நிறுத்த முடியவில்லை</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">ஸ்ட்ரீம்களை நிறுத்த முடியவில்லை: %1$s</string>
+</resources>

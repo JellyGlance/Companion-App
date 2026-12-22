@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filipino (Tagalog) -->
+<resources>
+    <string name="history_back">Bumalik</string>
+    <string name="history_cancel">Kanselahin</string>
+    <string name="history_today">Ngayong araw</string>
+    <string name="history_yesterday">Kahapon</string>
+    <string name="history_alerts_title">History ng alerto</string>
+    <string name="history_alerts_about">Bawat notification na naipadala ng app</string>
+    <string name="history_clear">I-clear</string>
+    <string name="history_clear_title">I-clear ang history ng alerto?</string>
+    <string name="history_clear_text">Aalisin nito ang bawat entry sa listahan. Hindi gagalawin ang mga notification na nasa shade pa.</string>
+    <string name="history_alerts_empty_title">Wala pang alerto</string>
+    <string name="history_alerts_empty_text">Ililista rito ang mga notification ng app, pinakabago muna, para mabalikan mo ang anumang na-swipe mo.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d alerto</item>
+        <item quantity="other">%d alerto</item>
+    </plurals>
+    <string name="history_kind_stream">Nagsimula ang stream</string>
+    <string name="history_kind_stream_ended">Natapos ang stream</string>
+    <string name="history_kind_transcode">Transcode</string>
+    <string name="history_kind_request">Bagong request</string>
+    <string name="history_kind_ready">Handa nang panoorin</string>
+    <string name="history_kind_episode">Bagong episode</string>
+    <string name="history_kind_server">Problema sa server</string>
+    <string name="history_kind_signin">Pag-sign in</string>
+    <string name="history_kind_update">Update ng app</string>
+    <string name="history_kind_digest">Araw-araw na buod</string>
+    <string name="history_kind_weekly">Lingguhang recap</string>
+    <string name="history_kind_other">Alerto</string>
+    <string name="history_health_title">History ng kalusugan</string>
+    <string name="history_health_about">Uptime at mga insidente sa nakaraang 7 araw</string>
+    <string name="history_health_week">Nakaraang 7 araw</string>
+    <string name="history_health_today_strip">Ngayong araw, bawat oras</string>
+    <string name="history_health_incidents">Mga insidente</string>
+    <string name="history_health_no_incidents">Walang problema sa nakaraang 7 araw.</string>
+    <string name="history_health_uptime">%1$s uptime</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Mula sa %d check</item>
+        <item quantity="other">Mula sa %d check</item>
+    </plurals>
+    <string name="history_health_empty_title">Kaunti pa lang ang maipapakita</string>
+    <string name="history_health_empty_text">Nire-record ang kalusugan ng server sa bawat background check. Bumalik pagkalipas ng ilang oras para sa larawan ng araw, at pagkalipas ng isang linggo para sa buong chart.</string>
+    <string name="history_health_ongoing">nagpapatuloy</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Hindi maabot ang server</string>
+    <string name="history_health_failed">Pumalya ang mga health check</string>
+    <string name="history_health_lasted">Tumagal nang %1$s</string>
+    <string name="history_health_for">%1$s na sa ngayon</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">Maayos</string>
+    <string name="history_legend_warn">May ilang problema</string>
+    <string name="history_legend_bad">Kadalasang down</string>
+    <string name="history_legend_none">Walang data</string>
+    <string name="history_day_chart">Uptime bawat araw: %1$s</string>
+</resources>

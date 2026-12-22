@@ -1,0 +1,1 @@
+Jellyfin kišenėje: srautai, užklausos, statistika, įspėjimai ir valdikliai.

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bulgarian -->
+<resources>
+    <string name="streamctl_pause">Пауза</string>
+    <string name="streamctl_resume">Продължи</string>
+    <string name="streamctl_back_30">30 секунди назад</string>
+    <string name="streamctl_forward_30">30 секунди напред</string>
+    <string name="streamctl_seek">Позиция на възпроизвеждане</string>
+    <string name="streamctl_command_failed">Плейърът не прие командата</string>
+    <string name="streamctl_more">Още опции</string>
+    <string name="streamctl_message_all">Съобщение до всички</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d поток</item>
+        <item quantity="other">%1$d потока</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} и {time} се попълват за всеки поток.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d плейър не може да показва съобщения и ще бъде пропуснат.</item>
+        <item quantity="other">%1$d плейъра не могат да показват съобщения и ще бъдат пропуснати.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Изпратено до %1$d поток</item>
+        <item quantity="other">Изпратено до %1$d потока</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Изпратено до %1$d · %2$d поток не го получи</item>
+        <item quantity="other">Изпратено до %1$d · %2$d потока не го получиха</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Съобщението не можа да бъде изпратено: %1$s</string>
+    <string name="streamctl_stop_all">Спиране на всички потоци</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Това спира %1$d поток за човека, който го гледа.</item>
+        <item quantity="other">Това спира всички %1$d потока за всички зрители.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Спри %1$d поток</item>
+        <item quantity="other">Спри %1$d потока</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Потвърдете, че сте вие</string>
+    <string name="streamctl_unlock_subtitle">Отключете, за да спрете всички потоци</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Спрян е %1$d поток</item>
+        <item quantity="other">Спрени са %1$d потока</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Спрени %1$d · %2$d поток не можа да бъде спрян</item>
+        <item quantity="other">Спрени %1$d · %2$d потока не можаха да бъдат спрени</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Потоците не можаха да бъдат спрени: %1$s</string>
+</resources>

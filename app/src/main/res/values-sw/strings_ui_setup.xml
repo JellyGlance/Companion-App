@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swahili -->
+<resources>
+    <string name="setupshare_row">Weka simu nyingine</string>
+    <string name="setupshare_row_desc">Onyesha msimbo wa QR wenye seva hii na mapendeleo yako</string>
+    <string name="setupshare_title">Weka simu nyingine</string>
+    <string name="setupshare_scan">Changanua kwa kamera ya simu nyingine. Inafungua JellyGlance ikiwa na seva hii na mapendeleo yako; bado utaingia kwenye simu hiyo.</string>
+    <string name="setupshare_no_secrets">Ufunguo wako wa API na kuingia kwako havijumuishwi kamwe kwenye msimbo.</string>
+    <string name="setupshare_qr_desc">Msimbo wa QR wa kuweka simu nyingine</string>
+    <string name="setupshare_prefilled">Seva na mapendeleo kutoka simu yako nyingine. Yatatumika utakapoendelea.</string>
+    <string name="setupshare_apply_title">Ungependa kutumia mipangilio ya simu nyingine?</string>
+    <string name="setupshare_apply_text">Hii inabadilisha mapendeleo yako tu. Seva na kuingia kwako vinabaki vilivyo.</string>
+    <string name="setupshare_nothing">Mapendeleo yako tayari yanalingana na simu nyingine.</string>
+    <string name="setupshare_apply">Yatumie</string>
+    <string name="backup_header">Hifadhi rudufu ya mipangilio</string>
+    <string name="backup_save">Hifadhi nakala ya mipangilio</string>
+    <string name="backup_save_desc">Hifadhi mapendeleo yako na anwani ya seva kwenye faili. Bila funguo wala kuingia.</string>
+    <string name="backup_restore">Rejesha mipangilio</string>
+    <string name="backup_restore_desc">Pakia mapendeleo kutoka kwenye faili ya hifadhi rudufu</string>
+    <string name="backup_saved">Mipangilio imehifadhiwa</string>
+    <string name="backup_save_failed">Imeshindwa kuhifadhi nakala</string>
+    <string name="backup_bad_file">Hii si hifadhi rudufu ya mipangilio ya JellyGlance, au ni ya toleo jipya zaidi.</string>
+    <string name="backup_restore_title">Ungependa kurejesha mipangilio?</string>
+    <string name="backup_will_change">Hii itabadilisha:</string>
+    <string name="backup_restored">Mipangilio imerejeshwa</string>
+    <string name="backup_restore_action">Rejesha</string>
+    <string name="backup_switch_title">Ungependa kubadilisha seva pia?</string>
+    <string name="backup_switch_text">Hifadhi rudufu ni ya %1$s, lakini simu hii inatumia %2$s. Kubadilisha kunamaanisha kuingia tena.</string>
+    <string name="backup_switch_yes">Badilisha seva</string>
+    <string name="backup_switch_no">Baki na seva hii</string>
+    <string name="backup_ok">Sawa</string>
+    <string name="backup_item_appearance">Mandhari na rangi</string>
+    <string name="backup_item_widgets">Mwonekano wa wijeti</string>
+    <string name="backup_item_dashboard">Kadi za dashibodi</string>
+    <string name="backup_item_home">Mpangilio wa skrini ya kwanza</string>
+    <string name="backup_item_alerts">Arifa</string>
+    <string name="backup_item_quiet">Saa za utulivu</string>
+    <string name="backup_item_digest">Muhtasari wa kila siku na wa wiki</string>
+</resources>

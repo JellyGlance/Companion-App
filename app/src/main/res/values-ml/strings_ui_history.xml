@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam -->
+<resources>
+    <string name="history_back">പിന്നോട്ട്</string>
+    <string name="history_cancel">റദ്ദാക്കുക</string>
+    <string name="history_today">ഇന്ന്</string>
+    <string name="history_yesterday">ഇന്നലെ</string>
+    <string name="history_alerts_title">അലേർട്ട് ചരിത്രം</string>
+    <string name="history_alerts_about">ആപ്പ് അയച്ച എല്ലാ അറിയിപ്പുകളും</string>
+    <string name="history_clear">മായ്ക്കുക</string>
+    <string name="history_clear_title">അലേർട്ട് ചരിത്രം മായ്ക്കണോ?</string>
+    <string name="history_clear_text">ഇത് ലിസ്റ്റിൽ നിന്ന് എല്ലാ എൻട്രികളും നീക്കം ചെയ്യും. അറിയിപ്പ് പാനലിലുള്ള അറിയിപ്പുകളെ ഇത് ബാധിക്കില്ല.</string>
+    <string name="history_alerts_empty_title">ഇതുവരെ അലേർട്ടുകളില്ല</string>
+    <string name="history_alerts_empty_text">ആപ്പ് അയയ്ക്കുന്ന അറിയിപ്പുകൾ പുതിയവ ആദ്യം എന്ന ക്രമത്തിൽ ഇവിടെ കാണാം, സ്വൈപ്പ് ചെയ്ത് നീക്കിയവയും വീണ്ടും നോക്കാം.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d അലേർട്ട്</item>
+        <item quantity="other">%d അലേർട്ടുകൾ</item>
+    </plurals>
+    <string name="history_kind_stream">സ്ട്രീം ആരംഭിച്ചു</string>
+    <string name="history_kind_stream_ended">സ്ട്രീം അവസാനിച്ചു</string>
+    <string name="history_kind_transcode">ട്രാൻസ്കോഡ്</string>
+    <string name="history_kind_request">പുതിയ അഭ്യർത്ഥന</string>
+    <string name="history_kind_ready">കാണാൻ തയ്യാർ</string>
+    <string name="history_kind_episode">പുതിയ എപ്പിസോഡ്</string>
+    <string name="history_kind_server">സെർവർ പ്രശ്നം</string>
+    <string name="history_kind_signin">സൈൻ ഇൻ</string>
+    <string name="history_kind_update">ആപ്പ് അപ്ഡേറ്റ്</string>
+    <string name="history_kind_digest">ദിവസ സംഗ്രഹം</string>
+    <string name="history_kind_weekly">ആഴ്ചത്തെ സംഗ്രഹം</string>
+    <string name="history_kind_other">അലേർട്ട്</string>
+    <string name="history_health_title">ആരോഗ്യ ചരിത്രം</string>
+    <string name="history_health_about">കഴിഞ്ഞ 7 ദിവസത്തെ അപ്ടൈമും സംഭവങ്ങളും</string>
+    <string name="history_health_week">കഴിഞ്ഞ 7 ദിവസം</string>
+    <string name="history_health_today_strip">ഇന്ന്, മണിക്കൂർ തോറും</string>
+    <string name="history_health_incidents">സംഭവങ്ങൾ</string>
+    <string name="history_health_no_incidents">കഴിഞ്ഞ 7 ദിവസത്തിൽ പ്രശ്നങ്ങളൊന്നുമില്ല.</string>
+    <string name="history_health_uptime">%1$s അപ്ടൈം</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d പരിശോധനയിൽ നിന്ന്</item>
+        <item quantity="other">%d പരിശോധനകളിൽ നിന്ന്</item>
+    </plurals>
+    <string name="history_health_empty_title">ഇപ്പോൾ കാണിക്കാൻ അധികമൊന്നുമില്ല</string>
+    <string name="history_health_empty_text">ഓരോ പശ്ചാത്തല പരിശോധനയിലും സെർവർ ആരോഗ്യം രേഖപ്പെടുത്തുന്നു. ദിവസത്തെ ചിത്രത്തിനായി കുറച്ച് മണിക്കൂറുകൾക്ക് ശേഷവും പൂർണ്ണ ചാർട്ടിനായി ഒരാഴ്ചയ്ക്ക് ശേഷവും വരൂ.</string>
+    <string name="history_health_ongoing">തുടരുന്നു</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">സെർവറിൽ എത്താനാകുന്നില്ല</string>
+    <string name="history_health_failed">ആരോഗ്യ പരിശോധനകൾ പരാജയപ്പെട്ടു</string>
+    <string name="history_health_lasted">%1$s നീണ്ടുനിന്നു</string>
+    <string name="history_health_for">ഇതുവരെ %1$s</string>
+    <string name="history_duration_minutes">%1$d മി</string>
+    <string name="history_duration_hours">%1$d മ %2$d മി</string>
+    <string name="history_duration_days">%1$d ദി %2$d മ</string>
+    <string name="history_legend_good">ആരോഗ്യകരം</string>
+    <string name="history_legend_warn">ചില പ്രശ്നങ്ങൾ</string>
+    <string name="history_legend_bad">മിക്കവാറും പ്രവർത്തനരഹിതം</string>
+    <string name="history_legend_none">ഡാറ്റയില്ല</string>
+    <string name="history_day_chart">ദിവസം തോറുമുള്ള അപ്ടൈം: %1$s</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bengali -->
+<resources>
+    <string name="setupshare_row">অন্য ফোন সেট আপ করুন</string>
+    <string name="setupshare_row_desc">এই সার্ভার ও আপনার পছন্দসহ একটি QR কোড দেখান</string>
+    <string name="setupshare_title">অন্য ফোন সেট আপ করুন</string>
+    <string name="setupshare_scan">অন্য ফোনের ক্যামেরা দিয়ে এটি স্ক্যান করুন। এটি এই সার্ভার ও আপনার পছন্দসহ JellyGlance খুলবে; সাইন ইন সেখানেই করতে হবে।</string>
+    <string name="setupshare_no_secrets">আপনার API কী ও সাইন-ইন কখনোই কোডের অংশ নয়।</string>
+    <string name="setupshare_qr_desc">অন্য ফোন সেট আপ করার QR কোড</string>
+    <string name="setupshare_prefilled">আপনার অন্য ফোনের সার্ভার ও পছন্দ। চালিয়ে গেলে এগুলো প্রয়োগ হবে।</string>
+    <string name="setupshare_apply_title">অন্য ফোনের সেটিংস ব্যবহার করবেন?</string>
+    <string name="setupshare_apply_text">এটি শুধু আপনার পছন্দগুলো বদলায়। সার্ভার ও সাইন-ইন যেমন আছে তেমনই থাকবে।</string>
+    <string name="setupshare_nothing">আপনার পছন্দগুলো আগে থেকেই অন্য ফোনের সাথে মিলে আছে।</string>
+    <string name="setupshare_apply">ব্যবহার করুন</string>
+    <string name="backup_header">সেটিংসের ব্যাকআপ</string>
+    <string name="backup_save">সেটিংস ব্যাকআপ করুন</string>
+    <string name="backup_save_desc">আপনার পছন্দ ও সার্ভারের ঠিকানা একটি ফাইলে সংরক্ষণ করুন। কোনো কী বা সাইন-ইন নয়।</string>
+    <string name="backup_restore">সেটিংস পুনরুদ্ধার করুন</string>
+    <string name="backup_restore_desc">ব্যাকআপ ফাইল থেকে পছন্দ লোড করুন</string>
+    <string name="backup_saved">সেটিংস সংরক্ষিত হয়েছে</string>
+    <string name="backup_save_failed">ব্যাকআপ সংরক্ষণ করা যায়নি</string>
+    <string name="backup_bad_file">এটি JellyGlance সেটিংসের ব্যাকআপ নয়, অথবা এটি নতুন কোনো সংস্করণের।</string>
+    <string name="backup_restore_title">সেটিংস পুনরুদ্ধার করবেন?</string>
+    <string name="backup_will_change">যা বদলাবে:</string>
+    <string name="backup_restored">সেটিংস পুনরুদ্ধার হয়েছে</string>
+    <string name="backup_restore_action">পুনরুদ্ধার</string>
+    <string name="backup_switch_title">সার্ভারও বদলাবেন?</string>
+    <string name="backup_switch_text">ব্যাকআপটি %1$s-এর জন্য, কিন্তু এই ফোন %2$s ব্যবহার করে। বদলালে আবার সাইন ইন করতে হবে।</string>
+    <string name="backup_switch_yes">সার্ভার বদলান</string>
+    <string name="backup_switch_no">এই সার্ভার রাখুন</string>
+    <string name="backup_ok">ঠিক আছে</string>
+    <string name="backup_item_appearance">থিম ও রং</string>
+    <string name="backup_item_widgets">উইজেটের চেহারা</string>
+    <string name="backup_item_dashboard">ড্যাশবোর্ড কার্ড</string>
+    <string name="backup_item_home">হোম লেআউট</string>
+    <string name="backup_item_alerts">সতর্কতা</string>
+    <string name="backup_item_quiet">নীরব সময়</string>
+    <string name="backup_item_digest">দৈনিক ও সাপ্তাহিক সারাংশ</string>
+</resources>

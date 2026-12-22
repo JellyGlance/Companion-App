@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="requests_back">Geri</string>
+    <string name="requests_clear">Təmizlə</string>
+    <string name="requests_cancel">Ləğv et</string>
+    <string name="requests_close">Bağla</string>
+    <string name="requests_done">Hazır</string>
+    <string name="requests_all">Hamısı</string>
+    <string name="requests_kind_series">Serial</string>
+    <string name="requests_kind_movie">Film</string>
+    <string name="requests_request">Sorğu göndər</string>
+    <string name="requests_someone">kimsə</string>
+    <string name="requests_error">xəta</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Sorğu göndərən: %1$s</string>
+    <string name="requests_runtime_min">%1$d dəq</string>
+    <string name="requests_open_in_library">Kitabxanada aç</string>
+    <string name="requests_request_number">Sorğu #%1$s</string>
+    <string name="requests_request_number_lower">sorğu #%1$s</string>
+    <string name="requests_something_wrong">Nəsə səhv getdi</string>
+    <string name="requests_action_failed">Alınmadı</string>
+
+    <string name="requests_status_pending">Gözləmədə</string>
+    <string name="requests_status_approved">Təsdiqlənib</string>
+    <string name="requests_status_failed">Uğursuz</string>
+    <string name="requests_status_declined">Rədd edilib</string>
+    <string name="requests_status_in_progress">Davam edir</string>
+    <string name="requests_status_processing">Emal olunur</string>
+    <string name="requests_status_partial">Qismən</string>
+    <string name="requests_status_requested">Sorğu göndərilib</string>
+
+    <string name="discover_badge_in_library">Kitabxanada</string>
+    <string name="discover_badge_partly_in_library">Qismən kitabxanada</string>
+
+    <string name="requests_approved_title">Təsdiqləndi: %1$s</string>
+    <string name="requests_declined_title">Rədd edildi: %1$s</string>
+    <string name="requests_retrying_title">Yenidən cəhd: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d təsdiqləndi</item>
+        <item quantity="other">%d təsdiqləndi</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d rədd edildi</item>
+        <item quantity="other">%d rədd edildi</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d yenidən cəhd edildi</item>
+        <item quantity="other">%d yenidən cəhd edildi</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d təsdiqləndi, %2$d alınmadı</string>
+    <string name="requests_bulk_declined_partial">%1$d rədd edildi, %2$d alınmadı</string>
+    <string name="requests_bulk_retried_partial">%1$d yenidən cəhd edildi, %2$d alınmadı</string>
+
+    <string name="requests_tab_discover">Kəşf et</string>
+    <string name="requests_total">Cəmi</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance sorğu adlarını API açarlarına göndərmir, ona görə aşağıda nömrəyə görə son %d sorğu göstərilir. Tam siyahı üçün veb səhifəni aç.</item>
+        <item quantity="other">JellyGlance sorğu adlarını API açarlarına göndərmir, ona görə aşağıda nömrəyə görə son %d sorğu göstərilir. Tam siyahı üçün veb səhifəni aç.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Sorğuları JellyGlance-də aç</string>
+    <string name="requests_latest">SON SORĞULAR</string>
+    <string name="requests_none">Sorğu yoxdur</string>
+    <string name="requests_none_pending">Gözləyən sorğu yoxdur</string>
+    <string name="requests_none_approved">Təsdiqlənmiş sorğu yoxdur</string>
+    <string name="requests_none_available">Mövcud sorğu yoxdur</string>
+    <string name="requests_none_failed">Uğursuz sorğu yoxdur</string>
+    <string name="requests_none_declined">Rədd edilmiş sorğu yoxdur</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d seçilib</item>
+        <item quantity="other">%d seçilib</item>
+    </plurals>
+    <string name="requests_select_all_count">Hamısı (%1$d)</string>
+    <string name="requests_approve_count">%1$d təsdiqlə</string>
+    <string name="requests_retry_count">%1$d yenidən cəhd et</string>
+    <string name="requests_only_pending_hint">Yalnız gözləyən sorğuları təsdiqləmək və ya rədd etmək, yalnız uğursuzları isə yenidən cəhd etmək olar.</string>
+    <string name="requests_pending_approval">Təsdiq gözləyir</string>
+    <string name="requests_needs_attention">Diqqət tələb edir</string>
+    <string name="requests_synced">Sinxronlaşdırıldı: %1$s</string>
+    <string name="requests_read_only">yalnız oxumaq üçün bağlantı</string>
+    <string name="requests_approve_all_count">Hamısını təsdiqlə (%1$d)</string>
+    <string name="requests_cancel_select">Seçimi ləğv et</string>
+    <string name="requests_select">Seç</string>
+    <string name="requests_rules">Qaydalar</string>
+    <string name="requests_issues">Problemlər</string>
+    <string name="requests_search_hint">Ad və ya şəxs axtar</string>
+    <string name="requests_everyone">Hamı</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Ən yeni</string>
+    <string name="requests_sort_oldest">Ən köhnə</string>
+    <string name="requests_sort_title">Ad</string>
+    <string name="requests_sort_requester">Sorğu göndərən</string>
+    <string name="requests_sort_status">Status</string>
+    <string name="requests_none_yet">Hələ sorğu yoxdur</string>
+    <string name="requests_no_matches">Bu filtrlərə uyğun heç nə yoxdur</string>
+    <string name="requests_select_for_details">Təfərrüatları görmək üçün sorğu seç.</string>
+    <string name="requests_confirm_approve_one">%1$s təsdiqlənsin?</string>
+    <string name="requests_confirm_decline_one">%1$s rədd edilsin?</string>
+    <string name="requests_confirm_retry_one">%1$s yenidən cəhd edilsin?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">%d sorğu təsdiqlənsin?</item>
+        <item quantity="other">%d sorğu təsdiqlənsin?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">%d sorğu rədd edilsin?</item>
+        <item quantity="other">%d sorğu rədd edilsin?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">%d sorğu yenidən cəhd edilsin?</item>
+        <item quantity="other">%d sorğu yenidən cəhd edilsin?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…və daha %d</item>
+        <item quantity="other">…və daha %d</item>
+    </plurals>
+    <string name="requests_decline_note">Rədd edilmiş sorğular Seerr-də növbədən silinir.</string>
+    <string name="requests_progress">Gedişat</string>
+    <string name="requests_in_jellyfin">Jellyfin-də: %1$s</string>
+    <string name="requests_edit">Redaktə et</string>
+    <string name="requests_open_in">%1$s-də aç</string>
+    <string name="requests_choose">Seç…</string>
+
+    <string name="requests_edit_title">Sorğunu redaktə et</string>
+    <string name="requests_service_server">%1$s serveri</string>
+    <string name="requests_server">Server</string>
+    <string name="requests_option_default">%1$s (defolt)</string>
+    <string name="requests_quality_profile">Keyfiyyət profili</string>
+    <string name="requests_root_folder">Kök qovluq</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s boş</string>
+    <string name="requests_language_profile">Dil profili</string>
+    <string name="requests_tags">Teqlər</string>
+    <string name="requests_updated_in">Sorğu %1$s-də yeniləndi</string>
+    <string name="requests_saving">Saxlanılır…</string>
+
+    <string name="requests_rules_title">Sorğu qaydaları</string>
+    <string name="requests_saved">Saxlanıldı</string>
+    <string name="requests_rule_limit">Sorğuları məhdudlaşdır</string>
+    <string name="requests_rule_limit_about">Hər kəsin neçə film və serial sorğusu göndərə biləcəyini müəyyən et.</string>
+    <string name="requests_rule_series">Seriallar</string>
+    <string name="requests_rule_exempt">Adminlər istisnadır</string>
+    <string name="requests_rule_exempt_about">Sahiblər və adminlər həmişə sorğu göndərə bilər.</string>
+    <string name="requests_rule_auto_all">Hər şeyi avtomatik təsdiqlə</string>
+    <string name="requests_rule_auto_all_about">Yeni sorğular təsdiq növbəsini keçir.</string>
+    <string name="requests_rule_as_seerr">Seerr istifadəçisi kimi sorğu göndər</string>
+    <string name="requests_rule_as_seerr_about">Mövcud olduqda sorğuları hər kəsin öz Seerr hesabı ilə göndər.</string>
+    <string name="requests_usage_period">Bu dövrdə istifadə</string>
+    <string name="requests_usage_line">%1$d/%2$d film · %3$d/%4$d serial</string>
+    <string name="requests_per_person">Hər şəxs üçün</string>
+    <string name="requests_person_usage">Bu dövrdə %1$d film, %2$d serial</string>
+    <string name="requests_person_none">Bu dövrdə heç nə sorğulanmayıb</string>
+    <string name="requests_limit_label">Limit: %1$s</string>
+    <string name="requests_auto_approve_label">Avtomatik təsdiq: %1$s</string>
+    <string name="requests_mode_default">Defolt</string>
+    <string name="requests_mode_custom">Fərdi</string>
+    <string name="requests_mode_unlimited">Limitsiz</string>
+    <string name="requests_mode_always">Həmişə</string>
+    <string name="requests_mode_never">Heç vaxt</string>
+    <string name="requests_suffix_movies">film</string>
+    <string name="requests_suffix_series">serial</string>
+    <string name="requests_suffix_per">hər</string>
+    <string name="requests_suffix_days">gün</string>
+    <string name="requests_smart_routing_note">Ağıllı yönləndirmə olduğu kimi saxlanılır; onu vebdə JellyGlance-də dəyiş.</string>
+
+    <string name="requests_load_failed">Sorğuları yükləmək alınmadı</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Hamısı (%d) təsdiqlənsin?</item>
+        <item quantity="other">Hamısı (%d) təsdiqlənsin?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Gözləyən heç nə yoxdur.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">%d sorğu təsdiqləndi.</item>
+        <item quantity="other">%d sorğu təsdiqləndi.</item>
+    </plurals>
+    <string name="requests_approved_partial">%1$d təsdiqləndi, %2$d alınmadı.</string>
+    <string name="requests_approve_failed">Təsdiqləmək alınmadı: %1$s</string>
+    <string name="requests_approve_all">Hamısını təsdiqlə</string>
+
+    <string name="share_sign_in">Sorğu göndərmək üçün JellyGlance-ə daxil ol.</string>
+    <string name="share_shared_title">Paylaşılan ad</string>
+    <string name="share_year">İl %1$s</string>
+    <string name="share_edit_hint">Düz deyilsə, redaktə et və axtar</string>
+    <string name="share_looking_up">Axtarılır…</string>
+    <string name="share_nothing_found">Heç nə tapılmadı. Daha qısa ad yoxla.</string>
+
+    <string name="discover_search_hint">Film və serial axtar</string>
+    <string name="discover_nothing_found">\"%1$s\" üçün heç nə tapılmadı</string>
+    <string name="discover_see_all">Hamısına bax</string>
+
+    <string name="search_failed">Axtarış alınmadı</string>
+    <string name="search_hint">Ad, şəxs, ayar axtar</string>
+    <string name="search_intro">Film və ya serial (kitabxananda və ya sorğu üçün), şəxs, yaxud tətbiqdə istənilən ekran və ya ayar tap.</string>
+    <string name="search_in_app">Tətbiqdə</string>
+    <string name="search_people">Şəxslər</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d izləmə</item>
+        <item quantity="other">%d izləmə</item>
+    </plurals>
+    <string name="search_searching">Axtarılır…</string>
+    <string name="search_in_library">Kitabxananda</string>
+    <string name="search_titles_failed">Adları axtarmaq alınmadı: %1$s</string>
+    <string name="search_nothing_found">“%1$s” üçün heç nə tapılmadı.</string>
+
+    <string name="search_place_statistics_about">İzləmələr, xülasə, zövq xəritəsi, cihazlar</string>
+    <string name="search_place_timeline_about">Baş verən hər şey, günlər üzrə</string>
+    <string name="search_place_transcodes">Transkodlar</string>
+    <string name="search_place_transcodes_about">Nə transkod olunur və niyə</string>
+    <string name="search_place_recent_about">Kitabxanada yenilər</string>
+    <string name="search_place_libraries_about">Bütün Jellyfin kitabxanaları</string>
+    <string name="search_place_users_about">Şəxslər, izləmələr və izləmə vaxtı</string>
+    <string name="search_place_upcoming">Gələcək buraxılışlar</string>
+    <string name="search_place_upcoming_about">Sonarr / Radarr təqvimi və çatışmayanlar</string>
+    <string name="search_place_issues_about">Diqqət tələb edən server problemləri</string>
+    <string name="search_place_rules_about">Limitlər və avtomatik təsdiq</string>
+    <string name="search_place_repair">Təmir mərkəzi</string>
+    <string name="search_place_repair_about">Çatışmayan şəkillər, boş seriallar, uğursuz tapşırıqlar</string>
+    <string name="search_place_reported">Bildirilmiş problemlər</string>
+    <string name="search_place_reported_about">Həll ediləcək Seerr problemləri</string>
+    <string name="search_place_tasks">Server tapşırıqları</string>
+    <string name="search_place_tasks_about">Sinxronlaşmalar, ehtiyat nüsxələr və yeniləmələr</string>
+    <string name="search_place_jobs">Jellyfin planlı tapşırıqları</string>
+    <string name="search_place_jobs_about">Kitabxana skanı, metadata, təmizləmə</string>
+    <string name="search_place_downloads_about">Yükləmə klientləri və növbə</string>
+    <string name="search_place_backups_about">Ehtiyat nüsxə və bərpa</string>
+    <string name="search_place_webhooks_about">Gedən bildirişlər</string>
+    <string name="search_place_keys">API açarları</string>
+    <string name="search_place_keys_about">Açar yarat və ləğv et</string>
+    <string name="search_place_logs">Tapşırıq jurnalları</string>
+    <string name="search_place_logs_about">Sinxronlaşmalar və tapşırıqlar nə etdi</string>
+    <string name="search_place_appearance">Ayarlar: Görünüş</string>
+    <string name="search_place_appearance_about">Tema və rənglər</string>
+    <string name="search_place_notifications">Ayarlar: Bildirişlər</string>
+    <string name="search_place_notifications_about">Xəbərdarlıqlar, yayımlar, sorğular</string>
+    <string name="search_place_home">Ayarlar: Ana səhifə düzümü</string>
+    <string name="search_place_home_about">Ana səhifədə nə göstərilsin, seç</string>
+    <string name="search_place_security">Ayarlar: Məxfilik və təhlükəsizlik</string>
+    <string name="search_place_security_about">Tətbiq kilidi, çökmə hesabatları</string>
+    <string name="search_place_about">Ayarlar: Haqqında</string>
+    <string name="search_place_about_about">Versiya, yeniləmələr, keçidlər</string>
+</resources>

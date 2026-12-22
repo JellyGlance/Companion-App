@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punjabi -->
+<resources>
+    <string name="servers_row">ਸਰਵਰ</string>
+    <string name="servers_row_summary_one">ਸਿਰਫ਼ ਇਹ ਸਰਵਰ। ਬਦਲਣ ਲਈ ਇੱਕ ਹੋਰ ਜੋੜੋ</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d ਰੱਖਿਅਤ ਸਰਵਰ</item>
+        <item quantity="other">%d ਰੱਖਿਅਤ ਸਰਵਰ</item>
+    </plurals>
+    <string name="servers_title">ਸਰਵਰ</string>
+    <string name="servers_current">ਹੁਣ ਵਰਤੋਂ ਵਿੱਚ</string>
+    <string name="servers_signed_in_as">%1$s ਵਜੋਂ ਸਾਈਨ ਇਨ</string>
+    <string name="servers_api_key">API ਕੁੰਜੀ ਨਾਲ ਕਨੈਕਟ ਹੈ</string>
+    <string name="servers_add">ਹੋਰ ਸਰਵਰ ਜੋੜੋ</string>
+    <string name="servers_close">ਬੰਦ ਕਰੋ</string>
+    <string name="servers_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="servers_switch">ਬਦਲੋ</string>
+    <string name="servers_switch_title">ਕੀ %1$s ’ਤੇ ਜਾਣਾ ਹੈ?</string>
+    <string name="servers_switch_text">ਤੁਹਾਡਾ ਡੈਸ਼ਬੋਰਡ, ਵਿਜੇਟ ਅਤੇ ਅਲਰਟ ਇਹ ਸਰਵਰ ਦਿਖਾਉਣਗੇ। ਇਸਦਾ ਆਪਣਾ ਸਾਈਨ ਇਨ ਵੀ ਨਾਲ ਆਉਂਦਾ ਹੈ; ਜੇ ਉਹ ਖਤਮ ਹੋ ਗਿਆ ਹੈ, ਤਾਂ ਤੁਹਾਨੂੰ ਮੁੜ ਸਾਈਨ ਇਨ ਕਰਨ ਲਈ ਕਿਹਾ ਜਾਵੇਗਾ।</string>
+    <string name="servers_remove">ਹਟਾਓ</string>
+    <string name="servers_remove_named">%1$s ਹਟਾਓ</string>
+    <string name="servers_remove_title">ਕੀ %1$s ਹਟਾਉਣਾ ਹੈ?</string>
+    <string name="servers_remove_text">ਇਸਦਾ ਰੱਖਿਅਤ ਸਾਈਨ ਇਨ ਇਸ ਫ਼ੋਨ ਤੋਂ ਮਿਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਦੇ ਵੀ ਮੁੜ ਜੋੜ ਸਕਦੇ ਹੋ।</string>
+</resources>

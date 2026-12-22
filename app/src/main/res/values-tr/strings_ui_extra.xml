@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">Depolama</string>
+    <string name="widget_storage_description">Boş disk alanı ve dolmasına kalan süre</string>
+    <string name="widget_storage_title">Depolama</string>
+    <string name="widget_storage_free_pct">%%%1$d boş</string>
+    <string name="widget_storage_free_of">%1$s içinden boş</string>
+    <string name="widget_storage_empty">Henüz disk bilgisi yok</string>
+    <string name="widget_storage_empty_sub">Oturum açılmış hesaplar için bir sonraki kontrolden sonra görünür</string>
+    <string name="widget_preview_storage_pct" formatted="false">%58 boş</string>
+    <string name="widget_preview_storage_of">43,6 TB içinden boş</string>
+    <string name="settings_low_space">Düşük disk alanı</string>
+    <string name="settings_low_space_desc">Boş alan %%%1$d altına düştüğünde veya bir ay içinde dolacaksa</string>
+    <string name="storage_alert_title">Yalnızca %1$s boş (%%%2$d)</string>
+    <string name="storage_alert_text">Toplam %1$s. Biraz yer açmanın zamanı.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Mevcut hızla yaklaşık %d gün içinde dolacak</item>
+        <item quantity="other">Mevcut hızla yaklaşık %d gün içinde dolacak</item>
+    </plurals>
+    <string name="storage_alert_headline">Disk alanı azalıyor</string>
+    <string name="storage_alert_caption">Depolama</string>
+    <string name="storage_free_of">%2$s içinden %1$s boş</string>
+    <string name="profile_open">%1$s profilini aç</string>
+    <string name="profile_watching_now">Şu an izliyor</string>
+    <string name="profile_this_week">Bu hafta</string>
+    <string name="profile_devices">Cihazlar</string>
+    <string name="profile_most_watched">En çok izlenenler</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Son oynatmasına göre</item>
+        <item quantity="other">Son %d oynatmasına göre</item>
+    </plurals>
+    <string name="upcoming_export_all">Tümünü takvime aktar</string>
+    <string name="history_kind_action">İşlem yapıldı</string>
+    <string name="history_kind_storage">Düşük disk alanı</string>
+</resources>

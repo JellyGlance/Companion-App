@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Speicher</string>
+    <string name="widget_storage_description">Freier Speicherplatz und wie lange, bis er voll ist</string>
+    <string name="widget_storage_title">Speicher</string>
+    <string name="widget_storage_free_pct">%1$d%% frei</string>
+    <string name="widget_storage_free_of">frei von %1$s</string>
+    <string name="widget_storage_empty">Noch keine Speicherwerte</string>
+    <string name="widget_storage_empty_sub">Sie erscheinen nach der nächsten Prüfung, für angemeldete Konten</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% frei</string>
+    <string name="widget_preview_storage_of">frei von 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Wenig Speicherplatz</string>
+    <string name="settings_low_space_desc">Wenn der freie Platz unter %1$d%% fällt oder der Speicher innerhalb eines Monats voll ist</string>
+    <string name="storage_alert_title">Nur noch %1$s frei (%2$d%%)</string>
+    <string name="storage_alert_text">Von insgesamt %1$s. Zeit, Platz zu schaffen.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Beim aktuellen Tempo in etwa %d Tag voll</item>
+        <item quantity="other">Beim aktuellen Tempo in etwa %d Tagen voll</item>
+    </plurals>
+    <string name="storage_alert_headline">Der Speicherplatz wird knapp</string>
+    <string name="storage_alert_caption">Speicher</string>
+    <string name="storage_free_of">%1$s von %2$s frei</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Profil von %1$s öffnen</string>
+    <string name="profile_watching_now">Schaut gerade</string>
+    <string name="profile_this_week">Diese Woche</string>
+    <string name="profile_devices">Geräte</string>
+    <string name="profile_most_watched">Meistgesehen</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Aus der letzten Wiedergabe</item>
+        <item quantity="other">Aus den letzten %d Wiedergaben</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Alle in den Kalender exportieren</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Aktion ausgeführt</string>
+    <string name="history_kind_storage">Wenig Speicherplatz</string>
+</resources>

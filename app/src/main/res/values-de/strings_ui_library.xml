@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German -->
+<resources>
+    <string name="item_in_your_library">In deiner Mediathek</string>
+    <string name="item_plays">Wiedergaben</string>
+    <string name="item_stat_watched">Gesehen</string>
+    <string name="item_on_disk">Auf der Festplatte</string>
+    <string name="item_last_played">Zuletzt abgespielt</string>
+    <string name="item_never">Nie</string>
+    <string name="item_runtime">Laufzeit</string>
+    <string name="item_rating">Bewertung</string>
+    <string name="item_genres">Genres</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Audio</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d Folge</item>
+        <item quantity="other">%d Folgen</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d fehlt</item>
+        <item quantity="other">%d fehlen</item>
+    </plurals>
+    <string name="item_counting_episodes">Folgen werden gezählt…</string>
+    <string name="item_season_options">Staffeloptionen</string>
+    <string name="item_play_history">Wiedergabeverlauf</string>
+    <string name="item_no_plays">Das hat noch niemand abgespielt.</string>
+    <string name="item_no_plays_episode">Diese Folge hat noch niemand abgespielt.</string>
+    <string name="item_loading">Wird geladen…</string>
+    <string name="item_transcode">Transkodierung</string>
+    <string name="item_direct">Direkt</string>
+    <string name="item_rating_open">Öffnen</string>
+    <string name="item_rt_audience">RT-Publikum</string>
+    <string name="item_opening_in_jellyfin">%1$s wird in Jellyfin geöffnet</string>
+    <string name="item_jump_title_failed">Sprung zum Titel fehlgeschlagen: %1$s</string>
+    <string name="item_jump_episode_failed">Sprung zur Folge fehlgeschlagen: %1$s</string>
+    <string name="item_open_in_jellyfin_app">In der Jellyfin-App öffnen</string>
+    <string name="item_open_in_jellyfin">In Jellyfin öffnen</string>
+    <string name="item_more_actions">Weitere Aktionen</string>
+    <string name="item_jellyfin_web">Jellyfin Web</string>
+    <string name="item_jellyfin_web_sub">Öffnet genau diesen Titel im Browser</string>
+    <string name="item_open_in_jellyglance">In JellyGlance öffnen</string>
+    <string name="item_open_in_jellyglance_sub">Dieser Titel im Web-Dashboard</string>
+    <string name="item_play_on_another_device">Auf anderem Gerät abspielen</string>
+    <string name="item_play_on_another_device_sub">Auf dem Fernseher, in einem Browser oder auf einem anderen Handy starten</string>
+    <string name="item_refresh_metadata">Metadaten aktualisieren</string>
+    <string name="item_refresh_metadata_sub">Jellyfin diesen Titel neu scannen lassen</string>
+    <string name="item_unlink_jellyfin">Jellyfin trennen</string>
+    <string name="item_unlink_jellyfin_sub">Titel nicht mehr direkt in der Jellyfin-App öffnen</string>
+    <string name="item_link_jellyfin">Jellyfin verknüpfen</string>
+    <string name="item_link_jellyfin_sub">Damit öffnet der Button Titel direkt in der Jellyfin-App</string>
+    <string name="item_code_expired">Der Code ist abgelaufen. Hol dir einen neuen.</string>
+    <string name="item_link_jellyfin_explain">Der Jellyfin-App kann kein Link geschickt werden, aber Jellyfin kann ihr sagen, welchen Titel sie zeigen soll. Einmal mit Quick Connect verknüpfen.</string>
+    <string name="item_jellyfin_address">Jellyfin-Adresse</string>
+    <string name="item_your_jellyfin_sign_in">deine Jellyfin-Anmeldung</string>
+    <string name="item_get_quick_connect_code">Quick Connect-Code holen</string>
+    <string name="item_quick_connect_steps">In der Jellyfin-App: Menü → Einstellungen → Quick Connect, diesen Code eingeben und autorisieren.</string>
+    <string name="item_waiting_for_approval">Warte auf Bestätigung…</string>
+    <string name="item_jellyfin_address_unknown">Die Adresse von Jellyfin ist noch nicht bekannt</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Das hat nicht geklappt</string>
+    <string name="item_marked_watched">Als gesehen markiert</string>
+    <string name="item_marked_unwatched">Als ungesehen markiert</string>
+    <string name="item_added_to_favourites">Zu Favoriten hinzugefügt</string>
+    <string name="item_metadata_refresh_started">Metadaten-Aktualisierung gestartet</string>
+    <string name="item_unwatched">Ungesehen</string>
+    <string name="item_favourite">Favorit</string>
+    <string name="item_cant_reach_jellyfin">Jellyfin nicht erreichbar</string>
+    <string name="item_play_on">Abspielen auf…</string>
+    <string name="item_link_for_play_on">Verknüpfe Jellyfin einmal (Quick Connect), damit die App die Wiedergabe auf deinen anderen Geräten starten kann.</string>
+    <string name="item_no_devices">Keine Geräte bereit. Öffne Jellyfin auf dem Fernseher, in einem Browser oder auf einem anderen Handy und versuche es erneut. (Jellyfin für Roku lässt sich nicht fernsteuern.)</string>
+    <string name="item_playing_on">Wird auf %1$s abgespielt</string>
+    <string name="item_device_refused">%1$s hat abgelehnt: %2$s</string>
+    <string name="item_refresh_devices">Geräte aktualisieren</string>
+    <string name="item_mark_watched">Als gesehen markieren</string>
+    <string name="item_mark_unwatched">Als ungesehen markieren</string>
+    <string name="item_play_season_on_another_device">Staffel auf anderem Gerät abspielen</string>
+    <string name="item_missing_episodes">Fehlende Folgen</string>
+    <string name="item_no_gaps_flagged">JellyGlance hat in dieser Serie keine Lücken gefunden.</string>
+    <string name="item_nothing_missing_season">In dieser Staffel fehlt nichts.</string>
+    <string name="item_gap_have_of">%1$d von %2$d Folgen · fehlt: %3$s</string>
+    <string name="item_gap_have">%1$d Folgen · fehlt: %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (aus Lücken in der Nummerierung; verbinde Sonarr für ausgestrahlte Folgen)</string>
+    <string name="item_asked_sonarr_search">Sonarr sucht jetzt</string>
+    <string name="item_search_in_sonarr">In Sonarr suchen</string>
+    <string name="item_open_in_sonarr">In Sonarr öffnen</string>
+    <string name="item_add_to_sonarr">Zu Sonarr hinzufügen</string>
+    <string name="item_back">Zurück</string>
+    <string name="item_refreshing_metadata">Jellyfin aktualisiert die Metadaten</string>
+    <string name="item_refresh_failed">Aktualisierung fehlgeschlagen</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Anfrage</string>
+    <string name="item_not_requested">Nicht über Seerr angefragt</string>
+    <string name="item_download">Download</string>
+    <string name="item_not_in_queue">Nicht in der Download-Warteschlange</string>
+    <string name="item_release">Veröffentlichung</string>
+    <string name="item_no_upcoming_release">Keine anstehende Veröffentlichung im Arr-Kalender</string>
+    <string name="item_missing">Fehlt</string>
+    <string name="item_also_connected">Ebenfalls verbunden: %1$s</string>
+    <string name="item_status_approved">Genehmigt</string>
+    <string name="item_status_requested">Angefragt</string>
+    <string name="item_requested_and_approved">Angefragt und genehmigt: %1$s</string>
+    <string name="item_requested_waiting">%1$s angefragt. Warte auf Genehmigung.</string>
+    <string name="item_request_failed">Anfrage fehlgeschlagen</string>
+    <string name="item_type_series">Serie</string>
+    <string name="item_type_movie">Film</string>
+    <string name="item_runtime_minutes">%1$d Min.</string>
+    <string name="item_request_action">Anfragen</string>
+    <string name="item_trailer">Trailer</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Du hast %1$d von %2$d Serienanfrage in den letzten %3$d Tagen genutzt.</item>
+        <item quantity="other">Du hast %1$d von %2$d Serienanfragen in den letzten %3$d Tagen genutzt.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Du hast %1$d von %2$d Filmanfrage in den letzten %3$d Tagen genutzt.</item>
+        <item quantity="other">Du hast %1$d von %2$d Filmanfragen in den letzten %3$d Tagen genutzt.</item>
+    </plurals>
+    <string name="item_cast">Besetzung</string>
+    <string name="item_request_title">%1$s anfragen</string>
+    <string name="item_choose_seasons">Wähle die Staffeln für die Anfrage.</string>
+    <string name="item_seasons_load_failed">Staffelliste konnte nicht von Seerr geladen werden.</string>
+    <string name="item_all_seasons">Alle Staffeln</string>
+    <string name="item_cancel">Abbrechen</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">%d Staffel anfragen</item>
+        <item quantity="other">%d Staffeln anfragen</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s Serie</item>
+        <item quantity="other">%1$s Serien</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s Folge</item>
+        <item quantity="other">%1$s Folgen</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s Eintrag</item>
+        <item quantity="other">%1$s Einträge</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s Titel</item>
+        <item quantity="other">%1$s Titel</item>
+    </plurals>
+    <string name="library_time_watched">%1$s geschaut</string>
+    <string name="library_last_played">zuletzt: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">%d leere Mediathek ausblenden</item>
+        <item quantity="other">%d leere Mediatheken ausblenden</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">%d Mediathek ohne synchronisierte Inhalte anzeigen</item>
+        <item quantity="other">%d Mediatheken ohne synchronisierte Inhalte anzeigen</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance hat dafür keine Titel gespeichert. Sie wurden eventuell aus Jellyfin entfernt oder nie synchronisiert.</string>
+    <string name="library_last_reported">Zuletzt von Jellyfin gemeldet: %1$s</string>
+    <string name="library_sort_title">Titel</string>
+    <string name="library_sort_most_played">Meistgespielt</string>
+    <string name="library_sort_watch_time">Wiedergabezeit</string>
+    <string name="library_sort_size">Größe</string>
+    <string name="library_search_in">%1$s durchsuchen</string>
+    <string name="library_clear">Löschen</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d Wiedergabe</item>
+        <item quantity="other">%d Wiedergaben</item>
+    </plurals>
+    <string name="library_is_empty">Diese Mediathek ist leer</string>
+    <string name="library_no_matches">Keine Treffer für \"%1$s\"</string>
+    <string name="library_nothing_stored">Für diese Mediathek ist nichts gespeichert</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin hat zuletzt %1$s Eintrag in %2$s gemeldet, aber JellyGlance hat dafür nichts gespeichert. Gibt es die Mediathek noch in Jellyfin, holt eine vollständige Synchronisierung sie zurück; wurde sie entfernt, gibt es nichts anzuzeigen.</item>
+        <item quantity="other">Jellyfin hat zuletzt %1$s Einträge in %2$s gemeldet, aber JellyGlance hat dafür nichts gespeichert. Gibt es die Mediathek noch in Jellyfin, holt eine vollständige Synchronisierung sie zurück; wurde sie entfernt, gibt es nichts anzuzeigen.</item>
+    </plurals>
+    <string name="library_starting">Wird gestartet…</string>
+    <string name="library_sync_started">Vollständige Synchronisierung gestartet. Das kann einige Minuten dauern; lade danach neu.</string>
+    <string name="library_sync_failed">Synchronisierung konnte nicht gestartet werden: %1$s</string>
+    <string name="library_run_full_sync">Vollständig synchronisieren</string>
+    <string name="library_reload">Neu laden</string>
+
+    <string name="browse_widgets">Widgets</string>
+    <string name="browse_all_widgets">Alle Widgets</string>
+    <string name="browse_pinned">Angeheftet</string>
+    <string name="browse_search_widgets">Widgets suchen</string>
+    <string name="browse_remove_from_dashboard">Vom Dashboard entfernen</string>
+    <string name="browse_add_to_dashboard">Zum Dashboard hinzufügen</string>
+    <string name="browse_custom_route">Eigene Route</string>
+    <string name="browse_custom_route_hint">Öffne eine beliebige JellyGlance-Widget-Route, zum Beispiel /api/widgets/health.</string>
+    <string name="browse_open">Öffnen</string>
+    <string name="browse_pinned_hint">Angeheftete Widgets erscheinen unten auf der Startseite. Hier kannst du sie sortieren; weitere heftest du unter Alle Widgets an.</string>
+    <string name="browse_move_up">Nach oben</string>
+    <string name="browse_move_down">Nach unten</string>
+
+    <string name="detail_show_fields">Felder anzeigen</string>
+    <string name="detail_show_raw_json">Roh-JSON anzeigen</string>
+    <string name="detail_refresh">Aktualisieren</string>
+    <string name="detail_loading">Wird geladen</string>
+    <string name="detail_updated">Aktualisiert %1$s</string>
+    <string name="detail_manage_streams">Streams verwalten</string>
+    <string name="detail_raw_json">Roh-JSON</string>
+    <string name="detail_fields_header">Felder · tippe auf die Nadel, um eins auf der Karte zu zeigen</string>
+    <string name="detail_unpin">Lösen</string>
+    <string name="detail_pin">Anheften</string>
+    <string name="detail_pin_count">Anzahl anheften</string>
+    <string name="detail_empty">Leer</string>
+
+    <string name="upcoming_title">Anstehende Veröffentlichungen</string>
+    <string name="upcoming_tab_coming_up">Demnächst %1$d</string>
+    <string name="upcoming_tab_missing">Fehlend %1$d</string>
+    <string name="upcoming_partial_note">Es werden nur die wenigen Veröffentlichungen aus dem Kalender-Widget angezeigt. Mit einem Vollzugriffsschlüssel siehst du den ganzen Kalender.</string>
+    <string name="upcoming_nothing_scheduled">Nichts geplant</string>
+    <string name="upcoming_nothing_missing">Nichts fehlt</string>
+    <string name="upcoming_add_to_calendar">Zum Kalender hinzufügen</string>
+    <string name="upcoming_event_source">Von %1$s über JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Keine Kalender-App gefunden</string>
+
+    <string name="issues_title">Handlungsbedarf</string>
+    <string name="issues_test_sent">Testzustellung gesendet. Der Webhook funktioniert wieder.</string>
+    <string name="issues_still_failing">Schlägt weiterhin fehl. Sieh dir den Fehler unten an.</string>
+    <string name="issues_test_failed">Testzustellung konnte nicht gesendet werden</string>
+    <string name="issues_dismissed_msg">Ausgeblendet. Es erscheint wieder, wenn es erneut auftritt.</string>
+    <string name="issues_undo">Rückgängig</string>
+    <string name="issues_all_clear">Alles in Ordnung</string>
+    <string name="issues_nothing">Kein Handlungsbedarf.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d ausgeblendet.</item>
+        <item quantity="other">%d ausgeblendet.</item>
+    </plurals>
+    <string name="issues_resumed">Fortgesetzt</string>
+    <string name="issues_paused">Pausiert</string>
+    <string name="issues_failed">Fehlgeschlagen</string>
+    <string name="issues_need_full_key">Fehlerdetails und Testzustellungen benötigen einen API-Schlüssel mit Vollzugriff.</string>
+    <string name="issues_hide_dismissed">Ausgeblendete verbergen</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">%d ausgeblendeten anzeigen</item>
+        <item quantity="other">%d ausgeblendete anzeigen</item>
+    </plurals>
+    <string name="issues_restore">Wiederherstellen</string>
+    <string name="issues_last_seen">zuletzt %1$s</string>
+    <string name="issues_recent_failures">Letzte Fehler</string>
+    <string name="issues_send_test">Test senden</string>
+    <string name="issues_resume">Fortsetzen</string>
+    <string name="issues_pause">Pausieren</string>
+    <string name="issues_dismiss">Ausblenden</string>
+
+    <string name="library_tdarr_title">Aktive Transkodierungen</string>
+    <string name="library_tdarr_online">Online</string>
+    <string name="library_tdarr_offline">Offline</string>
+    <string name="library_tdarr_active">Aktiv</string>
+    <string name="library_tdarr_queue">Warteschlange</string>
+    <string name="library_tdarr_processed">Verarbeitet</string>
+    <string name="library_tdarr_saved">Gespart</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d fehlerhaft</item>
+        <item quantity="other">%d fehlerhaft</item>
+    </plurals>
+    <string name="library_tdarr_node">Node %1$s</string>
+    <string name="library_tdarr_node_resumed">Node fortgesetzt</string>
+    <string name="library_tdarr_node_paused">Node pausiert</string>
+    <string name="library_tdarr_tab_active">Aktiv %1$d</string>
+    <string name="library_tdarr_tab_queued">Wartend %1$d</string>
+    <string name="library_tdarr_tab_history">Verlauf</string>
+    <string name="library_tdarr_nothing">Gerade wird nichts transkodiert</string>
+    <string name="library_tdarr_job_saved">%1$s gespart (%2$d%%)</string>
+    <string name="library_tdarr_skip">Überspringen</string>
+    <string name="library_tdarr_skip_title">Diesen Job überspringen?</string>
+    <string name="library_tdarr_will_cancel">Tdarr bricht \"%1$s\" ab.</string>
+    <string name="library_tdarr_will_skip">Tdarr überspringt \"%1$s\".</string>
+    <string name="library_tdarr_skipped">Übersprungen</string>
+    <string name="library_nothing_watched">Noch nichts geschaut</string>
+</resources>

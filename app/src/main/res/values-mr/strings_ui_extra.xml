@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">स्टोरेज</string>
+    <string name="widget_storage_description">मोकळी डिस्क जागा आणि ती भरायला किती वेळ बाकी</string>
+    <string name="widget_storage_title">स्टोरेज</string>
+    <string name="widget_storage_free_pct">%1$d%% मोकळे</string>
+    <string name="widget_storage_free_of">%1$s पैकी मोकळे</string>
+    <string name="widget_storage_empty">अद्याप डिस्कची आकडेवारी नाही</string>
+    <string name="widget_storage_empty_sub">साइन इन केलेल्या खात्यांसाठी, पुढील तपासणीनंतर दिसेल</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% मोकळे</string>
+    <string name="widget_preview_storage_of">43.6 TB पैकी मोकळे</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">कमी डिस्क जागा</string>
+    <string name="settings_low_space_desc">मोकळी जागा %1$d%% पेक्षा कमी झाल्यावर, किंवा महिन्याभरात भरणार असल्यास</string>
+    <string name="storage_alert_title">फक्त %1$s मोकळे (%2$d%%)</string>
+    <string name="storage_alert_text">एकूण %1$s पैकी. थोडी जागा मोकळी करण्याची वेळ.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">सध्याच्या वेगाने सुमारे %d दिवसात भरेल</item>
+        <item quantity="other">सध्याच्या वेगाने सुमारे %d दिवसांत भरेल</item>
+    </plurals>
+    <string name="storage_alert_headline">डिस्क जागा कमी होत आहे</string>
+    <string name="storage_alert_caption">स्टोरेज</string>
+    <string name="storage_free_of">%2$s पैकी %1$s मोकळे</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s यांचे प्रोफाइल उघडा</string>
+    <string name="profile_watching_now">आता पाहत आहे</string>
+    <string name="profile_this_week">या आठवड्यात</string>
+    <string name="profile_devices">डिव्हाइस</string>
+    <string name="profile_most_watched">सर्वाधिक पाहिलेले</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">त्यांच्या शेवटच्या प्लेवरून</item>
+        <item quantity="other">त्यांच्या शेवटच्या %d प्लेवरून</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">सर्व कॅलेंडरमध्ये एक्सपोर्ट करा</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">कृती केली</string>
+    <string name="history_kind_storage">कमी डिस्क जागा</string>
+</resources>

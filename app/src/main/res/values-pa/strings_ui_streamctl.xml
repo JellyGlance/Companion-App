@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punjabi -->
+<resources>
+    <string name="streamctl_pause">ਰੋਕੋ</string>
+    <string name="streamctl_resume">ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="streamctl_back_30">30 ਸਕਿੰਟ ਪਿੱਛੇ</string>
+    <string name="streamctl_forward_30">30 ਸਕਿੰਟ ਅੱਗੇ</string>
+    <string name="streamctl_seek">ਪਲੇਬੈਕ ਸਥਿਤੀ</string>
+    <string name="streamctl_command_failed">ਪਲੇਅਰ ਨੇ ਉਹ ਕਮਾਂਡ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤੀ</string>
+    <string name="streamctl_more">ਹੋਰ ਵਿਕਲਪ</string>
+    <string name="streamctl_message_all">ਸਭ ਨੂੰ ਸੁਨੇਹਾ</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d ਸਟ੍ਰੀਮ</item>
+        <item quantity="other">%1$d ਸਟ੍ਰੀਮਾਂ</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">ਹਰ ਸਟ੍ਰੀਮ ਲਈ {user}, {title}, {device} ਅਤੇ {time} ਆਪਣੇ ਆਪ ਭਰੇ ਜਾਂਦੇ ਹਨ।</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d ਪਲੇਅਰ ਸੁਨੇਹੇ ਨਹੀਂ ਦਿਖਾ ਸਕਦਾ ਅਤੇ ਛੱਡ ਦਿੱਤਾ ਜਾਵੇਗਾ।</item>
+        <item quantity="other">%1$d ਪਲੇਅਰ ਸੁਨੇਹੇ ਨਹੀਂ ਦਿਖਾ ਸਕਦੇ ਅਤੇ ਛੱਡ ਦਿੱਤੇ ਜਾਣਗੇ।</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d ਸਟ੍ਰੀਮ ਨੂੰ ਭੇਜਿਆ</item>
+        <item quantity="other">%1$d ਸਟ੍ਰੀਮਾਂ ਨੂੰ ਭੇਜਿਆ</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d ਨੂੰ ਭੇਜਿਆ · %2$d ਸਟ੍ਰੀਮ ਨੂੰ ਨਹੀਂ ਮਿਲਿਆ</item>
+        <item quantity="other">%1$d ਨੂੰ ਭੇਜਿਆ · %2$d ਸਟ੍ਰੀਮਾਂ ਨੂੰ ਨਹੀਂ ਮਿਲਿਆ</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">ਸੁਨੇਹਾ ਨਹੀਂ ਭੇਜਿਆ ਜਾ ਸਕਿਆ: %1$s</string>
+    <string name="streamctl_stop_all">ਸਾਰੀਆਂ ਸਟ੍ਰੀਮਾਂ ਰੋਕੋ</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">ਇਹ ਦੇਖ ਰਹੇ ਵਿਅਕਤੀ ਲਈ %1$d ਸਟ੍ਰੀਮ ਰੋਕ ਦੇਵੇਗਾ।</item>
+        <item quantity="other">ਇਹ ਦੇਖ ਰਹੇ ਸਾਰਿਆਂ ਲਈ ਸਾਰੀਆਂ %1$d ਸਟ੍ਰੀਮਾਂ ਰੋਕ ਦੇਵੇਗਾ।</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d ਸਟ੍ਰੀਮ ਰੋਕੋ</item>
+        <item quantity="other">%1$d ਸਟ੍ਰੀਮਾਂ ਰੋਕੋ</item>
+    </plurals>
+    <string name="streamctl_unlock_title">ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਇਹ ਤੁਸੀਂ ਹੋ</string>
+    <string name="streamctl_unlock_subtitle">ਸਾਰੀਆਂ ਸਟ੍ਰੀਮਾਂ ਰੋਕਣ ਲਈ ਅਨਲੌਕ ਕਰੋ</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d ਸਟ੍ਰੀਮ ਰੋਕੀ ਗਈ</item>
+        <item quantity="other">%1$d ਸਟ੍ਰੀਮਾਂ ਰੋਕੀਆਂ ਗਈਆਂ</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d ਰੋਕੀਆਂ · %2$d ਸਟ੍ਰੀਮ ਰੋਕੀ ਨਹੀਂ ਜਾ ਸਕੀ</item>
+        <item quantity="other">%1$d ਰੋਕੀਆਂ · %2$d ਸਟ੍ਰੀਮਾਂ ਰੋਕੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">ਸਟ੍ਰੀਮਾਂ ਰੋਕੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ: %1$s</string>
+</resources>

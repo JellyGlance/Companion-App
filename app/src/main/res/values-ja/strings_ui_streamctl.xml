@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Japanese -->
+<resources>
+    <string name="streamctl_pause">一時停止</string>
+    <string name="streamctl_resume">再開</string>
+    <string name="streamctl_back_30">30秒戻る</string>
+    <string name="streamctl_forward_30">30秒進む</string>
+    <string name="streamctl_seek">再生位置</string>
+    <string name="streamctl_command_failed">プレーヤーがコマンドを受け付けませんでした</string>
+    <string name="streamctl_more">その他のオプション</string>
+    <string name="streamctl_message_all">全員にメッセージ</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d件のストリーム</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}、{title}、{device}、{time} はストリームごとに自動で入力されます。</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">%1$d台のプレーヤーはメッセージを表示できないためスキップされます。</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">%1$d件のストリームに送信しました</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">%1$d件に送信 · %2$d件のストリームに届きませんでした</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">メッセージを送信できませんでした: %1$s</string>
+    <string name="streamctl_stop_all">すべてのストリームを停止</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">視聴中の全員の%1$d件のストリームを停止します。</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">%1$d件のストリームを停止</item>
+    </plurals>
+    <string name="streamctl_unlock_title">本人確認</string>
+    <string name="streamctl_unlock_subtitle">ロックを解除してすべてのストリームを停止</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">%1$d件のストリームを停止しました</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">%1$d件を停止 · %2$d件のストリームを停止できませんでした</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">ストリームを停止できませんでした: %1$s</string>
+</resources>

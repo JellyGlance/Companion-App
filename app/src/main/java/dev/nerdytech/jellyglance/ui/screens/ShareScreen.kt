@@ -49,6 +49,9 @@ import dev.nerdytech.jellyglance.ui.components.Pill
 import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.Good
 import kotlinx.coroutines.launch
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 
 /** "Share to JellyGlance": find what was shared and open it to request. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -60,6 +63,7 @@ fun ShareScreen(vm: AppViewModel, shared: String, openMedia: (MediaItem) -> Unit
     var results by remember { mutableStateOf<List<MediaItem>?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
+    val ctx = LocalContext.current
 
     suspend fun search(q: String, autoOpen: Boolean) {
         if (q.isBlank()) { results = emptyList(); return }
@@ -70,16 +74,16 @@ fun ShareScreen(vm: AppViewModel, shared: String, openMedia: (MediaItem) -> Unit
                 ?: parsed.year?.let { y -> list.filter { it.year == y && it.title.equals(q, true) }.singleOrNull() }
             if (autoOpen && exact != null) openMedia(exact)
             results = list
-        }.onFailure { error = it.message ?: "Search failed"; results = emptyList() }
+        }.onFailure { error = it.message ?: ctx.getString(R.string.search_failed); results = emptyList() }
     }
     LaunchedEffect(shared, settings.signedIn) { if (settings.signedIn) search(parsed.query, autoOpen = true) }
 
     Scaffold(topBar = {
-        TopAppBar(title = { BrandTitle("Request") }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+        TopAppBar(title = { BrandTitle(stringResource(R.string.requests_request)) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.requests_back)) } })
     }) { pad ->
         if (!settings.signedIn) {
             Column(Modifier.padding(pad).padding(24.dp)) {
-                Text("Sign in to JellyGlance to request titles.", style = MaterialTheme.typography.bodyLarge)
+                Text(stringResource(R.string.share_sign_in), style = MaterialTheme.typography.bodyLarge)
             }
             return@Scaffold
         }
@@ -92,16 +96,20 @@ fun ShareScreen(vm: AppViewModel, shared: String, openMedia: (MediaItem) -> Unit
             item {
                 OutlinedTextField(
                     query, { query = it }, col, singleLine = true, shape = RoundedCornerShape(16.dp),
-                    label = { Text("Shared title") }, leadingIcon = { Icon(Icons.Rounded.Search, null) },
+                    label = { Text(stringResource(R.string.share_shared_title)) }, leadingIcon = { Icon(Icons.Rounded.Search, null) },
                     keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                     keyboardActions = KeyboardActions(onSearch = { scope.launch { search(query, autoOpen = false) } }),
-                    supportingText = { Text(listOfNotNull(parsed.year?.let { "Year $it" }, parsed.imdbId, parsed.tmdbId?.let { "TMDB $it" }).joinToString(" · ").ifBlank { "Edit and search if this isn't right" }) },
+                    supportingText = {
+                        val yearText = parsed.year?.let { stringResource(R.string.share_year, it) }
+                        val hint = stringResource(R.string.share_edit_hint)
+                        Text(listOfNotNull(yearText, parsed.imdbId, parsed.tmdbId?.let { "TMDB $it" }).joinToString(" · ").ifBlank { hint })
+                    },
                 )
             }
             error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, modifier = col) } }
             when {
-                results == null -> item { JellyLoading(Modifier.padding(32.dp), "Looking it up…") }
-                results!!.isEmpty() -> item { Text("Nothing found. Try a shorter title.", modifier = col, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                results == null -> item { JellyLoading(Modifier.padding(32.dp), stringResource(R.string.share_looking_up)) }
+                results!!.isEmpty() -> item { Text(stringResource(R.string.share_nothing_found), modifier = col, color = MaterialTheme.colorScheme.onSurfaceVariant) }
                 else -> items(results!!, key = { it.mediaType + it.mediaId }) { m ->
                     Card(onClick = { openMedia(m) }, modifier = col, shape = RoundedCornerShape(16.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
                         Row(Modifier.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -109,9 +117,9 @@ fun ShareScreen(vm: AppViewModel, shared: String, openMedia: (MediaItem) -> Unit
                             Spacer(Modifier.width(12.dp))
                             Column(Modifier.weight(1f)) {
                                 Text(m.title + if (m.year.isNotBlank()) " (${m.year})" else "", style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                                Text(if (m.mediaType == "tv") "Series" else "Movie", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text(requestsKindText(m.mediaType == "tv"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
-                            m.badge?.let { Pill(it, if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
+                            m.badge?.let { Pill(discoverBadgeText(it), if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
                         }
                     }
                 }

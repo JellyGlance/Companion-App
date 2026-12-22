@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Finnish -->
+<resources>
+    <string name="history_back">Takaisin</string>
+    <string name="history_cancel">Peruuta</string>
+    <string name="history_today">Tänään</string>
+    <string name="history_yesterday">Eilen</string>
+    <string name="history_alerts_title">Ilmoitushistoria</string>
+    <string name="history_alerts_about">Kaikki sovelluksen lähettämät ilmoitukset</string>
+    <string name="history_clear">Tyhjennä</string>
+    <string name="history_clear_title">Tyhjennetäänkö ilmoitushistoria?</string>
+    <string name="history_clear_text">Kaikki merkinnät poistetaan listasta. Ilmoituspaneelissa olevat ilmoitukset säilyvät.</string>
+    <string name="history_alerts_empty_title">Ei vielä ilmoituksia</string>
+    <string name="history_alerts_empty_text">Sovelluksen lähettämät ilmoitukset näkyvät tässä uusimmat ensin, joten voit palata kaikkeen, minkä pyyhkäisit pois.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d ilmoitus</item>
+        <item quantity="other">%d ilmoitusta</item>
+    </plurals>
+    <string name="history_kind_stream">Toisto alkoi</string>
+    <string name="history_kind_stream_ended">Toisto päättyi</string>
+    <string name="history_kind_transcode">Transkoodaus</string>
+    <string name="history_kind_request">Uusi pyyntö</string>
+    <string name="history_kind_ready">Valmis katsottavaksi</string>
+    <string name="history_kind_episode">Uusi jakso</string>
+    <string name="history_kind_server">Palvelinongelma</string>
+    <string name="history_kind_signin">Kirjautuminen</string>
+    <string name="history_kind_update">Sovelluspäivitys</string>
+    <string name="history_kind_digest">Päivän kooste</string>
+    <string name="history_kind_weekly">Viikkokooste</string>
+    <string name="history_kind_other">Ilmoitus</string>
+    <string name="history_health_title">Tilahistoria</string>
+    <string name="history_health_about">Käytettävyys ja häiriöt viimeisten 7 päivän ajalta</string>
+    <string name="history_health_week">Viimeiset 7 päivää</string>
+    <string name="history_health_today_strip">Tänään tunneittain</string>
+    <string name="history_health_incidents">Häiriöt</string>
+    <string name="history_health_no_incidents">Ei ongelmia viimeisten 7 päivän aikana.</string>
+    <string name="history_health_uptime">Käytettävyys %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d tarkistuksesta</item>
+        <item quantity="other">%d tarkistuksesta</item>
+    </plurals>
+    <string name="history_health_empty_title">Vielä vähän näytettävää</string>
+    <string name="history_health_empty_text">Palvelimen tila tallennetaan jokaisen taustatarkistuksen yhteydessä. Palaa muutaman tunnin päästä nähdäksesi päivän kuvan ja viikon päästä koko kaavion.</string>
+    <string name="history_health_ongoing">käynnissä</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Palvelimeen ei saada yhteyttä</string>
+    <string name="history_health_failed">Tilatarkistukset epäonnistuivat</string>
+    <string name="history_health_lasted">Kesti %1$s</string>
+    <string name="history_health_for">Jo %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d pv %2$d h</string>
+    <string name="history_legend_good">Kunnossa</string>
+    <string name="history_legend_warn">Joitain ongelmia</string>
+    <string name="history_legend_bad">Enimmäkseen alhaalla</string>
+    <string name="history_legend_none">Ei tietoja</string>
+    <string name="history_day_chart">Käytettävyys päivittäin: %1$s</string>
+</resources>

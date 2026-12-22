@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam -->
+<resources>
+    <string name="item_in_your_library">നിങ്ങളുടെ ലൈബ്രറിയിൽ</string>
+    <string name="item_plays">പ്ലേകൾ</string>
+    <string name="item_stat_watched">കണ്ടത്</string>
+    <string name="item_on_disk">ഡിസ്കിൽ</string>
+    <string name="item_last_played">അവസാനം പ്ലേ ചെയ്തത്</string>
+    <string name="item_never">ഒരിക്കലുമില്ല</string>
+    <string name="item_runtime">ദൈർഘ്യം</string>
+    <string name="item_rating">റേറ്റിംഗ്</string>
+    <string name="item_genres">വിഭാഗങ്ങൾ</string>
+    <string name="item_video">വീഡിയോ</string>
+    <string name="item_audio">ഓഡിയോ</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d എപ്പിസോഡ്</item>
+        <item quantity="other">%d എപ്പിസോഡുകൾ</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d കാണാനില്ല</item>
+        <item quantity="other">%d കാണാനില്ല</item>
+    </plurals>
+    <string name="item_counting_episodes">എപ്പിസോഡുകൾ എണ്ണുന്നു…</string>
+    <string name="item_season_options">സീസൺ ഓപ്ഷനുകൾ</string>
+    <string name="item_play_history">പ്ലേ ചരിത്രം</string>
+    <string name="item_no_plays">ഇതുവരെ ആരും ഇത് പ്ലേ ചെയ്തിട്ടില്ല.</string>
+    <string name="item_no_plays_episode">ഇതുവരെ ആരും ഈ എപ്പിസോഡ് പ്ലേ ചെയ്തിട്ടില്ല.</string>
+    <string name="item_loading">ലോഡ് ചെയ്യുന്നു…</string>
+    <string name="item_transcode">ട്രാൻസ്കോഡ്</string>
+    <string name="item_direct">നേരിട്ട്</string>
+    <string name="item_rating_open">തുറക്കുക</string>
+    <string name="item_rt_audience">RT പ്രേക്ഷകർ</string>
+    <string name="item_opening_in_jellyfin">%1$s Jellyfin-ൽ തുറക്കുന്നു</string>
+    <string name="item_jump_title_failed">ടൈറ്റിലിലേക്ക് പോകാനായില്ല: %1$s</string>
+    <string name="item_jump_episode_failed">എപ്പിസോഡിലേക്ക് പോകാനായില്ല: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Jellyfin ആപ്പിൽ തുറക്കുക</string>
+    <string name="item_open_in_jellyfin">Jellyfin-ൽ തുറക്കുക</string>
+    <string name="item_more_actions">കൂടുതൽ പ്രവർത്തനങ്ങൾ</string>
+    <string name="item_jellyfin_web">Jellyfin വെബ്</string>
+    <string name="item_jellyfin_web_sub">ഈ ടൈറ്റിൽ തന്നെ ബ്രൗസറിൽ തുറക്കുന്നു</string>
+    <string name="item_open_in_jellyglance">JellyGlance-ൽ തുറക്കുക</string>
+    <string name="item_open_in_jellyglance_sub">വെബ് ഡാഷ്‌ബോർഡിലെ ഈ ടൈറ്റിൽ</string>
+    <string name="item_play_on_another_device">മറ്റൊരു ഉപകരണത്തിൽ പ്ലേ ചെയ്യുക</string>
+    <string name="item_play_on_another_device_sub">നിങ്ങളുടെ ടിവി, ബ്രൗസർ അല്ലെങ്കിൽ മറ്റൊരു ഫോണിൽ ആരംഭിക്കുക</string>
+    <string name="item_refresh_metadata">മെറ്റാഡാറ്റ പുതുക്കുക</string>
+    <string name="item_refresh_metadata_sub">ഈ ടൈറ്റിൽ വീണ്ടും സ്കാൻ ചെയ്യാൻ Jellyfin-നോട് ആവശ്യപ്പെടുക</string>
+    <string name="item_unlink_jellyfin">Jellyfin അൺലിങ്ക് ചെയ്യുക</string>
+    <string name="item_unlink_jellyfin_sub">Jellyfin ആപ്പിൽ ടൈറ്റിലുകളിലേക്ക് നേരിട്ട് പോകുന്നത് നിർത്തുക</string>
+    <string name="item_link_jellyfin">Jellyfin ലിങ്ക് ചെയ്യുക</string>
+    <string name="item_link_jellyfin_sub">ബട്ടണിന് ടൈറ്റിലുകൾ നേരിട്ട് Jellyfin ആപ്പിൽ തുറക്കാനാകും</string>
+    <string name="item_code_expired">കോഡിന്റെ കാലാവധി കഴിഞ്ഞു. പുതിയത് നേടുക.</string>
+    <string name="item_link_jellyfin_explain">Jellyfin ആപ്പിലേക്ക് ലിങ്ക് അയയ്ക്കാനാവില്ല, എന്നാൽ ഏത് ടൈറ്റിൽ കാണിക്കണമെന്ന് Jellyfin-ന് അതിനോട് പറയാനാകും. Quick Connect വഴി ഒരിക്കൽ ലിങ്ക് ചെയ്യുക.</string>
+    <string name="item_jellyfin_address">Jellyfin വിലാസം</string>
+    <string name="item_your_jellyfin_sign_in">നിങ്ങളുടെ Jellyfin സൈൻ-ഇൻ</string>
+    <string name="item_get_quick_connect_code">Quick Connect കോഡ് നേടുക</string>
+    <string name="item_quick_connect_steps">Jellyfin ആപ്പിൽ: മെനു → ക്രമീകരണം → Quick Connect, ഈ കോഡ് നൽകി അംഗീകരിക്കുക.</string>
+    <string name="item_waiting_for_approval">അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നു…</string>
+    <string name="item_jellyfin_address_unknown">Jellyfin-ന്റെ വിലാസം ഇതുവരെ അറിയില്ല</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">അത് ചെയ്യാനായില്ല</string>
+    <string name="item_marked_watched">കണ്ടതായി അടയാളപ്പെടുത്തി</string>
+    <string name="item_marked_unwatched">കാണാത്തതായി അടയാളപ്പെടുത്തി</string>
+    <string name="item_added_to_favourites">പ്രിയപ്പെട്ടവയിലേക്ക് ചേർത്തു</string>
+    <string name="item_metadata_refresh_started">മെറ്റാഡാറ്റ പുതുക്കൽ ആരംഭിച്ചു</string>
+    <string name="item_unwatched">കാണാത്തത്</string>
+    <string name="item_favourite">പ്രിയപ്പെട്ടത്</string>
+    <string name="item_cant_reach_jellyfin">Jellyfin-ൽ എത്താനായില്ല</string>
+    <string name="item_play_on">ഇതിൽ പ്ലേ ചെയ്യുക…</string>
+    <string name="item_link_for_play_on">Jellyfin ഒരിക്കൽ ലിങ്ക് ചെയ്യുക (Quick Connect), അപ്പോൾ ആപ്പിന് നിങ്ങളുടെ മറ്റ് ഉപകരണങ്ങളിൽ പ്ലേബാക്ക് ആരംഭിക്കാനാകും.</string>
+    <string name="item_no_devices">ഒരു ഉപകരണവും തയ്യാറല്ല. നിങ്ങളുടെ ടിവി, ബ്രൗസർ അല്ലെങ്കിൽ മറ്റൊരു ഫോണിൽ Jellyfin തുറന്ന് വീണ്ടും ശ്രമിക്കുക. (Jellyfin Roku വിദൂരമായി നിയന്ത്രിക്കാനാവില്ല.)</string>
+    <string name="item_playing_on">%1$s-ൽ പ്ലേ ചെയ്യുന്നു</string>
+    <string name="item_device_refused">%1$s അത് സ്വീകരിച്ചില്ല: %2$s</string>
+    <string name="item_refresh_devices">ഉപകരണങ്ങൾ പുതുക്കുക</string>
+    <string name="item_mark_watched">കണ്ടതായി അടയാളപ്പെടുത്തുക</string>
+    <string name="item_mark_unwatched">കാണാത്തതായി അടയാളപ്പെടുത്തുക</string>
+    <string name="item_play_season_on_another_device">സീസൺ മറ്റൊരു ഉപകരണത്തിൽ പ്ലേ ചെയ്യുക</string>
+    <string name="item_missing_episodes">കാണാതായ എപ്പിസോഡുകൾ</string>
+    <string name="item_no_gaps_flagged">ഈ സീരീസിൽ JellyGlance വിടവുകളൊന്നും കണ്ടെത്തിയില്ല.</string>
+    <string name="item_nothing_missing_season">ഈ സീസണിൽ ഒന്നും കാണാതായിട്ടില്ല.</string>
+    <string name="item_gap_have_of">%2$d-ൽ %1$d എപ്പിസോഡുകൾ · കാണാനില്ല %3$s</string>
+    <string name="item_gap_have">%1$d എപ്പിസോഡുകൾ · കാണാനില്ല %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (നമ്പറിംഗിലെ വിടവുകളിൽ നിന്ന്; സംപ്രേഷണം ചെയ്ത എണ്ണത്തിന് Sonarr കണക്റ്റ് ചെയ്യുക)</string>
+    <string name="item_asked_sonarr_search">തിരയാൻ Sonarr-നോട് ആവശ്യപ്പെട്ടു</string>
+    <string name="item_search_in_sonarr">Sonarr-ൽ തിരയുക</string>
+    <string name="item_open_in_sonarr">Sonarr-ൽ തുറക്കുക</string>
+    <string name="item_add_to_sonarr">Sonarr-ലേക്ക് ചേർക്കുക</string>
+    <string name="item_back">തിരികെ</string>
+    <string name="item_refreshing_metadata">Jellyfin മെറ്റാഡാറ്റ പുതുക്കുന്നു</string>
+    <string name="item_refresh_failed">പുതുക്കൽ പരാജയപ്പെട്ടു</string>
+    <string name="item_web">വെബ്</string>
+    <string name="item_request">അഭ്യർത്ഥന</string>
+    <string name="item_not_requested">Seerr വഴി അഭ്യർത്ഥിച്ചിട്ടില്ല</string>
+    <string name="item_download">ഡൗൺലോഡ്</string>
+    <string name="item_not_in_queue">ഡൗൺലോഡ് ക്യൂവിൽ ഇല്ല</string>
+    <string name="item_release">റിലീസ്</string>
+    <string name="item_no_upcoming_release">Arr കലണ്ടറിൽ വരാനിരിക്കുന്ന റിലീസ് ഇല്ല</string>
+    <string name="item_missing">കാണാനില്ല</string>
+    <string name="item_also_connected">ഇതും കണക്റ്റ് ചെയ്തിട്ടുണ്ട്: %1$s</string>
+    <string name="item_status_approved">അംഗീകരിച്ചു</string>
+    <string name="item_status_requested">അഭ്യർത്ഥിച്ചു</string>
+    <string name="item_requested_and_approved">അഭ്യർത്ഥിച്ചു, അംഗീകരിച്ചു: %1$s</string>
+    <string name="item_requested_waiting">%1$s അഭ്യർത്ഥിച്ചു. അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നു.</string>
+    <string name="item_request_failed">അഭ്യർത്ഥന പരാജയപ്പെട്ടു</string>
+    <string name="item_type_series">സീരീസ്</string>
+    <string name="item_type_movie">സിനിമ</string>
+    <string name="item_runtime_minutes">%1$d മിനിറ്റ്</string>
+    <string name="item_request_action">അഭ്യർത്ഥിക്കുക</string>
+    <string name="item_trailer">ട്രെയിലർ</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">കഴിഞ്ഞ %3$d ദിവസത്തിനുള്ളിൽ %2$d സീരീസ് അഭ്യർത്ഥനയിൽ %1$d എണ്ണം നിങ്ങൾ ഉപയോഗിച്ചു.</item>
+        <item quantity="other">കഴിഞ്ഞ %3$d ദിവസത്തിനുള്ളിൽ %2$d സീരീസ് അഭ്യർത്ഥനകളിൽ %1$d എണ്ണം നിങ്ങൾ ഉപയോഗിച്ചു.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">കഴിഞ്ഞ %3$d ദിവസത്തിനുള്ളിൽ %2$d സിനിമ അഭ്യർത്ഥനയിൽ %1$d എണ്ണം നിങ്ങൾ ഉപയോഗിച്ചു.</item>
+        <item quantity="other">കഴിഞ്ഞ %3$d ദിവസത്തിനുള്ളിൽ %2$d സിനിമ അഭ്യർത്ഥനകളിൽ %1$d എണ്ണം നിങ്ങൾ ഉപയോഗിച്ചു.</item>
+    </plurals>
+    <string name="item_cast">അഭിനേതാക്കൾ</string>
+    <string name="item_request_title">%1$s അഭ്യർത്ഥിക്കുക</string>
+    <string name="item_choose_seasons">അഭ്യർത്ഥിക്കേണ്ട സീസണുകൾ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="item_seasons_load_failed">Seerr-ൽ നിന്ന് സീസൺ ലിസ്റ്റ് ലോഡ് ചെയ്യാനായില്ല.</string>
+    <string name="item_all_seasons">എല്ലാ സീസണുകളും</string>
+    <string name="item_cancel">റദ്ദാക്കുക</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">%d സീസൺ അഭ്യർത്ഥിക്കുക</item>
+        <item quantity="other">%d സീസണുകൾ അഭ്യർത്ഥിക്കുക</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s സീരീസ്</item>
+        <item quantity="other">%1$s സീരീസുകൾ</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s എപ്പിസോഡ്</item>
+        <item quantity="other">%1$s എപ്പിസോഡുകൾ</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s ഇനം</item>
+        <item quantity="other">%1$s ഇനങ്ങൾ</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s ടൈറ്റിൽ</item>
+        <item quantity="other">%1$s ടൈറ്റിലുകൾ</item>
+    </plurals>
+    <string name="library_time_watched">%1$s കണ്ടു</string>
+    <string name="library_last_played">അവസാനം: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">%d ശൂന്യ ലൈബ്രറി മറയ്ക്കുക</item>
+        <item quantity="other">%d ശൂന്യ ലൈബ്രറികൾ മറയ്ക്കുക</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">ഒന്നും സമന്വയിപ്പിക്കാത്ത %d ലൈബ്രറി കാണിക്കുക</item>
+        <item quantity="other">ഒന്നും സമന്വയിപ്പിക്കാത്ത %d ലൈബ്രറികൾ കാണിക്കുക</item>
+    </plurals>
+    <string name="library_empty_explain">ഇവയ്ക്കായി JellyGlance ഒരു ടൈറ്റിലും സംഭരിച്ചിട്ടില്ല. ഇവ Jellyfin-ൽ നിന്ന് നീക്കം ചെയ്തിരിക്കാം, അല്ലെങ്കിൽ ഒരിക്കലും സമന്വയിപ്പിച്ചിട്ടുണ്ടാകില്ല.</string>
+    <string name="library_last_reported">Jellyfin അവസാനം റിപ്പോർട്ട് ചെയ്തത്: %1$s</string>
+    <string name="library_sort_title">ടൈറ്റിൽ</string>
+    <string name="library_sort_most_played">ഏറ്റവും കൂടുതൽ പ്ലേ ചെയ്തവ</string>
+    <string name="library_sort_watch_time">കണ്ട സമയം</string>
+    <string name="library_sort_size">വലുപ്പം</string>
+    <string name="library_search_in">%1$s-ൽ തിരയുക</string>
+    <string name="library_clear">മായ്ക്കുക</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d പ്ലേ</item>
+        <item quantity="other">%d പ്ലേകൾ</item>
+    </plurals>
+    <string name="library_is_empty">ഈ ലൈബ്രറി ശൂന്യമാണ്</string>
+    <string name="library_no_matches">\"%1$s\" എന്നതുമായി ഒന്നും പൊരുത്തപ്പെടുന്നില്ല</string>
+    <string name="library_nothing_stored">ഈ ലൈബ്രറിക്കായി ഒന്നും സംഭരിച്ചിട്ടില്ല</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin അവസാനം %2$s-ൽ %1$s ഇനം റിപ്പോർട്ട് ചെയ്തു, എന്നാൽ JellyGlance അതിനു കീഴിൽ ഒന്നും സംഭരിച്ചിട്ടില്ല. ലൈബ്രറി ഇപ്പോഴും Jellyfin-ൽ ഉണ്ടെങ്കിൽ, പൂർണ്ണ സമന്വയം അത് തിരികെ കൊണ്ടുവരും; നീക്കം ചെയ്തതാണെങ്കിൽ, കാണിക്കാൻ ഒന്നുമില്ല.</item>
+        <item quantity="other">Jellyfin അവസാനം %2$s-ൽ %1$s ഇനങ്ങൾ റിപ്പോർട്ട് ചെയ്തു, എന്നാൽ JellyGlance അതിനു കീഴിൽ ഒന്നും സംഭരിച്ചിട്ടില്ല. ലൈബ്രറി ഇപ്പോഴും Jellyfin-ൽ ഉണ്ടെങ്കിൽ, പൂർണ്ണ സമന്വയം അവ തിരികെ കൊണ്ടുവരും; നീക്കം ചെയ്തതാണെങ്കിൽ, കാണിക്കാൻ ഒന്നുമില്ല.</item>
+    </plurals>
+    <string name="library_starting">ആരംഭിക്കുന്നു…</string>
+    <string name="library_sync_started">പൂർണ്ണ സമന്വയം ആരംഭിച്ചു. ഇതിന് കുറച്ച് മിനിറ്റുകൾ എടുത്തേക്കാം; പൂർത്തിയാകുമ്പോൾ റീലോഡ് ചെയ്യുക.</string>
+    <string name="library_sync_failed">സമന്വയം ആരംഭിക്കാനായില്ല: %1$s</string>
+    <string name="library_run_full_sync">പൂർണ്ണ സമന്വയം നടത്തുക</string>
+    <string name="library_reload">റീലോഡ് ചെയ്യുക</string>
+
+    <string name="browse_widgets">വിജറ്റുകൾ</string>
+    <string name="browse_all_widgets">എല്ലാ വിജറ്റുകളും</string>
+    <string name="browse_pinned">പിൻ ചെയ്തവ</string>
+    <string name="browse_search_widgets">വിജറ്റുകൾ തിരയുക</string>
+    <string name="browse_remove_from_dashboard">ഡാഷ്‌ബോർഡിൽ നിന്ന് നീക്കുക</string>
+    <string name="browse_add_to_dashboard">ഡാഷ്‌ബോർഡിലേക്ക് ചേർക്കുക</string>
+    <string name="browse_custom_route">ഇഷ്ടാനുസൃത റൂട്ട്</string>
+    <string name="browse_custom_route_hint">ഏതെങ്കിലും JellyGlance വിജറ്റ് റൂട്ട് തുറക്കുക, ഉദാഹരണത്തിന് /api/widgets/health.</string>
+    <string name="browse_open">തുറക്കുക</string>
+    <string name="browse_pinned_hint">പിൻ ചെയ്ത വിജറ്റുകൾ ഹോമിന്റെ താഴെ കാണിക്കും. ഇവിടെ ക്രമം മാറ്റുക; എല്ലാ വിജറ്റുകളും എന്നതിൽ നിന്ന് കൂടുതൽ പിൻ ചെയ്യുക.</string>
+    <string name="browse_move_up">മുകളിലേക്ക് നീക്കുക</string>
+    <string name="browse_move_down">താഴേക്ക് നീക്കുക</string>
+
+    <string name="detail_show_fields">ഫീൽഡുകൾ കാണിക്കുക</string>
+    <string name="detail_show_raw_json">റോ JSON കാണിക്കുക</string>
+    <string name="detail_refresh">പുതുക്കുക</string>
+    <string name="detail_loading">ലോഡ് ചെയ്യുന്നു</string>
+    <string name="detail_updated">%1$s അപ്‌ഡേറ്റ് ചെയ്തു</string>
+    <string name="detail_manage_streams">സ്ട്രീമുകൾ നിയന്ത്രിക്കുക</string>
+    <string name="detail_raw_json">റോ JSON</string>
+    <string name="detail_fields_header">ഫീൽഡുകൾ · കാർഡിൽ കാണിക്കാൻ പിൻ ടാപ്പ് ചെയ്യുക</string>
+    <string name="detail_unpin">അൺപിൻ ചെയ്യുക</string>
+    <string name="detail_pin">പിൻ ചെയ്യുക</string>
+    <string name="detail_pin_count">എണ്ണം പിൻ ചെയ്യുക</string>
+    <string name="detail_empty">ശൂന്യം</string>
+
+    <string name="upcoming_title">വരാനിരിക്കുന്ന റിലീസുകൾ</string>
+    <string name="upcoming_tab_coming_up">ഉടൻ %1$d</string>
+    <string name="upcoming_tab_missing">കാണാനില്ല %1$d</string>
+    <string name="upcoming_partial_note">കലണ്ടർ വിജറ്റിൽ ഉൾപ്പെടുന്ന ചില റിലീസുകൾ മാത്രം കാണിക്കുന്നു. പൂർണ്ണ ആക്സസ് കീ മുഴുവൻ കലണ്ടറും കാണിക്കും.</string>
+    <string name="upcoming_nothing_scheduled">ഒന്നും ഷെഡ്യൂൾ ചെയ്തിട്ടില്ല</string>
+    <string name="upcoming_nothing_missing">ഒന്നും കാണാതായിട്ടില്ല</string>
+    <string name="upcoming_add_to_calendar">കലണ്ടറിലേക്ക് ചേർക്കുക</string>
+    <string name="upcoming_event_source">%1$s-ൽ നിന്ന് JellyGlance വഴി</string>
+    <string name="upcoming_no_calendar_app">കലണ്ടർ ആപ്പ് കണ്ടെത്തിയില്ല</string>
+
+    <string name="issues_title">ശ്രദ്ധ ആവശ്യമാണ്</string>
+    <string name="issues_test_sent">ടെസ്റ്റ് ഡെലിവറി അയച്ചു. വെബ്‌ഹുക്ക് വീണ്ടും പ്രവർത്തിക്കുന്നു.</string>
+    <string name="issues_still_failing">ഇപ്പോഴും പരാജയപ്പെടുന്നു. താഴെയുള്ള പിശക് പരിശോധിക്കുക.</string>
+    <string name="issues_test_failed">ടെസ്റ്റ് ഡെലിവറി അയയ്ക്കാനായില്ല</string>
+    <string name="issues_dismissed_msg">ഒഴിവാക്കി. വീണ്ടും സംഭവിച്ചാൽ ഇത് തിരികെ വരും.</string>
+    <string name="issues_undo">പഴയപടിയാക്കുക</string>
+    <string name="issues_all_clear">എല്ലാം ശരിയാണ്</string>
+    <string name="issues_nothing">ഒന്നിനും ശ്രദ്ധ ആവശ്യമില്ല.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d ഒഴിവാക്കി.</item>
+        <item quantity="other">%d ഒഴിവാക്കി.</item>
+    </plurals>
+    <string name="issues_resumed">പുനരാരംഭിച്ചു</string>
+    <string name="issues_paused">താൽക്കാലികമായി നിർത്തി</string>
+    <string name="issues_failed">പരാജയപ്പെട്ടു</string>
+    <string name="issues_need_full_key">പിശക് വിശദാംശങ്ങൾക്കും ടെസ്റ്റ് ഡെലിവറികൾക്കും പൂർണ്ണ ആക്സസ് API കീ ആവശ്യമാണ്.</string>
+    <string name="issues_hide_dismissed">ഒഴിവാക്കിയവ മറയ്ക്കുക</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">ഒഴിവാക്കിയ %d കാണിക്കുക</item>
+        <item quantity="other">ഒഴിവാക്കിയ %d എണ്ണം കാണിക്കുക</item>
+    </plurals>
+    <string name="issues_restore">പുനഃസ്ഥാപിക്കുക</string>
+    <string name="issues_last_seen">അവസാനം %1$s</string>
+    <string name="issues_recent_failures">സമീപകാല പരാജയങ്ങൾ</string>
+    <string name="issues_send_test">ടെസ്റ്റ് അയയ്ക്കുക</string>
+    <string name="issues_resume">പുനരാരംഭിക്കുക</string>
+    <string name="issues_pause">താൽക്കാലികമായി നിർത്തുക</string>
+    <string name="issues_dismiss">ഒഴിവാക്കുക</string>
+
+    <string name="library_tdarr_title">സജീവ ട്രാൻസ്കോഡുകൾ</string>
+    <string name="library_tdarr_online">ഓൺലൈൻ</string>
+    <string name="library_tdarr_offline">ഓഫ്‌ലൈൻ</string>
+    <string name="library_tdarr_active">സജീവം</string>
+    <string name="library_tdarr_queue">ക്യൂ</string>
+    <string name="library_tdarr_processed">പ്രോസസ്സ് ചെയ്തവ</string>
+    <string name="library_tdarr_saved">ലാഭിച്ചത്</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d പിശക്</item>
+        <item quantity="other">%d പിശകുകൾ</item>
+    </plurals>
+    <string name="library_tdarr_node">നോഡ് %1$s</string>
+    <string name="library_tdarr_node_resumed">നോഡ് പുനരാരംഭിച്ചു</string>
+    <string name="library_tdarr_node_paused">നോഡ് താൽക്കാലികമായി നിർത്തി</string>
+    <string name="library_tdarr_tab_active">സജീവം %1$d</string>
+    <string name="library_tdarr_tab_queued">ക്യൂവിൽ %1$d</string>
+    <string name="library_tdarr_tab_history">ചരിത്രം</string>
+    <string name="library_tdarr_nothing">ഇപ്പോൾ ഒന്നും ട്രാൻസ്കോഡ് ചെയ്യുന്നില്ല</string>
+    <string name="library_tdarr_job_saved">%1$s ലാഭിച്ചു (%2$d%%)</string>
+    <string name="library_tdarr_skip">ഒഴിവാക്കുക</string>
+    <string name="library_tdarr_skip_title">ഈ ജോലി ഒഴിവാക്കണോ?</string>
+    <string name="library_tdarr_will_cancel">Tdarr \"%1$s\" റദ്ദാക്കും.</string>
+    <string name="library_tdarr_will_skip">Tdarr \"%1$s\" ഒഴിവാക്കും.</string>
+    <string name="library_tdarr_skipped">ഒഴിവാക്കി</string>
+    <string name="library_nothing_watched">ഇതുവരെ ഒന്നും കണ്ടിട്ടില്ല</string>
+</resources>

@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thai -->
+<resources>
+    <string name="common_failed">ล้มเหลว</string>
+    <string name="common_sign_in">ลงชื่อเข้าใช้</string>
+    <string name="common_today">วันนี้</string>
+    <string name="common_tomorrow">พรุ่งนี้</string>
+    <string name="common_yesterday">เมื่อวาน</string>
+    <string name="common_pending">รอดำเนินการ</string>
+    <string name="common_approved">อนุมัติแล้ว</string>
+    <string name="common_declined">ปฏิเสธแล้ว</string>
+    <string name="common_retrying">กำลังลองใหม่</string>
+    <string name="common_resumed">เล่นต่อแล้ว</string>
+    <string name="common_paused">หยุดชั่วคราวแล้ว</string>
+    <string name="common_resume">เล่นต่อ</string>
+    <string name="common_pause">หยุดชั่วคราว</string>
+    <string name="common_more">เพิ่มเติม</string>
+    <string name="common_more_count">อีก +%1$d</string>
+    <plurals name="home_signin_ends_minutes">
+        <item quantity="other">การลงชื่อเข้าใช้จะหมดอายุใน %d นาที ลงชื่อเข้าใช้อีกครั้งเพื่อให้การแจ้งเตือนและวิดเจ็ตยังทำงานต่อได้</item>
+    </plurals>
+    <string name="home_offline_showing_since">ออฟไลน์ · แสดงข้อมูลจาก JellyGlance เมื่อ %1$s</string>
+    <string name="home_session_expired_api_key">เซสชัน JellyGlance หมดอายุแล้ว ตอนนี้ใช้คีย์ API แทน</string>
+    <string name="home_plays">การเล่น</string>
+    <string name="home_viewers">ผู้ชม</string>
+    <plurals name="home_plays_24h">
+        <item quantity="other">เล่น %1$s ครั้งใน 24 ชม.</item>
+    </plurals>
+    <string name="home_duration_this_week">%1$s ในสัปดาห์นี้</string>
+    <plurals name="home_users_count">
+        <item quantity="other">ผู้ใช้ %d คน</item>
+    </plurals>
+    <string name="home_snack_sync_started">เริ่มซิงค์ Jellyfin แล้ว</string>
+    <string name="home_snack_testing_integrations">กำลังทดสอบการเชื่อมต่อ</string>
+    <string name="home_snack_backup_started">เริ่มสำรองข้อมูลแล้ว</string>
+    <string name="home_library">คลังสื่อ</string>
+    <string name="home_shows">ซีรีส์</string>
+    <string name="home_episodes">ตอน</string>
+    <string name="home_added_this_week">+%1$d รายการเพิ่มในสัปดาห์นี้</string>
+    <string name="home_on_disk">%1$s บนดิสก์</string>
+    <string name="home_incoming">~%1$s กำลังเข้ามา</string>
+    <plurals name="home_stalled_count">
+        <item quantity="other">ค้าง %d รายการ</item>
+    </plurals>
+    <string name="home_nothing_downloading">ไม่มีรายการที่กำลังดาวน์โหลด</string>
+    <string name="home_in_queue">%1$d ในคิว</string>
+    <plurals name="home_open_issues">
+        <item quantity="other">ปัญหาที่ยังเปิดอยู่ %d รายการ</item>
+    </plurals>
+    <string name="home_latest">ล่าสุด</string>
+    <string name="home_needs_action">ต้องดำเนินการ</string>
+    <string name="home_request_number">คำขอ #%1$s</string>
+    <string name="home_open_requests_web">เปิดคำขอใน JellyGlance</string>
+    <string name="home_coming_up">เร็วๆ นี้</string>
+    <string name="home_today_count">วันนี้ %1$d</string>
+    <string name="home_calendar_older_only">วิดเจ็ตปฏิทินแสดงเฉพาะรายการที่ออกฉายไปแล้ว ใช้คีย์สิทธิ์เต็มเพื่อดูรายการถัดไป</string>
+    <string name="home_nothing_scheduled">ไม่มีรายการตามกำหนด</string>
+    <plurals name="home_see_all_upcoming">
+        <item quantity="other">ดูทั้งหมด %d รายการที่กำลังจะมา</item>
+    </plurals>
+    <plurals name="home_missed_releases">
+        <item quantity="other">%1$s รายการออกฉายใน 5 สัปดาห์ที่ผ่านมาแต่ยังไม่มีไฟล์</item>
+    </plurals>
+    <string name="home_pinned_widgets">วิดเจ็ตที่ปักหมุด</string>
+    <string name="home_pin_more_widgets">ปักหมุดวิดเจ็ตเพิ่ม</string>
+    <string name="home_good_morning">สวัสดีตอนเช้า</string>
+    <string name="home_good_afternoon">สวัสดีตอนบ่าย</string>
+    <string name="home_good_evening">สวัสดีตอนเย็น</string>
+    <string name="home_search_everything">ค้นหาทุกอย่าง</string>
+    <string name="home_status_offline">ออฟไลน์</string>
+    <string name="home_status_checking">กำลังตรวจสอบ</string>
+    <string name="home_status_jellyfin_down">Jellyfin ล่ม</string>
+    <string name="home_status_attention">ต้องดูแล</string>
+    <string name="home_status_healthy">ปกติ</string>
+    <plurals name="home_issues_need_attention">
+        <item quantity="other">%d ปัญหาต้องได้รับการดูแล</item>
+    </plurals>
+    <string name="home_review">ตรวจดู</string>
+    <string name="home_nothing_playing">ไม่มีอะไรกำลังเล่น</string>
+    <plurals name="home_playing_now">
+        <item quantity="other">กำลังเล่น %d รายการ</item>
+    </plurals>
+    <plurals name="home_transcoding_count">
+        <item quantity="other">กำลังแปลงรหัส %d รายการ</item>
+    </plurals>
+    <string name="home_streams_empty">สตรีมจะแสดงที่นี่ทันทีที่มีคนกดเล่น</string>
+    <string name="common_cancel">ยกเลิก</string>
+    <string name="common_edit">แก้ไข</string>
+    <string name="myglance_account_not_found">ไม่พบบัญชี Jellyfin ของคุณใน JellyGlance</string>
+    <string name="myglance_update_failed">อัปเดต Jellyfin ไม่ได้</string>
+    <string name="myglance_mark_watched">ทำเครื่องหมายว่าดูแล้ว</string>
+    <string name="myglance_mark_unwatched">ทำเครื่องหมายว่ายังไม่ดู</string>
+    <string name="myglance_favourite">รายการโปรด</string>
+    <string name="myglance_remove_favourite">นำออกจากรายการโปรด</string>
+    <string name="myglance_add_watchlist">เพิ่มในรายการที่จะดู</string>
+    <string name="myglance_remove_watchlist">นำออกจากรายการที่จะดู</string>
+    <string name="myglance_title">GLANCE ของฉัน</string>
+    <string name="myglance_you">คุณ</string>
+    <string name="myglance_viewer">ผู้ชม</string>
+    <string name="myglance_nothing_playing">ไม่มีอะไรกำลังเล่นในบัญชีของคุณ</string>
+    <string name="myglance_continue">ดูต่อ</string>
+    <string name="myglance_achievements">ความสำเร็จ</string>
+    <string name="myglance_earned_of_total">%1$d จาก %2$d</string>
+    <string name="myglance_totals_so_far">จนถึงตอนนี้ ภาพยนตร์ %1$s เรื่อง %2$s ตอน และ %3$s ชั่วโมง</string>
+    <string name="myglance_year_goals">เป้าหมายปี %1$d</string>
+    <string name="myglance_set_goals">ตั้งเป้าหมาย</string>
+    <string name="myglance_no_goals">ยังไม่มีเป้าหมาย</string>
+    <string name="myglance_goal_progress">%1$s: %2$s จาก %3$s · %4$s</string>
+    <string name="myglance_next_tier_at">ระดับถัดไปที่ %1$s</string>
+    <string name="myglance_locked">ล็อกอยู่</string>
+    <string name="myglance_show_fewer">แสดงน้อยลง</string>
+    <plurals name="myglance_show_all_badges">
+        <item quantity="other">แสดงเหรียญทั้งหมด %d เหรียญ</item>
+    </plurals>
+    <string name="myglance_your_taste">รสนิยมของคุณ</string>
+    <string name="myglance_rail_continue">ดูต่อ</string>
+    <string name="myglance_rail_continue_sub">ดูต่อจากที่ค้างไว้</string>
+    <string name="myglance_rail_next_up">ถัดไป</string>
+    <string name="myglance_rail_next_up_sub">ตอนถัดไปที่ยังไม่ได้ดูจากซีรีส์ของคุณ</string>
+    <string name="myglance_rail_picks">คัดมาเพื่อคุณ</string>
+    <string name="myglance_rail_picks_sub">เรื่องที่ยังไม่ได้ดูซึ่งตรงกับสิ่งที่คุณดูบ่อย</string>
+    <string name="myglance_rail_because">เพราะคุณดู %1$s</string>
+    <string name="myglance_rail_because_sub">แนวคล้ายกันที่คุณยังไม่ได้เล่น</string>
+    <string name="myglance_coming_up_sub">รายการใหม่จากเรื่องที่คุณติดตาม</string>
+    <string name="myglance_rail_watchlist_sub">บันทึกไว้ใน Jellyfin</string>
+    <string name="myglance_rail_stale">อยู่ในรายการที่จะดูมานานแล้ว</string>
+    <string name="myglance_rail_stale_sub">บันทึกไว้นานกว่า 30 วันและยังไม่ได้ดู</string>
+    <string name="myglance_rail_favourites_sub">รายการโปรดใน Jellyfin ของคุณ</string>
+    <string name="myglance_rail_recent">ดูล่าสุด</string>
+    <string name="myglance_rail_recent_sub">เรื่องที่คุณเพิ่งดูจบ</string>
+    <string name="myglance_my_requests">คำขอของฉัน</string>
+    <string name="myglance_open_title">เปิดเรื่องนี้</string>
+    <string name="myglance_hours">ชั่วโมง</string>
+    <string name="myglance_goals_saved">บันทึกเป้าหมายแล้ว</string>
+    <string name="myglance_goals_save_failed">บันทึกเป้าหมายไม่ได้</string>
+    <string name="common_back">กลับ</string>
+    <string name="stats_tab_overview">ภาพรวม</string>
+    <string name="stats_tab_recap">สรุป</string>
+    <string name="stats_tab_taste_map">แผนที่รสนิยม</string>
+    <string name="stats_tab_up_next">ถัดไป</string>
+    <string name="stats_tab_library_health">สุขภาพคลังสื่อ</string>
+    <string name="stats_tab_devices">อุปกรณ์</string>
+    <plurals name="stats_days_count">
+        <item quantity="other">%d วัน</item>
+    </plurals>
+    <string name="stats_recap_title">%1$s ของคุณบน Jellyfin</string>
+    <string name="stats_label_plays">การเล่น</string>
+    <string name="stats_label_watched">ดูแล้ว</string>
+    <string name="stats_label_active_days">วันที่ใช้งาน</string>
+    <string name="stats_label_titles">เรื่อง</string>
+    <string name="stats_label_people">คน</string>
+    <string name="stats_longest_binge">ดูรวดยาวที่สุด</string>
+    <plurals name="stats_binge_line">
+        <item quantity="other">%1$s: %2$d ตอน, %3$s เมื่อ %4$s</item>
+    </plurals>
+    <string name="stats_top_shows">ซีรีส์ยอดนิยม</string>
+    <string name="stats_top_movies">ภาพยนตร์ยอดนิยม</string>
+    <plurals name="stats_plays_count">
+        <item quantity="other">เล่น %d ครั้ง</item>
+    </plurals>
+    <string name="stats_by_month">ตามเดือน</string>
+    <string name="stats_time_of_day">ช่วงเวลาของวัน</string>
+    <string name="stats_genres">แนว</string>
+    <string name="stats_who_watched_most">ใครดูมากที่สุด</string>
+    <string name="stats_apps">แอป</string>
+    <plurals name="stats_plays_and_time">
+        <item quantity="other">เล่น %1$d ครั้ง · %2$s</item>
+    </plurals>
+    <string name="stats_most_watched">ดูมากที่สุด: %1$s</string>
+    <string name="stats_who_watches_alike">ใครดูคล้ายกัน</string>
+    <string name="stats_both_like">ชอบ %1$s เหมือนกัน</string>
+    <plurals name="stats_stalled_days">
+        <item quantity="other">ค้างอยู่ (ไม่มีการเล่นใน %d วัน)</item>
+    </plurals>
+    <string name="stats_next_episode">ถัดไป: S%1$dE%2$d %3$s · %4$d/%5$d · %6$s</string>
+    <string name="stats_label_files">ไฟล์</string>
+    <string name="stats_label_on_disk">บนดิสก์</string>
+    <string name="stats_label_never_watched">ไม่เคยดู</string>
+    <plurals name="stats_unwatched_for_days">
+        <item quantity="other">ไม่ได้ดูมา %d+ วัน</item>
+    </plurals>
+    <string name="stats_always_transcoded">แปลงรหัสทุกครั้ง</string>
+    <string name="stats_duplicates">รายการซ้ำ</string>
+    <plurals name="stats_copies_line">
+        <item quantity="other">%1$s (%2$s) · %3$d ชุด</item>
+    </plurals>
+    <string name="stats_largest_files">ไฟล์ใหญ่ที่สุด</string>
+    <string name="stats_label_transcodes">การแปลงรหัส</string>
+    <string name="stats_label_transcoded">แปลงรหัสแล้ว</string>
+    <string name="stats_peak_at_once">สูงสุด: %1$d พร้อมกัน, %2$s</string>
+    <string name="stats_daily_plays">การเล่นรายวัน</string>
+    <string name="stats_playback_method">วิธีการเล่น</string>
+    <string name="stats_why_transcoded">สาเหตุที่แปลงรหัส</string>
+    <string name="stats_codecs">โคเดก</string>
+    <string name="stats_n_transcoded">แปลงรหัสแล้ว %1$d</string>
+    <string name="stats_label_devices">อุปกรณ์</string>
+    <string name="stats_label_struggling">มีปัญหา</string>
+    <string name="stats_seen">พบล่าสุด %1$s</string>
+    <string name="stats_pct_direct">เล่นตรง %1$s</string>
+    <string name="stats_days_short">%1$d ว.</string>
+    <string name="stats_time">เวลา</string>
+    <string name="stats_total_plays">การเล่นทั้งหมด</string>
+    <string name="stats_direct_play">เล่นตรง</string>
+    <string name="stats_transcode">แปลงรหัส</string>
+    <string name="stats_top_library">คลังสื่อยอดนิยม</string>
+    <string name="stats_most_active">ใช้งานมากที่สุด</string>
+    <string name="stats_top_client">ไคลเอนต์ยอดนิยม</string>
+    <string name="stats_daily_watch_time">เวลาดูรายวัน</string>
+    <string name="stats_by_weekday">ตามวันในสัปดาห์</string>
+    <string name="stats_by_hour">ตามชั่วโมง</string>
+    <string name="stats_hour_short">%1$d ชม.</string>
+    <string name="stats_most_viewed_movies">ภาพยนตร์ที่มีคนดูมากที่สุด</string>
+    <string name="stats_most_viewed_series">ซีรีส์ที่มีคนดูมากที่สุด</string>
+    <string name="stats_most_popular_movies">ภาพยนตร์ยอดนิยมที่สุด</string>
+    <string name="stats_most_popular_series">ซีรีส์ยอดนิยมที่สุด</string>
+    <plurals name="stats_viewers_count">
+        <item quantity="other">ผู้ชม %d คน</item>
+    </plurals>
+    <string name="stats_clients">ไคลเอนต์</string>
+    <string name="stats_by_media_type">ตามประเภทสื่อ</string>
+    <string name="stats_time_in_total">รวม %1$s</string>
+    <plurals name="stats_plays_in_total">
+        <item quantity="other">เล่นรวม %1$s ครั้ง</item>
+    </plurals>
+    <string name="stats_peak">สูงสุด: %1$s · %2$s</string>
+    <string name="home_hour_am">%1$d AM</string>
+    <string name="home_hour_pm">%1$d PM</string>
+    <string name="home_last_stream">สตรีมล่าสุด %1$s: %2$s ดู %3$s บน %4$s</string>
+    <string name="home_peak_hours">ช่วงเวลาที่คนดูมาก</string>
+    <plurals name="home_peak_hours_range">
+        <item quantity="other">%1$d วันที่ผ่านมา · เล่น %2$s ครั้ง</item>
+    </plurals>
+    <plurals name="home_peak_busiest">
+        <item quantity="other">คึกคักที่สุด %1$s %2$s · เล่น %3$d ครั้ง</item>
+    </plurals>
+    <string name="home_peak_quietest">เงียบที่สุด %1$s %2$s · เหมาะกับการบำรุงรักษา</string>
+    <string name="home_runway_over_year">พื้นที่เหลือพอใช้ได้มากกว่าหนึ่งปี</string>
+    <plurals name="home_runway_days_left">
+        <item quantity="other">พื้นที่เหลือพอใช้ประมาณ %d วัน</item>
+    </plurals>
+    <string name="home_runway_no_history">ยังมีประวัติไม่พอสำหรับการคาดการณ์</string>
+    <string name="home_disk_runway">พื้นที่ดิสก์คงเหลือ</string>
+    <string name="home_runway_range">ช่วง %1$d–%2$d วัน</string>
+    <string name="home_runway_per_day">%1$s ต่อวัน</string>
+    <string name="home_runway_confidence">ความแม่นยำ %1$s</string>
+    <string name="home_free_of_total">ว่าง %1$s จาก %2$s</string>
+    <string name="home_hall_of_fame">หอเกียรติยศ</string>
+    <plurals name="home_plays_and_hours">
+        <item quantity="other">เล่น %1$s ครั้ง · %2$s ชม.</item>
+    </plurals>
+    <plurals name="home_plays_formatted">
+        <item quantity="other">เล่น %1$s ครั้ง</item>
+    </plurals>
+    <string name="home_this_week">สัปดาห์นี้</string>
+    <string name="home_top_title">เรื่องยอดนิยม</string>
+    <string name="home_quiet_this_week">เงียบในสัปดาห์นี้: %1$s</string>
+    <string name="home_plays_today">การเล่นวันนี้</string>
+    <string name="home_hours_today">ชั่วโมงวันนี้</string>
+    <string name="home_hours_unit">ชม.</string>
+    <string name="home_active_today">ใช้งานวันนี้</string>
+    <string name="home_compared_last_week">เทียบกับวันเดียวกันของสัปดาห์ที่แล้ว</string>
+    <string name="home_milestones">หมุดหมาย</string>
+    <string name="home_milestones_unlocked">ปลดล็อกแล้ว %1$d จาก %2$d</string>
+    <string name="home_watch_tonight">ดูคืนนี้</string>
+    <string name="home_watch_tonight_sub">เรื่องที่คนในบ้านกำลังดูค้างไว้</string>
+    <string name="home_quick_actions">การดำเนินการด่วน</string>
+    <string name="home_sync_jellyfin">ซิงค์ Jellyfin</string>
+    <string name="home_test_integrations">ทดสอบการเชื่อมต่อ</string>
+    <string name="home_run_backup">สำรองข้อมูล</string>
+    <string name="home_open_requests">คำขอที่เปิดอยู่</string>
+    <string name="home_connected_apps">แอปที่เชื่อมต่อ</string>
+    <plurals name="home_apps_all_healthy">
+        <item quantity="other">ปกติทั้ง %d แอป</item>
+    </plurals>
+    <string name="home_apps_failing">ล้มเหลว %1$d จาก %2$d</string>
+    <string name="common_clear">ล้าง</string>
+    <string name="common_never">ไม่เคย</string>
+    <string name="activity_filter_all">ทั้งหมด</string>
+    <string name="activity_transcodes">การแปลงรหัส</string>
+    <string name="activity_watched_today">ดูวันนี้</string>
+    <string name="activity_plays_24h">การเล่นใน 24 ชม.</string>
+    <string name="activity_new">ใหม่</string>
+    <string name="activity_live_now">กำลังเล่น · %1$d</string>
+    <string name="activity_history">ประวัติ</string>
+    <string name="activity_search_hint">ค้นหาเรื่องหรือบุคคล</string>
+    <string name="activity_thats_everything">มีเท่านี้</string>
+    <string name="activity_no_plays_yet">ยังไม่มีการบันทึกการเล่น</string>
+    <string name="activity_nothing_matches">ไม่มีรายการที่ตรงกับ \"%1$s\"</string>
+    <string name="activity_earlier">ก่อนหน้านี้</string>
+    <string name="activity_direct">เล่นตรง</string>
+    <string name="activity_watched_this_week">ดูในสัปดาห์นี้</string>
+    <string name="activity_hours_value">%1$s ชม.</string>
+    <string name="activity_watched_all_time">ดูทั้งหมดตลอดเวลา</string>
+    <string name="activity_recent_plays">การเล่นล่าสุด</string>
+    <string name="activity_no_playback_yet">ยังไม่มีการบันทึกการเล่น</string>
+    <string name="activity_top_titles_week">เรื่องยอดนิยมสัปดาห์นี้</string>
+    <string name="activity_not_enough_plays">ยังมีการเล่นไม่มากพอ</string>
+    <string name="activity_top_viewers_week">ผู้ชมอันดับต้นสัปดาห์นี้</string>
+    <string name="activity_users_trailing">ใช้งานวันนี้ %1$d · ทั้งหมด %2$d</string>
+    <plurals name="streams_streaming_count">
+        <item quantity="other">กำลังสตรีม %d รายการ</item>
+    </plurals>
+    <string name="streams_full_key_hint">โปสเตอร์ ความคืบหน้า และสถานะหยุดชั่วคราวต้องใช้คีย์ API สิทธิ์เต็ม คีย์วิดเจ็ตจะได้แค่ชื่อเรื่อง ผู้ชม และอุปกรณ์</string>
+    <string name="streams_stop_title">หยุดสตรีมไหม</string>
+    <string name="streams_stop_message">การเล่น %1$s ของ %2$s บน %3$s จะสิ้นสุดลง</string>
+    <string name="streams_no_session_id">สตรีมนี้ไม่มีรหัสเซสชัน จึงหยุดจากที่นี่ไม่ได้</string>
+    <string name="streams_stopped">หยุด %1$s แล้ว</string>
+    <string name="streams_stop_failed">หยุดสตรีมไม่ได้</string>
+    <string name="streams_empty_title">ไม่มีอะไรกำลังเล่น</string>
+    <string name="streams_empty_body">JellyGlance กำลังเฝ้าดูสตรีมใหม่ ดึงลงเพื่อตรวจสอบอีกครั้ง</string>
+    <string name="streams_detail_client">ไคลเอนต์</string>
+    <string name="streams_detail_device">อุปกรณ์</string>
+    <string name="streams_detail_playback">การเล่น</string>
+    <string name="streams_detail_quality">คุณภาพ</string>
+    <string name="streams_detail_transcode_reason">สาเหตุการแปลงรหัส</string>
+    <string name="streams_details">รายละเอียด</string>
+    <string name="streams_open_title">เปิดเรื่องนี้</string>
+    <string name="streams_message">ข้อความ</string>
+    <plurals name="users_plays_watched">
+        <item quantity="other">เล่น %1$s ครั้ง · ดูแล้ว %2$s</item>
+    </plurals>
+    <string name="users_last_watched">ล่าสุด: %1$s</string>
+    <string name="users_last_seen">พบล่าสุด</string>
+    <string name="users_watch_history">ประวัติการดู</string>
+    <string name="common_load_more">โหลดเพิ่ม</string>
+    <string name="users_no_plays">ไม่มีการบันทึกการเล่น</string>
+    <string name="common_loading_short">กำลังโหลด</string>
+    <string name="common_loading">กำลังโหลด…</string>
+    <string name="common_unknown_title">ไม่ทราบชื่อเรื่อง</string>
+    <string name="common_plain_http_what">ข้อมูลลงชื่อเข้าใช้และคีย์ API ของคุณ</string>
+    <string name="common_plain_http_warning">ไม่มีการเข้ารหัสผ่าน http:// ทุกคนในเครือข่ายระหว่างคุณกับเซิร์ฟเวอร์จะอ่าน%1$sได้ ใช้ในเครือข่ายบ้านหรือ VPN ได้ไม่มีปัญหา แต่ควรใช้ https:// กับทุกอย่างที่เข้าถึงได้จากอินเทอร์เน็ต</string>
+    <string name="common_connected">เชื่อมต่อแล้ว</string>
+    <string name="common_connected_version">เชื่อมต่อแล้ว Jellyfin %1$s</string>
+</resources>

@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Polish -->
+<resources>
+    <string name="channel_alerts_name">Alerty serwera</string>
+    <string name="channel_alerts_description">Błędy kontroli stanu, zablokowane pobierania i otwarte zgłoszenia</string>
+    <string name="channel_streams_name">Nowe strumienie</string>
+    <string name="channel_streams_description">Ktoś zaczął odtwarzanie w Jellyfin</string>
+    <string name="channel_requests_name">Nowe prośby</string>
+    <string name="channel_requests_description">Ktoś poprosił o film lub serial (Zatwierdź / Odrzuć z powiadomienia)</string>
+    <string name="channel_updates_name">Aktualizacje aplikacji</string>
+    <string name="channel_updates_description">Dostępna jest nowa wersja JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Transkodowanie</string>
+    <string name="channel_transcodes_description">Strumień zaczął konwertować wideo, co obciąża serwer</string>
+    <string name="channel_episodes_name">Nowe odcinki</string>
+    <string name="channel_episodes_description">Nowy odcinek obserwowanego serialu jest gotowy do obejrzenia</string>
+    <string name="channel_digest_name">Dzienne podsumowanie</string>
+    <string name="channel_digest_description">Wieczorne podsumowanie odtworzeń i nowych tytułów z całego dnia</string>
+    <string name="channel_instant_name">Natychmiastowe alerty</string>
+    <string name="channel_instant_description">Widoczne, gdy JellyGlance utrzymuje połączenie na żywo dla natychmiastowych alertów</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d więcej</item>
+        <item quantity="few">+%d więcej</item>
+        <item quantity="many">+%d więcej</item>
+        <item quantity="other">+%d więcej</item>
+    </plurals>
+    <string name="notif_error_fallback">błąd</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d aktywny strumień</item>
+        <item quantity="few">%d aktywne strumienie</item>
+        <item quantity="many">%d aktywnych strumieni</item>
+        <item quantity="other">%d aktywnego strumienia</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s skończył(a) oglądać</string>
+    <string name="notif_stream_paused">Wstrzymano</string>
+    <string name="notif_stream_on_device">na %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s na %2$s</string>
+    <string name="notif_stream_follow_live">Śledź na żywo</string>
+    <string name="notif_stream_message">Wiadomość</string>
+    <string name="notif_stream_message_to">Wiadomość do %1$s</string>
+    <string name="notif_stream_stop">Zatrzymaj</string>
+    <string name="notif_stream_stop_failed">Nie udało się zatrzymać %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Nie udało się wysłać wiadomości do %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Zatrzymywanie %1$s dla %2$s</string>
+    <string name="notif_stream_message_sent">Wysłano wiadomość do %1$s</string>
+
+    <string name="notif_follow_live">Śledzenie na żywo</string>
+    <string name="notif_follow_stop">Przestań śledzić</string>
+
+    <string name="notif_request_series">Serial</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d nowa prośba</item>
+        <item quantity="few">%d nowe prośby</item>
+        <item quantity="many">%d nowych próśb</item>
+        <item quantity="other">%d nowej prośby</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Zatwierdź %d</item>
+        <item quantity="few">Zatwierdź wszystkie %d</item>
+        <item quantity="many">Zatwierdź wszystkie %d</item>
+        <item quantity="other">Zatwierdź wszystkie %d</item>
+    </plurals>
+    <string name="notif_request_by">Prosi: %1$s</string>
+    <string name="notif_request_someone">ktoś</string>
+    <string name="notif_request_approve">Zatwierdź</string>
+    <string name="notif_request_decline">Odrzuć</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Zatwierdzono %d prośbę</item>
+        <item quantity="few">Zatwierdzono %d prośby</item>
+        <item quantity="many">Zatwierdzono %d próśb</item>
+        <item quantity="other">Zatwierdzono %d prośby</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Zatwierdzono %1$d, nieudane: %2$d</string>
+    <string name="notif_request_approve_failed">Nie udało się zatwierdzić: %1$s</string>
+    <string name="notif_request_approved">Zatwierdzono %1$s</string>
+    <string name="notif_request_declined">Odrzucono %1$s</string>
+    <string name="notif_request_approve_title_failed">Nie udało się zatwierdzić %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Nie udało się odrzucić %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d prośba jest gotowa do obejrzenia</item>
+        <item quantity="few">%d prośby są gotowe do obejrzenia</item>
+        <item quantity="many">%d próśb jest gotowych do obejrzenia</item>
+        <item quantity="other">%d prośby jest gotowe do obejrzenia</item>
+    </plurals>
+    <string name="notif_ready_status">Gotowe do obejrzenia</string>
+
+    <string name="notif_transcode_original">Oryginał</string>
+    <string name="notif_transcode_lower">niższa jakość</string>
+    <string name="notif_transcode_why">Powód: %1$s</string>
+    <string name="notif_transcode_hardware">Sprzęt: %1$s</string>
+    <string name="notif_transcode_software">Transkodowanie programowe (CPU)</string>
+    <string name="notif_transcode_4k">Transkodowanie 4K</string>
+    <string name="notif_transcode_headline">Transkodowanie</string>
+    <string name="notif_transcode_title_4k">Transkodowanie 4K: %1$s</string>
+    <string name="notif_transcode_title">Transkodowanie: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d godz. %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Oglądał(a): %1$s</string>
+    <string name="notif_digest_watched">Obejrzano: %1$s</string>
+    <string name="notif_digest_most_watched">Najczęściej oglądane: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Najczęściej oglądane: %1$s (%2$d odtworzenie)</item>
+        <item quantity="few">Najczęściej oglądane: %1$s (%2$d odtworzenia)</item>
+        <item quantity="many">Najczęściej oglądane: %1$s (%2$d odtworzeń)</item>
+        <item quantity="other">Najczęściej oglądane: %1$s (%2$d odtworzenia)</item>
+    </plurals>
+    <string name="notif_digest_new">Nowe: %1$s</string>
+    <string name="notif_digest_this_week">W tym tygodniu: %1$s</string>
+    <string name="notif_digest_this_week_viewer">W tym tygodniu: %1$s · najaktywniejszy widz: %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d odtworzenie</item>
+        <item quantity="few">%d odtworzenia</item>
+        <item quantity="many">%d odtworzeń</item>
+        <item quantity="other">%d odtworzenia</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d nowy tytuł</item>
+        <item quantity="few">%d nowe tytuły</item>
+        <item quantity="many">%d nowych tytułów</item>
+        <item quantity="other">%d nowego tytułu</item>
+    </plurals>
+    <string name="notif_digest_title">Dzisiaj: %1$s</string>
+    <string name="notif_digest_quiet">Spokojny dzień</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d odtworzenie dzisiaj</item>
+        <item quantity="few">%d odtworzenia dzisiaj</item>
+        <item quantity="many">%d odtworzeń dzisiaj</item>
+        <item quantity="other">%d odtworzenia dzisiaj</item>
+    </plurals>
+    <string name="notif_digest_caption">Twój dzień w JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Łącznie obejrzano %1$s</string>
+    <string name="notif_week_top">Na szczycie: %1$s</string>
+    <string name="notif_week_added">Dodano: %1$s</string>
+    <string name="notif_week_busiest">Najbardziej pracowity dzień: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d odtworzenie</item>
+        <item quantity="few">%d odtworzenia</item>
+        <item quantity="many">%d odtworzeń</item>
+        <item quantity="other">%d odtworzenia</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d nowy</item>
+        <item quantity="few">%d nowe</item>
+        <item quantity="many">%d nowych</item>
+        <item quantity="other">%d nowego</item>
+    </plurals>
+    <string name="notif_week_title">Twój tydzień: %1$s</string>
+    <string name="notif_week_quiet">Spokojny tydzień</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d odtworzenie w tym tygodniu</item>
+        <item quantity="few">%d odtworzenia w tym tygodniu</item>
+        <item quantity="many">%d odtworzeń w tym tygodniu</item>
+        <item quantity="other">%d odtworzenia w tym tygodniu</item>
+    </plurals>
+    <string name="notif_week_caption">Twój tydzień w JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d nowy odcinek</item>
+        <item quantity="few">%d nowe odcinki</item>
+        <item quantity="many">%d nowych odcinków</item>
+        <item quantity="other">%d nowego odcinka</item>
+    </plurals>
+    <string name="notif_episode_new">Nowy odcinek · %1$s</string>
+
+    <string name="notif_session_sign_in">Zaloguj się</string>
+    <string name="notif_session_soon_title">Twoje logowanie wkrótce wygaśnie</string>
+    <string name="notif_session_soon_text">Zaloguj się ponownie, aby alerty, widżety i przyciski Zatwierdź nadal działały.</string>
+    <string name="notif_session_soon_headline">Logowanie wkrótce wygaśnie</string>
+    <string name="notif_session_ends_at">wygasa o %1$s</string>
+    <string name="notif_session_soon_row_stop">Alerty, widżety i przyciski Zatwierdź przestaną działać po wygaśnięciu</string>
+    <string name="notif_session_soon_row_renew">Zaloguj się ponownie teraz, aby wszystko działało</string>
+    <string name="notif_session_out_title">Wylogowano cię</string>
+    <string name="notif_session_out_text">Alerty, widżety i przyciski Zatwierdź są wstrzymane do ponownego zalogowania.</string>
+    <string name="notif_session_out_headline">Wylogowano</string>
+    <string name="notif_session_ended">twoja sesja wygasła</string>
+    <string name="notif_session_out_row_paused">Alerty, widżety i przyciski Zatwierdź są wstrzymane</string>
+    <string name="notif_session_out_row_tap">Dotknij Zaloguj się, aby kontynuować tam, gdzie skończyłeś</string>
+
+    <string name="notif_update_action">Aktualizuj</string>
+    <string name="notif_update_skip">Pomiń tę wersję</string>
+    <string name="notif_update_title">Dostępna aktualizacja</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · masz %2$s</string>
+    <string name="notif_update_caption">Aktualizacja JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: kontrola stanu nie przechodzi</string>
+    <string name="notif_problems_offline">JellyGlance jest niedostępny</string>
+    <string name="notif_problems_open">Otwórz panel</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d sprawa wymaga uwagi</item>
+        <item quantity="few">%d sprawy wymagają uwagi</item>
+        <item quantity="many">%d spraw wymaga uwagi</item>
+        <item quantity="other">%d sprawy wymaga uwagi</item>
+    </plurals>
+    <string name="notif_problems_tap">Dotknij, aby otworzyć panel</string>
+    <string name="notif_problems_headline">Wymaga uwagi</string>
+    <string name="notif_problems_caption">Na twoim serwerze JellyGlance</string>
+
+    <string name="notif_instant_title">Natychmiastowe alerty są włączone</string>
+    <string name="notif_instant_text">Czekam na nowe strumienie i prośby</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Zatwierdź %d</item>
+        <item quantity="few">Zatwierdź wszystkie %d</item>
+        <item quantity="many">Zatwierdź wszystkie %d</item>
+        <item quantity="other">Zatwierdź wszystkie %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Zatwierdź %d oczekującą prośbę</item>
+        <item quantity="few">Zatwierdź wszystkie %d oczekujące prośby</item>
+        <item quantity="many">Zatwierdź wszystkie %d oczekujących próśb</item>
+        <item quantity="other">Zatwierdź wszystkie %d oczekującej prośby</item>
+    </plurals>
+
+    <string name="widget_refresh">Odśwież</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">Sprawny</string>
+    <string name="widget_problem">Problem</string>
+    <string name="widget_streams">Strumienie</string>
+    <string name="widget_downloads">Pobierania</string>
+    <string name="widget_requests">Prośby</string>
+    <string name="widget_series">Serial</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Nie można odświeżyć: %1$s</string>
+    <string name="widget_nothing_playing">Nic nie jest odtwarzane</string>
+
+    <string name="widget_now_playing">Teraz odtwarzane</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d na żywo</item>
+        <item quantity="few">%d na żywo</item>
+        <item quantity="many">%d na żywo</item>
+        <item quantity="other">%d na żywo</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Nic nie jest odtwarzane</string>
+    <string name="widget_nothing_is_playing_sub">Strumienie pojawią się tutaj, gdy się zaczną</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d oczekuje</item>
+        <item quantity="few">%d oczekują</item>
+        <item quantity="many">%d oczekuje</item>
+        <item quantity="other">%d oczekuje</item>
+    </plurals>
+    <string name="widget_admins_only">Tylko dla administratorów</string>
+    <string name="widget_admins_only_sub">Zaloguj się jako administrator JellyGlance, aby zatwierdzać tutaj</string>
+    <string name="widget_caught_up">Wszystko załatwione</string>
+    <string name="widget_caught_up_sub">Brak oczekujących próśb</string>
+    <string name="widget_someone">Ktoś</string>
+    <string name="widget_approve">Zatwierdź</string>
+    <string name="widget_decline">Odrzuć</string>
+    <string name="widget_the_request">prośbę</string>
+
+    <string name="widget_load_title">Obciążenie serwera</string>
+    <string name="widget_load_idle">Bezczynny</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d transkoduje</item>
+        <item quantity="few">%d transkodują</item>
+        <item quantity="many">%d transkoduje</item>
+        <item quantity="other">%d transkoduje</item>
+    </plurals>
+    <string name="widget_load_all_direct">Wszystko bezpośrednio</string>
+    <string name="widget_load_mbps_out">Mbps wychodzące</string>
+    <string name="widget_load_chart">Przepustowość z ostatnich sześciu godzin</string>
+    <string name="widget_load_transcode">Transkodowanie</string>
+    <string name="widget_load_transcode_hw">Transkodowanie · %1$d HW</string>
+    <string name="widget_load_direct">Bezpośrednio</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Ostatnio dodane</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d dzisiaj</item>
+        <item quantity="few">%d dzisiaj</item>
+        <item quantity="many">%d dzisiaj</item>
+        <item quantity="other">%d dzisiaj</item>
+    </plurals>
+    <string name="widget_recent_empty">Jeszcze nic nowego</string>
+    <string name="widget_recent_empty_sub">Nowe tytuły pojawią się tutaj</string>
+
+    <string name="widget_upcoming_title">Nadchodzące</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d w tym tygodniu</item>
+        <item quantity="few">%d w tym tygodniu</item>
+        <item quantity="many">%d w tym tygodniu</item>
+        <item quantity="other">%d w tym tygodniu</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nic nie zaplanowano</string>
+    <string name="widget_upcoming_empty_sub">Premiery z Sonarr i Radarr pojawią się tutaj</string>
+    <string name="widget_upcoming_downloaded">Pobrano</string>
+    <string name="widget_today">Dzisiaj</string>
+    <string name="widget_today_at">Dzisiaj %1$s</string>
+    <string name="widget_tomorrow">Jutro</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d zablokowane</item>
+        <item quantity="few">%d zablokowane</item>
+        <item quantity="many">%d zablokowanych</item>
+        <item quantity="other">%d zablokowanego</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktywne</item>
+        <item quantity="few">%d aktywne</item>
+        <item quantity="many">%d aktywnych</item>
+        <item quantity="other">%d aktywnego</item>
+    </plurals>
+    <string name="widget_downloads_empty">Nic się nie pobiera</string>
+    <string name="widget_downloads_empty_sub">Aktywne pobierania pojawią się tutaj</string>
+    <string name="widget_downloads_stalled_label">Zablokowane</string>
+
+    <string name="widget_preview_live">2 na żywo</string>
+    <string name="widget_preview_transcoding">1 transkoduje</string>
+    <string name="widget_preview_today">3 dzisiaj</string>
+    <string name="widget_preview_this_week">4 w tym tygodniu</string>
+    <string name="widget_preview_pending">2 oczekują</string>
+    <string name="widget_preview_active">2 aktywne</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serial · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serial · 2022</string>
+    <string name="widget_preview_today_time">Dzisiaj 21:00</string>
+    <string name="widget_preview_friday">pt.</string>
+    <string name="widget_preview_movie_release">Premiera filmu</string>
+</resources>

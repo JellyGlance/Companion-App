@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Danish -->
+<resources>
+    <string name="setupshare_row">Konfigurer en anden telefon</string>
+    <string name="setupshare_row_desc">Vis en QR-kode med denne server og dine præferencer</string>
+    <string name="setupshare_title">Konfigurer en anden telefon</string>
+    <string name="setupshare_scan">Scan den med den anden telefons kamera. Den åbner JellyGlance med denne server og dine præferencer; du skal stadig logge ind der.</string>
+    <string name="setupshare_no_secrets">Din API-nøgle og dit login er aldrig en del af koden.</string>
+    <string name="setupshare_qr_desc">QR-kode til at konfigurere en anden telefon</string>
+    <string name="setupshare_prefilled">Server og præferencer fra din anden telefon. De anvendes, når du fortsætter.</string>
+    <string name="setupshare_apply_title">Brug indstillinger fra en anden telefon?</string>
+    <string name="setupshare_apply_text">Dette ændrer kun dine præferencer. Serveren og dit login forbliver uændret.</string>
+    <string name="setupshare_nothing">Dine præferencer matcher allerede den anden telefon.</string>
+    <string name="setupshare_apply">Brug dem</string>
+    <string name="backup_header">Backup af indstillinger</string>
+    <string name="backup_save">Tag backup af indstillinger</string>
+    <string name="backup_save_desc">Gem dine præferencer og serveradresse i en fil. Ingen nøgler eller login.</string>
+    <string name="backup_restore">Gendan indstillinger</string>
+    <string name="backup_restore_desc">Indlæs præferencer fra en backupfil</string>
+    <string name="backup_saved">Indstillinger gemt</string>
+    <string name="backup_save_failed">Kunne ikke gemme backuppen</string>
+    <string name="backup_bad_file">Dette er ikke en JellyGlance-backup af indstillinger, eller den er fra en nyere version.</string>
+    <string name="backup_restore_title">Gendan indstillinger?</string>
+    <string name="backup_will_change">Dette ændres:</string>
+    <string name="backup_restored">Indstillinger gendannet</string>
+    <string name="backup_restore_action">Gendan</string>
+    <string name="backup_switch_title">Skift også server?</string>
+    <string name="backup_switch_text">Backuppen er til %1$s, men denne telefon bruger %2$s. Skifter du, skal du logge ind igen.</string>
+    <string name="backup_switch_yes">Skift server</string>
+    <string name="backup_switch_no">Behold denne server</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema og farver</string>
+    <string name="backup_item_widgets">Widgetudseende</string>
+    <string name="backup_item_dashboard">Dashboardkort</string>
+    <string name="backup_item_home">Startlayout</string>
+    <string name="backup_item_alerts">Advarsler</string>
+    <string name="backup_item_quiet">Stille timer</string>
+    <string name="backup_item_digest">Dagligt og ugentligt overblik</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filipino (Tagalog) -->
+<resources>
+    <string name="streamctl_pause">I-pause</string>
+    <string name="streamctl_resume">Ituloy</string>
+    <string name="streamctl_back_30">Bumalik nang 30 segundo</string>
+    <string name="streamctl_forward_30">Umabante nang 30 segundo</string>
+    <string name="streamctl_seek">Posisyon ng playback</string>
+    <string name="streamctl_command_failed">Hindi tinanggap ng player ang command na iyon</string>
+    <string name="streamctl_more">Iba pang opsyon</string>
+    <string name="streamctl_message_all">Mag-message sa lahat</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="other">%1$d stream</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">Pupunan ang {user}, {title}, {device} at {time} para sa bawat stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d player ang hindi makakapagpakita ng mensahe at lalaktawan.</item>
+        <item quantity="other">%1$d player ang hindi makakapagpakita ng mensahe at lalaktawan.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Naipadala sa %1$d stream</item>
+        <item quantity="other">Naipadala sa %1$d stream</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Naipadala sa %1$d · %2$d stream ang hindi nakatanggap</item>
+        <item quantity="other">Naipadala sa %1$d · %2$d stream ang hindi nakatanggap</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Hindi naipadala ang mensahe: %1$s</string>
+    <string name="streamctl_stop_all">Ihinto ang lahat ng stream</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Ihihinto nito ang %1$d stream para sa nanonood nito.</item>
+        <item quantity="other">Ihihinto nito ang lahat ng %1$d stream para sa lahat ng nanonood.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Ihinto ang %1$d stream</item>
+        <item quantity="other">Ihinto ang %1$d stream</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Kumpirmahing ikaw ito</string>
+    <string name="streamctl_unlock_subtitle">I-unlock para ihinto ang bawat stream</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Naihinto ang %1$d stream</item>
+        <item quantity="other">Naihinto ang %1$d stream</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Naihinto ang %1$d · %2$d stream ang hindi naihinto</item>
+        <item quantity="other">Naihinto ang %1$d · %2$d stream ang hindi naihinto</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Hindi naihinto ang mga stream: %1$s</string>
+</resources>

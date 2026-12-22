@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Хранилище</string>
+    <string name="widget_storage_description">Свободно място на диска и след колко време ще се запълни</string>
+    <string name="widget_storage_title">Хранилище</string>
+    <string name="widget_storage_free_pct">%1$d%% свободни</string>
+    <string name="widget_storage_free_of">свободни от %1$s</string>
+    <string name="widget_storage_empty">Още няма данни за диска</string>
+    <string name="widget_storage_empty_sub">Ще се появят след следващата проверка, за влезли акаунти</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% свободни</string>
+    <string name="widget_preview_storage_of">свободни от 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Малко място на диска</string>
+    <string name="settings_low_space_desc">Когато свободното място падне под %1$d%% или дискът ще се запълни до месец</string>
+    <string name="storage_alert_title">Само %1$s свободни (%2$d%%)</string>
+    <string name="storage_alert_text">От общо %1$s. Време е да освободите място.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Пълен след около %d ден при текущия темп</item>
+        <item quantity="other">Пълен след около %d дни при текущия темп</item>
+    </plurals>
+    <string name="storage_alert_headline">Мястото на диска намалява</string>
+    <string name="storage_alert_caption">Хранилище</string>
+    <string name="storage_free_of">%1$s свободни от %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Отвори профила на %1$s</string>
+    <string name="profile_watching_now">Гледа сега</string>
+    <string name="profile_this_week">Тази седмица</string>
+    <string name="profile_devices">Устройства</string>
+    <string name="profile_most_watched">Най-гледани</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">По последното пускане</item>
+        <item quantity="other">По последните %d пускания</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Експорт на всичко в календара</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Предприето действие</string>
+    <string name="history_kind_storage">Малко място на диска</string>
+</resources>

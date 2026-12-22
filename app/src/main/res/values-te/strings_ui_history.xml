@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu -->
+<resources>
+    <string name="history_back">వెనక్కి</string>
+    <string name="history_cancel">రద్దు చేయి</string>
+    <string name="history_today">ఈరోజు</string>
+    <string name="history_yesterday">నిన్న</string>
+    <string name="history_alerts_title">అలర్ట్ చరిత్ర</string>
+    <string name="history_alerts_about">యాప్ పంపిన ప్రతి నోటిఫికేషన్</string>
+    <string name="history_clear">క్లియర్ చేయి</string>
+    <string name="history_clear_title">అలర్ట్ చరిత్రను క్లియర్ చేయాలా?</string>
+    <string name="history_clear_text">జాబితాలోని ప్రతి ఎంట్రీ తొలగించబడుతుంది. నోటిఫికేషన్ షేడ్‌లో ఉన్న నోటిఫికేషన్‌లు ప్రభావితం కావు.</string>
+    <string name="history_alerts_empty_title">ఇంకా అలర్ట్‌లు లేవు</string>
+    <string name="history_alerts_empty_text">యాప్ పంపే నోటిఫికేషన్‌లు ఇక్కడ కొత్తవి ముందుగా జాబితా అవుతాయి, కాబట్టి మీరు స్వైప్ చేసి తీసేసిన వాటిని మళ్లీ చూడవచ్చు.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d అలర్ట్</item>
+        <item quantity="other">%d అలర్ట్‌లు</item>
+    </plurals>
+    <string name="history_kind_stream">స్ట్రీమ్ ప్రారంభమైంది</string>
+    <string name="history_kind_stream_ended">స్ట్రీమ్ ముగిసింది</string>
+    <string name="history_kind_transcode">ట్రాన్స్‌కోడ్</string>
+    <string name="history_kind_request">కొత్త అభ్యర్థన</string>
+    <string name="history_kind_ready">చూడటానికి సిద్ధం</string>
+    <string name="history_kind_episode">కొత్త ఎపిసోడ్</string>
+    <string name="history_kind_server">సర్వర్ సమస్య</string>
+    <string name="history_kind_signin">సైన్ ఇన్</string>
+    <string name="history_kind_update">యాప్ అప్‌డేట్</string>
+    <string name="history_kind_digest">రోజువారీ సారాంశం</string>
+    <string name="history_kind_weekly">వారపు సమీక్ష</string>
+    <string name="history_kind_other">అలర్ట్</string>
+    <string name="history_health_title">హెల్త్ చరిత్ర</string>
+    <string name="history_health_about">గత 7 రోజుల అప్‌టైమ్, సంఘటనలు</string>
+    <string name="history_health_week">గత 7 రోజులు</string>
+    <string name="history_health_today_strip">ఈరోజు, గంట గంటకు</string>
+    <string name="history_health_incidents">సంఘటనలు</string>
+    <string name="history_health_no_incidents">గత 7 రోజుల్లో సమస్యలు లేవు.</string>
+    <string name="history_health_uptime">%1$s అప్‌టైమ్</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d తనిఖీ ఆధారంగా</item>
+        <item quantity="other">%d తనిఖీల ఆధారంగా</item>
+    </plurals>
+    <string name="history_health_empty_title">ఇంకా చూపడానికి ఎక్కువ లేదు</string>
+    <string name="history_health_empty_text">ప్రతి బ్యాక్‌గ్రౌండ్ తనిఖీతో సర్వర్ హెల్త్ రికార్డ్ అవుతుంది. రోజు చిత్రం కోసం కొన్ని గంటల తర్వాత, పూర్తి చార్ట్ కోసం ఒక వారం తర్వాత మళ్లీ రండి.</string>
+    <string name="history_health_ongoing">కొనసాగుతోంది</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">సర్వర్ అందుబాటులో లేదు</string>
+    <string name="history_health_failed">హెల్త్ తనిఖీలు విఫలమయ్యాయి</string>
+    <string name="history_health_lasted">%1$s పాటు కొనసాగింది</string>
+    <string name="history_health_for">ఇప్పటివరకు %1$s</string>
+    <string name="history_duration_minutes">%1$d ని</string>
+    <string name="history_duration_hours">%1$d గం %2$d ని</string>
+    <string name="history_duration_days">%1$d రో %2$d గం</string>
+    <string name="history_legend_good">సక్రమంగా ఉంది</string>
+    <string name="history_legend_warn">కొన్ని సమస్యలు</string>
+    <string name="history_legend_bad">ఎక్కువగా డౌన్</string>
+    <string name="history_legend_none">డేటా లేదు</string>
+    <string name="history_day_chart">రోజువారీ అప్‌టైమ్: %1$s</string>
+</resources>

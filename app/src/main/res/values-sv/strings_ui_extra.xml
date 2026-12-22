@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Lagring</string>
+    <string name="widget_storage_description">Ledigt diskutrymme och hur länge tills det är fullt</string>
+    <string name="widget_storage_title">Lagring</string>
+    <string name="widget_storage_free_pct">%1$d %% ledigt</string>
+    <string name="widget_storage_free_of">ledigt av %1$s</string>
+    <string name="widget_storage_empty">Inga diskuppgifter än</string>
+    <string name="widget_storage_empty_sub">De visas efter nästa kontroll, för inloggade konton</string>
+    <string name="widget_preview_storage_pct" formatted="false">58 % ledigt</string>
+    <string name="widget_preview_storage_of">ledigt av 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Lite diskutrymme</string>
+    <string name="settings_low_space_desc">När ledigt utrymme sjunker under %1$d %% eller disken blir full inom en månad</string>
+    <string name="storage_alert_title">Bara %1$s ledigt (%2$d %%)</string>
+    <string name="storage_alert_text">Av totalt %1$s. Dags att frigöra lite utrymme.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Full om cirka %d dag i nuvarande takt</item>
+        <item quantity="other">Full om cirka %d dagar i nuvarande takt</item>
+    </plurals>
+    <string name="storage_alert_headline">Diskutrymmet håller på att ta slut</string>
+    <string name="storage_alert_caption">Lagring</string>
+    <string name="storage_free_of">%1$s ledigt av %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Öppna profilen för %1$s</string>
+    <string name="profile_watching_now">Tittar nu</string>
+    <string name="profile_this_week">Den här veckan</string>
+    <string name="profile_devices">Enheter</string>
+    <string name="profile_most_watched">Mest sedda</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Från senaste uppspelningen</item>
+        <item quantity="other">Från de senaste %d uppspelningarna</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Exportera allt till kalendern</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Åtgärd vidtagen</string>
+    <string name="history_kind_storage">Lite diskutrymme</string>
+</resources>

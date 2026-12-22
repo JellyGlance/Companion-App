@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Pohrana</string>
+    <string name="widget_storage_description">Slobodan prostor na disku i koliko još do popunjenosti</string>
+    <string name="widget_storage_title">Pohrana</string>
+    <string name="widget_storage_free_pct">%1$d %% slobodno</string>
+    <string name="widget_storage_free_of">slobodno od %1$s</string>
+    <string name="widget_storage_empty">Još nema podataka o disku</string>
+    <string name="widget_storage_empty_sub">Pojavit će se nakon sljedeće provjere, za prijavljene račune</string>
+    <string name="widget_preview_storage_pct" formatted="false">58 % slobodno</string>
+    <string name="widget_preview_storage_of">slobodno od 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Malo prostora na disku</string>
+    <string name="settings_low_space_desc">Kad slobodni prostor padne ispod %1$d %% ili će se disk popuniti unutar mjesec dana</string>
+    <string name="storage_alert_title">Slobodno samo %1$s (%2$d %%)</string>
+    <string name="storage_alert_text">Od ukupno %1$s. Vrijeme je da oslobodite prostor.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Pun za otprilike %d dan trenutačnim tempom</item>
+        <item quantity="few">Pun za otprilike %d dana trenutačnim tempom</item>
+        <item quantity="other">Pun za otprilike %d dana trenutačnim tempom</item>
+    </plurals>
+    <string name="storage_alert_headline">Ponestaje prostora na disku</string>
+    <string name="storage_alert_caption">Pohrana</string>
+    <string name="storage_free_of">%1$s slobodno od %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Otvori profil korisnika %1$s</string>
+    <string name="profile_watching_now">Trenutačno gleda</string>
+    <string name="profile_this_week">Ovaj tjedan</string>
+    <string name="profile_devices">Uređaji</string>
+    <string name="profile_most_watched">Najgledanije</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Prema zadnjoj %d reprodukciji</item>
+        <item quantity="few">Prema zadnje %d reprodukcije</item>
+        <item quantity="other">Prema zadnjih %d reprodukcija</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Izvezi sve u kalendar</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Radnja izvršena</string>
+    <string name="history_kind_storage">Malo prostora na disku</string>
+</resources>

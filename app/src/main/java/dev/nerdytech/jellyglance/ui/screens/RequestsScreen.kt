@@ -73,6 +73,9 @@ import dev.nerdytech.jellyglance.ui.theme.Alert
 import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.ui.theme.Warn
 import kotlinx.coroutines.launch
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 
 private val FILTERS = listOf("All", "Pending", "Approved", "Available", "Failed", "Declined")
 
@@ -100,19 +103,19 @@ fun RequestsScreen(
 
     PollEffect(watched, maxOf(settings.refreshSeconds, 60)) { vm.refresh(it) }
 
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     fun act(r: Models.Request, action: String) {
         selected = null
         scope.launch {
             vm.requestAction(r, action)
                 .onSuccess {
-                    val verb = when (action) { "approve" -> "Approved"; "decline" -> "Declined"; else -> "Retrying" }
-                    snackbar.showSnackbar("$verb ${if (r.hasTitle) r.title else "request #${r.id}"}")
+                    val verb = when (action) { "approve" -> R.string.requests_approved_title; "decline" -> R.string.requests_declined_title; else -> R.string.requests_retrying_title }
+                    snackbar.showSnackbar(ctx.getString(verb, if (r.hasTitle) r.title else ctx.getString(R.string.requests_request_number_lower, r.id)))
                 }
-                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: "Failed") }
+                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: ctx.getString(R.string.requests_action_failed)) }
         }
     }
 
-    val ctx = androidx.compose.ui.platform.LocalContext.current
     val titled = all.any { it.hasTitle }
     val shown = all.filter { !titled || filter == "All" || it.statusLabel == filter }
 
@@ -123,7 +126,7 @@ fun RequestsScreen(
             Column {
                 LargeTopAppBar(title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_requests)) }, scrollBehavior = scroll)
                 if (settings.signedIn) androidx.compose.material3.PrimaryTabRow(selectedTabIndex = pane) {
-                    listOf("Discover", "Requests").forEachIndexed { i, t ->
+                    listOf(stringResource(R.string.requests_tab_discover), stringResource(R.string.tab_requests)).forEachIndexed { i, t ->
                         androidx.compose.material3.Tab(selected = pane == i, onClick = { pane = i }, text = { Text(t) })
                     }
                 }
@@ -151,7 +154,7 @@ fun RequestsScreen(
                 modifier = Modifier.fillMaxSize(),
             ) {
                 val col = Modifier.widthIn(max = 640.dp).fillMaxWidth()
-                routes[widgetRoute]?.error?.let { e -> item { ErrorBanner(e, col) } }
+                routes[widgetRoute]?.takeIf { it.error != null }?.let { st -> item { dev.nerdytech.jellyglance.ui.components.RouteProblem(st, col) } }
                 if (summary != null) {
                     item {
                         Card(col, shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
@@ -159,20 +162,20 @@ fun RequestsScreen(
                                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                     // The widget's own counts misfile Seerr statuses; count the full list when we have it.
                                     fun n(label: String, widget: Int) = if (full != null) all.count { it.statusLabel == label } else widget
-                                    Count(if (full != null) all.size else summary.total, "Total", MaterialTheme.colorScheme.onSurface, Modifier.weight(1f))
-                                    Count(n("Pending", summary.pending), "Pending", Color(Category.REQUESTS.color), Modifier.weight(1f))
-                                    Count(n("Approved", summary.approved), "Approved", MaterialTheme.colorScheme.primary, Modifier.weight(1f))
-                                    Count(n("Available", summary.available), "Available", Good, Modifier.weight(1f))
+                                    Count(if (full != null) all.size else summary.total, stringResource(R.string.requests_total), MaterialTheme.colorScheme.onSurface, Modifier.weight(1f))
+                                    Count(n("Pending", summary.pending), stringResource(R.string.requests_status_pending), Color(Category.REQUESTS.color), Modifier.weight(1f))
+                                    Count(n("Approved", summary.approved), stringResource(R.string.requests_status_approved), MaterialTheme.colorScheme.primary, Modifier.weight(1f))
+                                    Count(n("Available", summary.available), stringResource(R.string.available), Good, Modifier.weight(1f))
                                 }
                                 if (full == null && all.none { it.hasTitle }) {
                                     Spacer(Modifier.height(12.dp))
                                     Text(
-                                        "JellyGlance doesn't send request titles to API keys, so below are the latest ${all.size} by number. Open the web page for the full list.",
+                                        pluralStringResource(R.plurals.requests_titles_hidden, all.size, all.size),
                                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     )
                                     TextButton(onClick = {
                                         runCatching { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(settings.baseUrl + "/requests"))) }
-                                    }, contentPadding = PaddingValues(0.dp)) { Text("Open requests in JellyGlance") }
+                                    }, contentPadding = PaddingValues(0.dp)) { Text(stringResource(R.string.requests_open_in_jellyglance)) }
                                 }
                             }
                         }
@@ -183,16 +186,23 @@ fun RequestsScreen(
                         FILTERS.forEach { f ->
                             val n = if (f == "All") all.size else all.count { it.statusLabel == f }
                             if (f == "All" || n > 0 || f == filter) {
-                                FilterChip(selected = filter == f, onClick = { filter = f }, label = { Text(if (f == "All") "All $n" else "$f $n") })
+                                FilterChip(selected = filter == f, onClick = { filter = f }, label = { Text(stringResource(R.string.requests_filter_count, requestsStatusText(f), n)) })
                             }
                         }
                     }
                 }
                 if (!titled && shown.isNotEmpty()) item {
-                    Text("LATEST REQUESTS", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 6.dp, start = 4.dp))
+                    Text(stringResource(R.string.requests_latest), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 6.dp, start = 4.dp))
                 }
                 if (shown.isEmpty() && (full != null || summary != null)) {
-                    item { Text("No ${if (filter == "All") "" else filter.lowercase() + " "}requests", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 24.dp)) }
+                    item {
+                        val none = when (filter) {
+                            "Pending" -> R.string.requests_none_pending; "Approved" -> R.string.requests_none_approved
+                            "Available" -> R.string.requests_none_available; "Failed" -> R.string.requests_none_failed
+                            "Declined" -> R.string.requests_none_declined; else -> R.string.requests_none
+                        }
+                        Text(stringResource(none), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col.padding(top = 24.dp))
+                    }
                 }
                 if (!titled) items(shown, key = { "c-" + it.sourceId + "-" + it.id }) { r ->
                     Row(
@@ -201,7 +211,7 @@ fun RequestsScreen(
                     ) {
                         Text("#${r.id}", style = MaterialTheme.typography.titleSmall, modifier = Modifier.width(56.dp))
                         Text(r.requestedBy, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f))
-                        Pill(r.statusLabel, requestColor(r.statusLabel))
+                        Pill(requestsStatusText(r.statusLabel), requestColor(r.statusLabel))
                     }
                 } else items(shown.take(200), key = { it.sourceId + "-" + it.id }) { r ->
                     Card(
@@ -214,11 +224,11 @@ fun RequestsScreen(
                                 Spacer(Modifier.width(12.dp))
                             }
                             Column(Modifier.weight(1f)) {
-                                Text(if (r.hasTitle) r.title else "Request #${r.id}", style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                                Text(if (r.hasTitle) r.title else stringResource(R.string.requests_request_number, r.id), style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
                                 Spacer(Modifier.height(4.dp))
                                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                                    Pill(r.statusLabel, requestColor(r.statusLabel))
-                                    if (r.mediaType.isNotBlank()) Text(if (r.mediaType == "tv") "Series" else r.mediaType.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    Pill(requestsStatusText(r.statusLabel), requestColor(r.statusLabel))
+                                    if (r.mediaType.isNotBlank()) Text(when (r.mediaType) { "tv" -> stringResource(R.string.requests_kind_series); "movie" -> stringResource(R.string.requests_kind_movie); else -> r.mediaType.replaceFirstChar { it.uppercase() } }, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 }
                                 Text(
                                     listOfNotNull(r.requestedBy.takeIf { it.isNotBlank() }, r.createdAt?.let { Fields.formatString(it) }).joinToString(" · "),
@@ -243,15 +253,15 @@ fun RequestsScreen(
                     Spacer(Modifier.height(12.dp))
                 }
                 Column(Modifier.padding(horizontal = 20.dp)) {
-                    Text(if (r.hasTitle) r.title else "Request #${r.id}", style = MaterialTheme.typography.headlineSmall)
+                    Text(if (r.hasTitle) r.title else stringResource(R.string.requests_request_number, r.id), style = MaterialTheme.typography.headlineSmall)
                     Spacer(Modifier.height(6.dp))
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Pill(r.statusLabel, requestColor(r.statusLabel))
+                        Pill(requestsStatusText(r.statusLabel), requestColor(r.statusLabel))
                         r.rating?.let {
                             Icon(Icons.Rounded.Star, null, tint = Warn, modifier = Modifier.padding(start = 2.dp).width(16.dp))
                             Text(String.format("%.1f", it), style = MaterialTheme.typography.labelLarge)
                         }
-                        if (r.runtime > 0) Text("${r.runtime} min", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (r.runtime > 0) Text(stringResource(R.string.requests_runtime_min, r.runtime), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                     if (r.genres.isNotEmpty()) {
                         Spacer(Modifier.height(6.dp))
@@ -260,7 +270,7 @@ fun RequestsScreen(
                     Spacer(Modifier.height(6.dp))
                     Text(
                         listOfNotNull(
-                            r.requestedBy.takeIf { it.isNotBlank() }?.let { "Requested by $it" },
+                            r.requestedBy.takeIf { it.isNotBlank() }?.let { stringResource(R.string.requests_requested_by, it) },
                             r.createdAt?.let { Fields.formatString(it) },
                             r.source.takeIf { it.isNotBlank() },
                         ).joinToString(" · "),
@@ -273,12 +283,12 @@ fun RequestsScreen(
                     Spacer(Modifier.height(20.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (r.pending) {
-                            Button(onClick = { act(r, "approve") }) { Icon(Icons.Rounded.Check, null); Spacer(Modifier.width(6.dp)); Text("Approve") }
-                            OutlinedButton(onClick = { act(r, "decline") }) { Icon(Icons.Rounded.Close, null, tint = Alert); Spacer(Modifier.width(6.dp)); Text("Decline") }
+                            Button(onClick = { act(r, "approve") }) { Icon(Icons.Rounded.Check, null); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.approve)) }
+                            OutlinedButton(onClick = { act(r, "decline") }) { Icon(Icons.Rounded.Close, null, tint = Alert); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.decline)) }
                         }
-                        if (r.failed) Button(onClick = { act(r, "retry") }) { Icon(Icons.Rounded.Refresh, null); Spacer(Modifier.width(6.dp)); Text("Retry") }
+                        if (r.failed) Button(onClick = { act(r, "retry") }) { Icon(Icons.Rounded.Refresh, null); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.retry)) }
                         r.jellyfinItemId?.let { id ->
-                            TextButton(onClick = { selected = null; openItem(id, r.title) }) { Text("Open in library") }
+                            TextButton(onClick = { selected = null; openItem(id, r.title) }) { Text(stringResource(R.string.requests_open_in_library)) }
                         }
                     }
                 }

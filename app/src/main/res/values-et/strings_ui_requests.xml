@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="requests_back">Tagasi</string>
+    <string name="requests_clear">Tühjenda</string>
+    <string name="requests_cancel">Tühista</string>
+    <string name="requests_close">Sulge</string>
+    <string name="requests_done">Valmis</string>
+    <string name="requests_all">Kõik</string>
+    <string name="requests_kind_series">Sari</string>
+    <string name="requests_kind_movie">Film</string>
+    <string name="requests_request">Taotle</string>
+    <string name="requests_someone">keegi</string>
+    <string name="requests_error">viga</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Taotles %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Ava meediakogus</string>
+    <string name="requests_request_number">Taotlus #%1$s</string>
+    <string name="requests_request_number_lower">taotlus #%1$s</string>
+    <string name="requests_something_wrong">Midagi läks valesti</string>
+    <string name="requests_action_failed">Nurjus</string>
+
+    <string name="requests_status_pending">Ootel</string>
+    <string name="requests_status_approved">Kinnitatud</string>
+    <string name="requests_status_failed">Nurjunud</string>
+    <string name="requests_status_declined">Tagasi lükatud</string>
+    <string name="requests_status_in_progress">Pooleli</string>
+    <string name="requests_status_processing">Töötlemisel</string>
+    <string name="requests_status_partial">Osaline</string>
+    <string name="requests_status_requested">Taotletud</string>
+
+    <string name="discover_badge_in_library">Meediakogus</string>
+    <string name="discover_badge_partly_in_library">Osaliselt meediakogus</string>
+
+    <string name="requests_approved_title">Kinnitatud: %1$s</string>
+    <string name="requests_declined_title">Tagasi lükatud: %1$s</string>
+    <string name="requests_retrying_title">Proovin uuesti: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d kinnitatud</item>
+        <item quantity="other">%d kinnitatud</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d tagasi lükatud</item>
+        <item quantity="other">%d tagasi lükatud</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d uuesti proovitud</item>
+        <item quantity="other">%d uuesti proovitud</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d kinnitatud, %2$d nurjus</string>
+    <string name="requests_bulk_declined_partial">%1$d tagasi lükatud, %2$d nurjus</string>
+    <string name="requests_bulk_retried_partial">%1$d uuesti proovitud, %2$d nurjus</string>
+
+    <string name="requests_tab_discover">Avasta</string>
+    <string name="requests_total">Kokku</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance ei saada taotluste pealkirju API-võtmetele, seega all on numbri järgi viimane %d. Täisnimekirja nägemiseks ava veebileht.</item>
+        <item quantity="other">JellyGlance ei saada taotluste pealkirju API-võtmetele, seega all on numbri järgi viimased %d. Täisnimekirja nägemiseks ava veebileht.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Ava taotlused JellyGlance\'is</string>
+    <string name="requests_latest">VIIMASED TAOTLUSED</string>
+    <string name="requests_none">Taotlusi pole</string>
+    <string name="requests_none_pending">Ootel taotlusi pole</string>
+    <string name="requests_none_approved">Kinnitatud taotlusi pole</string>
+    <string name="requests_none_available">Saadaolevaid taotlusi pole</string>
+    <string name="requests_none_failed">Nurjunud taotlusi pole</string>
+    <string name="requests_none_declined">Tagasi lükatud taotlusi pole</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d valitud</item>
+        <item quantity="other">%d valitud</item>
+    </plurals>
+    <string name="requests_select_all_count">Kõik %1$d</string>
+    <string name="requests_approve_count">Kinnita %1$d</string>
+    <string name="requests_retry_count">Proovi %1$d uuesti</string>
+    <string name="requests_only_pending_hint">Kinnitada või tagasi lükata saab ainult ootel taotlusi ja uuesti proovida ainult nurjunuid.</string>
+    <string name="requests_pending_approval">Ootab kinnitamist</string>
+    <string name="requests_needs_attention">Vajab tähelepanu</string>
+    <string name="requests_synced">Sünkroonitud %1$s</string>
+    <string name="requests_read_only">kirjutuskaitstud ühendus</string>
+    <string name="requests_approve_all_count">Kinnita kõik %1$d</string>
+    <string name="requests_cancel_select">Tühista valik</string>
+    <string name="requests_select">Vali</string>
+    <string name="requests_rules">Reeglid</string>
+    <string name="requests_issues">Probleemid</string>
+    <string name="requests_search_hint">Otsi pealkirju või inimesi</string>
+    <string name="requests_everyone">Kõik</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Uusimad</string>
+    <string name="requests_sort_oldest">Vanimad</string>
+    <string name="requests_sort_title">Pealkiri</string>
+    <string name="requests_sort_requester">Taotleja</string>
+    <string name="requests_sort_status">Olek</string>
+    <string name="requests_none_yet">Taotlusi veel pole</string>
+    <string name="requests_no_matches">Nende filtritega ei leitud midagi</string>
+    <string name="requests_select_for_details">Vali taotlus, et näha selle üksikasju.</string>
+    <string name="requests_confirm_approve_one">Kas kinnitada %1$s?</string>
+    <string name="requests_confirm_decline_one">Kas lükata %1$s tagasi?</string>
+    <string name="requests_confirm_retry_one">Kas proovida %1$s uuesti?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Kas kinnitada %d taotlus?</item>
+        <item quantity="other">Kas kinnitada %d taotlust?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Kas lükata %d taotlus tagasi?</item>
+        <item quantity="other">Kas lükata %d taotlust tagasi?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Kas proovida %d taotlust uuesti?</item>
+        <item quantity="other">Kas proovida %d taotlust uuesti?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…ja veel %d</item>
+        <item quantity="other">…ja veel %d</item>
+    </plurals>
+    <string name="requests_decline_note">Tagasi lükatud taotlused eemaldatakse Seerri järjekorrast.</string>
+    <string name="requests_progress">Edenemine</string>
+    <string name="requests_in_jellyfin">Jellyfinis: %1$s</string>
+    <string name="requests_edit">Muuda</string>
+    <string name="requests_open_in">Ava rakenduses %1$s</string>
+    <string name="requests_choose">Vali…</string>
+
+    <string name="requests_edit_title">Muuda taotlust</string>
+    <string name="requests_service_server">%1$s server</string>
+    <string name="requests_server">Server</string>
+    <string name="requests_option_default">%1$s (vaikimisi)</string>
+    <string name="requests_quality_profile">Kvaliteediprofiil</string>
+    <string name="requests_root_folder">Juurkaust</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s vaba</string>
+    <string name="requests_language_profile">Keeleprofiil</string>
+    <string name="requests_tags">Sildid</string>
+    <string name="requests_updated_in">Taotlus uuendatud: %1$s</string>
+    <string name="requests_saving">Salvestamine…</string>
+
+    <string name="requests_rules_title">Taotluste reeglid</string>
+    <string name="requests_saved">Salvestatud</string>
+    <string name="requests_rule_limit">Piira taotlusi</string>
+    <string name="requests_rule_limit_about">Määra, mitu filmi ja sarja iga inimene taotleda saab.</string>
+    <string name="requests_rule_series">Sarjad</string>
+    <string name="requests_rule_exempt">Administraatorid on erandiks</string>
+    <string name="requests_rule_exempt_about">Omanikud ja administraatorid saavad alati taotleda.</string>
+    <string name="requests_rule_auto_all">Kinnita kõik automaatselt</string>
+    <string name="requests_rule_auto_all_about">Uued taotlused jätavad kinnitamise järjekorra vahele.</string>
+    <string name="requests_rule_as_seerr">Taotle Seerri kasutajana</string>
+    <string name="requests_rule_as_seerr_about">Saada taotlused iga inimese enda Seerri konto alt, kui see on olemas.</string>
+    <string name="requests_usage_period">Kasutus sel perioodil</string>
+    <string name="requests_usage_line">%1$d/%2$d filmi · %3$d/%4$d sarja</string>
+    <string name="requests_per_person">Inimese kohta</string>
+    <string name="requests_person_usage">Sel perioodil %1$d filmi, %2$d sarja</string>
+    <string name="requests_person_none">Sel perioodil pole midagi taotletud</string>
+    <string name="requests_limit_label">Piirang: %1$s</string>
+    <string name="requests_auto_approve_label">Automaatne kinnitus: %1$s</string>
+    <string name="requests_mode_default">Vaikimisi</string>
+    <string name="requests_mode_custom">Kohandatud</string>
+    <string name="requests_mode_unlimited">Piiranguta</string>
+    <string name="requests_mode_always">Alati</string>
+    <string name="requests_mode_never">Mitte kunagi</string>
+    <string name="requests_suffix_movies">filmi</string>
+    <string name="requests_suffix_series">sarja</string>
+    <string name="requests_suffix_per">iga</string>
+    <string name="requests_suffix_days">päeva järel</string>
+    <string name="requests_smart_routing_note">Nutikas suunamine jääb samaks; muuda seda JellyGlance\'i veebis.</string>
+
+    <string name="requests_load_failed">Taotlusi ei õnnestunud laadida</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Kas kinnitada kõik %d?</item>
+        <item quantity="other">Kas kinnitada kõik %d?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Midagi ei oota.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">%d taotlus kinnitatud.</item>
+        <item quantity="other">%d taotlust kinnitatud.</item>
+    </plurals>
+    <string name="requests_approved_partial">%1$d kinnitatud, %2$d nurjus.</string>
+    <string name="requests_approve_failed">Kinnitamine nurjus: %1$s</string>
+    <string name="requests_approve_all">Kinnita kõik</string>
+
+    <string name="share_sign_in">Pealkirjade taotlemiseks logi JellyGlance\'i sisse.</string>
+    <string name="share_shared_title">Jagatud pealkiri</string>
+    <string name="share_year">Aasta %1$s</string>
+    <string name="share_edit_hint">Kui see pole õige, muuda ja otsi</string>
+    <string name="share_looking_up">Otsimine…</string>
+    <string name="share_nothing_found">Midagi ei leitud. Proovi lühemat pealkirja.</string>
+
+    <string name="discover_search_hint">Otsi filme ja sarju</string>
+    <string name="discover_nothing_found">Päringule „%1$s“ ei leitud midagi</string>
+    <string name="discover_see_all">Kuva kõik</string>
+
+    <string name="search_failed">Otsing nurjus</string>
+    <string name="search_hint">Otsi pealkirju, inimesi, seadeid</string>
+    <string name="search_intro">Leia film või sari (meediakogus või taotlemiseks), inimene või mis tahes rakenduse kuva või seade.</string>
+    <string name="search_in_app">Rakenduses</string>
+    <string name="search_people">Inimesed</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d esitus</item>
+        <item quantity="other">%d esitust</item>
+    </plurals>
+    <string name="search_searching">Otsimine…</string>
+    <string name="search_in_library">Sinu meediakogus</string>
+    <string name="search_titles_failed">Pealkirjade otsing nurjus: %1$s</string>
+    <string name="search_nothing_found">Päringule „%1$s“ ei leitud midagi.</string>
+
+    <string name="search_place_statistics_about">Esitused, kokkuvõte, maitsekaart, seadmed</string>
+    <string name="search_place_timeline_about">Kõik, mis juhtus, päevade kaupa</string>
+    <string name="search_place_transcodes">Transkodeerimised</string>
+    <string name="search_place_transcodes_about">Mida transkodeeritakse ja miks</string>
+    <string name="search_place_recent_about">Uus meediakogus</string>
+    <string name="search_place_libraries_about">Kõik Jellyfini meediakogud</string>
+    <string name="search_place_users_about">Inimesed, esitused ja vaatamisaeg</string>
+    <string name="search_place_upcoming">Tulevased väljalasked</string>
+    <string name="search_place_upcoming_about">Sonarri / Radarri kalender ja puuduvad</string>
+    <string name="search_place_issues_about">Serveri probleemid, mis vajavad tähelepanu</string>
+    <string name="search_place_rules_about">Piirangud ja automaatne kinnitus</string>
+    <string name="search_place_repair">Paranduskeskus</string>
+    <string name="search_place_repair_about">Puuduvad pildid, tühjad sarjad, nurjunud ülesanded</string>
+    <string name="search_place_reported">Teatatud probleemid</string>
+    <string name="search_place_reported_about">Lahendamist ootavad Seerri probleemid</string>
+    <string name="search_place_tasks">Serveri ülesanded</string>
+    <string name="search_place_tasks_about">Sünkroonimised, varukoopiad ja värskendused</string>
+    <string name="search_place_jobs">Jellyfini ajastatud ülesanded</string>
+    <string name="search_place_jobs_about">Meediakogu skannimine, metaandmed, puhastus</string>
+    <string name="search_place_downloads_about">Allalaadimiskliendid ja järjekord</string>
+    <string name="search_place_backups_about">Varunda ja taasta</string>
+    <string name="search_place_webhooks_about">Väljuvad teavitused</string>
+    <string name="search_place_keys">API-võtmed</string>
+    <string name="search_place_keys_about">Loo ja tühista võtmeid</string>
+    <string name="search_place_logs">Ülesannete logid</string>
+    <string name="search_place_logs_about">Mida sünkroonimised ja ülesanded tegid</string>
+    <string name="search_place_appearance">Seaded: Välimus</string>
+    <string name="search_place_appearance_about">Teema ja värvid</string>
+    <string name="search_place_notifications">Seaded: Teavitused</string>
+    <string name="search_place_notifications_about">Hoiatused, voogedastused, taotlused</string>
+    <string name="search_place_home">Seaded: Avalehe paigutus</string>
+    <string name="search_place_home_about">Vali, mida Avaleht näitab</string>
+    <string name="search_place_security">Seaded: Privaatsus ja turvalisus</string>
+    <string name="search_place_security_about">Rakenduse lukk, krahhiaruanded</string>
+    <string name="search_place_about">Seaded: Teave</string>
+    <string name="search_place_about_about">Versioon, värskendused, lingid</string>
+</resources>

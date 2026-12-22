@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Usiku huu</string>
+    <string name="widget_tonight_description">Kinachorushwa leo na kilichoongezwa tangu saa sita usiku</string>
+    <string name="widget_tonight_title">Usiku huu</string>
+    <string name="widget_tonight_airing">Kinarushwa leo</string>
+    <string name="widget_tonight_added">Kimeongezwa leo</string>
+    <string name="widget_tonight_waiting">Bado hakijapakuliwa</string>
+    <string name="widget_tonight_empty">Hakuna jipya usiku huu</string>
+    <string name="widget_tonight_empty_sub">Hakuna kinachorushwa leo na hakuna kilichoongezwa bado</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d tayari</item>
+        <item quantity="other">%d tayari</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 tayari</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Seva haifikiwi tangu %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalenda</string>
+    <string name="stats_tab_compare">Wiki hii</string>
+    <string name="stats_tab_gaps">Vipindi vinavyokosekana</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Mwezi uliopita</string>
+    <string name="calendar_next_month">Mwezi ujao</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">Siku %d yenye uchezaji</item>
+        <item quantity="other">Siku %d zenye uchezaji</item>
+    </plurals>
+    <string name="calendar_no_plays">Hakuna kilichochezwa siku hii.</string>
+    <string name="calendar_too_far">Siku hiyo ni ya zamani mno kuorodhesha kila uchezaji. Jumla zilizo juu bado zinaihesabu.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Siku saba zilizopita, ikiwemo leo, dhidi ya saba zilizotangulia.</string>
+    <string name="compare_last_week">Wiki iliyopita: %1$s</string>
+    <string name="compare_new">Mpya</string>
+    <string name="compare_this_week">Wiki hii</string>
+    <string name="compare_top_viewers">Watazamaji wakuu</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Inakagua kila msimu…</string>
+    <string name="gaps_none">Hakuna vipindi vinavyokosekana. Kila msimu umekamilika.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">Mfululizo %1$d unakosa vipindi %2$d</item>
+        <item quantity="other">Mifululizo %1$d inakosa vipindi %2$d</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Imelinganishwa na %1$s. Tafuta huiomba itafute vipindi vinavyokosekana.</string>
+    <string name="gaps_sonarr_off">Sonarr haijaunganishwa, kwa hiyo mapengo yanapatikana kutokana na namba za vipindi.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Kipindi %d kinakosekana</item>
+        <item quantity="other">Vipindi %d vinakosekana</item>
+    </plurals>
+    <string name="gaps_season">Msimu %1$d</string>
+    <string name="gaps_have_of">%1$d kati ya %2$d</string>
+    <string name="gaps_search">Tafuta vinavyokosekana</string>
+    <string name="gaps_searching">Inaiuliza Sonarr…</string>
+    <string name="gaps_search_started">Sonarr inatafuta</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Hariri Vitendo vya haraka</string>
+    <string name="quick_edit_title">Vitendo vya haraka</string>
+    <string name="quick_empty">Hakuna vitendo vilivyochaguliwa. Gusa penseli kuongeza.</string>
+    <string name="quick_scan_libraries">Changanua maktaba</string>
+    <string name="quick_scan_started">Uchanganuzi wa maktaba umeanza</string>
+    <string name="quick_open_streams">Fungua mitiririko</string>
+    <string name="quick_pinned_jobs">Kazi za Jellyfin zilizobandikwa</string>
+    <string name="quick_pin_hint">Bandika kazi yoyote kutoka Msimamizi &gt; Kazi zilizoratibiwa za Jellyfin ili kuiongeza hapa.</string>
+    <string name="quick_save">Hifadhi</string>
+    <string name="quick_pin_job">Bandika %1$s kwenye Vitendo vya haraka</string>
+    <string name="quick_unpin_job">Bandua %1$s kutoka Vitendo vya haraka</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Utafutaji uliohifadhiwa</string>
+    <string name="search_recent">Za hivi karibuni</string>
+    <string name="search_clear_recent">Futa</string>
+    <string name="search_forget">Ondoa %1$s kwenye utafutaji wa hivi karibuni</string>
+    <string name="search_unsave">Ondoa %1$s kwenye utafutaji uliohifadhiwa</string>
+    <string name="search_save_this">Hifadhi utafutaji huu</string>
+    <string name="search_unsave_this">Ondoa kwenye utafutaji uliohifadhiwa</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Hali ya kusoma tu</string>
+    <string name="readonly_title">Hali ya kusoma tu</string>
+    <string name="readonly_desc">Tazama bila kugusa: huficha vitendo vya kuidhinisha, kusimamisha, ujumbe na usimamizi, na huvikataa vikijaribiwa. Kuizima huomba kufuli ya skrini, kama simu inayo.</string>
+    <string name="readonly_on">Kusoma tu</string>
+    <string name="readonly_unlock_title">Zima hali ya kusoma tu</string>
+    <string name="readonly_unlock_sub">Thibitisha kuwa ni wewe</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Shiriki uchunguzi</string>
+    <string name="diagnostics_building">Inajaribu muunganisho…</string>
+</resources>

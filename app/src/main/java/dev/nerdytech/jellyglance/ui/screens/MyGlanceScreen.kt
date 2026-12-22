@@ -70,6 +70,9 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.Achievements
 import dev.nerdytech.jellyglance.data.ApiException
 import dev.nerdytech.jellyglance.data.Catalogue
@@ -112,12 +115,13 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
     var editGoals by remember { mutableStateOf(false) }
     val year = LocalDate.now().year
     val name = settings.sessionUser
+    val ctx = androidx.compose.ui.platform.LocalContext.current
 
     // Older sessions have no Jellyfin id saved; find it by name in the user list.
     LaunchedEffect(name) {
         if (userId.isBlank() && name.isNotBlank()) {
             userId = runCatching { vm.library.users().firstOrNull { it.name.equals(name, true) }?.id }.getOrNull().orEmpty()
-            if (userId.isBlank()) error = "Couldn't find your Jellyfin account in JellyGlance."
+            if (userId.isBlank()) error = ctx.getString(R.string.myglance_account_not_found)
             else vm.updateSettings { it.copy(sessionUserId = userId) }
         }
     }
@@ -137,7 +141,7 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
         scope.launch {
             runCatching { vm.me.action(userId, item.id, action) }
                 .onSuccess { snackbar.showSnackbar("$label: ${item.title}"); reload++ }
-                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: "Couldn't update Jellyfin") }
+                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: ctx.getString(R.string.myglance_update_failed)) }
         }
     }
 
@@ -152,12 +156,12 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
     val comingUp = routes[Catalogue.FULL_CALENDAR]?.data?.let(Models::fullCalendar)?.let { Models.splitReleases(it).first }
         ?.filter { it.title.lowercase().replace(Regex("\\s*\\(\\d{4}\\)$"), "") in followed }?.take(18) ?: emptyList()
 
-    val watched = Act("Mark watched", "markWatched", Icons.Rounded.Check)
-    val unwatched = Act("Mark unwatched", "markUnwatched", Icons.Rounded.Undo)
-    val fav = Act("Favourite", "favourite", Icons.Rounded.Favorite)
-    val unfav = Act("Remove from favourites", "unfavourite", Icons.Rounded.FavoriteBorder)
-    val addWl = Act("Add to watchlist", "addWatchlist", Icons.Rounded.PlaylistAdd)
-    val rmWl = Act("Remove from watchlist", "removeWatchlist", Icons.Rounded.PlaylistRemove)
+    val watched = Act(stringResource(R.string.myglance_mark_watched), "markWatched", Icons.Rounded.Check)
+    val unwatched = Act(stringResource(R.string.myglance_mark_unwatched), "markUnwatched", Icons.Rounded.Undo)
+    val fav = Act(stringResource(R.string.myglance_favourite), "favourite", Icons.Rounded.Favorite)
+    val unfav = Act(stringResource(R.string.myglance_remove_favourite), "unfavourite", Icons.Rounded.FavoriteBorder)
+    val addWl = Act(stringResource(R.string.myglance_add_watchlist), "addWatchlist", Icons.Rounded.PlaylistAdd)
+    val rmWl = Act(stringResource(R.string.myglance_remove_watchlist), "removeWatchlist", Icons.Rounded.PlaylistRemove)
 
     Box(Modifier.fillMaxSize()) {
         Box(Modifier.fillMaxWidth().height(300.dp).background(Brush.verticalGradient(listOf(brand.primary.copy(alpha = 0.28f), Color.Transparent))))
@@ -175,11 +179,11 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                         if (userId.isNotBlank()) UserAvatar(vm, userId, name, 64.dp)
                         Spacer(Modifier.width(14.dp))
                         Column(Modifier.weight(1f)) {
-                            Text("MY GLANCE", style = MaterialTheme.typography.labelSmall, color = brand.primary)
-                            Text(name.ifBlank { "You" }, style = MaterialTheme.typography.headlineMedium)
-                            Text(settings.sessionRole.ifBlank { "Viewer" }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(stringResource(R.string.myglance_title), style = MaterialTheme.typography.labelSmall, color = brand.primary)
+                            Text(name.ifBlank { stringResource(R.string.myglance_you) }, style = MaterialTheme.typography.headlineMedium)
+                            Text(settings.sessionRole.ifBlank { stringResource(R.string.myglance_viewer) }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
-                        IconButton(onClick = onSettings) { Icon(Icons.Rounded.Settings, "Settings") }
+                        IconButton(onClick = onSettings) { Icon(Icons.Rounded.Settings, stringResource(R.string.tab_settings)) }
                     }
                 }
                 error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, modifier = col.padding(top = 12.dp)) } }
@@ -187,19 +191,19 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                 item {
                     Card(col.padding(top = 16.dp), shape = RoundedCornerShape(22.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
                         Column(Modifier.padding(16.dp)) {
-                            Text("Now playing", style = MaterialTheme.typography.titleSmall)
+                            Text(stringResource(R.string.now_playing), style = MaterialTheme.typography.titleSmall)
                             Spacer(Modifier.height(8.dp))
-                            if (myStreams.isEmpty()) Text("Nothing playing on your account.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            if (myStreams.isEmpty()) Text(stringResource(R.string.myglance_nothing_playing), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             myStreams.forEach { StreamTile(it, settings.baseUrl, 44.dp) }
                         }
                     }
                 }
                 item {
                     Row(col.padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Count(l?.continueWatching?.size, "Continue", Modifier.weight(1f))
-                        Count(l?.watchlist?.size, "Watchlist", Modifier.weight(1f))
-                        Count(l?.favourites?.size, "Favourites", Modifier.weight(1f))
-                        Count(if (l == null) null else myRequests.size, "Requests", Modifier.weight(1f), onRequests)
+                        Count(l?.continueWatching?.size, stringResource(R.string.myglance_continue), Modifier.weight(1f))
+                        Count(l?.watchlist?.size, stringResource(R.string.watchlist), Modifier.weight(1f))
+                        Count(l?.favourites?.size, stringResource(R.string.favourites), Modifier.weight(1f))
+                        Count(if (l == null) null else myRequests.size, stringResource(R.string.tab_requests), Modifier.weight(1f), onRequests)
                     }
                 }
                 achievements?.let { a ->
@@ -209,22 +213,22 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                                 Row(verticalAlignment = Alignment.CenterVertically) {
                                     Icon(Icons.Rounded.EmojiEvents, null, tint = Warn)
                                     Spacer(Modifier.width(8.dp))
-                                    Text("Achievements", style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
-                                    Text("${a.earned} of ${a.total}", style = MaterialTheme.typography.labelLarge, color = brand.primary)
+                                    Text(stringResource(R.string.myglance_achievements), style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+                                    Text(stringResource(R.string.myglance_earned_of_total, a.earned, a.total), style = MaterialTheme.typography.labelLarge, color = brand.primary)
                                 }
                                 Text(
-                                    "${Fields.fmtNum(a.movies.toDouble())} movies, ${Fields.fmtNum(a.episodes.toDouble())} episodes and ${Fields.fmtNum(a.hours.toDouble())} hours so far.",
+                                    stringResource(R.string.myglance_totals_so_far, Fields.fmtNum(a.movies.toDouble()), Fields.fmtNum(a.episodes.toDouble()), Fields.fmtNum(a.hours.toDouble())),
                                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
                                 Spacer(Modifier.height(10.dp))
                                 val goalsSet = a.goals.filter { it.target != null }
                                 Row(verticalAlignment = Alignment.CenterVertically) {
-                                    Text("${a.year} goals", style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
-                                    TextButton(onClick = { editGoals = true }) { Text(if (goalsSet.isEmpty()) "Set goals" else "Edit") }
+                                    Text(stringResource(R.string.myglance_year_goals, a.year), style = MaterialTheme.typography.labelLarge, modifier = Modifier.weight(1f))
+                                    TextButton(onClick = { editGoals = true }) { Text(stringResource(if (goalsSet.isEmpty()) R.string.myglance_set_goals else R.string.common_edit)) }
                                 }
-                                if (goalsSet.isEmpty()) Text("No goals yet.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                if (goalsSet.isEmpty()) Text(stringResource(R.string.myglance_no_goals), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 goalsSet.forEach { g ->
-                                    Text("${g.key.replaceFirstChar { it.uppercase() }}: ${g.done} of ${g.target} · ${g.status.replace('-', ' ')}", style = MaterialTheme.typography.bodySmall)
+                                    Text(stringResource(R.string.myglance_goal_progress, g.key.replaceFirstChar { it.uppercase() }, g.done.toString(), g.target.toString(), g.status.replace('-', ' ')), style = MaterialTheme.typography.bodySmall)
                                     MiniProgress((g.percent ?: 0) / 100f, if (g.status == "behind") Warn else Good, Modifier.padding(vertical = 4.dp))
                                 }
                                 Spacer(Modifier.height(8.dp))
@@ -234,21 +238,21 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                                             Text(b.name, style = MaterialTheme.typography.bodyMedium)
                                             Text(
                                                 b.description + " · " + Fields.fmtNum(b.value.toDouble()) + " " + b.unit +
-                                                    (b.next?.let { " · next tier at ${Fields.fmtNum(it.toDouble())}" } ?: ""),
+                                                    (b.next?.let { " · " + stringResource(R.string.myglance_next_tier_at, Fields.fmtNum(it.toDouble())) } ?: ""),
                                                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                                             )
                                         }
-                                        Pill(b.tier?.replaceFirstChar { it.uppercase() } ?: "Locked", tierColor(b.tierIndex, b.maxTier))
+                                        Pill(b.tier?.replaceFirstChar { it.uppercase() } ?: stringResource(R.string.myglance_locked), tierColor(b.tierIndex, b.maxTier))
                                     }
                                 }
-                                TextButton(onClick = { showBadges = !showBadges }) { Text(if (showBadges) "Show fewer" else "Show all ${a.total} badges") }
+                                TextButton(onClick = { showBadges = !showBadges }) { Text(if (showBadges) stringResource(R.string.myglance_show_fewer) else pluralStringResource(R.plurals.myglance_show_all_badges, a.total, a.total)) }
                             }
                         }
                     }
                 }
                 if (l?.tasteGenres?.isNotEmpty() == true) item {
                     Column(col.padding(top = 14.dp)) {
-                        Text("Your taste", style = MaterialTheme.typography.titleSmall)
+                        Text(stringResource(R.string.myglance_your_taste), style = MaterialTheme.typography.titleSmall)
                         Row(Modifier.horizontalScroll(rememberScrollState()).padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             l.tasteGenres.forEach { g -> AssistChip(onClick = {}, label = { Text(g) }) }
                         }
@@ -256,35 +260,35 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                 }
                 if (l == null && error == null) item { dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(32.dp)) }
                 l?.let { lists ->
-                    rail("Continue watching", "Pick up where you left off", lists.continueWatching, settings.baseUrl) { selected = it to listOf(watched, fav) }
-                    rail("Up next", "Next unwatched episodes from your shows", lists.nextUp, settings.baseUrl) { selected = it to listOf(watched) }
+                    rail(R.string.myglance_rail_continue, R.string.myglance_rail_continue_sub, lists.continueWatching, settings.baseUrl) { selected = it to listOf(watched, fav) }
+                    rail(R.string.myglance_rail_next_up, R.string.myglance_rail_next_up_sub, lists.nextUp, settings.baseUrl) { selected = it to listOf(watched) }
                     forYou?.let { fy ->
-                        rail("Picked for you", "Unwatched titles that match what you watch most", fy.picks, settings.baseUrl) { selected = it to listOf(addWl, fav, watched) }
-                        fy.because.forEach { b -> rail("Because you watched ${b.seed}", "Similar genres you haven't played yet", b.items, settings.baseUrl) { selected = it to listOf(addWl, fav) } }
+                        rail(R.string.myglance_rail_picks, R.string.myglance_rail_picks_sub, fy.picks, settings.baseUrl) { selected = it to listOf(addWl, fav, watched) }
+                        fy.because.forEach { b -> rail(R.string.myglance_rail_because, R.string.myglance_rail_because_sub, b.items, settings.baseUrl, titleArg = b.seed) { selected = it to listOf(addWl, fav) } }
                     }
                     if (comingUp.isNotEmpty()) item {
                         Column(Modifier.widthIn(max = 720.dp).fillMaxWidth().padding(top = 18.dp)) {
-                            Text("Coming up", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(horizontal = 16.dp))
-                            Text("New releases for titles you follow", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 16.dp))
+                            Text(stringResource(R.string.home_coming_up), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(horizontal = 16.dp))
+                            Text(stringResource(R.string.myglance_coming_up_sub), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 16.dp))
                             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                                 items(comingUp) { r ->
                                     Column(Modifier.width(104.dp)) {
                                         Poster(Models.absolute(settings.baseUrl, r.posterUrl), 104.dp)
                                         Text(r.title, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                                        Text(dayLabel(r.date), style = MaterialTheme.typography.labelSmall, color = brand.primary)
+                                        Text(dayLabel(r.date, ctx), style = MaterialTheme.typography.labelSmall, color = brand.primary)
                                     }
                                 }
                             }
                         }
                     }
-                    rail("Watchlist", "Saved in Jellyfin", lists.watchlist, settings.baseUrl) { selected = it to listOf(rmWl, fav, watched) }
-                    rail("Been on your watchlist a while", "Saved over 30 days ago and still unwatched", lists.staleWatchlist, settings.baseUrl) { selected = it to listOf(rmWl) }
-                    rail("Favourites", "Your Jellyfin favourites", lists.favourites, settings.baseUrl) { selected = it to listOf(unfav) }
-                    rail("Recently watched", "What you finished lately", lists.recentlyWatched, settings.baseUrl) { selected = it to listOf(unwatched, fav) }
+                    rail(R.string.watchlist, R.string.myglance_rail_watchlist_sub, lists.watchlist, settings.baseUrl) { selected = it to listOf(rmWl, fav, watched) }
+                    rail(R.string.myglance_rail_stale, R.string.myglance_rail_stale_sub, lists.staleWatchlist, settings.baseUrl) { selected = it to listOf(rmWl) }
+                    rail(R.string.favourites, R.string.myglance_rail_favourites_sub, lists.favourites, settings.baseUrl) { selected = it to listOf(unfav) }
+                    rail(R.string.myglance_rail_recent, R.string.myglance_rail_recent_sub, lists.recentlyWatched, settings.baseUrl) { selected = it to listOf(unwatched, fav) }
                 }
                 if (myRequests.isNotEmpty()) item {
                     Column(Modifier.widthIn(max = 720.dp).fillMaxWidth().padding(top = 18.dp)) {
-                        Text("My requests", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(horizontal = 16.dp))
+                        Text(stringResource(R.string.myglance_my_requests), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(horizontal = 16.dp))
                         LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             items(myRequests.take(30)) { r ->
                                 Column(Modifier.width(104.dp).clickable { r.jellyfinItemId?.let { id -> openItem(id, r.title) } ?: onRequests() }) {
@@ -322,7 +326,7 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                 )
             }
             ListItem(
-                headlineContent = { Text("Open title") }, leadingContent = { Icon(Icons.Rounded.Info, null) },
+                headlineContent = { Text(stringResource(R.string.myglance_open_title)) }, leadingContent = { Icon(Icons.Rounded.Info, null) },
                 colors = ListItemDefaults.colors(containerColor = Color.Transparent),
                 modifier = Modifier.clickable { selected = null; openItem(if (item.type == "Episode") item.imageId else item.id, item.title) },
             )
@@ -336,10 +340,10 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
         var hours by remember { mutableStateOf(a.goals.firstOrNull { it.key == "hours" }?.target?.toString().orEmpty()) }
         AlertDialog(
             onDismissRequest = { editGoals = false },
-            title = { Text("${a.year} goals") },
+            title = { Text(stringResource(R.string.myglance_year_goals, a.year)) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    listOf("Movies" to movies, "Episodes" to episodes, "Hours" to hours).forEachIndexed { i, (label, v) ->
+                    listOf(stringResource(R.string.movies) to movies, stringResource(R.string.home_episodes) to episodes, stringResource(R.string.myglance_hours) to hours).forEachIndexed { i, (label, v) ->
                         OutlinedTextField(
                             v, { n -> val clean = n.filter(Char::isDigit); when (i) { 0 -> movies = clean; 1 -> episodes = clean; else -> hours = clean } },
                             label = { Text(label) }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
@@ -352,26 +356,27 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                     editGoals = false
                     scope.launch {
                         runCatching { vm.me.saveGoals(a.year, movies.toIntOrNull(), episodes.toIntOrNull(), hours.toIntOrNull()) }
-                            .onSuccess { snackbar.showSnackbar("Goals saved"); reload++ }
-                            .onFailure { snackbar.showSnackbar("Couldn't save goals") }
+                            .onSuccess { snackbar.showSnackbar(ctx.getString(R.string.myglance_goals_saved)); reload++ }
+                            .onFailure { snackbar.showSnackbar(ctx.getString(R.string.myglance_goals_save_failed)) }
                     }
-                }) { Text("Save") }
+                }) { Text(stringResource(R.string.save)) }
             },
-            dismissButton = { TextButton(onClick = { editGoals = false }) { Text("Cancel") } },
+            dismissButton = { TextButton(onClick = { editGoals = false }) { Text(stringResource(R.string.common_cancel)) } },
         )
     }
 }
 
 private fun androidx.compose.foundation.lazy.LazyListScope.rail(
-    title: String, subtitle: String, items: List<MyItem>, baseUrl: String, onTap: (MyItem) -> Unit,
+    @androidx.annotation.StringRes title: Int, @androidx.annotation.StringRes subtitle: Int, items: List<MyItem>, baseUrl: String,
+    titleArg: String = "", onTap: (MyItem) -> Unit,
 ) {
     if (items.isEmpty()) return
-    item(key = "rail-$title") {
+    item(key = "rail-$title-$titleArg") {
         Column(Modifier.widthIn(max = 720.dp).fillMaxWidth().padding(top = 18.dp)) {
             Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text(title, style = MaterialTheme.typography.titleMedium)
-                    Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(if (titleArg.isEmpty()) stringResource(title) else stringResource(title, titleArg), style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(subtitle), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 Text("${items.size}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

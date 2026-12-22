@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latvian -->
+<resources>
+    <string name="setupshare_row">Iestatīt citu tālruni</string>
+    <string name="setupshare_row_desc">Rādīt QR kodu ar šo serveri un jūsu preferencēm</string>
+    <string name="setupshare_title">Iestatīt citu tālruni</string>
+    <string name="setupshare_scan">Noskenējiet šo ar otra tālruņa kameru. Tiks atvērta JellyGlance ar šo serveri un jūsu preferencēm; pierakstīties tur būs jādara pašam.</string>
+    <string name="setupshare_no_secrets">Jūsu API atslēga un pierakstīšanās dati nekad netiek iekļauti kodā.</string>
+    <string name="setupshare_qr_desc">QR kods cita tālruņa iestatīšanai</string>
+    <string name="setupshare_prefilled">Serveris un preferences no jūsu otra tālruņa. Tie tiks lietoti, kad turpināsiet.</string>
+    <string name="setupshare_apply_title">Izmantot iestatījumus no cita tālruņa?</string>
+    <string name="setupshare_apply_text">Tiks mainītas tikai jūsu preferences. Serveris un pierakstīšanās paliks nemainīti.</string>
+    <string name="setupshare_nothing">Jūsu preferences jau sakrīt ar otru tālruni.</string>
+    <string name="setupshare_apply">Izmantot</string>
+    <string name="backup_header">Iestatījumu dublējums</string>
+    <string name="backup_save">Dublēt iestatījumus</string>
+    <string name="backup_save_desc">Saglabājiet preferences un servera adresi failā. Bez atslēgām un pierakstīšanās datiem.</string>
+    <string name="backup_restore">Atjaunot iestatījumus</string>
+    <string name="backup_restore_desc">Ielādēt preferences no dublējuma faila</string>
+    <string name="backup_saved">Iestatījumi saglabāti</string>
+    <string name="backup_save_failed">Neizdevās saglabāt dublējumu</string>
+    <string name="backup_bad_file">Tas nav JellyGlance iestatījumu dublējums, vai arī tas ir no jaunākas versijas.</string>
+    <string name="backup_restore_title">Atjaunot iestatījumus?</string>
+    <string name="backup_will_change">Tiks mainīts:</string>
+    <string name="backup_restored">Iestatījumi atjaunoti</string>
+    <string name="backup_restore_action">Atjaunot</string>
+    <string name="backup_switch_title">Mainīt arī serveri?</string>
+    <string name="backup_switch_text">Dublējums ir paredzēts %1$s, bet šis tālrunis izmanto %2$s. Mainot būs jāpierakstās vēlreiz.</string>
+    <string name="backup_switch_yes">Mainīt serveri</string>
+    <string name="backup_switch_no">Paturēt šo serveri</string>
+    <string name="backup_ok">Labi</string>
+    <string name="backup_item_appearance">Motīvs un krāsas</string>
+    <string name="backup_item_widgets">Logrīku izskats</string>
+    <string name="backup_item_dashboard">Paneļa kartītes</string>
+    <string name="backup_item_home">Sākuma izkārtojums</string>
+    <string name="backup_item_alerts">Brīdinājumi</string>
+    <string name="backup_item_quiet">Klusuma stundas</string>
+    <string name="backup_item_digest">Kopsavilkums un nedēļas apskats</string>
+</resources>

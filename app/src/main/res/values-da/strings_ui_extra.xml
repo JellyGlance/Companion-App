@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Lagerplads</string>
+    <string name="widget_storage_description">Ledig diskplads og hvor længe, til den er fuld</string>
+    <string name="widget_storage_title">Lagerplads</string>
+    <string name="widget_storage_free_pct">%1$d%% ledig</string>
+    <string name="widget_storage_free_of">ledig af %1$s</string>
+    <string name="widget_storage_empty">Ingen disktal endnu</string>
+    <string name="widget_storage_empty_sub">De vises efter næste tjek for konti, der er logget ind</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ledig</string>
+    <string name="widget_preview_storage_of">ledig af 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Lav diskplads</string>
+    <string name="settings_low_space_desc">Når ledig plads falder under %1$d%%, eller disken bliver fuld inden for en måned</string>
+    <string name="storage_alert_title">Kun %1$s ledig (%2$d%%)</string>
+    <string name="storage_alert_text">Af %1$s i alt. Tid til at gøre plads.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Fuld om ca. %d dag med den nuværende hastighed</item>
+        <item quantity="other">Fuld om ca. %d dage med den nuværende hastighed</item>
+    </plurals>
+    <string name="storage_alert_headline">Diskpladsen er ved at slippe op</string>
+    <string name="storage_alert_caption">Lagerplads</string>
+    <string name="storage_free_of">%1$s ledig af %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Åbn profilen for %1$s</string>
+    <string name="profile_watching_now">Ser nu</string>
+    <string name="profile_this_week">Denne uge</string>
+    <string name="profile_devices">Enheder</string>
+    <string name="profile_most_watched">Mest set</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Ud fra seneste afspilning</item>
+        <item quantity="other">Ud fra de seneste %d afspilninger</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Eksportér alle til kalender</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Handling udført</string>
+    <string name="history_kind_storage">Lav diskplads</string>
+</resources>

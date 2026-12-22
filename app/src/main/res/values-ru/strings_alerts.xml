@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian -->
+<resources>
+    <string name="channel_alerts_name">Оповещения сервера</string>
+    <string name="channel_alerts_description">Сбои проверок, зависшие загрузки и открытые проблемы</string>
+    <string name="channel_streams_name">Новые потоки</string>
+    <string name="channel_streams_description">Кто-то начал просмотр в Jellyfin</string>
+    <string name="channel_requests_name">Новые запросы</string>
+    <string name="channel_requests_description">Кто-то запросил фильм или сериал (Одобрить / Отклонить прямо из уведомления)</string>
+    <string name="channel_updates_name">Обновления приложения</string>
+    <string name="channel_updates_description">Вышла новая версия JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Перекодирование</string>
+    <string name="channel_transcodes_description">Поток начал перекодировать видео, что нагружает сервер</string>
+    <string name="channel_episodes_name">Новые серии</string>
+    <string name="channel_episodes_description">Вышла новая серия сериала, за которым ты следишь</string>
+    <string name="channel_digest_name">Ежедневная сводка</string>
+    <string name="channel_digest_description">Вечерняя сводка просмотров и новинок за день</string>
+    <string name="channel_instant_name">Мгновенные оповещения</string>
+    <string name="channel_instant_description">Показывается, пока JellyGlance держит активное соединение для мгновенных оповещений</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+ещё %d</item>
+        <item quantity="few">+ещё %d</item>
+        <item quantity="many">+ещё %d</item>
+        <item quantity="other">+ещё %d</item>
+    </plurals>
+    <string name="notif_error_fallback">ошибка</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d активный поток</item>
+        <item quantity="few">%d активных потока</item>
+        <item quantity="many">%d активных потоков</item>
+        <item quantity="other">%d активного потока</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s закончил(а) просмотр</string>
+    <string name="notif_stream_paused">Пауза</string>
+    <string name="notif_stream_on_device">на %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s на %2$s</string>
+    <string name="notif_stream_follow_live">Следить в реальном времени</string>
+    <string name="notif_stream_message">Сообщение</string>
+    <string name="notif_stream_message_to">Сообщение для %1$s</string>
+    <string name="notif_stream_stop">Остановить</string>
+    <string name="notif_stream_stop_failed">Не удалось остановить %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Не удалось отправить сообщение %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Остановка %1$s для %2$s</string>
+    <string name="notif_stream_message_sent">Сообщение отправлено: %1$s</string>
+
+    <string name="notif_follow_live">Слежение в реальном времени</string>
+    <string name="notif_follow_stop">Перестать следить</string>
+
+    <string name="notif_request_series">Сериал</string>
+    <string name="notif_request_movie">Фильм</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d новый запрос</item>
+        <item quantity="few">%d новых запроса</item>
+        <item quantity="many">%d новых запросов</item>
+        <item quantity="other">%d нового запроса</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Одобрить все (%d)</item>
+        <item quantity="few">Одобрить все (%d)</item>
+        <item quantity="many">Одобрить все (%d)</item>
+        <item quantity="other">Одобрить все (%d)</item>
+    </plurals>
+    <string name="notif_request_by">Запрос от %1$s</string>
+    <string name="notif_request_someone">кто-то</string>
+    <string name="notif_request_approve">Одобрить</string>
+    <string name="notif_request_decline">Отклонить</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Одобрен %d запрос</item>
+        <item quantity="few">Одобрено %d запроса</item>
+        <item quantity="many">Одобрено %d запросов</item>
+        <item quantity="other">Одобрено %d запроса</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Одобрено: %1$d, с ошибкой: %2$d</string>
+    <string name="notif_request_approve_failed">Не удалось одобрить: %1$s</string>
+    <string name="notif_request_approved">Одобрено: %1$s</string>
+    <string name="notif_request_declined">Отклонено: %1$s</string>
+    <string name="notif_request_approve_title_failed">Не удалось одобрить %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Не удалось отклонить %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d запрос готов к просмотру</item>
+        <item quantity="few">%d запроса готовы к просмотру</item>
+        <item quantity="many">%d запросов готовы к просмотру</item>
+        <item quantity="other">%d запроса готовы к просмотру</item>
+    </plurals>
+    <string name="notif_ready_status">Готово к просмотру</string>
+
+    <string name="notif_transcode_original">Оригинал</string>
+    <string name="notif_transcode_lower">ниже качество</string>
+    <string name="notif_transcode_why">Причина: %1$s</string>
+    <string name="notif_transcode_hardware">Аппаратно: %1$s</string>
+    <string name="notif_transcode_software">Программное перекодирование (CPU)</string>
+    <string name="notif_transcode_4k">Перекодирование 4K</string>
+    <string name="notif_transcode_headline">Перекодирование</string>
+    <string name="notif_transcode_title_4k">Перекодирование 4K: %1$s</string>
+    <string name="notif_transcode_title">Перекодирование: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="notif_digest_minutes">%1$d мин</string>
+    <string name="notif_digest_watched_by">Смотрели: %1$s</string>
+    <string name="notif_digest_watched">Просмотрено: %1$s</string>
+    <string name="notif_digest_most_watched">Самое популярное: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Самое популярное: %1$s (%2$d просмотр)</item>
+        <item quantity="few">Самое популярное: %1$s (%2$d просмотра)</item>
+        <item quantity="many">Самое популярное: %1$s (%2$d просмотров)</item>
+        <item quantity="other">Самое популярное: %1$s (%2$d просмотра)</item>
+    </plurals>
+    <string name="notif_digest_new">Новое: %1$s</string>
+    <string name="notif_digest_this_week">За неделю: %1$s</string>
+    <string name="notif_digest_this_week_viewer">За неделю: %1$s · главный зритель: %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d просмотр</item>
+        <item quantity="few">%d просмотра</item>
+        <item quantity="many">%d просмотров</item>
+        <item quantity="other">%d просмотра</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d новинка</item>
+        <item quantity="few">%d новинки</item>
+        <item quantity="many">%d новинок</item>
+        <item quantity="other">%d новинки</item>
+    </plurals>
+    <string name="notif_digest_title">Сегодня: %1$s</string>
+    <string name="notif_digest_quiet">Спокойный день</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d просмотр сегодня</item>
+        <item quantity="few">%d просмотра сегодня</item>
+        <item quantity="many">%d просмотров сегодня</item>
+        <item quantity="other">%d просмотра сегодня</item>
+    </plurals>
+    <string name="notif_digest_caption">Твой день в JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Всего просмотрено: %1$s</string>
+    <string name="notif_week_top">Топ: %1$s</string>
+    <string name="notif_week_added">Добавлено: %1$s</string>
+    <string name="notif_week_busiest">Самый активный день: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d просмотр</item>
+        <item quantity="few">%d просмотра</item>
+        <item quantity="many">%d просмотров</item>
+        <item quantity="other">%d просмотра</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d новинка</item>
+        <item quantity="few">%d новинки</item>
+        <item quantity="many">%d новинок</item>
+        <item quantity="other">%d новинки</item>
+    </plurals>
+    <string name="notif_week_title">Твоя неделя: %1$s</string>
+    <string name="notif_week_quiet">Спокойная неделя</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d просмотр за неделю</item>
+        <item quantity="few">%d просмотра за неделю</item>
+        <item quantity="many">%d просмотров за неделю</item>
+        <item quantity="other">%d просмотра за неделю</item>
+    </plurals>
+    <string name="notif_week_caption">Твоя неделя в JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d новая серия</item>
+        <item quantity="few">%d новые серии</item>
+        <item quantity="many">%d новых серий</item>
+        <item quantity="other">%d новой серии</item>
+    </plurals>
+    <string name="notif_episode_new">Новая серия · %1$s</string>
+
+    <string name="notif_session_sign_in">Войти</string>
+    <string name="notif_session_soon_title">Срок входа скоро истечёт</string>
+    <string name="notif_session_soon_text">Войди снова, чтобы оповещения, виджеты и кнопки «Одобрить» продолжали работать.</string>
+    <string name="notif_session_soon_headline">Вход скоро истечёт</string>
+    <string name="notif_session_ends_at">истекает в %1$s</string>
+    <string name="notif_session_soon_row_stop">Оповещения, виджеты и кнопки «Одобрить» перестанут работать после этого</string>
+    <string name="notif_session_soon_row_renew">Войди снова сейчас, чтобы всё продолжало работать</string>
+    <string name="notif_session_out_title">Ты вышел из аккаунта</string>
+    <string name="notif_session_out_text">Оповещения, виджеты и кнопки «Одобрить» приостановлены до повторного входа.</string>
+    <string name="notif_session_out_headline">Выполнен выход</string>
+    <string name="notif_session_ended">сеанс истёк</string>
+    <string name="notif_session_out_row_paused">Оповещения, виджеты и кнопки «Одобрить» приостановлены</string>
+    <string name="notif_session_out_row_tap">Нажми «Войти», чтобы продолжить с того же места</string>
+
+    <string name="notif_update_action">Обновить</string>
+    <string name="notif_update_skip">Пропустить эту версию</string>
+    <string name="notif_update_title">Доступно обновление</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · у тебя %2$s</string>
+    <string name="notif_update_caption">Обновление JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: проверка состояния не проходит</string>
+    <string name="notif_problems_offline">JellyGlance недоступен</string>
+    <string name="notif_problems_open">Открыть панель</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d проблема требует внимания</item>
+        <item quantity="few">%d проблемы требуют внимания</item>
+        <item quantity="many">%d проблем требуют внимания</item>
+        <item quantity="other">%d проблемы требуют внимания</item>
+    </plurals>
+    <string name="notif_problems_tap">Нажми, чтобы открыть панель</string>
+    <string name="notif_problems_headline">Требует внимания</string>
+    <string name="notif_problems_caption">На твоём сервере JellyGlance</string>
+
+    <string name="notif_instant_title">Мгновенные оповещения включены</string>
+    <string name="notif_instant_text">Слежу за новыми потоками и запросами</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Одобрить все (%d)</item>
+        <item quantity="few">Одобрить все (%d)</item>
+        <item quantity="many">Одобрить все (%d)</item>
+        <item quantity="other">Одобрить все (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Одобрить %d ожидающий запрос</item>
+        <item quantity="few">Одобрить все %d ожидающих запроса</item>
+        <item quantity="many">Одобрить все %d ожидающих запросов</item>
+        <item quantity="other">Одобрить все %d ожидающего запроса</item>
+    </plurals>
+
+    <string name="widget_refresh">Обновить</string>
+    <string name="widget_offline">Не в сети</string>
+    <string name="widget_healthy">Норма</string>
+    <string name="widget_problem">Проблема</string>
+    <string name="widget_streams">Потоки</string>
+    <string name="widget_downloads">Загрузки</string>
+    <string name="widget_requests">Запросы</string>
+    <string name="widget_series">Сериал</string>
+    <string name="widget_movie">Фильм</string>
+
+    <string name="widget_cant_refresh">Не удалось обновить: %1$s</string>
+    <string name="widget_nothing_playing">Ничего не воспроизводится</string>
+
+    <string name="widget_now_playing">Сейчас играет</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d в эфире</item>
+        <item quantity="few">%d в эфире</item>
+        <item quantity="many">%d в эфире</item>
+        <item quantity="other">%d в эфире</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Ничего не воспроизводится</string>
+    <string name="widget_nothing_is_playing_sub">Потоки появятся здесь, когда начнутся</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d ожидает</item>
+        <item quantity="few">%d ожидают</item>
+        <item quantity="many">%d ожидают</item>
+        <item quantity="other">%d ожидают</item>
+    </plurals>
+    <string name="widget_admins_only">Только для админов</string>
+    <string name="widget_admins_only_sub">Войди как админ JellyGlance, чтобы одобрять здесь</string>
+    <string name="widget_caught_up">Всё разобрано</string>
+    <string name="widget_caught_up_sub">Нет ожидающих запросов</string>
+    <string name="widget_someone">Кто-то</string>
+    <string name="widget_approve">Одобрить</string>
+    <string name="widget_decline">Отклонить</string>
+    <string name="widget_the_request">запрос</string>
+
+    <string name="widget_load_title">Нагрузка сервера</string>
+    <string name="widget_load_idle">Простаивает</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d перекодируется</item>
+        <item quantity="few">%d перекодируются</item>
+        <item quantity="many">%d перекодируются</item>
+        <item quantity="other">%d перекодируются</item>
+    </plurals>
+    <string name="widget_load_all_direct">Всё напрямую</string>
+    <string name="widget_load_mbps_out">Mbps исходящий</string>
+    <string name="widget_load_chart">Пропускная способность за последние шесть часов</string>
+    <string name="widget_load_transcode">Перекодирование</string>
+    <string name="widget_load_transcode_hw">Перекодирование · %1$d HW</string>
+    <string name="widget_load_direct">Напрямую</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Недавно добавленные</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d сегодня</item>
+        <item quantity="few">%d сегодня</item>
+        <item quantity="many">%d сегодня</item>
+        <item quantity="other">%d сегодня</item>
+    </plurals>
+    <string name="widget_recent_empty">Пока ничего нового</string>
+    <string name="widget_recent_empty_sub">Новинки появятся здесь</string>
+
+    <string name="widget_upcoming_title">Скоро</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d на этой неделе</item>
+        <item quantity="few">%d на этой неделе</item>
+        <item quantity="many">%d на этой неделе</item>
+        <item quantity="other">%d на этой неделе</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Ничего не запланировано</string>
+    <string name="widget_upcoming_empty_sub">Релизы из Sonarr и Radarr появятся здесь</string>
+    <string name="widget_upcoming_downloaded">Загружено</string>
+    <string name="widget_today">Сегодня</string>
+    <string name="widget_today_at">Сегодня %1$s</string>
+    <string name="widget_tomorrow">Завтра</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d зависла</item>
+        <item quantity="few">%d зависли</item>
+        <item quantity="many">%d зависли</item>
+        <item quantity="other">%d зависли</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d активная</item>
+        <item quantity="few">%d активные</item>
+        <item quantity="many">%d активных</item>
+        <item quantity="other">%d активной</item>
+    </plurals>
+    <string name="widget_downloads_empty">Ничего не загружается</string>
+    <string name="widget_downloads_empty_sub">Активные загрузки появятся здесь</string>
+    <string name="widget_downloads_stalled_label">Зависла</string>
+
+    <string name="widget_preview_live">2 в эфире</string>
+    <string name="widget_preview_transcoding">1 перекодируется</string>
+    <string name="widget_preview_today">3 сегодня</string>
+    <string name="widget_preview_this_week">4 на этой неделе</string>
+    <string name="widget_preview_pending">2 ожидают</string>
+    <string name="widget_preview_active">2 активные</string>
+    <string name="widget_preview_movie_year">Фильм · 2024</string>
+    <string name="widget_preview_series_year">Сериал · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Фильм · 2024</string>
+    <string name="widget_preview_request_series">Kim · Сериал · 2022</string>
+    <string name="widget_preview_today_time">Сегодня 21:00</string>
+    <string name="widget_preview_friday">Пт</string>
+    <string name="widget_preview_movie_release">Выход фильма</string>
+</resources>

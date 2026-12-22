@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Japanese -->
+<resources>
+    <string name="common_failed">失敗</string>
+    <string name="common_sign_in">ログイン</string>
+    <string name="common_today">今日</string>
+    <string name="common_tomorrow">明日</string>
+    <string name="common_yesterday">昨日</string>
+    <string name="common_pending">保留中</string>
+    <string name="common_approved">承認済み</string>
+    <string name="common_declined">却下</string>
+    <string name="common_retrying">再試行中</string>
+    <string name="common_resumed">再開済み</string>
+    <string name="common_paused">一時停止中</string>
+    <string name="common_resume">再開</string>
+    <string name="common_pause">一時停止</string>
+    <string name="common_more">その他</string>
+    <string name="common_more_count">他 %1$d 件</string>
+    <plurals name="home_signin_ends_minutes">
+        <item quantity="other">ログインの有効期限まであと %d 分です。通知とウィジェットを使い続けるには再度ログインしてください。</item>
+    </plurals>
+    <string name="home_offline_showing_since">オフライン · JellyGlance の %1$s 時点の情報を表示中</string>
+    <string name="home_session_expired_api_key">JellyGlance のセッションが期限切れになりました。現在は API キーを使用しています。</string>
+    <string name="home_plays">再生数</string>
+    <string name="home_viewers">視聴者</string>
+    <plurals name="home_plays_24h">
+        <item quantity="other">24 時間で %1$s 回再生</item>
+    </plurals>
+    <string name="home_duration_this_week">今週 %1$s</string>
+    <plurals name="home_users_count">
+        <item quantity="other">%d 人のユーザー</item>
+    </plurals>
+    <string name="home_snack_sync_started">Jellyfin の同期を開始しました</string>
+    <string name="home_snack_testing_integrations">連携をテスト中</string>
+    <string name="home_snack_backup_started">バックアップを開始しました</string>
+    <string name="home_library">ライブラリ</string>
+    <string name="home_shows">番組</string>
+    <string name="home_episodes">エピソード</string>
+    <string name="home_added_this_week">今週 +%1$d 件追加</string>
+    <string name="home_on_disk">ディスク上 %1$s</string>
+    <string name="home_incoming">~%1$s 受信予定</string>
+    <plurals name="home_stalled_count">
+        <item quantity="other">%d 件停滞</item>
+    </plurals>
+    <string name="home_nothing_downloading">ダウンロードなし</string>
+    <string name="home_in_queue">キューに %1$d 件</string>
+    <plurals name="home_open_issues">
+        <item quantity="other">未解決の問題 %d 件</item>
+    </plurals>
+    <string name="home_latest">最新</string>
+    <string name="home_needs_action">対応が必要</string>
+    <string name="home_request_number">リクエスト #%1$s</string>
+    <string name="home_open_requests_web">JellyGlance でリクエストを開く</string>
+    <string name="home_coming_up">近日公開</string>
+    <string name="home_today_count">今日 %1$d 件</string>
+    <string name="home_calendar_older_only">カレンダーウィジェットでは過去のリリースのみ表示されます。今後の予定を見るにはフルアクセスキーを使ってください。</string>
+    <string name="home_nothing_scheduled">予定なし</string>
+    <plurals name="home_see_all_upcoming">
+        <item quantity="other">近日公開の %d 件をすべて表示</item>
+    </plurals>
+    <plurals name="home_missed_releases">
+        <item quantity="other">過去 5 週間にリリースされ、まだファイルがないもの: %1$s</item>
+    </plurals>
+    <string name="home_pinned_widgets">固定したウィジェット</string>
+    <string name="home_pin_more_widgets">ウィジェットを追加で固定</string>
+    <string name="home_good_morning">おはようございます</string>
+    <string name="home_good_afternoon">こんにちは</string>
+    <string name="home_good_evening">こんばんは</string>
+    <string name="home_search_everything">すべてを検索</string>
+    <string name="home_status_offline">オフライン</string>
+    <string name="home_status_checking">確認中</string>
+    <string name="home_status_jellyfin_down">Jellyfin 停止中</string>
+    <string name="home_status_attention">要注意</string>
+    <string name="home_status_healthy">正常</string>
+    <plurals name="home_issues_need_attention">
+        <item quantity="other">%d 件の問題に対応が必要です</item>
+    </plurals>
+    <string name="home_review">確認</string>
+    <string name="home_nothing_playing">再生中のものはありません</string>
+    <plurals name="home_playing_now">
+        <item quantity="other">%d 件再生中</item>
+    </plurals>
+    <plurals name="home_transcoding_count">
+        <item quantity="other">%d 件トランスコード中</item>
+    </plurals>
+    <string name="home_streams_empty">誰かが再生を始めると、ここにストリームが表示されます。</string>
+    <string name="common_cancel">キャンセル</string>
+    <string name="common_edit">編集</string>
+    <string name="myglance_account_not_found">JellyGlance で Jellyfin アカウントが見つかりませんでした。</string>
+    <string name="myglance_update_failed">Jellyfin を更新できませんでした</string>
+    <string name="myglance_mark_watched">視聴済みにする</string>
+    <string name="myglance_mark_unwatched">未視聴にする</string>
+    <string name="myglance_favourite">お気に入り</string>
+    <string name="myglance_remove_favourite">お気に入りから削除</string>
+    <string name="myglance_add_watchlist">ウォッチリストに追加</string>
+    <string name="myglance_remove_watchlist">ウォッチリストから削除</string>
+    <string name="myglance_title">MY GLANCE</string>
+    <string name="myglance_you">あなた</string>
+    <string name="myglance_viewer">視聴者</string>
+    <string name="myglance_nothing_playing">あなたのアカウントで再生中のものはありません。</string>
+    <string name="myglance_continue">続きを見る</string>
+    <string name="myglance_achievements">実績</string>
+    <string name="myglance_earned_of_total">%1$d / %2$d</string>
+    <string name="myglance_totals_so_far">これまでに映画 %1$s 本、エピソード %2$s 話、%3$s 時間。</string>
+    <string name="myglance_year_goals">目標 %1$d 件</string>
+    <string name="myglance_set_goals">目標を設定</string>
+    <string name="myglance_no_goals">目標はまだありません。</string>
+    <string name="myglance_goal_progress">%1$s: %2$s / %3$s · %4$s</string>
+    <string name="myglance_next_tier_at">次のランクまで %1$s</string>
+    <string name="myglance_locked">ロック中</string>
+    <string name="myglance_show_fewer">表示を減らす</string>
+    <plurals name="myglance_show_all_badges">
+        <item quantity="other">%d 個のバッジをすべて表示</item>
+    </plurals>
+    <string name="myglance_your_taste">あなたの好み</string>
+    <string name="myglance_rail_continue">視聴を続ける</string>
+    <string name="myglance_rail_continue_sub">前回の続きから</string>
+    <string name="myglance_rail_next_up">次に見る</string>
+    <string name="myglance_rail_next_up_sub">番組の次の未視聴エピソード</string>
+    <string name="myglance_rail_picks">あなたへのおすすめ</string>
+    <string name="myglance_rail_picks_sub">よく見る作品に合った未視聴のタイトル</string>
+    <string name="myglance_rail_because">%1$s を見たあなたに</string>
+    <string name="myglance_rail_because_sub">まだ再生していない似たジャンル</string>
+    <string name="myglance_coming_up_sub">フォロー中のタイトルの新着リリース</string>
+    <string name="myglance_rail_watchlist_sub">Jellyfin に保存済み</string>
+    <string name="myglance_rail_stale">ウォッチリストに入れたまま</string>
+    <string name="myglance_rail_stale_sub">30 日以上前に保存し、まだ未視聴</string>
+    <string name="myglance_rail_favourites_sub">Jellyfin のお気に入り</string>
+    <string name="myglance_rail_recent">最近視聴</string>
+    <string name="myglance_rail_recent_sub">最近見終えたもの</string>
+    <string name="myglance_my_requests">自分のリクエスト</string>
+    <string name="myglance_open_title">タイトルを開く</string>
+    <string name="myglance_hours">時間</string>
+    <string name="myglance_goals_saved">目標を保存しました</string>
+    <string name="myglance_goals_save_failed">目標を保存できませんでした</string>
+    <string name="common_back">戻る</string>
+    <string name="stats_tab_overview">概要</string>
+    <string name="stats_tab_recap">振り返り</string>
+    <string name="stats_tab_taste_map">好みマップ</string>
+    <string name="stats_tab_up_next">次に見る</string>
+    <string name="stats_tab_library_health">ライブラリの状態</string>
+    <string name="stats_tab_devices">デバイス</string>
+    <plurals name="stats_days_count">
+        <item quantity="other">%d 日</item>
+    </plurals>
+    <string name="stats_recap_title">Jellyfin でのあなたの %1$s</string>
+    <string name="stats_label_plays">回再生</string>
+    <string name="stats_label_watched">視聴</string>
+    <string name="stats_label_active_days">アクティブ日数</string>
+    <string name="stats_label_titles">タイトル</string>
+    <string name="stats_label_people">人</string>
+    <string name="stats_longest_binge">最長の一気見</string>
+    <plurals name="stats_binge_line">
+        <item quantity="other">%1$s: %2$d 話、%3$s(%4$s)</item>
+    </plurals>
+    <string name="stats_top_shows">人気の番組</string>
+    <string name="stats_top_movies">人気の映画</string>
+    <plurals name="stats_plays_count">
+        <item quantity="other">%d 回再生</item>
+    </plurals>
+    <string name="stats_by_month">月別</string>
+    <string name="stats_time_of_day">時間帯</string>
+    <string name="stats_genres">ジャンル</string>
+    <string name="stats_who_watched_most">よく見た人</string>
+    <string name="stats_apps">アプリ</string>
+    <plurals name="stats_plays_and_time">
+        <item quantity="other">%1$d 回再生 · %2$s</item>
+    </plurals>
+    <string name="stats_most_watched">最も視聴: %1$s</string>
+    <string name="stats_who_watches_alike">好みが似ている人</string>
+    <string name="stats_both_like">共通のお気に入り: %1$s</string>
+    <plurals name="stats_stalled_days">
+        <item quantity="other">停滞中(%d 日間再生なし)</item>
+    </plurals>
+    <string name="stats_next_episode">次: S%1$dE%2$d %3$s · %4$d/%5$d · %6$s</string>
+    <string name="stats_label_files">ファイル</string>
+    <string name="stats_label_on_disk">ディスク上</string>
+    <string name="stats_label_never_watched">未視聴</string>
+    <plurals name="stats_unwatched_for_days">
+        <item quantity="other">%d 日以上未視聴</item>
+    </plurals>
+    <string name="stats_always_transcoded">常にトランスコード</string>
+    <string name="stats_duplicates">重複</string>
+    <plurals name="stats_copies_line">
+        <item quantity="other">%1$s (%2$s) · %3$d 個のコピー</item>
+    </plurals>
+    <string name="stats_largest_files">最大のファイル</string>
+    <string name="stats_label_transcodes">トランスコード</string>
+    <string name="stats_label_transcoded">トランスコード済み</string>
+    <string name="stats_peak_at_once">ピーク: 同時 %1$d 件、%2$s</string>
+    <string name="stats_daily_plays">日別再生数</string>
+    <string name="stats_playback_method">再生方式</string>
+    <string name="stats_why_transcoded">トランスコードの理由</string>
+    <string name="stats_codecs">コーデック</string>
+    <string name="stats_n_transcoded">%1$d 件トランスコード</string>
+    <string name="stats_label_devices">デバイス</string>
+    <string name="stats_label_struggling">不調</string>
+    <string name="stats_seen">%1$s に確認</string>
+    <string name="stats_pct_direct">%1$s ダイレクト</string>
+    <string name="stats_days_short">%1$d日</string>
+    <string name="stats_time">時間</string>
+    <string name="stats_total_plays">総再生数</string>
+    <string name="stats_direct_play">ダイレクト再生</string>
+    <string name="stats_transcode">トランスコード</string>
+    <string name="stats_top_library">トップライブラリ</string>
+    <string name="stats_most_active">最もアクティブ</string>
+    <string name="stats_top_client">トップクライアント</string>
+    <string name="stats_daily_watch_time">日別視聴時間</string>
+    <string name="stats_by_weekday">曜日別</string>
+    <string name="stats_by_hour">時間別</string>
+    <string name="stats_hour_short">%1$d時</string>
+    <string name="stats_most_viewed_movies">最も視聴された映画</string>
+    <string name="stats_most_viewed_series">最も視聴されたシリーズ</string>
+    <string name="stats_most_popular_movies">人気の映画</string>
+    <string name="stats_most_popular_series">人気のシリーズ</string>
+    <plurals name="stats_viewers_count">
+        <item quantity="other">%d 人の視聴者</item>
+    </plurals>
+    <string name="stats_clients">クライアント</string>
+    <string name="stats_by_media_type">メディアタイプ別</string>
+    <string name="stats_time_in_total">合計 %1$s</string>
+    <plurals name="stats_plays_in_total">
+        <item quantity="other">合計 %1$s 回再生</item>
+    </plurals>
+    <string name="stats_peak">ピーク: %1$s · %2$s</string>
+    <string name="home_hour_am">午前%1$d時</string>
+    <string name="home_hour_pm">午後%1$d時</string>
+    <string name="home_last_stream">最後のストリーム %1$s: %2$s が %4$s で %3$s を視聴。</string>
+    <string name="home_peak_hours">ピーク時間帯</string>
+    <plurals name="home_peak_hours_range">
+        <item quantity="other">過去 %1$d 日 · %2$s 回再生</item>
+    </plurals>
+    <plurals name="home_peak_busiest">
+        <item quantity="other">最も混雑 %1$s %2$s · %3$d 回再生</item>
+    </plurals>
+    <string name="home_peak_quietest">最も空いている %1$s %2$s · メンテナンスに最適</string>
+    <string name="home_runway_over_year">空き容量は 1 年以上もちます</string>
+    <plurals name="home_runway_days_left">
+        <item quantity="other">空き容量はあと約 %d 日分</item>
+    </plurals>
+    <string name="home_runway_no_history">予測に必要な履歴がまだ足りません</string>
+    <string name="home_disk_runway">ディスク残り日数</string>
+    <string name="home_runway_range">範囲 %1$d–%2$d 日</string>
+    <string name="home_runway_per_day">1 日あたり %1$s</string>
+    <string name="home_runway_confidence">信頼度: %1$s</string>
+    <string name="home_free_of_total">%2$s 中 %1$s 空き</string>
+    <string name="home_hall_of_fame">殿堂入り</string>
+    <plurals name="home_plays_and_hours">
+        <item quantity="other">%1$s 回再生 · %2$s 時間</item>
+    </plurals>
+    <plurals name="home_plays_formatted">
+        <item quantity="other">%1$s 回再生</item>
+    </plurals>
+    <string name="home_this_week">今週</string>
+    <string name="home_top_title">トップタイトル</string>
+    <string name="home_quiet_this_week">今週は静か: %1$s</string>
+    <string name="home_plays_today">今日の再生数</string>
+    <string name="home_hours_today">今日の視聴時間</string>
+    <string name="home_hours_unit">時間</string>
+    <string name="home_active_today">今日のアクティブ</string>
+    <string name="home_compared_last_week">先週の同じ曜日との比較</string>
+    <string name="home_milestones">マイルストーン</string>
+    <string name="home_milestones_unlocked">%2$d 件中 %1$d 件達成</string>
+    <string name="home_watch_tonight">今夜見る</string>
+    <string name="home_watch_tonight_sub">家の中で視聴中</string>
+    <string name="home_quick_actions">クイック操作</string>
+    <string name="home_sync_jellyfin">Jellyfin を同期</string>
+    <string name="home_test_integrations">連携をテスト</string>
+    <string name="home_run_backup">バックアップを実行</string>
+    <string name="home_open_requests">リクエストを開く</string>
+    <string name="home_connected_apps">接続済みアプリ</string>
+    <plurals name="home_apps_all_healthy">
+        <item quantity="other">%d 件すべて正常</item>
+    </plurals>
+    <string name="home_apps_failing">%2$d 件中 %1$d 件でエラー</string>
+    <string name="common_clear">クリア</string>
+    <string name="common_never">なし</string>
+    <string name="activity_filter_all">すべて</string>
+    <string name="activity_transcodes">トランスコード</string>
+    <string name="activity_watched_today">今日の視聴</string>
+    <string name="activity_plays_24h">24 時間の再生数</string>
+    <string name="activity_new">新着</string>
+    <string name="activity_live_now">ライブ中 · %1$d</string>
+    <string name="activity_history">履歴</string>
+    <string name="activity_search_hint">タイトルや人を検索</string>
+    <string name="activity_thats_everything">以上です</string>
+    <string name="activity_no_plays_yet">再生記録はまだありません</string>
+    <string name="activity_nothing_matches">「%1$s」に一致するものはありません</string>
+    <string name="activity_earlier">それ以前</string>
+    <string name="activity_direct">ダイレクト</string>
+    <string name="activity_watched_this_week">今週の視聴</string>
+    <string name="activity_hours_value">%1$s 時間</string>
+    <string name="activity_watched_all_time">累計視聴</string>
+    <string name="activity_recent_plays">最近の再生</string>
+    <string name="activity_no_playback_yet">再生記録はまだありません</string>
+    <string name="activity_top_titles_week">今週のトップタイトル</string>
+    <string name="activity_not_enough_plays">再生数がまだ足りません</string>
+    <string name="activity_top_viewers_week">今週のトップ視聴者</string>
+    <string name="activity_users_trailing">今日のアクティブ %1$d · 合計 %2$d</string>
+    <plurals name="streams_streaming_count">
+        <item quantity="other">%d 件ストリーミング中</item>
+    </plurals>
+    <string name="streams_full_key_hint">ポスター、進行状況、一時停止状態にはフルアクセスの API キーが必要です。ウィジェットキーではタイトル、視聴者、デバイスのみ取得できます。</string>
+    <string name="streams_stop_title">ストリームを停止しますか?</string>
+    <string name="streams_stop_message">%3$s で %2$s が再生中の %1$s を停止します。</string>
+    <string name="streams_no_session_id">このストリームにはセッション ID がないため、ここからは停止できません。</string>
+    <string name="streams_stopped">%1$s を停止しました</string>
+    <string name="streams_stop_failed">ストリームを停止できませんでした</string>
+    <string name="streams_empty_title">再生中のものはありません</string>
+    <string name="streams_empty_body">JellyGlance が新しいストリームを見張っています。下にスワイプして再確認できます。</string>
+    <string name="streams_detail_client">クライアント</string>
+    <string name="streams_detail_device">デバイス</string>
+    <string name="streams_detail_playback">再生</string>
+    <string name="streams_detail_quality">画質</string>
+    <string name="streams_detail_transcode_reason">トランスコードの理由</string>
+    <string name="streams_details">詳細</string>
+    <string name="streams_open_title">このタイトルを開く</string>
+    <string name="streams_message">メッセージ</string>
+    <plurals name="users_plays_watched">
+        <item quantity="other">%1$s 回再生 · %2$s 視聴</item>
+    </plurals>
+    <string name="users_last_watched">最終: %1$s</string>
+    <string name="users_last_seen">最終確認</string>
+    <string name="users_watch_history">視聴履歴</string>
+    <string name="common_load_more">さらに読み込む</string>
+    <string name="users_no_plays">再生記録はありません。</string>
+    <string name="common_loading_short">読み込み中</string>
+    <string name="common_loading">読み込み中…</string>
+    <string name="common_unknown_title">不明なタイトル</string>
+    <string name="common_plain_http_what">ログイン情報と API キー</string>
+    <string name="common_plain_http_warning">http:// では暗号化されません。あなたとサーバーの間のネットワーク上の誰でも%1$sを読み取れます。自宅のネットワークや VPN なら問題ありませんが、インターネットからアクセスできるものには https:// を使ってください。</string>
+    <string name="common_connected">接続済み</string>
+    <string name="common_connected_version">接続済み。Jellyfin %1$s</string>
+</resources>

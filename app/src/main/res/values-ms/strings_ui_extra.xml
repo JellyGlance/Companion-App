@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Storan</string>
+    <string name="widget_storage_description">Ruang cakera kosong dan berapa lama sehingga penuh</string>
+    <string name="widget_storage_title">Storan</string>
+    <string name="widget_storage_free_pct">%1$d%% kosong</string>
+    <string name="widget_storage_free_of">kosong daripada %1$s</string>
+    <string name="widget_storage_empty">Belum ada angka cakera</string>
+    <string name="widget_storage_empty_sub">Ia muncul selepas semakan seterusnya, untuk akaun yang log masuk</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% kosong</string>
+    <string name="widget_preview_storage_of">kosong daripada 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Ruang cakera rendah</string>
+    <string name="settings_low_space_desc">Apabila ruang kosong jatuh di bawah %1$d%%, atau akan penuh dalam masa sebulan</string>
+    <string name="storage_alert_title">Hanya %1$s kosong (%2$d%%)</string>
+    <string name="storage_alert_text">Daripada %1$s keseluruhan. Masa untuk mengosongkan ruang.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="other">Penuh dalam kira-kira %d hari pada kadar semasa</item>
+    </plurals>
+    <string name="storage_alert_headline">Ruang cakera semakin rendah</string>
+    <string name="storage_alert_caption">Storan</string>
+    <string name="storage_free_of">%1$s kosong daripada %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Buka profil %1$s</string>
+    <string name="profile_watching_now">Sedang menonton</string>
+    <string name="profile_this_week">Minggu ini</string>
+    <string name="profile_devices">Peranti</string>
+    <string name="profile_most_watched">Paling banyak ditonton</string>
+    <plurals name="profile_based_on">
+        <item quantity="other">Daripada %d main balik terakhir mereka</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Eksport semua ke kalendar</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Tindakan diambil</string>
+    <string name="history_kind_storage">Ruang cakera rendah</string>
+</resources>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Сьогодні ввечері</string>
+    <string name="widget_tonight_description">Що виходить сьогодні і що додано з опівночі</string>
+    <string name="widget_tonight_title">Сьогодні ввечері</string>
+    <string name="widget_tonight_airing">Виходить сьогодні</string>
+    <string name="widget_tonight_added">Додано сьогодні</string>
+    <string name="widget_tonight_waiting">Ще не завантажено</string>
+    <string name="widget_tonight_empty">Сьогодні нічого нового</string>
+    <string name="widget_tonight_empty_sub">Сьогодні нічого не виходить і ще нічого не додано</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d готовий</item>
+        <item quantity="few">%d готові</item>
+        <item quantity="many">%d готових</item>
+        <item quantity="other">%d готово</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 готові</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Немає зв\'язку з сервером з %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Календар</string>
+    <string name="stats_tab_compare">Цей тиждень</string>
+    <string name="stats_tab_gaps">Відсутні епізоди</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Попередній місяць</string>
+    <string name="calendar_next_month">Наступний місяць</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d день із переглядами</item>
+        <item quantity="few">%d дні з переглядами</item>
+        <item quantity="many">%d днів із переглядами</item>
+        <item quantity="other">%d дня з переглядами</item>
+    </plurals>
+    <string name="calendar_no_plays">Цього дня нічого не відтворювали.</string>
+    <string name="calendar_too_far">Цей день надто давній, щоб показати кожне відтворення. Підсумки вище все одно враховано.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Останні сім днів, включно з сьогодні, порівняно з попередніми сімома.</string>
+    <string name="compare_last_week">Минулого тижня: %1$s</string>
+    <string name="compare_new">Нове</string>
+    <string name="compare_this_week">Цей тиждень</string>
+    <string name="compare_top_viewers">Найактивніші глядачі</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Перевіряємо всі сезони…</string>
+    <string name="gaps_none">Відсутніх епізодів немає. Усі сезони повні.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">У %1$d серіалі бракує %2$d епізодів</item>
+        <item quantity="few">У %1$d серіалах бракує %2$d епізодів</item>
+        <item quantity="many">У %1$d серіалах бракує %2$d епізодів</item>
+        <item quantity="other">У %1$d серіалу бракує %2$d епізодів</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Порівняно з %1$s. Пошук попросить його знайти відсутні епізоди.</string>
+    <string name="gaps_sonarr_off">Sonarr не підключено, тож пропуски визначено за нумерацією епізодів.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Бракує %d епізоду</item>
+        <item quantity="few">Бракує %d епізодів</item>
+        <item quantity="many">Бракує %d епізодів</item>
+        <item quantity="other">Бракує %d епізоду</item>
+    </plurals>
+    <string name="gaps_season">Сезон %1$d</string>
+    <string name="gaps_have_of">%1$d з %2$d</string>
+    <string name="gaps_search">Шукати відсутні</string>
+    <string name="gaps_searching">Запит до Sonarr…</string>
+    <string name="gaps_search_started">Sonarr шукає</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Змінити швидкі дії</string>
+    <string name="quick_edit_title">Швидкі дії</string>
+    <string name="quick_empty">Дій не вибрано. Торкніться олівця, щоб додати.</string>
+    <string name="quick_scan_libraries">Сканувати медіатеки</string>
+    <string name="quick_scan_started">Сканування медіатеки розпочато</string>
+    <string name="quick_open_streams">Відкрити трансляції</string>
+    <string name="quick_pinned_jobs">Закріплені завдання Jellyfin</string>
+    <string name="quick_pin_hint">Закріпіть будь-яке завдання в Адмін &gt; Заплановані завдання Jellyfin, щоб додати його сюди.</string>
+    <string name="quick_save">Зберегти</string>
+    <string name="quick_pin_job">Закріпити %1$s у швидких діях</string>
+    <string name="quick_unpin_job">Відкріпити %1$s від швидких дій</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Збережені пошуки</string>
+    <string name="search_recent">Нещодавні</string>
+    <string name="search_clear_recent">Очистити</string>
+    <string name="search_forget">Видалити %1$s з нещодавніх пошуків</string>
+    <string name="search_unsave">Видалити %1$s зі збережених пошуків</string>
+    <string name="search_save_this">Зберегти цей пошук</string>
+    <string name="search_unsave_this">Видалити зі збережених пошуків</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Режим лише для читання</string>
+    <string name="readonly_title">Режим лише для читання</string>
+    <string name="readonly_desc">Дивитися, але не чіпати: приховує схвалення, зупинку, повідомлення та дії адміністратора і відхиляє їх у разі спроби. Для вимкнення потрібне блокування екрана, якщо воно є на телефоні.</string>
+    <string name="readonly_on">Лише читання</string>
+    <string name="readonly_unlock_title">Вимкнути режим лише для читання</string>
+    <string name="readonly_unlock_sub">Підтвердьте, що це ви</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Поділитися діагностикою</string>
+    <string name="diagnostics_building">Перевіряємо з\'єднання…</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Italian -->
+<resources>
+    <string name="setupshare_row">Configura un altro telefono</string>
+    <string name="setupshare_row_desc">Mostra un codice QR con questo server e le tue preferenze</string>
+    <string name="setupshare_title">Configura un altro telefono</string>
+    <string name="setupshare_scan">Scansionalo con la fotocamera dell\'altro telefono. Si apre JellyGlance con questo server e le tue preferenze; dovrai comunque accedere lì.</string>
+    <string name="setupshare_no_secrets">La chiave API e il tuo accesso non sono mai inclusi nel codice.</string>
+    <string name="setupshare_qr_desc">Codice QR per configurare un altro telefono</string>
+    <string name="setupshare_prefilled">Server e preferenze dal tuo altro telefono. Vengono applicati quando continui.</string>
+    <string name="setupshare_apply_title">Usare le impostazioni di un altro telefono?</string>
+    <string name="setupshare_apply_text">Cambiano solo le tue preferenze. Il server e il tuo accesso restano invariati.</string>
+    <string name="setupshare_nothing">Le tue preferenze corrispondono già a quelle dell\'altro telefono.</string>
+    <string name="setupshare_apply">Usale</string>
+    <string name="backup_header">Backup impostazioni</string>
+    <string name="backup_save">Esegui backup impostazioni</string>
+    <string name="backup_save_desc">Salva preferenze e indirizzo del server in un file. Senza chiavi né accesso.</string>
+    <string name="backup_restore">Ripristina impostazioni</string>
+    <string name="backup_restore_desc">Carica le preferenze da un file di backup</string>
+    <string name="backup_saved">Impostazioni salvate</string>
+    <string name="backup_save_failed">Impossibile salvare il backup</string>
+    <string name="backup_bad_file">Questo non è un backup delle impostazioni di JellyGlance, oppure proviene da una versione più recente.</string>
+    <string name="backup_restore_title">Ripristinare le impostazioni?</string>
+    <string name="backup_will_change">Verrà modificato:</string>
+    <string name="backup_restored">Impostazioni ripristinate</string>
+    <string name="backup_restore_action">Ripristina</string>
+    <string name="backup_switch_title">Cambiare anche server?</string>
+    <string name="backup_switch_text">Il backup è per %1$s, ma questo telefono usa %2$s. Cambiando dovrai accedere di nuovo.</string>
+    <string name="backup_switch_yes">Cambia server</string>
+    <string name="backup_switch_no">Mantieni questo server</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema e colori</string>
+    <string name="backup_item_widgets">Aspetto dei widget</string>
+    <string name="backup_item_dashboard">Schede della dashboard</string>
+    <string name="backup_item_home">Layout della home</string>
+    <string name="backup_item_alerts">Avvisi</string>
+    <string name="backup_item_quiet">Ore di silenzio</string>
+    <string name="backup_item_digest">Riepilogo giornaliero e settimanale</string>
+</resources>

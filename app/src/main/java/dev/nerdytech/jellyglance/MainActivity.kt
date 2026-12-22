@@ -39,9 +39,14 @@ class MainActivity : FragmentActivity() {
         installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        startTab.value = requestFrom(intent)
+        // Only on a fresh start: when Android rebuilds the screen (dark mode, rotation) the intent is
+        // the old one, and following it again would jump back to that tab.
+        if (savedInstanceState == null) startTab.value = requestFrom(intent)
         locked.value = lockOn
-        setContent { JellyGlanceRoot(startTab.value, locked = locked.value, onUnlock = ::unlock) }
+        setContent {
+            JellyGlanceRoot(startTab.value, locked = locked.value, onUnlock = ::unlock)
+            dev.nerdytech.jellyglance.ui.screens.SetupLinkPrompt(androidx.lifecycle.viewmodel.compose.viewModel(), locked.value)
+        }
     }
 
     override fun onStart() {
@@ -74,53 +79,31 @@ class MainActivity : FragmentActivity() {
             .build()
         // Android 11+: unlocking must also unlock a key in the phone's secure hardware and use it,
         // so the lock can't be passed by faking the "succeeded" callback.
-        val cipher = if (Build.VERSION.SDK_INT >= 30) runCatching { lockCipher() }.getOrNull() else null
+        val cipher = if (Build.VERSION.SDK_INT >= 30) runCatching { dev.nerdytech.jellyglance.data.UnlockKey.cipher("jellyglance-app-lock") }.getOrNull() else null
         val prompt = BiometricPrompt(this, ContextCompat.getMainExecutor(this), object : BiometricPrompt.AuthenticationCallback() {
             override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
                 if (cipher == null) { locked.value = false; return }
-                val proven = runCatching { result.cryptoObject?.cipher?.doFinal(byteArrayOf(1)) != null }.getOrDefault(false)
+                val proven = dev.nerdytech.jellyglance.data.UnlockKey.proven(result.cryptoObject?.cipher)
                 if (proven) locked.value = false
             }
         })
         if (cipher != null) prompt.authenticate(info, BiometricPrompt.CryptoObject(cipher)) else prompt.authenticate(info)
     }
 
-    /** AES key that only works right after the user authenticates (fingerprint, face or screen lock). */
-    @androidx.annotation.RequiresApi(30)
-    private fun lockCipher(): javax.crypto.Cipher {
-        val alias = "jellyglance-app-lock"
-        val ks = java.security.KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
-        fun create(): javax.crypto.SecretKey {
-            val gen = javax.crypto.KeyGenerator.getInstance(android.security.keystore.KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
-            gen.init(
-                android.security.keystore.KeyGenParameterSpec.Builder(alias, android.security.keystore.KeyProperties.PURPOSE_ENCRYPT)
-                    .setBlockModes(android.security.keystore.KeyProperties.BLOCK_MODE_GCM)
-                    .setEncryptionPaddings(android.security.keystore.KeyProperties.ENCRYPTION_PADDING_NONE)
-                    .setUserAuthenticationRequired(true)
-                    .setUserAuthenticationParameters(0, android.security.keystore.KeyProperties.AUTH_BIOMETRIC_STRONG or android.security.keystore.KeyProperties.AUTH_DEVICE_CREDENTIAL)
-                    .build(),
-            )
-            return gen.generateKey()
-        }
-        fun init(key: javax.crypto.SecretKey) = javax.crypto.Cipher.getInstance("AES/GCM/NoPadding").apply { init(javax.crypto.Cipher.ENCRYPT_MODE, key) }
-        val key = (ks.getKey(alias, null) as? javax.crypto.SecretKey) ?: create()
-        return try {
-            init(key)
-        } catch (_: android.security.keystore.KeyPermanentlyInvalidatedException) {
-            // Screen lock or fingerprints changed: start over with a fresh key.
-            ks.deleteEntry(alias)
-            init(create())
-        }
-    }
-
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        setIntent(intent)
         // TabRequest carries a timestamp, so the same shortcut twice in a row still navigates.
         startTab.value = requestFrom(intent)
     }
 
     /** A tab from a shortcut/notification, or a title shared from another app ("Share to JellyGlance"). */
     private fun requestFrom(intent: Intent?): TabRequest? {
+        // jellyglance://setup from another phone's QR code: held for SetupScreen / SetupLinkPrompt, not a tab.
+        if (intent?.action == Intent.ACTION_VIEW && intent.data?.scheme == "jellyglance") {
+            dev.nerdytech.jellyglance.data.SettingsBackup.parseLink(intent.data)?.let { dev.nerdytech.jellyglance.data.SettingsBackup.pending.value = it }
+            return null
+        }
         if (intent?.action == Intent.ACTION_SEND) {
             val text = listOfNotNull(intent.getStringExtra(Intent.EXTRA_SUBJECT), intent.getStringExtra(Intent.EXTRA_TEXT)).joinToString("\n")
             if (text.isNotBlank()) return TabRequest("share", share = text)

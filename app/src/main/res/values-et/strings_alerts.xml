@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="channel_alerts_name">Serveri hoiatused</string>
+    <string name="channel_alerts_description">Ebaõnnestunud kontrollid, kinni jäänud allalaadimised ja avatud probleemid</string>
+    <string name="channel_streams_name">Uued voogedastused</string>
+    <string name="channel_streams_description">Keegi alustas Jellyfinis esitamist</string>
+    <string name="channel_requests_name">Uued taotlused</string>
+    <string name="channel_requests_description">Keegi taotles filmi või sarja (Kinnita / Keeldu teavitusest)</string>
+    <string name="channel_updates_name">Rakenduse värskendused</string>
+    <string name="channel_updates_description">JellyGlance Companioni uus versioon on saadaval</string>
+    <string name="channel_transcodes_name">Transkodeerimised</string>
+    <string name="channel_transcodes_description">Voog hakkas videot teisendama, mis koormab serverit</string>
+    <string name="channel_episodes_name">Uued osad</string>
+    <string name="channel_episodes_description">Jälgitava sarja uus osa on vaatamiseks valmis</string>
+    <string name="channel_digest_name">Päeva kokkuvõte</string>
+    <string name="channel_digest_description">Õhtune kokkuvõte päeva esitustest ja uutest pealkirjadest</string>
+    <string name="channel_instant_name">Kiirhoiatused</string>
+    <string name="channel_instant_description">Kuvatakse, kui JellyGlance hoiab kiirhoiatuste jaoks otseühendust avatuna</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d veel</item>
+        <item quantity="other">+%d veel</item>
+    </plurals>
+    <string name="notif_error_fallback">viga</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d voog mängib</item>
+        <item quantity="other">%d voogu mängib</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s lõpetas vaatamise</string>
+    <string name="notif_stream_paused">Peatatud</string>
+    <string name="notif_stream_on_device">seadmes %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s seadmes %2$s</string>
+    <string name="notif_stream_follow_live">Jälgi otse</string>
+    <string name="notif_stream_message">Sõnum</string>
+    <string name="notif_stream_message_to">Sõnum kasutajale %1$s</string>
+    <string name="notif_stream_stop">Peata</string>
+    <string name="notif_stream_stop_failed">Kasutajat %1$s ei saanud peatada: %2$s</string>
+    <string name="notif_stream_message_failed">Kasutajale %1$s ei saanud sõnumit saata: %2$s</string>
+    <string name="notif_stream_stopping">Peatan %1$s kasutajale %2$s</string>
+    <string name="notif_stream_message_sent">Sõnum saadeti kasutajale %1$s</string>
+
+    <string name="notif_follow_live">Otsejälgimine</string>
+    <string name="notif_follow_stop">Lõpeta jälgimine</string>
+
+    <string name="notif_request_series">Sari</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d uus taotlus</item>
+        <item quantity="other">%d uut taotlust</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Kinnita %d</item>
+        <item quantity="other">Kinnita kõik %d</item>
+    </plurals>
+    <string name="notif_request_by">Taotleja: %1$s</string>
+    <string name="notif_request_someone">keegi</string>
+    <string name="notif_request_approve">Kinnita</string>
+    <string name="notif_request_decline">Keeldu</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d taotlus kinnitatud</item>
+        <item quantity="other">%d taotlust kinnitatud</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d kinnitatud, %2$d ebaõnnestus</string>
+    <string name="notif_request_approve_failed">Kinnitamine ebaõnnestus: %1$s</string>
+    <string name="notif_request_approved">Kinnitatud: %1$s</string>
+    <string name="notif_request_declined">Keeldutud: %1$s</string>
+    <string name="notif_request_approve_title_failed">%1$s kinnitamine ebaõnnestus: %2$s</string>
+    <string name="notif_request_decline_title_failed">%1$s keeldumine ebaõnnestus: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d taotlus on vaatamiseks valmis</item>
+        <item quantity="other">%d taotlust on vaatamiseks valmis</item>
+    </plurals>
+    <string name="notif_ready_status">Vaatamiseks valmis</string>
+
+    <string name="notif_transcode_original">Originaal</string>
+    <string name="notif_transcode_lower">madalam kvaliteet</string>
+    <string name="notif_transcode_why">Põhjus: %1$s</string>
+    <string name="notif_transcode_hardware">Riistvara: %1$s</string>
+    <string name="notif_transcode_software">Tarkvaraline transkodeerimine (CPU)</string>
+    <string name="notif_transcode_4k">4K transkodeerimine</string>
+    <string name="notif_transcode_headline">Transkodeerimine</string>
+    <string name="notif_transcode_title_4k">4K transkodeerimine: %1$s</string>
+    <string name="notif_transcode_title">Transkodeerimine: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d h %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Vaatas %1$s</string>
+    <string name="notif_digest_watched">Vaadatud %1$s</string>
+    <string name="notif_digest_most_watched">Enim vaadatud: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Enim vaadatud: %1$s (%2$d esitus)</item>
+        <item quantity="other">Enim vaadatud: %1$s (%2$d esitust)</item>
+    </plurals>
+    <string name="notif_digest_new">Uus: %1$s</string>
+    <string name="notif_digest_this_week">Sel nädalal: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Sel nädalal: %1$s · enim vaatas %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d esitus</item>
+        <item quantity="other">%d esitust</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d uus pealkiri</item>
+        <item quantity="other">%d uut pealkirja</item>
+    </plurals>
+    <string name="notif_digest_title">Täna: %1$s</string>
+    <string name="notif_digest_quiet">Vaikne päev</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d esitus täna</item>
+        <item quantity="other">%d esitust täna</item>
+    </plurals>
+    <string name="notif_digest_caption">Sinu päev JellyGlance\'is · %1$s</string>
+
+    <string name="notif_week_total">Kokku vaadatud %1$s</string>
+    <string name="notif_week_top">Tipp: %1$s</string>
+    <string name="notif_week_added">Lisatud: %1$s</string>
+    <string name="notif_week_busiest">Aktiivseim päev: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d esitus</item>
+        <item quantity="other">%d esitust</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d uus</item>
+        <item quantity="other">%d uut</item>
+    </plurals>
+    <string name="notif_week_title">Sinu nädal: %1$s</string>
+    <string name="notif_week_quiet">Vaikne nädal</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d esitus sel nädalal</item>
+        <item quantity="other">%d esitust sel nädalal</item>
+    </plurals>
+    <string name="notif_week_caption">Sinu nädal JellyGlance\'is</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d uus osa</item>
+        <item quantity="other">%d uut osa</item>
+    </plurals>
+    <string name="notif_episode_new">Uus osa · %1$s</string>
+
+    <string name="notif_session_sign_in">Logi sisse</string>
+    <string name="notif_session_soon_title">Sinu sisselogimine aegub peagi</string>
+    <string name="notif_session_soon_text">Logi uuesti sisse, et hoiatused, vidinad ja Kinnita-nupud töötaksid edasi.</string>
+    <string name="notif_session_soon_headline">Sisselogimine aegub peagi</string>
+    <string name="notif_session_ends_at">aegub kell %1$s</string>
+    <string name="notif_session_soon_row_stop">Hoiatused, vidinad ja Kinnita-nupud lakkavad siis töötamast</string>
+    <string name="notif_session_soon_row_renew">Logi kohe uuesti sisse, et need töötaksid edasi</string>
+    <string name="notif_session_out_title">Sind logiti välja</string>
+    <string name="notif_session_out_text">Hoiatused, vidinad ja Kinnita-nupud on peatatud, kuni logid uuesti sisse.</string>
+    <string name="notif_session_out_headline">Välja logitud</string>
+    <string name="notif_session_ended">sinu seanss aegus</string>
+    <string name="notif_session_out_row_paused">Hoiatused, vidinad ja Kinnita-nupud on peatatud</string>
+    <string name="notif_session_out_row_tap">Puuduta Logi sisse, et jätkata sealt, kus pooleli jäid</string>
+
+    <string name="notif_update_action">Värskenda</string>
+    <string name="notif_update_skip">Jäta see versioon vahele</string>
+    <string name="notif_update_title">Värskendus saadaval</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · sinul on %2$s</string>
+    <string name="notif_update_caption">JellyGlance Companioni värskendus</string>
+
+    <string name="notif_problems_health">%1$s: oleku kontroll ebaõnnestub</string>
+    <string name="notif_problems_offline">JellyGlance pole kättesaadav</string>
+    <string name="notif_problems_open">Ava juhtpaneel</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d asi vajab tähelepanu</item>
+        <item quantity="other">%d asja vajavad tähelepanu</item>
+    </plurals>
+    <string name="notif_problems_tap">Puuduta juhtpaneeli avamiseks</string>
+    <string name="notif_problems_headline">Vajab tähelepanu</string>
+    <string name="notif_problems_caption">Sinu JellyGlance\'i serveris</string>
+
+    <string name="notif_instant_title">Kiirhoiatused on sees</string>
+    <string name="notif_instant_text">Jälgin uusi voogusid ja taotlusi</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Kinnita %d</item>
+        <item quantity="other">Kinnita kõik %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Kinnita %d ootel taotlus</item>
+        <item quantity="other">Kinnita kõik %d ootel taotlust</item>
+    </plurals>
+
+    <string name="widget_refresh">Värskenda</string>
+    <string name="widget_offline">Võrguühenduseta</string>
+    <string name="widget_healthy">Korras</string>
+    <string name="widget_problem">Probleem</string>
+    <string name="widget_streams">Voogedastused</string>
+    <string name="widget_downloads">Allalaadimised</string>
+    <string name="widget_requests">Taotlused</string>
+    <string name="widget_series">Sari</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Ei saa värskendada: %1$s</string>
+    <string name="widget_nothing_playing">Midagi ei mängi</string>
+
+    <string name="widget_now_playing">Praegu mängib</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d otse</item>
+        <item quantity="other">%d otse</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Praegu ei mängi midagi</string>
+    <string name="widget_nothing_is_playing_sub">Voogedastused ilmuvad siia, kui need algavad</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d ootel</item>
+        <item quantity="other">%d ootel</item>
+    </plurals>
+    <string name="widget_admins_only">Ainult administraatoritele</string>
+    <string name="widget_admins_only_sub">Logi JellyGlance\'i administraatorina sisse, et siin kinnitada</string>
+    <string name="widget_caught_up">Kõik tehtud</string>
+    <string name="widget_caught_up_sub">Ootel taotlusi pole</string>
+    <string name="widget_someone">Keegi</string>
+    <string name="widget_approve">Kinnita</string>
+    <string name="widget_decline">Keeldu</string>
+    <string name="widget_the_request">taotluse</string>
+
+    <string name="widget_load_title">Serveri koormus</string>
+    <string name="widget_load_idle">Jõude</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d transkodeerib</item>
+        <item quantity="other">%d transkodeerivad</item>
+    </plurals>
+    <string name="widget_load_all_direct">Kõik otse</string>
+    <string name="widget_load_mbps_out">Mbps välja</string>
+    <string name="widget_load_chart">Ribalaius viimase kuue tunni jooksul</string>
+    <string name="widget_load_transcode">Transkodeerimine</string>
+    <string name="widget_load_transcode_hw">Transkodeerimine · %1$d HW</string>
+    <string name="widget_load_direct">Otse</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Hiljuti lisatud</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d täna</item>
+        <item quantity="other">%d täna</item>
+    </plurals>
+    <string name="widget_recent_empty">Veel pole midagi uut</string>
+    <string name="widget_recent_empty_sub">Uued pealkirjad ilmuvad siia</string>
+
+    <string name="widget_upcoming_title">Tulekul</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d sel nädalal</item>
+        <item quantity="other">%d sel nädalal</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Midagi pole plaanitud</string>
+    <string name="widget_upcoming_empty_sub">Sonarri ja Radarri väljalasked ilmuvad siia</string>
+    <string name="widget_upcoming_downloaded">Alla laaditud</string>
+    <string name="widget_today">Täna</string>
+    <string name="widget_today_at">Täna %1$s</string>
+    <string name="widget_tomorrow">Homme</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d kinni</item>
+        <item quantity="other">%d kinni</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktiivne</item>
+        <item quantity="other">%d aktiivset</item>
+    </plurals>
+    <string name="widget_downloads_empty">Midagi ei laadita alla</string>
+    <string name="widget_downloads_empty_sub">Aktiivsed allalaadimised ilmuvad siia</string>
+    <string name="widget_downloads_stalled_label">Kinni</string>
+
+    <string name="widget_preview_live">2 otse</string>
+    <string name="widget_preview_transcoding">1 transkodeerib</string>
+    <string name="widget_preview_today">3 täna</string>
+    <string name="widget_preview_this_week">4 sel nädalal</string>
+    <string name="widget_preview_pending">2 ootel</string>
+    <string name="widget_preview_active">2 aktiivset</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Sari · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Sari · 2022</string>
+    <string name="widget_preview_today_time">Täna 21:00</string>
+    <string name="widget_preview_friday">R</string>
+    <string name="widget_preview_movie_release">Filmi esilinastus</string>
+</resources>

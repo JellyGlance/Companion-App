@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kannada -->
+<resources>
+    <string name="streamctl_pause">ವಿರಾಮ</string>
+    <string name="streamctl_resume">ಮುಂದುವರಿಸಿ</string>
+    <string name="streamctl_back_30">30 ಸೆಕೆಂಡ್ ಹಿಂದೆ</string>
+    <string name="streamctl_forward_30">30 ಸೆಕೆಂಡ್ ಮುಂದೆ</string>
+    <string name="streamctl_seek">ಪ್ಲೇಬ್ಯಾಕ್ ಸ್ಥಾನ</string>
+    <string name="streamctl_command_failed">ಪ್ಲೇಯರ್ ಆ ಆಜ್ಞೆಯನ್ನು ಸ್ವೀಕರಿಸಲಿಲ್ಲ</string>
+    <string name="streamctl_more">ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು</string>
+    <string name="streamctl_message_all">ಎಲ್ಲರಿಗೂ ಸಂದೇಶ</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d ಸ್ಟ್ರೀಮ್</item>
+        <item quantity="other">%1$d ಸ್ಟ್ರೀಮ್‌ಗಳು</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">ಪ್ರತಿ ಸ್ಟ್ರೀಮ್‌ಗೂ {user}, {title}, {device} ಮತ್ತು {time} ತುಂಬಲಾಗುತ್ತದೆ.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d ಪ್ಲೇಯರ್ ಸಂದೇಶ ತೋರಿಸಲಾಗದು, ಅದನ್ನು ಬಿಡಲಾಗುತ್ತದೆ.</item>
+        <item quantity="other">%1$d ಪ್ಲೇಯರ್‌ಗಳು ಸಂದೇಶ ತೋರಿಸಲಾಗವು, ಅವನ್ನು ಬಿಡಲಾಗುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d ಸ್ಟ್ರೀಮ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಸ್ಟ್ರೀಮ್‌ಗಳಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d ಕ್ಕೆ ಕಳುಹಿಸಲಾಗಿದೆ · %2$d ಸ್ಟ್ರೀಮ್‌ಗೆ ತಲುಪಲಿಲ್ಲ</item>
+        <item quantity="other">%1$d ಕ್ಕೆ ಕಳುಹಿಸಲಾಗಿದೆ · %2$d ಸ್ಟ್ರೀಮ್‌ಗಳಿಗೆ ತಲುಪಲಿಲ್ಲ</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">ಸಂದೇಶ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ: %1$s</string>
+    <string name="streamctl_stop_all">ಎಲ್ಲಾ ಸ್ಟ್ರೀಮ್ ನಿಲ್ಲಿಸಿ</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">ಇದು ವೀಕ್ಷಿಸುತ್ತಿರುವವರಿಗೆ %1$d ಸ್ಟ್ರೀಮ್ ನಿಲ್ಲಿಸುತ್ತದೆ.</item>
+        <item quantity="other">ಇದು ವೀಕ್ಷಿಸುತ್ತಿರುವ ಎಲ್ಲರಿಗೂ ಎಲ್ಲಾ %1$d ಸ್ಟ್ರೀಮ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d ಸ್ಟ್ರೀಮ್ ನಿಲ್ಲಿಸಿ</item>
+        <item quantity="other">%1$d ಸ್ಟ್ರೀಮ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಿ</item>
+    </plurals>
+    <string name="streamctl_unlock_title">ಇದು ನೀವೇ ಎಂದು ದೃಢೀಕರಿಸಿ</string>
+    <string name="streamctl_unlock_subtitle">ಎಲ್ಲಾ ಸ್ಟ್ರೀಮ್ ನಿಲ್ಲಿಸಲು ಅನ್‌ಲಾಕ್ ಮಾಡಿ</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d ಸ್ಟ್ರೀಮ್ ನಿಲ್ಲಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಸ್ಟ್ರೀಮ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d ನಿಲ್ಲಿಸಲಾಗಿದೆ · %2$d ಸ್ಟ್ರೀಮ್ ನಿಲ್ಲಿಸಲಾಗಲಿಲ್ಲ</item>
+        <item quantity="other">%1$d ನಿಲ್ಲಿಸಲಾಗಿದೆ · %2$d ಸ್ಟ್ರೀಮ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಲಾಗಲಿಲ್ಲ</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">ಸ್ಟ್ರೀಮ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಲಾಗಲಿಲ್ಲ: %1$s</string>
+</resources>

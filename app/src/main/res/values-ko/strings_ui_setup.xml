@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Korean -->
+<resources>
+    <string name="setupshare_row">다른 휴대폰 설정</string>
+    <string name="setupshare_row_desc">이 서버와 환경설정이 담긴 QR 코드 표시</string>
+    <string name="setupshare_title">다른 휴대폰 설정</string>
+    <string name="setupshare_scan">다른 휴대폰의 카메라로 스캔하세요. 이 서버와 환경설정으로 JellyGlance가 열리며, 로그인은 그 휴대폰에서 직접 해야 해요.</string>
+    <string name="setupshare_no_secrets">API 키와 로그인 정보는 코드에 절대 포함되지 않아요.</string>
+    <string name="setupshare_qr_desc">다른 휴대폰 설정용 QR 코드</string>
+    <string name="setupshare_prefilled">다른 휴대폰에서 가져온 서버와 환경설정이에요. 계속하면 적용돼요.</string>
+    <string name="setupshare_apply_title">다른 휴대폰의 설정을 사용할까요?</string>
+    <string name="setupshare_apply_text">환경설정만 변경돼요. 서버와 로그인은 그대로 유지돼요.</string>
+    <string name="setupshare_nothing">환경설정이 이미 다른 휴대폰과 같아요.</string>
+    <string name="setupshare_apply">사용</string>
+    <string name="backup_header">설정 백업</string>
+    <string name="backup_save">설정 백업</string>
+    <string name="backup_save_desc">환경설정과 서버 주소를 파일로 저장해요. 키와 로그인 정보는 제외돼요.</string>
+    <string name="backup_restore">설정 복원</string>
+    <string name="backup_restore_desc">백업 파일에서 환경설정 불러오기</string>
+    <string name="backup_saved">설정을 저장했어요</string>
+    <string name="backup_save_failed">백업을 저장하지 못했어요</string>
+    <string name="backup_bad_file">JellyGlance 설정 백업이 아니거나 더 최신 버전에서 만든 파일이에요.</string>
+    <string name="backup_restore_title">설정을 복원할까요?</string>
+    <string name="backup_will_change">변경되는 항목:</string>
+    <string name="backup_restored">설정을 복원했어요</string>
+    <string name="backup_restore_action">복원</string>
+    <string name="backup_switch_title">서버도 전환할까요?</string>
+    <string name="backup_switch_text">이 백업은 %1$s용이지만 이 휴대폰은 %2$s을(를) 사용 중이에요. 전환하면 다시 로그인해야 해요.</string>
+    <string name="backup_switch_yes">서버 전환</string>
+    <string name="backup_switch_no">이 서버 유지</string>
+    <string name="backup_ok">확인</string>
+    <string name="backup_item_appearance">테마 및 색상</string>
+    <string name="backup_item_widgets">위젯 모양</string>
+    <string name="backup_item_dashboard">대시보드 카드</string>
+    <string name="backup_item_home">홈 레이아웃</string>
+    <string name="backup_item_alerts">알림</string>
+    <string name="backup_item_quiet">방해 금지 시간</string>
+    <string name="backup_item_digest">요약 및 주간 요약</string>
+</resources>

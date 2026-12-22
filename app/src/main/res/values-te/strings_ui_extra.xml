@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">నిల్వ</string>
+    <string name="widget_storage_description">ఖాళీ డిస్క్ స్థలం, అది నిండటానికి ఎంత సమయం</string>
+    <string name="widget_storage_title">నిల్వ</string>
+    <string name="widget_storage_free_pct">%1$d%% ఖాళీ</string>
+    <string name="widget_storage_free_of">%1$sలో ఖాళీ</string>
+    <string name="widget_storage_empty">ఇంకా డిస్క్ వివరాలు లేవు</string>
+    <string name="widget_storage_empty_sub">సైన్ ఇన్ చేసిన ఖాతాలకు, తదుపరి తనిఖీ తర్వాత కనిపిస్తాయి</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ఖాళీ</string>
+    <string name="widget_preview_storage_of">43.6 TBలో ఖాళీ</string>
+    <string name="settings_low_space">తక్కువ డిస్క్ స్థలం</string>
+    <string name="settings_low_space_desc">ఖాళీ స్థలం %1$d%% కంటే తగ్గినప్పుడు, లేదా నెలలోపు నిండిపోయేటప్పుడు</string>
+    <string name="storage_alert_title">%1$s మాత్రమే ఖాళీ (%2$d%%)</string>
+    <string name="storage_alert_text">మొత్తం %1$sలో. కొంత స్థలం ఖాళీ చేసే సమయం.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">ప్రస్తుత వేగంతో సుమారు %d రోజులో నిండిపోతుంది</item>
+        <item quantity="other">ప్రస్తుత వేగంతో సుమారు %d రోజుల్లో నిండిపోతుంది</item>
+    </plurals>
+    <string name="storage_alert_headline">డిస్క్ స్థలం తగ్గిపోతోంది</string>
+    <string name="storage_alert_caption">నిల్వ</string>
+    <string name="storage_free_of">%2$sలో %1$s ఖాళీ</string>
+    <string name="profile_open">%1$s ప్రొఫైల్ తెరువు</string>
+    <string name="profile_watching_now">ఇప్పుడు చూస్తున్నారు</string>
+    <string name="profile_this_week">ఈ వారం</string>
+    <string name="profile_devices">పరికరాలు</string>
+    <string name="profile_most_watched">ఎక్కువగా చూసినవి</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">వారి చివరి ప్లే నుండి</item>
+        <item quantity="other">వారి చివరి %d ప్లేల నుండి</item>
+    </plurals>
+    <string name="upcoming_export_all">అన్నింటినీ క్యాలెండర్‌కు ఎగుమతి చేయి</string>
+    <string name="history_kind_action">చర్య తీసుకోబడింది</string>
+    <string name="history_kind_storage">తక్కువ డిస్క్ స్థలం</string>
+</resources>

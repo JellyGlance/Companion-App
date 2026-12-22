@@ -89,6 +89,8 @@ fun deviceMark(client: String, device: String): DeviceMark {
         "roku" in c -> res(dev.nerdytech.jellyglance.R.drawable.dev_roku)
         "ios" in c || "ipad" in c || "iphone" in c || "infuse" in c || "swiftfin" in c || "apple" in c || "tvos" in c -> res(dev.nerdytech.jellyglance.R.drawable.dev_apple)
         "android" in c || "findroid" in c || "wholphin" in c -> res(dev.nerdytech.jellyglance.R.drawable.dev_android)
+        // Jellyfin's own desktop players (Jellyfin Desktop, Jellyfin Media Player) run on any OS: their logo, not a Windows screen.
+        "jellyfin desktop" in c || "jellyfin media player" in c -> res(dev.nerdytech.jellyglance.R.drawable.dev_jellyfin)
         "media player" in c || "desktop" in c || "windows" in c -> DeviceMark(icon = androidx.compose.material.icons.Icons.Rounded.DesktopWindows, tint = Color(0xFF0078D4))
         "web" in c || listOf("chrome", "firefox", "safari", "edge", "opera").any { it in d } -> when {
             "opera" in d -> res(dev.nerdytech.jellyglance.R.drawable.dev_opera)
@@ -147,7 +149,7 @@ fun StreamTile(s: Stream, baseUrl: String, posterWidth: Dp = 52.dp, trailing: @C
         Poster(Models.posterUrl(baseUrl, s.posterId), posterWidth)
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
-            Text(s.title.ifBlank { "Unknown title" }, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(s.title.ifBlank { androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.common_unknown_title) }, style = MaterialTheme.typography.titleSmall, maxLines = 1, overflow = TextOverflow.Ellipsis)
             if (s.subtitle.isNotBlank()) {
                 Text(s.subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
@@ -166,7 +168,7 @@ fun StreamTile(s: Stream, baseUrl: String, posterWidth: Dp = 52.dp, trailing: @C
                 Spacer(Modifier.height(8.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     if (s.paused) {
-                        Icon(Icons.Rounded.Pause, "Paused", modifier = Modifier.size(14.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Icon(Icons.Rounded.Pause, androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.common_paused), modifier = Modifier.size(14.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant)
                         Spacer(Modifier.width(4.dp))
                     }
                     LinearProgressIndicator(

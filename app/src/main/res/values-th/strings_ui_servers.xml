@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thai -->
+<resources>
+    <string name="servers_row">เซิร์ฟเวอร์</string>
+    <string name="servers_row_summary_one">มีเฉพาะเซิร์ฟเวอร์นี้ เพิ่มอีกเครื่องเพื่อสลับไปมาได้</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">เซิร์ฟเวอร์ที่บันทึกไว้ %d เครื่อง</item>
+    </plurals>
+    <string name="servers_title">เซิร์ฟเวอร์</string>
+    <string name="servers_current">กำลังใช้งาน</string>
+    <string name="servers_signed_in_as">ลงชื่อเข้าใช้ในชื่อ %1$s</string>
+    <string name="servers_api_key">เชื่อมต่อด้วยคีย์ API</string>
+    <string name="servers_add">เพิ่มเซิร์ฟเวอร์อื่น</string>
+    <string name="servers_close">ปิด</string>
+    <string name="servers_cancel">ยกเลิก</string>
+    <string name="servers_switch">สลับ</string>
+    <string name="servers_switch_title">สลับไปที่ %1$s ไหม</string>
+    <string name="servers_switch_text">แดชบอร์ด วิดเจ็ต และการแจ้งเตือนจะแสดงเซิร์ฟเวอร์นี้ การลงชื่อเข้าใช้ของเซิร์ฟเวอร์นี้จะมาด้วย หากหมดอายุแล้ว ระบบจะขอให้คุณลงชื่อเข้าใช้ใหม่</string>
+    <string name="servers_remove">ลบ</string>
+    <string name="servers_remove_named">ลบ %1$s</string>
+    <string name="servers_remove_title">ลบ %1$s ไหม</string>
+    <string name="servers_remove_text">ข้อมูลการลงชื่อเข้าใช้ที่บันทึกไว้จะถูกลบออกจากโทรศัพท์เครื่องนี้ คุณเพิ่มกลับได้ทุกเมื่อ</string>
+</resources>

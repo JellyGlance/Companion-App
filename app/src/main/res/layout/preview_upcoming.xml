@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Upcoming releases widget preview. Shown in the launcher's widget picker (Android 12+); sample data only. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" tools:ignore="UseAppTint"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/jelly_logo" android:contentDescription="@null" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/widget_upcoming_title" android:textColor="#FFF4F1FC" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:background="@drawable/preview_pill" android:paddingHorizontal="7dp" android:paddingVertical="1dp" android:text="@string/widget_preview_this_week" android:textColor="#FFB596FF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="56dp" android:layout_height="wrap_content" android:background="@drawable/preview_surface" android:gravity="center" android:paddingVertical="5dp" android:text="@string/widget_preview_today_time" android:textColor="#FFB596FF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+        <ImageView android:layout_width="20dp" android:layout_height="30dp" android:layout_marginStart="7dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Andor" android:textColor="#FFF4F1FC" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="S02E04 · Ever Been to Ghorman?" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+        </LinearLayout>
+        <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_nt_check" android:tint="#FF2FBF71" android:contentDescription="@null" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="56dp" android:layout_height="wrap_content" android:background="@drawable/preview_surface" android:gravity="center" android:paddingVertical="5dp" android:text="@string/widget_tomorrow" android:textColor="#FFB596FF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+        <ImageView android:layout_width="20dp" android:layout_height="30dp" android:layout_marginStart="7dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Slow Horses" android:textColor="#FFF4F1FC" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="S05E01 · Bad Ideas" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+        </LinearLayout>
+
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="56dp" android:layout_height="wrap_content" android:background="@drawable/preview_surface" android:gravity="center" android:paddingVertical="5dp" android:text="@string/widget_preview_friday" android:textColor="#FFB596FF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+        <ImageView android:layout_width="20dp" android:layout_height="30dp" android:layout_marginStart="7dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wicked" android:textColor="#FFF4F1FC" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/widget_preview_movie_release" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>

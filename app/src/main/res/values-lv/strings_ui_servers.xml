@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latvian -->
+<resources>
+    <string name="servers_row">Serveri</string>
+    <string name="servers_row_summary_one">Tikai šis serveris. Pievienojiet vēl vienu, lai pārslēgtos</string>
+    <plurals name="servers_row_summary">
+        <item quantity="zero">%d saglabāti serveri</item>
+        <item quantity="one">%d saglabāts serveris</item>
+        <item quantity="other">%d saglabāti serveri</item>
+    </plurals>
+    <string name="servers_title">Serveri</string>
+    <string name="servers_current">Pašlaik lietots</string>
+    <string name="servers_signed_in_as">Pierakstījies kā %1$s</string>
+    <string name="servers_api_key">Savienots ar API atslēgu</string>
+    <string name="servers_add">Pievienot citu serveri</string>
+    <string name="servers_close">Aizvērt</string>
+    <string name="servers_cancel">Atcelt</string>
+    <string name="servers_switch">Pārslēgt</string>
+    <string name="servers_switch_title">Pārslēgties uz %1$s?</string>
+    <string name="servers_switch_text">Panelis, logrīki un brīdinājumi rādīs šo serveri. Līdzi nāk arī tā pierakstīšanās; ja tā ir beigusies, jums lūgs pierakstīties vēlreiz.</string>
+    <string name="servers_remove">Noņemt</string>
+    <string name="servers_remove_named">Noņemt %1$s</string>
+    <string name="servers_remove_title">Noņemt %1$s?</string>
+    <string name="servers_remove_text">Tā saglabātā pierakstīšanās tiks dzēsta no šī tālruņa. Varat to pievienot vēlreiz jebkurā laikā.</string>
+</resources>

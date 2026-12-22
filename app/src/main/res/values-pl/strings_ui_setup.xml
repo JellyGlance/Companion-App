@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Polish -->
+<resources>
+    <string name="setupshare_row">Skonfiguruj inny telefon</string>
+    <string name="setupshare_row_desc">Pokaż kod QR z tym serwerem i Twoimi ustawieniami</string>
+    <string name="setupshare_title">Skonfiguruj inny telefon</string>
+    <string name="setupshare_scan">Zeskanuj go aparatem drugiego telefonu. Otworzy JellyGlance z tym serwerem i Twoimi ustawieniami; zalogować się trzeba tam osobno.</string>
+    <string name="setupshare_no_secrets">Klucz API i dane logowania nigdy nie trafiają do kodu.</string>
+    <string name="setupshare_qr_desc">Kod QR do konfiguracji innego telefonu</string>
+    <string name="setupshare_prefilled">Serwer i ustawienia z Twojego drugiego telefonu. Zostaną zastosowane, gdy przejdziesz dalej.</string>
+    <string name="setupshare_apply_title">Użyć ustawień z innego telefonu?</string>
+    <string name="setupshare_apply_text">Zmienią się tylko Twoje ustawienia. Serwer i logowanie pozostaną bez zmian.</string>
+    <string name="setupshare_nothing">Twoje ustawienia są już takie same jak na drugim telefonie.</string>
+    <string name="setupshare_apply">Użyj</string>
+    <string name="backup_header">Kopia zapasowa ustawień</string>
+    <string name="backup_save">Utwórz kopię ustawień</string>
+    <string name="backup_save_desc">Zapisz ustawienia i adres serwera do pliku. Bez kluczy i danych logowania.</string>
+    <string name="backup_restore">Przywróć ustawienia</string>
+    <string name="backup_restore_desc">Wczytaj ustawienia z pliku kopii zapasowej</string>
+    <string name="backup_saved">Ustawienia zapisane</string>
+    <string name="backup_save_failed">Nie udało się zapisać kopii</string>
+    <string name="backup_bad_file">To nie jest kopia ustawień JellyGlance albo pochodzi z nowszej wersji.</string>
+    <string name="backup_restore_title">Przywrócić ustawienia?</string>
+    <string name="backup_will_change">Zmieni się:</string>
+    <string name="backup_restored">Ustawienia przywrócone</string>
+    <string name="backup_restore_action">Przywróć</string>
+    <string name="backup_switch_title">Zmienić też serwer?</string>
+    <string name="backup_switch_text">Kopia dotyczy %1$s, a ten telefon używa %2$s. Zmiana oznacza ponowne logowanie.</string>
+    <string name="backup_switch_yes">Zmień serwer</string>
+    <string name="backup_switch_no">Zostaw ten serwer</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Motyw i kolory</string>
+    <string name="backup_item_widgets">Wygląd widżetów</string>
+    <string name="backup_item_dashboard">Karty pulpitu</string>
+    <string name="backup_item_home">Układ ekranu głównego</string>
+    <string name="backup_item_alerts">Alerty</string>
+    <string name="backup_item_quiet">Godziny ciszy</string>
+    <string name="backup_item_digest">Podsumowanie dzienne i tygodniowe</string>
+</resources>

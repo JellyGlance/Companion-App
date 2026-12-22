@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bengali -->
+<resources>
+    <string name="servers_row">সার্ভার</string>
+    <string name="servers_row_summary_one">শুধু এই সার্ভার। এদের মধ্যে বদলাতে আরেকটি যোগ করুন</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%dটি সংরক্ষিত সার্ভার</item>
+        <item quantity="other">%dটি সংরক্ষিত সার্ভার</item>
+    </plurals>
+    <string name="servers_title">সার্ভার</string>
+    <string name="servers_current">এখন ব্যবহৃত</string>
+    <string name="servers_signed_in_as">%1$s হিসেবে সাইন ইন করা</string>
+    <string name="servers_api_key">API কী দিয়ে সংযুক্ত</string>
+    <string name="servers_add">আরেকটি সার্ভার যোগ করুন</string>
+    <string name="servers_close">বন্ধ করুন</string>
+    <string name="servers_cancel">বাতিল</string>
+    <string name="servers_switch">বদলান</string>
+    <string name="servers_switch_title">%1$s-এ বদলাবেন?</string>
+    <string name="servers_switch_text">আপনার ড্যাশবোর্ড, উইজেট ও সতর্কতা এই সার্ভার দেখাবে। এর নিজস্ব সাইন-ইনও সাথে আসে; সেটির মেয়াদ শেষ হলে আবার সাইন ইন করতে বলা হবে।</string>
+    <string name="servers_remove">সরান</string>
+    <string name="servers_remove_named">%1$s সরান</string>
+    <string name="servers_remove_title">%1$s সরাবেন?</string>
+    <string name="servers_remove_text">এর সংরক্ষিত সাইন-ইন এই ফোন থেকে মুছে যাবে। যেকোনো সময় আবার যোগ করতে পারবেন।</string>
+</resources>

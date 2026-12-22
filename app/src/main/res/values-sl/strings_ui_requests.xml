@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovenian -->
+<resources>
+    <string name="requests_back">Nazaj</string>
+    <string name="requests_clear">Počisti</string>
+    <string name="requests_cancel">Prekliči</string>
+    <string name="requests_close">Zapri</string>
+    <string name="requests_done">Končano</string>
+    <string name="requests_all">Vse</string>
+    <string name="requests_kind_series">Serija</string>
+    <string name="requests_kind_movie">Film</string>
+    <string name="requests_request">Zahtevaj</string>
+    <string name="requests_someone">nekdo</string>
+    <string name="requests_error">napaka</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Zahteval(a): %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Odpri v knjižnici</string>
+    <string name="requests_request_number">Zahteva #%1$s</string>
+    <string name="requests_request_number_lower">zahteva #%1$s</string>
+    <string name="requests_something_wrong">Prišlo je do napake</string>
+    <string name="requests_action_failed">Ni uspelo</string>
+
+    <string name="requests_status_pending">Na čakanju</string>
+    <string name="requests_status_approved">Odobreno</string>
+    <string name="requests_status_failed">Ni uspelo</string>
+    <string name="requests_status_declined">Zavrnjeno</string>
+    <string name="requests_status_in_progress">V teku</string>
+    <string name="requests_status_processing">Obdelava</string>
+    <string name="requests_status_partial">Delno</string>
+    <string name="requests_status_requested">Zahtevano</string>
+
+    <string name="discover_badge_in_library">V knjižnici</string>
+    <string name="discover_badge_partly_in_library">Delno v knjižnici</string>
+
+    <string name="requests_approved_title">Odobreno: %1$s</string>
+    <string name="requests_declined_title">Zavrnjeno: %1$s</string>
+    <string name="requests_retrying_title">Ponovni poskus: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">Odobrena %d</item>
+        <item quantity="two">Odobreni %d</item>
+        <item quantity="few">Odobrene %d</item>
+        <item quantity="other">Odobrenih %d</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">Zavrnjena %d</item>
+        <item quantity="two">Zavrnjeni %d</item>
+        <item quantity="few">Zavrnjene %d</item>
+        <item quantity="other">Zavrnjenih %d</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">Ponovljena %d</item>
+        <item quantity="two">Ponovljeni %d</item>
+        <item quantity="few">Ponovljene %d</item>
+        <item quantity="other">Ponovljenih %d</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">Odobreno: %1$d, neuspešno: %2$d</string>
+    <string name="requests_bulk_declined_partial">Zavrnjeno: %1$d, neuspešno: %2$d</string>
+    <string name="requests_bulk_retried_partial">Ponovljeno: %1$d, neuspešno: %2$d</string>
+
+    <string name="requests_tab_discover">Odkrivaj</string>
+    <string name="requests_total">Skupaj</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance ključem API ne pošilja naslovov zahtev, zato je spodaj zadnja %d zahteva po številki. Za celoten seznam odprite spletno stran.</item>
+        <item quantity="two">JellyGlance ključem API ne pošilja naslovov zahtev, zato sta spodaj zadnji %d zahtevi po številki. Za celoten seznam odprite spletno stran.</item>
+        <item quantity="few">JellyGlance ključem API ne pošilja naslovov zahtev, zato so spodaj zadnje %d zahteve po številki. Za celoten seznam odprite spletno stran.</item>
+        <item quantity="other">JellyGlance ključem API ne pošilja naslovov zahtev, zato je spodaj zadnjih %d zahtev po številki. Za celoten seznam odprite spletno stran.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Odpri zahteve v JellyGlance</string>
+    <string name="requests_latest">ZADNJE ZAHTEVE</string>
+    <string name="requests_none">Ni zahtev</string>
+    <string name="requests_none_pending">Ni zahtev na čakanju</string>
+    <string name="requests_none_approved">Ni odobrenih zahtev</string>
+    <string name="requests_none_available">Ni razpoložljivih zahtev</string>
+    <string name="requests_none_failed">Ni neuspešnih zahtev</string>
+    <string name="requests_none_declined">Ni zavrnjenih zahtev</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">Izbrana %d</item>
+        <item quantity="two">Izbrani %d</item>
+        <item quantity="few">Izbrane %d</item>
+        <item quantity="other">Izbranih %d</item>
+    </plurals>
+    <string name="requests_select_all_count">Vse (%1$d)</string>
+    <string name="requests_approve_count">Odobri (%1$d)</string>
+    <string name="requests_retry_count">Ponovi (%1$d)</string>
+    <string name="requests_only_pending_hint">Odobriti ali zavrniti je mogoče samo zahteve na čakanju, ponoviti pa samo neuspešne.</string>
+    <string name="requests_pending_approval">Čaka na odobritev</string>
+    <string name="requests_needs_attention">Zahteva pozornost</string>
+    <string name="requests_synced">Sinhronizirano %1$s</string>
+    <string name="requests_read_only">povezava samo za branje</string>
+    <string name="requests_approve_all_count">Odobri vse (%1$d)</string>
+    <string name="requests_cancel_select">Prekliči izbiro</string>
+    <string name="requests_select">Izberi</string>
+    <string name="requests_rules">Pravila</string>
+    <string name="requests_issues">Težave</string>
+    <string name="requests_search_hint">Išči naslove ali osebe</string>
+    <string name="requests_everyone">Vsi</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Najnovejše</string>
+    <string name="requests_sort_oldest">Najstarejše</string>
+    <string name="requests_sort_title">Naslov</string>
+    <string name="requests_sort_requester">Vlagatelj</string>
+    <string name="requests_sort_status">Stanje</string>
+    <string name="requests_none_yet">Še ni zahtev</string>
+    <string name="requests_no_matches">Tem filtrom nič ne ustreza</string>
+    <string name="requests_select_for_details">Izberite zahtevo za ogled podrobnosti.</string>
+    <string name="requests_confirm_approve_one">Odobrim %1$s?</string>
+    <string name="requests_confirm_decline_one">Zavrnem %1$s?</string>
+    <string name="requests_confirm_retry_one">Ponovim %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Odobrim %d zahtevo?</item>
+        <item quantity="two">Odobrim %d zahtevi?</item>
+        <item quantity="few">Odobrim %d zahteve?</item>
+        <item quantity="other">Odobrim %d zahtev?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Zavrnem %d zahtevo?</item>
+        <item quantity="two">Zavrnem %d zahtevi?</item>
+        <item quantity="few">Zavrnem %d zahteve?</item>
+        <item quantity="other">Zavrnem %d zahtev?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Ponovim %d zahtevo?</item>
+        <item quantity="two">Ponovim %d zahtevi?</item>
+        <item quantity="few">Ponovim %d zahteve?</item>
+        <item quantity="other">Ponovim %d zahtev?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…in še %d</item>
+        <item quantity="two">…in še %d</item>
+        <item quantity="few">…in še %d</item>
+        <item quantity="other">…in še %d</item>
+    </plurals>
+    <string name="requests_decline_note">Zavrnjene zahteve so odstranjene iz čakalne vrste v Seerr.</string>
+    <string name="requests_progress">Napredek</string>
+    <string name="requests_in_jellyfin">V Jellyfin: %1$s</string>
+    <string name="requests_edit">Uredi</string>
+    <string name="requests_open_in">Odpri v %1$s</string>
+    <string name="requests_choose">Izberi…</string>
+
+    <string name="requests_edit_title">Uredi zahtevo</string>
+    <string name="requests_service_server">Strežnik %1$s</string>
+    <string name="requests_server">Strežnik</string>
+    <string name="requests_option_default">%1$s (privzeto)</string>
+    <string name="requests_quality_profile">Profil kakovosti</string>
+    <string name="requests_root_folder">Korenska mapa</string>
+    <string name="requests_root_folder_free">%1$s  ·  prosto %2$s</string>
+    <string name="requests_language_profile">Jezikovni profil</string>
+    <string name="requests_tags">Oznake</string>
+    <string name="requests_updated_in">Zahteva posodobljena v %1$s</string>
+    <string name="requests_saving">Shranjevanje…</string>
+
+    <string name="requests_rules_title">Pravila zahtev</string>
+    <string name="requests_saved">Shranjeno</string>
+    <string name="requests_rule_limit">Omeji zahteve</string>
+    <string name="requests_rule_limit_about">Določite, koliko filmov in serij lahko zahteva vsaka oseba.</string>
+    <string name="requests_rule_series">Serije</string>
+    <string name="requests_rule_exempt">Skrbniki so izvzeti</string>
+    <string name="requests_rule_exempt_about">Lastniki in skrbniki lahko vedno zahtevajo.</string>
+    <string name="requests_rule_auto_all">Samodejno odobri vse</string>
+    <string name="requests_rule_auto_all_about">Nove zahteve preskočijo čakalno vrsto za odobritev.</string>
+    <string name="requests_rule_as_seerr">Zahtevaj kot uporabnik Seerr</string>
+    <string name="requests_rule_as_seerr_about">Pošiljaj zahteve z lastnim računom Seerr vsake osebe, če obstaja.</string>
+    <string name="requests_usage_period">Poraba v tem obdobju</string>
+    <string name="requests_usage_line">Filmi %1$d/%2$d · serije %3$d/%4$d</string>
+    <string name="requests_per_person">Po osebah</string>
+    <string name="requests_person_usage">Filmi: %1$d, serije: %2$d v tem obdobju</string>
+    <string name="requests_person_none">V tem obdobju ni zahtev</string>
+    <string name="requests_limit_label">Omejitev: %1$s</string>
+    <string name="requests_auto_approve_label">Samodejna odobritev: %1$s</string>
+    <string name="requests_mode_default">Privzeto</string>
+    <string name="requests_mode_custom">Po meri</string>
+    <string name="requests_mode_unlimited">Brez omejitve</string>
+    <string name="requests_mode_always">Vedno</string>
+    <string name="requests_mode_never">Nikoli</string>
+    <string name="requests_suffix_movies">filmov</string>
+    <string name="requests_suffix_series">serij</string>
+    <string name="requests_suffix_per">na</string>
+    <string name="requests_suffix_days">dni</string>
+    <string name="requests_smart_routing_note">Pametno usmerjanje ostane nespremenjeno; spremenite ga v JellyGlance na spletu.</string>
+
+    <string name="requests_load_failed">Zahtev ni bilo mogoče naložiti</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Odobrim vse (%d)?</item>
+        <item quantity="two">Odobrim vse (%d)?</item>
+        <item quantity="few">Odobrim vse (%d)?</item>
+        <item quantity="other">Odobrim vse (%d)?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Nič ne čaka.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Odobrena %d zahteva.</item>
+        <item quantity="two">Odobreni %d zahtevi.</item>
+        <item quantity="few">Odobrene %d zahteve.</item>
+        <item quantity="other">Odobrenih %d zahtev.</item>
+    </plurals>
+    <string name="requests_approved_partial">Odobreno: %1$d, neuspešno: %2$d.</string>
+    <string name="requests_approve_failed">Odobritev ni uspela: %1$s</string>
+    <string name="requests_approve_all">Odobri vse</string>
+
+    <string name="share_sign_in">Prijavite se v JellyGlance, da lahko zahtevate naslove.</string>
+    <string name="share_shared_title">Deljeni naslov</string>
+    <string name="share_year">Leto %1$s</string>
+    <string name="share_edit_hint">Če ni pravilno, uredite in poiščite</string>
+    <string name="share_looking_up">Iskanje…</string>
+    <string name="share_nothing_found">Ni zadetkov. Poskusite s krajšim naslovom.</string>
+
+    <string name="discover_search_hint">Išči filme in serije</string>
+    <string name="discover_nothing_found">Za »%1$s« ni zadetkov</string>
+    <string name="discover_see_all">Prikaži vse</string>
+
+    <string name="search_failed">Iskanje ni uspelo</string>
+    <string name="search_hint">Išči naslove, osebe, nastavitve</string>
+    <string name="search_intro">Poiščite film ali serijo (v knjižnici ali za zahtevo), osebo ali kateri koli zaslon ali nastavitev v aplikaciji.</string>
+    <string name="search_in_app">V aplikaciji</string>
+    <string name="search_people">Osebe</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d predvajanje</item>
+        <item quantity="two">%d predvajanji</item>
+        <item quantity="few">%d predvajanja</item>
+        <item quantity="other">%d predvajanj</item>
+    </plurals>
+    <string name="search_searching">Iskanje…</string>
+    <string name="search_in_library">V vaši knjižnici</string>
+    <string name="search_titles_failed">Iskanje naslovov ni uspelo: %1$s</string>
+    <string name="search_nothing_found">Za »%1$s« ni zadetkov.</string>
+
+    <string name="search_place_statistics_about">Predvajanja, povzetek, zemljevid okusa, naprave</string>
+    <string name="search_place_timeline_about">Vse, kar se je zgodilo, po dnevih</string>
+    <string name="search_place_transcodes">Prekodiranje</string>
+    <string name="search_place_transcodes_about">Kaj se prekodira in zakaj</string>
+    <string name="search_place_recent_about">Novo v knjižnici</string>
+    <string name="search_place_libraries_about">Vse knjižnice Jellyfin</string>
+    <string name="search_place_users_about">Osebe, predvajanja in čas gledanja</string>
+    <string name="search_place_upcoming">Prihajajoče izdaje</string>
+    <string name="search_place_upcoming_about">Koledar Sonarr / Radarr in manjkajoče</string>
+    <string name="search_place_issues_about">Težave strežnika, ki zahtevajo pozornost</string>
+    <string name="search_place_rules_about">Omejitve in samodejna odobritev</string>
+    <string name="search_place_repair">Središče popravil</string>
+    <string name="search_place_repair_about">Manjkajoče slike, prazne serije, neuspela opravila</string>
+    <string name="search_place_reported">Prijavljene težave</string>
+    <string name="search_place_reported_about">Težave Seerr za rešitev</string>
+    <string name="search_place_tasks">Opravila strežnika</string>
+    <string name="search_place_tasks_about">Sinhronizacije, varnostne kopije in osvežitve</string>
+    <string name="search_place_jobs">Načrtovana opravila Jellyfin</string>
+    <string name="search_place_jobs_about">Pregled knjižnice, metapodatki, čiščenje</string>
+    <string name="search_place_downloads_about">Odjemalci za prenos in čakalna vrsta</string>
+    <string name="search_place_backups_about">Varnostno kopiranje in obnovitev</string>
+    <string name="search_place_webhooks_about">Odhodna obvestila</string>
+    <string name="search_place_keys">Ključi API</string>
+    <string name="search_place_keys_about">Ustvarjanje in preklic ključev</string>
+    <string name="search_place_logs">Dnevniki opravil</string>
+    <string name="search_place_logs_about">Kaj so naredile sinhronizacije in opravila</string>
+    <string name="search_place_appearance">Nastavitve: Videz</string>
+    <string name="search_place_appearance_about">Tema in barve</string>
+    <string name="search_place_notifications">Nastavitve: Obvestila</string>
+    <string name="search_place_notifications_about">Opozorila, pretoki, zahteve</string>
+    <string name="search_place_home">Nastavitve: Postavitev začetnega zaslona</string>
+    <string name="search_place_home_about">Izberite, kaj prikazuje začetni zaslon</string>
+    <string name="search_place_security">Nastavitve: Zasebnost in varnost</string>
+    <string name="search_place_security_about">Zaklepanje aplikacije, poročila o zrušitvah</string>
+    <string name="search_place_about">Nastavitve: O aplikaciji</string>
+    <string name="search_place_about_about">Različica, posodobitve, povezave</string>
+</resources>

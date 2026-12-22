@@ -10,7 +10,7 @@ The official Android app for [JellyGlance](https://jellyglance.com), built with 
 - **Home**: health, what's playing, today's numbers, quick actions, peak hours, disk runway, upcoming releases, recently added and pinned widgets. Shows the last saved data when the server can't be reached.
 - **Streams**: every session with poster, viewer, device and progress. Send an on-screen message (the web's presets), stop now or stop with a reason, and pause/resume when Jellyfin is linked. Tells you when a client (e.g. Jellyfin Roku) can't take remote commands.
 - **Requests**: Discover and search Seerr, request movies and seasons, and manage the queue: search, sort, filter by person/type/status, approve / decline / retry one or many, edit server, profile, folder, tags, 4K and seasons, reported issues, and request rules with per-person limits and auto-approve.
-- **Activity**: play history with profile pictures and coloured device logos, Statistics (Overview, Recap, Taste map, Up next, Library health, Streams, Devices), Timeline, Transcodes and Recently added.
+- **Activity**: play history with profile pictures and coloured device logos, Statistics (Overview, Calendar, This week, Recap, Taste map, Up next, Library health, Missing episodes, Streams, Devices), viewer profiles, Timeline, Transcodes and Recently added.
 - **Title pages**: ratings (IMDb, Rotten Tomatoes, TMDB), seasons and episodes, play history, and "Open in Jellyfin app", which jumps the Jellyfin app on the phone straight to that title.
 - **My Glance**: now playing, continue watching, watchlist, favourites, achievements, goals and your requests.
 
@@ -20,8 +20,9 @@ The official Android app for [JellyGlance](https://jellyglance.com), built with 
 
 **Android**
 - Sign in with your JellyGlance account (password or Jellyfin Quick Connect).
-- Home-screen widgets: at a glance, Now playing (posters), Pending requests (Approve buttons) and Server health.
-- Quick Settings tile, launcher shortcuts, and notifications for server problems, new streams and new requests (Approve / Decline from the notification).
+- Home-screen widgets: at a glance, Now playing, Pending requests (Approve and Approve all), Server health, Server load, Recently added, Upcoming, Downloads, Tonight and Storage, in dark, light or Material You.
+- Quick Settings tile, launcher shortcuts, and notifications for server problems, new streams, new requests (Approve / Decline from the notification), transcodes, low disk space, new episodes, a daily digest and a weekly recap, with quiet hours and an alert history.
+- Several servers with a switcher, a QR code to set up another phone, settings backup, read-only mode and an offline mode.
 - "Share to JellyGlance" from IMDb, TMDB, Letterboxd or a browser to request a title.
 - Add upcoming releases to your calendar.
 - App lock (fingerprint, face or screen lock), side rail on tablets, all 55 JellyGlance themes or your web theme, Material You.

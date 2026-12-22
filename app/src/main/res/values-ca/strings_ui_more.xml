@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Aquesta nit</string>
+    <string name="widget_tonight_description">El que s\'emet avui i el que s\'ha afegit des de mitjanit</string>
+    <string name="widget_tonight_title">Aquesta nit</string>
+    <string name="widget_tonight_airing">S\'emet avui</string>
+    <string name="widget_tonight_added">Afegit avui</string>
+    <string name="widget_tonight_waiting">Encara no baixat</string>
+    <string name="widget_tonight_empty">Res de nou aquesta nit</string>
+    <string name="widget_tonight_empty_sub">Avui no s\'emet res i encara no s\'ha afegit res</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d a punt</item>
+        <item quantity="many">%d a punt</item>
+        <item quantity="other">%d a punt</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 a punt</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Sense connexió amb el servidor des de %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Calendari</string>
+    <string name="stats_tab_compare">Aquesta setmana</string>
+    <string name="stats_tab_gaps">Episodis que falten</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Mes anterior</string>
+    <string name="calendar_next_month">Mes següent</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dia amb reproduccions</item>
+        <item quantity="many">%d dies amb reproduccions</item>
+        <item quantity="other">%d dies amb reproduccions</item>
+    </plurals>
+    <string name="calendar_no_plays">No es va reproduir res aquest dia.</string>
+    <string name="calendar_too_far">Aquest dia és massa antic per llistar cada reproducció. Els totals de dalt sí que compten.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Els últims set dies, avui inclòs, davant dels set anteriors.</string>
+    <string name="compare_last_week">Setmana passada: %1$s</string>
+    <string name="compare_new">Nou</string>
+    <string name="compare_this_week">Aquesta setmana</string>
+    <string name="compare_top_viewers">Més espectadors</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Revisant cada temporada…</string>
+    <string name="gaps_none">No falta cap episodi. Totes les temporades són completes.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">A %1$d sèrie li falten %2$d episodis</item>
+        <item quantity="many">A %1$d sèries els falten %2$d episodis</item>
+        <item quantity="other">A %1$d sèries els falten %2$d episodis</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Comparat amb %1$s. Cercar li demana que busqui els episodis que falten.</string>
+    <string name="gaps_sonarr_off">Sonarr no està connectat, així que els buits es detecten per la numeració dels episodis.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Falta %d episodi</item>
+        <item quantity="many">Falten %d episodis</item>
+        <item quantity="other">Falten %d episodis</item>
+    </plurals>
+    <string name="gaps_season">Temporada %1$d</string>
+    <string name="gaps_have_of">%1$d de %2$d</string>
+    <string name="gaps_search">Cerca els que falten</string>
+    <string name="gaps_searching">Consultant Sonarr…</string>
+    <string name="gaps_search_started">Sonarr està cercant</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Edita les accions ràpides</string>
+    <string name="quick_edit_title">Accions ràpides</string>
+    <string name="quick_empty">No hi ha cap acció triada. Toca el llapis per afegir-ne.</string>
+    <string name="quick_scan_libraries">Escaneja les biblioteques</string>
+    <string name="quick_scan_started">Escaneig de biblioteca iniciat</string>
+    <string name="quick_open_streams">Obre les reproduccions</string>
+    <string name="quick_pinned_jobs">Tasques de Jellyfin fixades</string>
+    <string name="quick_pin_hint">Fixa qualsevol tasca des d\'Admin &gt; Tasques programades de Jellyfin per afegir-la aquí.</string>
+    <string name="quick_save">Desa</string>
+    <string name="quick_pin_job">Fixa %1$s a les accions ràpides</string>
+    <string name="quick_unpin_job">Treu %1$s de les accions ràpides</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Cerques desades</string>
+    <string name="search_recent">Recents</string>
+    <string name="search_clear_recent">Esborra</string>
+    <string name="search_forget">Treu %1$s de les cerques recents</string>
+    <string name="search_unsave">Treu %1$s de les cerques desades</string>
+    <string name="search_save_this">Desa aquesta cerca</string>
+    <string name="search_unsave_this">Treu de les cerques desades</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Mode només de lectura</string>
+    <string name="readonly_title">Mode només de lectura</string>
+    <string name="readonly_desc">Mirar sense tocar: amaga les accions d\'aprovar, aturar, enviar missatges i administrar, i les rebutja si s\'intenten. Per desactivar-lo es demana el bloqueig de pantalla, si el telèfon en té.</string>
+    <string name="readonly_on">Només lectura</string>
+    <string name="readonly_unlock_title">Desactiva el mode només de lectura</string>
+    <string name="readonly_unlock_sub">Confirma que ets tu</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Comparteix el diagnòstic</string>
+    <string name="diagnostics_building">Provant la connexió…</string>
+</resources>

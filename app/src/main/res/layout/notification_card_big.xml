@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Expanded card: a coloured banner (with an optional live countdown on it), rows with icons, an optional bar. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/card_hero" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:adjustViewBounds="true" android:scaleType="fitCenter" android:contentDescription="@null" />
+        <Chronometer android:id="@+id/card_countdown" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="end|center_vertical" android:layout_marginEnd="18dp"
+            android:textColor="#FFFFFFFF" android:textSize="30sp" android:textStyle="bold" android:visibility="gone" />
+    </FrameLayout>
+    <LinearLayout android:id="@+id/card_rows" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:orientation="vertical" />
+    <ProgressBar android:id="@+id/card_progress" style="@android:style/Widget.Material.ProgressBar.Horizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:max="1000" android:visibility="gone" />
+</LinearLayout>

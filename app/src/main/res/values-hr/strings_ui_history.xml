@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Croatian -->
+<resources>
+    <string name="history_back">Natrag</string>
+    <string name="history_cancel">Odustani</string>
+    <string name="history_today">Danas</string>
+    <string name="history_yesterday">Jučer</string>
+    <string name="history_alerts_title">Povijest obavijesti</string>
+    <string name="history_alerts_about">Sve obavijesti koje je aplikacija poslala</string>
+    <string name="history_clear">Očisti</string>
+    <string name="history_clear_title">Očistiti povijest obavijesti?</string>
+    <string name="history_clear_text">Ovo uklanja sve unose s popisa. Obavijesti koje su još u traci ostaju netaknute.</string>
+    <string name="history_alerts_empty_title">Još nema obavijesti</string>
+    <string name="history_alerts_empty_text">Obavijesti koje aplikacija pošalje bit će navedene ovdje, najnovije prve, pa možete pogledati sve što ste odbacili.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d obavijest</item>
+        <item quantity="few">%d obavijesti</item>
+        <item quantity="other">%d obavijesti</item>
+    </plurals>
+    <string name="history_kind_stream">Stream pokrenut</string>
+    <string name="history_kind_stream_ended">Stream završen</string>
+    <string name="history_kind_transcode">Transkodiranje</string>
+    <string name="history_kind_request">Novi zahtjev</string>
+    <string name="history_kind_ready">Spremno za gledanje</string>
+    <string name="history_kind_episode">Nova epizoda</string>
+    <string name="history_kind_server">Problem s poslužiteljem</string>
+    <string name="history_kind_signin">Prijava</string>
+    <string name="history_kind_update">Ažuriranje aplikacije</string>
+    <string name="history_kind_digest">Dnevni sažetak</string>
+    <string name="history_kind_weekly">Tjedni pregled</string>
+    <string name="history_kind_other">Obavijest</string>
+    <string name="history_health_title">Povijest stanja</string>
+    <string name="history_health_about">Dostupnost i incidenti u zadnjih 7 dana</string>
+    <string name="history_health_week">Zadnjih 7 dana</string>
+    <string name="history_health_today_strip">Danas, po satima</string>
+    <string name="history_health_incidents">Incidenti</string>
+    <string name="history_health_no_incidents">Nema problema u zadnjih 7 dana.</string>
+    <string name="history_health_uptime">Dostupnost %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Iz %d provjere</item>
+        <item quantity="few">Iz %d provjere</item>
+        <item quantity="other">Iz %d provjera</item>
+    </plurals>
+    <string name="history_health_empty_title">Još nema puno za prikazati</string>
+    <string name="history_health_empty_text">Stanje poslužitelja bilježi se pri svakoj provjeri u pozadini. Vratite se za nekoliko sati za sliku dana, a za tjedan dana za cijeli grafikon.</string>
+    <string name="history_health_ongoing">u tijeku</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Poslužitelj nedostupan</string>
+    <string name="history_health_failed">Provjere stanja nisu uspjele</string>
+    <string name="history_health_lasted">Trajalo %1$s</string>
+    <string name="history_health_for">Traje već %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">Ispravno</string>
+    <string name="history_legend_warn">Neki problemi</string>
+    <string name="history_legend_bad">Uglavnom nedostupno</string>
+    <string name="history_legend_none">Nema podataka</string>
+    <string name="history_day_chart">Dostupnost po danu: %1$s</string>
+</resources>

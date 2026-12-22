@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 오늘 밤 위젯, 활동 캘린더, 주간 비교, 누락된 에피소드, 빠른 작업, 검색 기록, 읽기 전용 모드, 진단. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">오늘 밤</string>
+    <string name="widget_tonight_description">오늘 방영되는 항목과 자정 이후 추가된 항목</string>
+    <string name="widget_tonight_title">오늘 밤</string>
+    <string name="widget_tonight_airing">오늘 방영</string>
+    <string name="widget_tonight_added">오늘 추가됨</string>
+    <string name="widget_tonight_waiting">아직 다운로드되지 않음</string>
+    <string name="widget_tonight_empty">오늘 밤 새 항목 없음</string>
+    <string name="widget_tonight_empty_sub">오늘 방영되는 것도, 추가된 것도 아직 없습니다</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="other">%d개 준비됨</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2개 준비됨</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">%1$s부터 서버에 연결할 수 없음</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">캘린더</string>
+    <string name="stats_tab_compare">이번 주</string>
+    <string name="stats_tab_gaps">누락된 에피소드</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">이전 달</string>
+    <string name="calendar_next_month">다음 달</string>
+    <plurals name="calendar_active_days">
+        <item quantity="other">재생 기록이 있는 날 %d일</item>
+    </plurals>
+    <string name="calendar_no_plays">이 날에는 재생된 항목이 없습니다.</string>
+    <string name="calendar_too_far">너무 오래된 날이라 재생 목록을 표시할 수 없습니다. 위의 합계에는 포함됩니다.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">오늘을 포함한 최근 7일과 그 이전 7일을 비교합니다.</string>
+    <string name="compare_last_week">지난주: %1$s</string>
+    <string name="compare_new">신규</string>
+    <string name="compare_this_week">이번 주</string>
+    <string name="compare_top_viewers">상위 시청자</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">모든 시즌 확인 중…</string>
+    <string name="gaps_none">누락된 에피소드가 없습니다. 모든 시즌이 완전합니다.</string>
+    <plurals name="gaps_summary">
+        <item quantity="other">시리즈 %1$d개에서 에피소드 %2$d개 누락</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$s 기준으로 계산합니다. 검색하면 누락된 에피소드를 찾도록 요청합니다.</string>
+    <string name="gaps_sonarr_off">Sonarr가 연결되지 않아 에피소드 번호로 누락을 찾습니다.</string>
+    <plurals name="gaps_missing">
+        <item quantity="other">에피소드 %d개 누락</item>
+    </plurals>
+    <string name="gaps_season">시즌 %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">누락 항목 검색</string>
+    <string name="gaps_searching">Sonarr에 요청 중…</string>
+    <string name="gaps_search_started">Sonarr에서 검색 중</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">빠른 작업 편집</string>
+    <string name="quick_edit_title">빠른 작업</string>
+    <string name="quick_empty">선택한 작업이 없습니다. 연필을 탭하여 추가하세요.</string>
+    <string name="quick_scan_libraries">라이브러리 스캔</string>
+    <string name="quick_scan_started">라이브러리 스캔 시작됨</string>
+    <string name="quick_open_streams">스트림 열기</string>
+    <string name="quick_pinned_jobs">고정된 Jellyfin 작업</string>
+    <string name="quick_pin_hint">관리자 &gt; Jellyfin 예약 작업에서 작업을 고정하면 여기에 추가됩니다.</string>
+    <string name="quick_save">저장</string>
+    <string name="quick_pin_job">%1$s을(를) 빠른 작업에 고정</string>
+    <string name="quick_unpin_job">%1$s을(를) 빠른 작업에서 고정 해제</string>
+
+    <!-- Search history -->
+    <string name="search_saved">저장된 검색</string>
+    <string name="search_recent">최근</string>
+    <string name="search_clear_recent">지우기</string>
+    <string name="search_forget">최근 검색에서 %1$s 삭제</string>
+    <string name="search_unsave">저장된 검색에서 %1$s 삭제</string>
+    <string name="search_save_this">이 검색 저장</string>
+    <string name="search_unsave_this">저장된 검색에서 삭제</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">읽기 전용 모드</string>
+    <string name="readonly_title">읽기 전용 모드</string>
+    <string name="readonly_desc">보기만 가능: 승인, 중지, 메시지 및 관리자 작업을 숨기고, 시도해도 거부합니다. 끌 때는 휴대전화에 화면 잠금이 있으면 이를 요청합니다.</string>
+    <string name="readonly_on">읽기 전용</string>
+    <string name="readonly_unlock_title">읽기 전용 모드 끄기</string>
+    <string name="readonly_unlock_sub">본인 확인</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">진단 정보 공유</string>
+    <string name="diagnostics_building">연결 테스트 중…</string>
+</resources>

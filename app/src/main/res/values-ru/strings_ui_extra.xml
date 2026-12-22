@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Хранилище</string>
+    <string name="widget_storage_description">Свободное место на диске и сколько осталось до заполнения</string>
+    <string name="widget_storage_title">Хранилище</string>
+    <string name="widget_storage_free_pct">Свободно %1$d%%</string>
+    <string name="widget_storage_free_of">свободно из %1$s</string>
+    <string name="widget_storage_empty">Данных о дисках пока нет</string>
+    <string name="widget_storage_empty_sub">Появятся после следующей проверки для вошедших аккаунтов</string>
+    <string name="widget_preview_storage_pct" formatted="false">Свободно 58%</string>
+    <string name="widget_preview_storage_of">свободно из 43,6 ТБ</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Мало места на диске</string>
+    <string name="settings_low_space_desc">Когда свободного места меньше %1$d%% или диск заполнится в течение месяца</string>
+    <string name="storage_alert_title">Свободно всего %1$s (%2$d%%)</string>
+    <string name="storage_alert_text">Всего %1$s. Пора освободить место.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Заполнится примерно через %d день при текущем темпе</item>
+        <item quantity="few">Заполнится примерно через %d дня при текущем темпе</item>
+        <item quantity="many">Заполнится примерно через %d дней при текущем темпе</item>
+        <item quantity="other">Заполнится примерно через %d дня при текущем темпе</item>
+    </plurals>
+    <string name="storage_alert_headline">Заканчивается место на диске</string>
+    <string name="storage_alert_caption">Хранилище</string>
+    <string name="storage_free_of">Свободно %1$s из %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Открыть профиль: %1$s</string>
+    <string name="profile_watching_now">Смотрит сейчас</string>
+    <string name="profile_this_week">На этой неделе</string>
+    <string name="profile_devices">Устройства</string>
+    <string name="profile_most_watched">Чаще всего смотрит</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">По последним просмотрам: %d</item>
+        <item quantity="few">По последним просмотрам: %d</item>
+        <item quantity="many">По последним просмотрам: %d</item>
+        <item quantity="other">По последним просмотрам: %d</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Экспортировать всё в календарь</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Действие выполнено</string>
+    <string name="history_kind_storage">Мало места на диске</string>
+</resources>

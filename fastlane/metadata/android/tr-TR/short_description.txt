@@ -1,0 +1,1 @@
+Jellyfin sunucun cebinde: yayınlar, istekler, istatistik, uyarılar, widget'lar.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Japanese -->
+<resources>
+    <string name="servers_row">サーバー</string>
+    <string name="servers_row_summary_one">このサーバーのみ。別のサーバーを追加すると切り替えられます</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">保存済みサーバー%d台</item>
+    </plurals>
+    <string name="servers_title">サーバー</string>
+    <string name="servers_current">使用中</string>
+    <string name="servers_signed_in_as">%1$sとしてサインイン中</string>
+    <string name="servers_api_key">APIキーで接続</string>
+    <string name="servers_add">別のサーバーを追加</string>
+    <string name="servers_close">閉じる</string>
+    <string name="servers_cancel">キャンセル</string>
+    <string name="servers_switch">切り替え</string>
+    <string name="servers_switch_title">%1$sに切り替えますか？</string>
+    <string name="servers_switch_text">ダッシュボード、ウィジェット、通知にこのサーバーが表示されます。サインイン情報も引き継がれます。期限切れの場合は再度サインインを求められます。</string>
+    <string name="servers_remove">削除</string>
+    <string name="servers_remove_named">%1$sを削除</string>
+    <string name="servers_remove_title">%1$sを削除しますか？</string>
+    <string name="servers_remove_text">保存されたサインイン情報がこのスマホから削除されます。いつでも再追加できます。</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Now playing widget preview. Shown in the launcher's widget picker (Android 12+); sample data only. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" tools:ignore="UseAppTint"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/jelly_logo" android:contentDescription="@null" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/widget_now_playing" android:textColor="#FFF4F1FC" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:background="@drawable/preview_pill" android:paddingHorizontal="7dp" android:paddingVertical="1dp" android:text="@string/widget_preview_live" android:textColor="#FFB596FF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:background="@drawable/preview_surface" android:orientation="horizontal" android:gravity="center_vertical" android:padding="7dp">
+        <ImageView android:layout_width="26dp" android:layout_height="39dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dune: Part Two" android:textColor="#FFF4F1FC" android:textSize="12sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_np_person" android:tint="#FFB596FF" android:contentDescription="@null" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="Sam" android:textColor="#FFF4F1FC" android:textSize="10sp" android:maxLines="1" />
+                <ImageView android:layout_width="11dp" android:layout_height="11dp" android:layout_marginStart="7dp" android:src="@drawable/dev_android" android:contentDescription="@null" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3dp" android:text="Living Room" android:textColor="#FFA9A3C2" android:textSize="10sp" android:maxLines="1" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/ic_np_play" android:tint="#FFB596FF" android:contentDescription="@null" />
+                <ProgressBar style="@android:style/Widget.Material.ProgressBar.Horizontal" android:layout_width="0dp" android:layout_weight="1" android:layout_height="4dp" android:layout_marginStart="4dp" android:max="100" android:progress="62" android:progressDrawable="@drawable/preview_progress" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:background="@drawable/preview_surface" android:orientation="horizontal" android:gravity="center_vertical" android:padding="7dp">
+        <ImageView android:layout_width="26dp" android:layout_height="39dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Severance · S2E7" android:textColor="#FFF4F1FC" android:textSize="12sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_np_person" android:tint="#FFB596FF" android:contentDescription="@null" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:text="Kim" android:textColor="#FFF4F1FC" android:textSize="10sp" android:maxLines="1" />
+                <ImageView android:layout_width="11dp" android:layout_height="11dp" android:layout_marginStart="7dp" android:src="@drawable/dev_apple" android:contentDescription="@null" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="3dp" android:text="iPhone" android:textColor="#FFA9A3C2" android:textSize="10sp" android:maxLines="1" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:layout_width="10dp" android:layout_height="10dp" android:src="@drawable/ic_np_pause" android:tint="#FFB596FF" android:contentDescription="@null" />
+                <ProgressBar style="@android:style/Widget.Material.ProgressBar.Horizontal" android:layout_width="0dp" android:layout_weight="1" android:layout_height="4dp" android:layout_marginStart="4dp" android:max="100" android:progress="25" android:progressDrawable="@drawable/preview_progress" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

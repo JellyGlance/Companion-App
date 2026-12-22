@@ -1,0 +1,32 @@
+JellyGlance Companion este aplicația oficială pentru Android a JellyGlance, panoul de control pentru serverele media Jellyfin. Vezi cine ce urmărește, gestionează cererile, urmărește starea serverului și primește alerte, de pe telefon sau de pe ecranul de pornire.
+
+<b>Stream-uri</b>
+• Fiecare stream cu poster, spectator, dispozitiv și progres
+• Pune pauză, derulează, trimite un mesaj pe ecran sau oprește un stream
+• Atinge un spectator pentru profilul lui: ce urmărește, dispozitivele și favoritele
+
+<b>Cereri</b>
+• Descoperă și caută, cere filme și sezoane
+• Aprobă sau respinge din aplicație, dintr-o notificare sau dintr-un widget de pe ecranul de pornire, pe rând sau pe toate deodată
+
+<b>Activitate și statistici</b>
+• Istoric de redare, recapitulare, harta gusturilor, starea bibliotecii și altele
+• Un calendar de activitate, săptămâna aceasta față de cea trecută și episoadele care lipsesc din seriale
+
+<b>Alerte</b>
+• Probleme la server, stream-uri noi, cereri noi, transcodări, spațiu redus pe disc, episoade noi din serialele urmărite
+• Un rezumat zilnic și o recapitulare săptămânală, ore de liniște și alerte instantanee în câteva secunde
+• Un istoric al tuturor alertelor primite
+
+<b>Widgeturi</b>
+• Dintr-o privire, Se redă acum, Cereri în așteptare, Starea serverului, Încărcarea serverului, Adăugate recent, Urmează, Descărcări, În seara asta și Stocare
+• Stiluri întunecat, luminos sau Material You
+
+<b>Pentru administratori și familii</b>
+• Instrumente de administrare: sarcini, descărcări, webhookuri, integrări, backupuri, invitații, sarcini programate Jellyfin și altele
+• Mai multe servere cu comutare rapidă și un cod QR pentru configurarea altui telefon
+• Mod doar citire când dai telefonul altcuiva, plus blocarea aplicației
+• Afișează în continuare ultimele date când serverul nu poate fi accesat
+• În 54 de limbi, cu toate cele 55 de teme JellyGlance sau tema ta web
+
+JellyGlance Companion are nevoie de un server JellyGlance. Este open source sub licența MIT.

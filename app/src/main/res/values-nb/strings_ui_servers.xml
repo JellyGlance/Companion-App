@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian Bokmål -->
+<resources>
+    <string name="servers_row">Servere</string>
+    <string name="servers_row_summary_one">Bare denne serveren. Legg til en til for å bytte mellom dem</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d lagret server</item>
+        <item quantity="other">%d lagrede servere</item>
+    </plurals>
+    <string name="servers_title">Servere</string>
+    <string name="servers_current">I bruk nå</string>
+    <string name="servers_signed_in_as">Pålogget som %1$s</string>
+    <string name="servers_api_key">Tilkoblet med en API-nøkkel</string>
+    <string name="servers_add">Legg til en annen server</string>
+    <string name="servers_close">Lukk</string>
+    <string name="servers_cancel">Avbryt</string>
+    <string name="servers_switch">Bytt</string>
+    <string name="servers_switch_title">Bytte til %1$s?</string>
+    <string name="servers_switch_text">Oversikten, modulene og varslene dine viser denne serveren. Dens egen pålogging følger med; hvis den har utløpt, blir du bedt om å logge på igjen.</string>
+    <string name="servers_remove">Fjern</string>
+    <string name="servers_remove_named">Fjern %1$s</string>
+    <string name="servers_remove_title">Fjerne %1$s?</string>
+    <string name="servers_remove_text">Den lagrede påloggingen slettes fra denne telefonen. Du kan legge den til igjen når som helst.</string>
+</resources>

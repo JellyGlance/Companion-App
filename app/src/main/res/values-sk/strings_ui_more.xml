@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Dnes večer</string>
+    <string name="widget_tonight_description">Čo sa dnes vysiela a čo pribudlo od polnoci</string>
+    <string name="widget_tonight_title">Dnes večer</string>
+    <string name="widget_tonight_airing">Dnes sa vysiela</string>
+    <string name="widget_tonight_added">Pridané dnes</string>
+    <string name="widget_tonight_waiting">Ešte nestiahnuté</string>
+    <string name="widget_tonight_empty">Dnes večer nič nové</string>
+    <string name="widget_tonight_empty_sub">Dnes sa nič nevysiela a zatiaľ nič nepribudlo</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">Pripravené: %d</item>
+        <item quantity="few">Pripravené: %d</item>
+        <item quantity="many">Pripravené: %d</item>
+        <item quantity="other">Pripravené: %d</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">Pripravené: 2</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Server je nedostupný od %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalendár</string>
+    <string name="stats_tab_compare">Tento týždeň</string>
+    <string name="stats_tab_gaps">Chýbajúce epizódy</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Predchádzajúci mesiac</string>
+    <string name="calendar_next_month">Nasledujúci mesiac</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d deň s prehrávaním</item>
+        <item quantity="few">%d dni s prehrávaním</item>
+        <item quantity="many">%d dňa s prehrávaním</item>
+        <item quantity="other">%d dní s prehrávaním</item>
+    </plurals>
+    <string name="calendar_no_plays">V tento deň sa nič neprehrávalo.</string>
+    <string name="calendar_too_far">Tento deň je príliš ďaleko na zoznam jednotlivých prehratí. Súčty vyššie ho stále zahŕňajú.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Posledných sedem dní vrátane dneška oproti siedmim predchádzajúcim.</string>
+    <string name="compare_last_week">Minulý týždeň: %1$s</string>
+    <string name="compare_new">Nové</string>
+    <string name="compare_this_week">Tento týždeň</string>
+    <string name="compare_top_viewers">Najčastejší diváci</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Kontrolujem každú sériu…</string>
+    <string name="gaps_none">Žiadne chýbajúce epizódy. Každá séria je kompletná.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d seriálu chýba %2$d epizód</item>
+        <item quantity="few">%1$d seriálom chýba %2$d epizód</item>
+        <item quantity="many">%1$d seriálu chýba %2$d epizód</item>
+        <item quantity="other">%1$d seriálom chýba %2$d epizód</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Porovnané s %1$s. Vyhľadanie ho požiada o nájdenie chýbajúcich epizód.</string>
+    <string name="gaps_sonarr_off">Sonarr nie je pripojený, takže medzery sa hľadajú podľa číslovania epizód.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Chýba %d epizóda</item>
+        <item quantity="few">Chýbajú %d epizódy</item>
+        <item quantity="many">Chýba %d epizódy</item>
+        <item quantity="other">Chýba %d epizód</item>
+    </plurals>
+    <string name="gaps_season">Séria %1$d</string>
+    <string name="gaps_have_of">%1$d z %2$d</string>
+    <string name="gaps_search">Hľadať chýbajúce</string>
+    <string name="gaps_searching">Pýtam sa Sonarr…</string>
+    <string name="gaps_search_started">Sonarr hľadá</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Upraviť Rýchle akcie</string>
+    <string name="quick_edit_title">Rýchle akcie</string>
+    <string name="quick_empty">Nie sú vybrané žiadne akcie. Ťuknite na ceruzku a pridajte ich.</string>
+    <string name="quick_scan_libraries">Skenovať knižnice</string>
+    <string name="quick_scan_started">Skenovanie knižnice sa spustilo</string>
+    <string name="quick_open_streams">Otvoriť streamy</string>
+    <string name="quick_pinned_jobs">Pripnuté úlohy Jellyfin</string>
+    <string name="quick_pin_hint">Pripnite ľubovoľnú úlohu zo Správca &gt; Plánované úlohy Jellyfin a pridajte ju sem.</string>
+    <string name="quick_save">Uložiť</string>
+    <string name="quick_pin_job">Pripnúť %1$s do Rýchlych akcií</string>
+    <string name="quick_unpin_job">Odopnúť %1$s z Rýchlych akcií</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Uložené vyhľadávania</string>
+    <string name="search_recent">Nedávne</string>
+    <string name="search_clear_recent">Vymazať</string>
+    <string name="search_forget">Odstrániť %1$s z nedávnych vyhľadávaní</string>
+    <string name="search_unsave">Odstrániť %1$s z uložených vyhľadávaní</string>
+    <string name="search_save_this">Uložiť toto vyhľadávanie</string>
+    <string name="search_unsave_this">Odstrániť z uložených vyhľadávaní</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Režim iba na čítanie</string>
+    <string name="readonly_title">Režim iba na čítanie</string>
+    <string name="readonly_desc">Len pozerať: skryje akcie schválenia, zastavenia, správ a administrácie a pri pokuse ich odmietne. Vypnutie vyžaduje zámku obrazovky, ak ju telefón má.</string>
+    <string name="readonly_on">Iba na čítanie</string>
+    <string name="readonly_unlock_title">Vypnúť režim iba na čítanie</string>
+    <string name="readonly_unlock_sub">Potvrďte, že ste to vy</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Zdieľať diagnostiku</string>
+    <string name="diagnostics_building">Testujem pripojenie…</string>
+</resources>

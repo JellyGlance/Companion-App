@@ -43,12 +43,14 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.nerdytech.jellyglance.BuildConfig
+import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.Updater
 import dev.nerdytech.jellyglance.ui.AppViewModel
@@ -76,10 +78,10 @@ fun UpdateBanner(vm: AppViewModel, modifier: Modifier = Modifier) {
         Icon(Icons.Rounded.SystemUpdate, null, tint = Color(0xFFC9A7E6))
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
-            Text("Companion ${r.version} is available", style = MaterialTheme.typography.titleSmall)
-            Text("You have ${BuildConfig.VERSION_NAME}. Tap to see what's new.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(stringResource(R.string.about_update_banner_title, r.version), style = MaterialTheme.typography.titleSmall)
+            Text(stringResource(R.string.about_update_banner_text, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        Button(onClick = { open = true }) { Text("Update") }
+        Button(onClick = { open = true }) { Text(stringResource(R.string.about_update)) }
     }
     if (open) UpdateSheet(vm, r) { open = false }
 }
@@ -99,7 +101,7 @@ fun UpdateSheet(vm: AppViewModel, r: Updater.Release, onDismiss: () -> Unit) {
         val f = downloaded ?: return
         if (!vm.updater.canInstall()) { needsPermission = true; return }
         needsPermission = false
-        runCatching { vm.updater.install(f) }.onFailure { error = "Couldn't open the installer: ${it.message}" }
+        runCatching { vm.updater.install(f) }.onFailure { error = ctx.getString(R.string.about_installer_failed, it.message.orEmpty()) }
     }
     // Coming back from the "install unknown apps" screen: carry on if it was allowed.
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { if (needsPermission && vm.updater.canInstall()) installOrAsk() }
@@ -110,9 +112,9 @@ fun UpdateSheet(vm: AppViewModel, r: Updater.Release, onDismiss: () -> Unit) {
                 dev.nerdytech.jellyglance.ui.components.JellyMark(44.dp, animate = false)
                 Spacer(Modifier.width(12.dp))
                 Column {
-                    Text("Update to ${r.version}", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold)
+                    Text(stringResource(R.string.about_update_to, r.version), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold)
                     Text(
-                        listOfNotNull("You have ${BuildConfig.VERSION_NAME}", r.apkSize.takeIf { it > 0 }?.let { Fields.fmtBytes(it.toDouble()) },
+                        listOfNotNull(stringResource(R.string.about_you_have, BuildConfig.VERSION_NAME), r.apkSize.takeIf { it > 0 }?.let { Fields.fmtBytes(it.toDouble()) },
                             r.publishedAt?.let { Fields.formatString(it) }).joinToString(" · "),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -120,7 +122,7 @@ fun UpdateSheet(vm: AppViewModel, r: Updater.Release, onDismiss: () -> Unit) {
             }
             if (r.notes.isNotBlank()) {
                 Spacer(Modifier.height(14.dp))
-                Text("What's new", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(stringResource(R.string.about_whats_new), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(6.dp))
                 Column(
                     Modifier.fillMaxWidth().heightIn(max = 260.dp).clip(RoundedCornerShape(14.dp))
@@ -140,26 +142,26 @@ fun UpdateSheet(vm: AppViewModel, r: Updater.Release, onDismiss: () -> Unit) {
             if (!Updater.canSelfUpdate) {
                 Spacer(Modifier.height(12.dp))
                 Text(
-                    "This is a debug build, so it can't install release updates. Install the release APK from GitHub instead.",
+                    stringResource(R.string.about_debug_build),
                     style = MaterialTheme.typography.bodySmall, color = Alert,
                 )
             }
             if (needsPermission) {
                 Spacer(Modifier.height(12.dp))
                 Text(
-                    "Android needs your OK for JellyGlance to install updates. Turn on \"Allow from this source\", then come back.",
+                    stringResource(R.string.about_install_permission),
                     style = MaterialTheme.typography.bodySmall,
                 )
-                TextButton(onClick = { vm.updater.openInstallPermission() }) { Text("Open the setting") }
+                TextButton(onClick = { vm.updater.openInstallPermission() }) { Text(stringResource(R.string.about_open_setting)) }
             }
             progress?.let { p ->
                 Spacer(Modifier.height(14.dp))
                 LinearProgressIndicator(progress = { p }, modifier = Modifier.fillMaxWidth())
                 Text(
                     when {
-                        downloaded == null -> "Downloading ${(p * 100).toInt()}%"
-                        needsPermission -> "Downloaded. Waiting for permission to install."
-                        else -> "Downloaded and verified. Android's installer will finish the update."
+                        downloaded == null -> stringResource(R.string.about_downloading, (p * 100).toInt())
+                        needsPermission -> stringResource(R.string.about_downloaded_waiting)
+                        else -> stringResource(R.string.about_downloaded_verified)
                     },
                     style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp),
                 )
@@ -173,21 +175,21 @@ fun UpdateSheet(vm: AppViewModel, r: Updater.Release, onDismiss: () -> Unit) {
                         error = null; progress = 0f
                         runCatching { vm.updater.download(r) { p -> progress = p } }
                             .onSuccess { downloaded = it; progress = 1f; installOrAsk() }
-                            .onFailure { error = it.message ?: "Download failed"; progress = null }
+                            .onFailure { error = it.message ?: ctx.getString(R.string.about_download_failed); progress = null }
                     }
                 },
                 enabled = Updater.canSelfUpdate && (progress == null || downloaded != null),
                 modifier = Modifier.fillMaxWidth().height(50.dp),
             ) {
                 Icon(Icons.Rounded.SystemUpdate, null); Spacer(Modifier.width(8.dp))
-                Text(if (downloaded != null) "Install update" else "Update now")
+                Text(stringResource(if (downloaded != null) R.string.about_install_update else R.string.about_update_now))
             }
             Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-                TextButton(onClick = { vm.skipUpdate(r.version); onDismiss() }, enabled = progress == null) { Text("Skip this version") }
+                TextButton(onClick = { vm.skipUpdate(r.version); onDismiss() }, enabled = progress == null) { Text(stringResource(R.string.about_skip_version)) }
                 TextButton(onClick = { Links.browser(ctx, r.url) }) {
                     Text("GitHub"); Spacer(Modifier.width(4.dp)); Icon(Icons.AutoMirrored.Rounded.OpenInNew, null, Modifier.size(16.dp))
                 }
-                TextButton(onClick = onDismiss, enabled = progress == null || downloaded != null) { Text("Later") }
+                TextButton(onClick = onDismiss, enabled = progress == null || downloaded != null) { Text(stringResource(R.string.about_later)) }
             }
         }
     }
@@ -198,6 +200,7 @@ fun UpdateSheet(vm: AppViewModel, r: Updater.Release, onDismiss: () -> Unit) {
 fun UpdateSettings(vm: AppViewModel) {
     val settings by vm.settings.collectAsStateWithLifecycle()
     val release by vm.update.collectAsStateWithLifecycle()
+    val ctx = LocalContext.current
     val scope = rememberCoroutineScope()
     var status by remember { mutableStateOf<String?>(null) }
     var checking by remember { mutableStateOf(false) }
@@ -205,20 +208,20 @@ fun UpdateSettings(vm: AppViewModel) {
     Column {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Text("Version ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodyLarge)
+                Text(stringResource(R.string.about_version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodyLarge)
                 Text(
-                    status ?: release?.let { "Version ${it.version} is available" } ?: "Releases come from github.com/${BuildConfig.UPDATE_REPO}",
+                    status ?: release?.let { stringResource(R.string.about_version_available, it.version) } ?: stringResource(R.string.about_releases_from, BuildConfig.UPDATE_REPO),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
-            if (release != null) Button(onClick = { open = true }) { Text("Update") }
+            if (release != null) Button(onClick = { open = true }) { Text(stringResource(R.string.about_update)) }
             else OutlinedButton(
                 onClick = {
                     scope.launch {
                         checking = true
                         status = when (val r = vm.checkForUpdate()) {
-                            is Updater.Check.Available -> { open = true; "Version ${r.release.version} is available" }
-                            is Updater.Check.UpToDate -> "You're up to date"
+                            is Updater.Check.Available -> { open = true; ctx.getString(R.string.about_version_available, r.release.version) }
+                            is Updater.Check.UpToDate -> ctx.getString(R.string.about_up_to_date)
                             is Updater.Check.Failed -> r.message
                             null -> null
                         }
@@ -226,12 +229,12 @@ fun UpdateSettings(vm: AppViewModel) {
                     }
                 },
                 enabled = !checking,
-            ) { Text(if (checking) "Checking…" else "Check now") }
+            ) { Text(stringResource(if (checking) R.string.about_checking else R.string.about_check_now)) }
         }
         Row(Modifier.fillMaxWidth().clickable { vm.updateSettings { it.copy(updateChecks = !it.updateChecks) } }.padding(top = 10.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Text("Check for updates automatically", style = MaterialTheme.typography.bodyLarge)
-                Text("Daily, with a notification when a new version is out", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(stringResource(R.string.about_auto_check), style = MaterialTheme.typography.bodyLarge)
+                Text(stringResource(R.string.about_auto_check_hint), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             Switch(settings.updateChecks, { v -> vm.updateSettings { it.copy(updateChecks = v) } })
         }

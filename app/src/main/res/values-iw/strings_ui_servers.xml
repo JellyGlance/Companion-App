@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hebrew -->
+<resources>
+    <string name="servers_row">שרתים</string>
+    <string name="servers_row_summary_one">רק השרת הזה. אפשר להוסיף שרת נוסף כדי לעבור ביניהם</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">שרת שמור %d</item>
+        <item quantity="two">%d שרתים שמורים</item>
+        <item quantity="other">%d שרתים שמורים</item>
+    </plurals>
+    <string name="servers_title">שרתים</string>
+    <string name="servers_current">בשימוש כעת</string>
+    <string name="servers_signed_in_as">מחובר בתור %1$s</string>
+    <string name="servers_api_key">מחובר באמצעות מפתח API</string>
+    <string name="servers_add">הוספת שרת נוסף</string>
+    <string name="servers_close">סגירה</string>
+    <string name="servers_cancel">ביטול</string>
+    <string name="servers_switch">החלפה</string>
+    <string name="servers_switch_title">לעבור ל-%1$s?</string>
+    <string name="servers_switch_text">לוח הבקרה, הווידג\'טים וההתראות יציגו את השרת הזה. ההתחברות שלו עוברת איתו; אם היא פגה, תתבקש להתחבר מחדש.</string>
+    <string name="servers_remove">הסרה</string>
+    <string name="servers_remove_named">הסרת %1$s</string>
+    <string name="servers_remove_title">להסיר את %1$s?</string>
+    <string name="servers_remove_text">פרטי ההתחברות השמורים שלו יימחקו מהטלפון הזה. אפשר להוסיף אותו שוב בכל עת.</string>
+</resources>

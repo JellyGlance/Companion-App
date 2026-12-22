@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="item_in_your_library">Kitabxananızda</string>
+    <string name="item_plays">Oxutmalar</string>
+    <string name="item_stat_watched">Baxılıb</string>
+    <string name="item_on_disk">Diskdə</string>
+    <string name="item_last_played">Son oxutma</string>
+    <string name="item_never">Heç vaxt</string>
+    <string name="item_runtime">Müddət</string>
+    <string name="item_rating">Reytinq</string>
+    <string name="item_genres">Janrlar</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Audio</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d epizod</item>
+        <item quantity="other">%d epizod</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d çatışmır</item>
+        <item quantity="other">%d çatışmır</item>
+    </plurals>
+    <string name="item_counting_episodes">Epizodlar sayılır…</string>
+    <string name="item_season_options">Mövsüm seçimləri</string>
+    <string name="item_play_history">Oxutma tarixçəsi</string>
+    <string name="item_no_plays">Hələ heç kim bunu oxutmayıb.</string>
+    <string name="item_no_plays_episode">Hələ heç kim bu epizodu oxutmayıb.</string>
+    <string name="item_loading">Yüklənir…</string>
+    <string name="item_transcode">Transkod</string>
+    <string name="item_direct">Birbaşa</string>
+    <string name="item_rating_open">Aç</string>
+    <string name="item_rt_audience">RT tamaşaçıları</string>
+    <string name="item_opening_in_jellyfin">%1$s Jellyfin-də açılır</string>
+    <string name="item_jump_title_failed">Başlığa keçmək alınmadı: %1$s</string>
+    <string name="item_jump_episode_failed">Epizoda keçmək alınmadı: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Jellyfin tətbiqində aç</string>
+    <string name="item_open_in_jellyfin">Jellyfin-də aç</string>
+    <string name="item_more_actions">Daha çox əməliyyat</string>
+    <string name="item_jellyfin_web">Jellyfin veb</string>
+    <string name="item_jellyfin_web_sub">Məhz bu başlığı brauzerdə açır</string>
+    <string name="item_open_in_jellyglance">JellyGlance-də aç</string>
+    <string name="item_open_in_jellyglance_sub">Bu başlıq veb paneldə</string>
+    <string name="item_play_on_another_device">Başqa cihazda oxut</string>
+    <string name="item_play_on_another_device_sub">Televizorda, brauzerdə və ya başqa telefonda başladın</string>
+    <string name="item_refresh_metadata">Metadatanı yenilə</string>
+    <string name="item_refresh_metadata_sub">Jellyfin-dən bu başlığı yenidən skan etməsini istəyin</string>
+    <string name="item_unlink_jellyfin">Jellyfin əlaqəsini kəs</string>
+    <string name="item_unlink_jellyfin_sub">Başlıqları birbaşa Jellyfin tətbiqində açmağı dayandır</string>
+    <string name="item_link_jellyfin">Jellyfin-i əlaqələndir</string>
+    <string name="item_link_jellyfin_sub">Düymə başlıqları birbaşa Jellyfin tətbiqində açır</string>
+    <string name="item_code_expired">Kodun vaxtı bitdi. Yenisini alın.</string>
+    <string name="item_link_jellyfin_explain">Jellyfin tətbiqinə keçid göndərmək olmur, amma Jellyfin ona hansı başlığı göstərəcəyini deyə bilər. Quick Connect ilə bir dəfə əlaqələndirin.</string>
+    <string name="item_jellyfin_address">Jellyfin ünvanı</string>
+    <string name="item_your_jellyfin_sign_in">Jellyfin girişiniz</string>
+    <string name="item_get_quick_connect_code">Quick Connect kodu al</string>
+    <string name="item_quick_connect_steps">Jellyfin tətbiqində: menyu → Ayarlar → Quick Connect, bu kodu daxil edin və icazə verin.</string>
+    <string name="item_waiting_for_approval">Təsdiq gözlənilir…</string>
+    <string name="item_jellyfin_address_unknown">Jellyfin ünvanı hələ məlum deyil</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Bunu etmək alınmadı</string>
+    <string name="item_marked_watched">Baxılmış kimi qeyd edildi</string>
+    <string name="item_marked_unwatched">Baxılmamış kimi qeyd edildi</string>
+    <string name="item_added_to_favourites">Sevimlilərə əlavə edildi</string>
+    <string name="item_metadata_refresh_started">Metadata yenilənməsi başladı</string>
+    <string name="item_unwatched">Baxılmayıb</string>
+    <string name="item_favourite">Sevimli</string>
+    <string name="item_cant_reach_jellyfin">Jellyfin-ə qoşulmaq alınmadı</string>
+    <string name="item_play_on">Burada oxut…</string>
+    <string name="item_link_for_play_on">Tətbiqin digər cihazlarınızda oxutmanı başlada bilməsi üçün Jellyfin-i bir dəfə əlaqələndirin (Quick Connect).</string>
+    <string name="item_no_devices">Hazır cihaz yoxdur. Jellyfin-i televizorda, brauzerdə və ya başqa telefonda açıb yenidən cəhd edin. (Jellyfin Roku uzaqdan idarə oluna bilmir.)</string>
+    <string name="item_playing_on">%1$s cihazında oxudulur</string>
+    <string name="item_device_refused">%1$s bunu qəbul etmədi: %2$s</string>
+    <string name="item_refresh_devices">Cihazları yenilə</string>
+    <string name="item_mark_watched">Baxılmış kimi qeyd et</string>
+    <string name="item_mark_unwatched">Baxılmamış kimi qeyd et</string>
+    <string name="item_play_season_on_another_device">Mövsümü başqa cihazda oxut</string>
+    <string name="item_missing_episodes">Çatışmayan epizodlar</string>
+    <string name="item_no_gaps_flagged">JellyGlance bu serialda boşluq aşkar etməyib.</string>
+    <string name="item_nothing_missing_season">Bu mövsümdə heç nə çatışmır.</string>
+    <string name="item_gap_have_of">%2$d epizoddan %1$d · çatışmır: %3$s</string>
+    <string name="item_gap_have">%1$d epizod · çatışmır: %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (nömrələmədəki boşluqlara görə; yayımlanan sayı üçün Sonarr-ı qoşun)</string>
+    <string name="item_asked_sonarr_search">Sonarr-dan axtarış istənildi</string>
+    <string name="item_search_in_sonarr">Sonarr-da axtar</string>
+    <string name="item_open_in_sonarr">Sonarr-da aç</string>
+    <string name="item_add_to_sonarr">Sonarr-a əlavə et</string>
+    <string name="item_back">Geri</string>
+    <string name="item_refreshing_metadata">Jellyfin metadatanı yeniləyir</string>
+    <string name="item_refresh_failed">Yeniləmə alınmadı</string>
+    <string name="item_web">Veb</string>
+    <string name="item_request">Sorğu</string>
+    <string name="item_not_requested">Seerr vasitəsilə sorğulanmayıb</string>
+    <string name="item_download">Yükləmə</string>
+    <string name="item_not_in_queue">Yükləmə növbəsində deyil</string>
+    <string name="item_release">Buraxılış</string>
+    <string name="item_no_upcoming_release">Arr təqvimində qarşıdan gələn buraxılış yoxdur</string>
+    <string name="item_missing">Çatışmır</string>
+    <string name="item_also_connected">Həmçinin qoşulub: %1$s</string>
+    <string name="item_status_approved">Təsdiqlənib</string>
+    <string name="item_status_requested">Sorğulanıb</string>
+    <string name="item_requested_and_approved">Sorğulandı və təsdiqləndi: %1$s</string>
+    <string name="item_requested_waiting">%1$s sorğulandı. Təsdiq gözlənilir.</string>
+    <string name="item_request_failed">Sorğu alınmadı</string>
+    <string name="item_type_series">Serial</string>
+    <string name="item_type_movie">Film</string>
+    <string name="item_runtime_minutes">%1$d dəq</string>
+    <string name="item_request_action">Sorğula</string>
+    <string name="item_trailer">Treyler</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Son %3$d gündə %2$d serial sorğusundan %1$d istifadə etmisiniz.</item>
+        <item quantity="other">Son %3$d gündə %2$d serial sorğusundan %1$d istifadə etmisiniz.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Son %3$d gündə %2$d film sorğusundan %1$d istifadə etmisiniz.</item>
+        <item quantity="other">Son %3$d gündə %2$d film sorğusundan %1$d istifadə etmisiniz.</item>
+    </plurals>
+    <string name="item_cast">Aktyorlar</string>
+    <string name="item_request_title">%1$s sorğula</string>
+    <string name="item_choose_seasons">Sorğulamaq üçün mövsümləri seçin.</string>
+    <string name="item_seasons_load_failed">Mövsüm siyahısını Seerr-dən yükləmək alınmadı.</string>
+    <string name="item_all_seasons">Bütün mövsümlər</string>
+    <string name="item_cancel">Ləğv et</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">%d mövsüm sorğula</item>
+        <item quantity="other">%d mövsüm sorğula</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s serial</item>
+        <item quantity="other">%1$s serial</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s epizod</item>
+        <item quantity="other">%1$s epizod</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s element</item>
+        <item quantity="other">%1$s element</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s başlıq</item>
+        <item quantity="other">%1$s başlıq</item>
+    </plurals>
+    <string name="library_time_watched">%1$s baxılıb</string>
+    <string name="library_last_played">son: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">%d boş kitabxananı gizlət</item>
+        <item quantity="other">%d boş kitabxananı gizlət</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Sinxronlaşdırılmamış %d kitabxananı göstər</item>
+        <item quantity="other">Sinxronlaşdırılmamış %d kitabxananı göstər</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance-də bunlar üçün saxlanmış başlıq yoxdur. Onlar Jellyfin-dən silinmiş və ya heç vaxt sinxronlaşdırılmamış ola bilər.</string>
+    <string name="library_last_reported">Jellyfin son dəfə bildirdi: %1$s</string>
+    <string name="library_sort_title">Başlıq</string>
+    <string name="library_sort_most_played">Ən çox oxudulan</string>
+    <string name="library_sort_watch_time">Baxış vaxtı</string>
+    <string name="library_sort_size">Ölçü</string>
+    <string name="library_search_in">%1$s içində axtar</string>
+    <string name="library_clear">Təmizlə</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d oxutma</item>
+        <item quantity="other">%d oxutma</item>
+    </plurals>
+    <string name="library_is_empty">Bu kitabxana boşdur</string>
+    <string name="library_no_matches">\"%1$s\" üçün uyğunluq yoxdur</string>
+    <string name="library_nothing_stored">Bu kitabxana üçün heç nə saxlanmayıb</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin son dəfə %2$s içində %1$s element bildirib, amma JellyGlance-də onun altında heç nə saxlanmayıb. Kitabxana hələ Jellyfin-də varsa, tam sinxronlaşdırma onu geri qaytarır; silinibsə, göstəriləcək heç nə yoxdur.</item>
+        <item quantity="other">Jellyfin son dəfə %2$s içində %1$s element bildirib, amma JellyGlance-də onun altında heç nə saxlanmayıb. Kitabxana hələ Jellyfin-də varsa, tam sinxronlaşdırma onu geri qaytarır; silinibsə, göstəriləcək heç nə yoxdur.</item>
+    </plurals>
+    <string name="library_starting">Başladılır…</string>
+    <string name="library_sync_started">Tam sinxronlaşdırma başladı. Bir neçə dəqiqə çəkə bilər; bitəndə yenidən yükləyin.</string>
+    <string name="library_sync_failed">Sinxronlaşdırmanı başlatmaq alınmadı: %1$s</string>
+    <string name="library_run_full_sync">Tam sinxronlaşdır</string>
+    <string name="library_reload">Yenidən yüklə</string>
+
+    <string name="browse_widgets">Vidjetlər</string>
+    <string name="browse_all_widgets">Bütün vidjetlər</string>
+    <string name="browse_pinned">Bərkidilmiş</string>
+    <string name="browse_search_widgets">Vidjet axtar</string>
+    <string name="browse_remove_from_dashboard">Paneldən sil</string>
+    <string name="browse_add_to_dashboard">Panelə əlavə et</string>
+    <string name="browse_custom_route">Fərdi marşrut</string>
+    <string name="browse_custom_route_hint">İstənilən JellyGlance vidjet marşrutunu açın, məsələn /api/widgets/health.</string>
+    <string name="browse_open">Aç</string>
+    <string name="browse_pinned_hint">Bərkidilmiş vidjetlər Ana səhifənin aşağısında görünür. Onları burada sıralayın; daha çoxunu Bütün vidjetlər bölməsindən bərkidin.</string>
+    <string name="browse_move_up">Yuxarı köçür</string>
+    <string name="browse_move_down">Aşağı köçür</string>
+
+    <string name="detail_show_fields">Sahələri göstər</string>
+    <string name="detail_show_raw_json">Xam JSON-u göstər</string>
+    <string name="detail_refresh">Yenilə</string>
+    <string name="detail_loading">Yüklənir</string>
+    <string name="detail_updated">Yeniləndi: %1$s</string>
+    <string name="detail_manage_streams">Yayımları idarə et</string>
+    <string name="detail_raw_json">Xam JSON</string>
+    <string name="detail_fields_header">Sahələr · kartda göstərmək üçün sancağa toxunun</string>
+    <string name="detail_unpin">Bərkidilməni ləğv et</string>
+    <string name="detail_pin">Bərkit</string>
+    <string name="detail_pin_count">Sayı bərkit</string>
+    <string name="detail_empty">Boş</string>
+
+    <string name="upcoming_title">Qarşıdan gələn buraxılışlar</string>
+    <string name="upcoming_tab_coming_up">Tezliklə %1$d</string>
+    <string name="upcoming_tab_missing">Çatışmır %1$d</string>
+    <string name="upcoming_partial_note">Yalnız təqvim vidjetinə daxil olan bir neçə buraxılış göstərilir. Tam giriş açarı bütün təqvimi göstərir.</string>
+    <string name="upcoming_nothing_scheduled">Heç nə planlaşdırılmayıb</string>
+    <string name="upcoming_nothing_missing">Heç nə çatışmır</string>
+    <string name="upcoming_add_to_calendar">Təqvimə əlavə et</string>
+    <string name="upcoming_event_source">%1$s mənbəyindən, JellyGlance vasitəsilə</string>
+    <string name="upcoming_no_calendar_app">Təqvim tətbiqi tapılmadı</string>
+
+    <string name="issues_title">Diqqət tələb edir</string>
+    <string name="issues_test_sent">Test göndərişi göndərildi. Webhook yenidən işləyir.</string>
+    <string name="issues_still_failing">Hələ də uğursuzdur. Aşağıdakı xətaya baxın.</string>
+    <string name="issues_test_failed">Test göndərişini göndərmək alınmadı</string>
+    <string name="issues_dismissed_msg">Bağlandı. Yenidən baş verərsə, geri qayıdacaq.</string>
+    <string name="issues_undo">Geri al</string>
+    <string name="issues_all_clear">Hər şey qaydasındadır</string>
+    <string name="issues_nothing">Heç nə diqqət tələb etmir.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d bağlanıb.</item>
+        <item quantity="other">%d bağlanıb.</item>
+    </plurals>
+    <string name="issues_resumed">Davam etdirildi</string>
+    <string name="issues_paused">Dayandırılıb</string>
+    <string name="issues_failed">Uğursuz</string>
+    <string name="issues_need_full_key">Xəta təfərrüatları və test göndərişləri tam girişli API açarı tələb edir.</string>
+    <string name="issues_hide_dismissed">Bağlananları gizlət</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">%d bağlananı göstər</item>
+        <item quantity="other">%d bağlananı göstər</item>
+    </plurals>
+    <string name="issues_restore">Bərpa et</string>
+    <string name="issues_last_seen">son: %1$s</string>
+    <string name="issues_recent_failures">Son uğursuzluqlar</string>
+    <string name="issues_send_test">Test göndər</string>
+    <string name="issues_resume">Davam et</string>
+    <string name="issues_pause">Dayandır</string>
+    <string name="issues_dismiss">Bağla</string>
+
+    <string name="library_tdarr_title">Aktiv transkodlar</string>
+    <string name="library_tdarr_online">Onlayn</string>
+    <string name="library_tdarr_offline">Oflayn</string>
+    <string name="library_tdarr_active">Aktiv</string>
+    <string name="library_tdarr_queue">Növbə</string>
+    <string name="library_tdarr_processed">Emal edilib</string>
+    <string name="library_tdarr_saved">Qənaət</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d xətalı</item>
+        <item quantity="other">%d xətalı</item>
+    </plurals>
+    <string name="library_tdarr_node">Node %1$s</string>
+    <string name="library_tdarr_node_resumed">Node davam etdirildi</string>
+    <string name="library_tdarr_node_paused">Node dayandırıldı</string>
+    <string name="library_tdarr_tab_active">Aktiv %1$d</string>
+    <string name="library_tdarr_tab_queued">Növbədə %1$d</string>
+    <string name="library_tdarr_tab_history">Tarixçə</string>
+    <string name="library_tdarr_nothing">Hazırda heç nə transkod edilmir</string>
+    <string name="library_tdarr_job_saved">%1$s qənaət (%2$d%%)</string>
+    <string name="library_tdarr_skip">Keç</string>
+    <string name="library_tdarr_skip_title">Bu tapşırıq keçilsin?</string>
+    <string name="library_tdarr_will_cancel">Tdarr \"%1$s\" tapşırığını ləğv edəcək.</string>
+    <string name="library_tdarr_will_skip">Tdarr \"%1$s\" tapşırığını keçəcək.</string>
+    <string name="library_tdarr_skipped">Keçildi</string>
+    <string name="library_nothing_watched">Hələ heç nəyə baxılmayıb</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The saved-servers switcher (Settings > Connection). -->
+<resources>
+    <string name="servers_row">Servers</string>
+    <string name="servers_row_summary_one">Only this server. Add another to switch between them</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d saved server</item>
+        <item quantity="other">%d saved servers</item>
+    </plurals>
+    <string name="servers_title">Servers</string>
+    <string name="servers_current">In use now</string>
+    <string name="servers_signed_in_as">Signed in as %1$s</string>
+    <string name="servers_api_key">Connected with an API key</string>
+    <string name="servers_add">Add another server</string>
+    <string name="servers_close">Close</string>
+    <string name="servers_cancel">Cancel</string>
+    <string name="servers_switch">Switch</string>
+    <string name="servers_switch_title">Switch to %1$s?</string>
+    <string name="servers_switch_text">Your dashboard, widgets and alerts will show this server. Its own sign-in comes with it; if that has ended, you\'ll be asked to sign in again.</string>
+    <string name="servers_remove">Remove</string>
+    <string name="servers_remove_named">Remove %1$s</string>
+    <string name="servers_remove_title">Remove %1$s?</string>
+    <string name="servers_remove_text">Its saved sign-in is deleted from this phone. You can add it again any time.</string>
+</resources>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Malam ini</string>
+    <string name="widget_tonight_description">Yang tayang hari ini dan yang ditambahkan sejak tengah malam</string>
+    <string name="widget_tonight_title">Malam ini</string>
+    <string name="widget_tonight_airing">Tayang hari ini</string>
+    <string name="widget_tonight_added">Ditambahkan hari ini</string>
+    <string name="widget_tonight_waiting">Belum diunduh</string>
+    <string name="widget_tonight_empty">Tidak ada yang baru malam ini</string>
+    <string name="widget_tonight_empty_sub">Tidak ada yang tayang hari ini dan belum ada yang ditambahkan</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="other">%d siap</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 siap</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Server tak terjangkau sejak %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalender</string>
+    <string name="stats_tab_compare">Minggu ini</string>
+    <string name="stats_tab_gaps">Episode hilang</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Bulan sebelumnya</string>
+    <string name="calendar_next_month">Bulan berikutnya</string>
+    <plurals name="calendar_active_days">
+        <item quantity="other">%d hari dengan pemutaran</item>
+    </plurals>
+    <string name="calendar_no_plays">Tidak ada yang diputar hari ini.</string>
+    <string name="calendar_too_far">Hari itu terlalu lama untuk mencantumkan setiap pemutaran. Total di atas tetap dihitung.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Tujuh hari terakhir, termasuk hari ini, dibandingkan tujuh hari sebelumnya.</string>
+    <string name="compare_last_week">Minggu lalu: %1$s</string>
+    <string name="compare_new">Baru</string>
+    <string name="compare_this_week">Minggu ini</string>
+    <string name="compare_top_viewers">Penonton teratas</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Memeriksa setiap musim…</string>
+    <string name="gaps_none">Tidak ada episode yang hilang. Setiap musim lengkap.</string>
+    <plurals name="gaps_summary">
+        <item quantity="other">%1$d serial kehilangan %2$d episode</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Dibandingkan dengan %1$s. Cari memintanya mencari episode yang hilang.</string>
+    <string name="gaps_sonarr_off">Sonarr tidak terhubung, jadi celah ditentukan dari penomoran episode.</string>
+    <plurals name="gaps_missing">
+        <item quantity="other">%d episode hilang</item>
+    </plurals>
+    <string name="gaps_season">Musim %1$d</string>
+    <string name="gaps_have_of">%1$d dari %2$d</string>
+    <string name="gaps_search">Cari yang hilang</string>
+    <string name="gaps_searching">Meminta Sonarr…</string>
+    <string name="gaps_search_started">Sonarr sedang mencari</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Edit Tindakan cepat</string>
+    <string name="quick_edit_title">Tindakan cepat</string>
+    <string name="quick_empty">Belum ada tindakan dipilih. Ketuk pensil untuk menambahkan.</string>
+    <string name="quick_scan_libraries">Pindai pustaka</string>
+    <string name="quick_scan_started">Pemindaian pustaka dimulai</string>
+    <string name="quick_open_streams">Buka streaming</string>
+    <string name="quick_pinned_jobs">Tugas Jellyfin yang disematkan</string>
+    <string name="quick_pin_hint">Sematkan tugas apa pun dari Admin &gt; Tugas terjadwal Jellyfin untuk menambahkannya di sini.</string>
+    <string name="quick_save">Simpan</string>
+    <string name="quick_pin_job">Sematkan %1$s ke Tindakan cepat</string>
+    <string name="quick_unpin_job">Lepas %1$s dari Tindakan cepat</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Pencarian tersimpan</string>
+    <string name="search_recent">Terbaru</string>
+    <string name="search_clear_recent">Hapus</string>
+    <string name="search_forget">Hapus %1$s dari pencarian terbaru</string>
+    <string name="search_unsave">Hapus %1$s dari pencarian tersimpan</string>
+    <string name="search_save_this">Simpan pencarian ini</string>
+    <string name="search_unsave_this">Hapus dari pencarian tersimpan</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Mode hanya baca</string>
+    <string name="readonly_title">Mode hanya baca</string>
+    <string name="readonly_desc">Lihat tapi jangan sentuh: menyembunyikan tindakan setujui, hentikan, pesan, dan admin, serta menolaknya jika dicoba. Mematikannya meminta kunci layar, jika ponsel memilikinya.</string>
+    <string name="readonly_on">Hanya baca</string>
+    <string name="readonly_unlock_title">Matikan mode hanya baca</string>
+    <string name="readonly_unlock_sub">Konfirmasi bahwa ini Anda</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Bagikan diagnostik</string>
+    <string name="diagnostics_building">Menguji koneksi…</string>
+</resources>

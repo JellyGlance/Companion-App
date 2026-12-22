@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovak -->
+<resources>
+    <string name="setupshare_row">Nastaviť ďalší telefón</string>
+    <string name="setupshare_row_desc">Zobraziť QR kód s týmto serverom a vašimi predvoľbami</string>
+    <string name="setupshare_title">Nastaviť ďalší telefón</string>
+    <string name="setupshare_scan">Naskenujte ho fotoaparátom druhého telefónu. Otvorí JellyGlance s týmto serverom a vašimi predvoľbami; prihlásiť sa tam musíte sami.</string>
+    <string name="setupshare_no_secrets">Váš API kľúč ani prihlásenie nikdy nie sú súčasťou kódu.</string>
+    <string name="setupshare_qr_desc">QR kód na nastavenie ďalšieho telefónu</string>
+    <string name="setupshare_prefilled">Server a predvoľby z vášho druhého telefónu. Použijú sa, keď budete pokračovať.</string>
+    <string name="setupshare_apply_title">Použiť nastavenia z iného telefónu?</string>
+    <string name="setupshare_apply_text">Zmenia sa len vaše predvoľby. Server a prihlásenie zostanú bez zmeny.</string>
+    <string name="setupshare_nothing">Vaše predvoľby sa už zhodujú s druhým telefónom.</string>
+    <string name="setupshare_apply">Použiť</string>
+    <string name="backup_header">Záloha nastavení</string>
+    <string name="backup_save">Zálohovať nastavenia</string>
+    <string name="backup_save_desc">Uložiť predvoľby a adresu servera do súboru. Bez kľúčov a prihlásenia.</string>
+    <string name="backup_restore">Obnoviť nastavenia</string>
+    <string name="backup_restore_desc">Načítať predvoľby zo súboru zálohy</string>
+    <string name="backup_saved">Nastavenia uložené</string>
+    <string name="backup_save_failed">Zálohu sa nepodarilo uložiť</string>
+    <string name="backup_bad_file">Toto nie je záloha nastavení JellyGlance alebo je z novšej verzie.</string>
+    <string name="backup_restore_title">Obnoviť nastavenia?</string>
+    <string name="backup_will_change">Zmení sa:</string>
+    <string name="backup_restored">Nastavenia obnovené</string>
+    <string name="backup_restore_action">Obnoviť</string>
+    <string name="backup_switch_title">Prepnúť aj server?</string>
+    <string name="backup_switch_text">Záloha je pre %1$s, no tento telefón používa %2$s. Prepnutie znamená nové prihlásenie.</string>
+    <string name="backup_switch_yes">Prepnúť server</string>
+    <string name="backup_switch_no">Ponechať tento server</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Motív a farby</string>
+    <string name="backup_item_widgets">Vzhľad miniaplikácií</string>
+    <string name="backup_item_dashboard">Karty nástenky</string>
+    <string name="backup_item_home">Rozloženie domovskej obrazovky</string>
+    <string name="backup_item_alerts">Upozornenia</string>
+    <string name="backup_item_quiet">Tiché hodiny</string>
+    <string name="backup_item_digest">Prehľad a týždenný súhrn</string>
+</resources>

@@ -1,0 +1,32 @@
+JellyGlance Companion ni programu rasmi ya Android ya JellyGlance, dashibodi ya seva za media za Jellyfin. Ona nani anatazama nini, shughulikia maombi, fuatilia afya ya seva yako na upate arifa, kutoka kwenye simu au skrini ya mwanzo.
+
+<b>Mitiririko</b>
+• Kila mtiririko pamoja na bango, mtazamaji, kifaa na maendeleo
+• Sitisha, ruka, tuma ujumbe kwenye skrini au simamisha mtiririko
+• Gusa mtazamaji kuona wasifu wake: anachotazama, vifaa vyake na vipendwa
+
+<b>Maombi</b>
+• Gundua na utafute, omba filamu na misimu
+• Idhinisha au kataa kutoka kwenye programu, arifa au wijeti ya skrini ya mwanzo, moja moja au yote kwa pamoja
+
+<b>Shughuli na takwimu</b>
+• Historia ya uchezaji, muhtasari, ramani ya ladha, afya ya maktaba na zaidi
+• Kalenda ya shughuli, wiki hii dhidi ya wiki iliyopita, na vipindi vinavyokosekana katika mfululizo wako
+
+<b>Arifa</b>
+• Matatizo ya seva, mitiririko mipya, maombi mapya, ubadilishaji wa msimbo, nafasi ndogo ya diski, vipindi vipya vya vipindi unavyofuatilia
+• Muhtasari wa kila siku na wa kila wiki, saa za utulivu na arifa za papo hapo ndani ya sekunde
+• Historia ya arifa zote zilizoingia
+
+<b>Wijeti</b>
+• Kwa muhtasari, Kinachochezwa sasa, Maombi yanayosubiri, Afya ya seva, Mzigo wa seva, Vilivyoongezwa hivi karibuni, Vijavyo, Vipakuliwa, Usiku huu na Hifadhi
+• Mitindo ya giza, mwanga au Material You
+
+<b>Imetengenezwa kwa wasimamizi na familia</b>
+• Zana za msimamizi: kazi, vipakuliwa, webhooks, miunganisho, nakala rudufu, mialiko, kazi zilizoratibiwa za Jellyfin na zaidi
+• Seva kadhaa zenye kibadilishaji cha haraka, na msimbo wa QR wa kusanidi simu nyingine
+• Hali ya kusoma tu unapompa mtu mwingine simu, na kufuli ya programu
+• Huendelea kuonyesha data ya mwisho wakati seva haipatikani
+• Katika lugha 54, pamoja na mandhari zote 55 za JellyGlance au mandhari yako ya wavuti
+
+JellyGlance Companion inahitaji seva ya JellyGlance. Ni chanzo huria chini ya leseni ya MIT.

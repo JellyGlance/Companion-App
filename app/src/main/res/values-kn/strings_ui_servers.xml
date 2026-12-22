@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kannada -->
+<resources>
+    <string name="servers_row">ಸರ್ವರ್‌ಗಳು</string>
+    <string name="servers_row_summary_one">ಈ ಸರ್ವರ್ ಮಾತ್ರ. ಬದಲಾಯಿಸಲು ಇನ್ನೊಂದನ್ನು ಸೇರಿಸಿ</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d ಉಳಿಸಿದ ಸರ್ವರ್</item>
+        <item quantity="other">%d ಉಳಿಸಿದ ಸರ್ವರ್‌ಗಳು</item>
+    </plurals>
+    <string name="servers_title">ಸರ್ವರ್‌ಗಳು</string>
+    <string name="servers_current">ಈಗ ಬಳಕೆಯಲ್ಲಿದೆ</string>
+    <string name="servers_signed_in_as">%1$s ಆಗಿ ಸೈನ್ ಇನ್ ಆಗಿದೆ</string>
+    <string name="servers_api_key">API ಕೀ ಮೂಲಕ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ</string>
+    <string name="servers_add">ಇನ್ನೊಂದು ಸರ್ವರ್ ಸೇರಿಸಿ</string>
+    <string name="servers_close">ಮುಚ್ಚಿ</string>
+    <string name="servers_cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="servers_switch">ಬದಲಾಯಿಸಿ</string>
+    <string name="servers_switch_title">%1$s ಗೆ ಬದಲಾಯಿಸುವುದೇ?</string>
+    <string name="servers_switch_text">ನಿಮ್ಮ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್, ವಿಜೆಟ್‌ಗಳು ಮತ್ತು ಎಚ್ಚರಿಕೆಗಳು ಈ ಸರ್ವರ್ ತೋರಿಸುತ್ತವೆ. ಅದರ ಸ್ವಂತ ಸೈನ್ ಇನ್ ಜೊತೆಗೆ ಬರುತ್ತದೆ; ಅದು ಮುಗಿದಿದ್ದರೆ, ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಲು ಕೇಳಲಾಗುತ್ತದೆ.</string>
+    <string name="servers_remove">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="servers_remove_named">%1$s ತೆಗೆದುಹಾಕಿ</string>
+    <string name="servers_remove_title">%1$s ತೆಗೆದುಹಾಕುವುದೇ?</string>
+    <string name="servers_remove_text">ಅದರ ಉಳಿಸಿದ ಸೈನ್ ಇನ್ ಈ ಫೋನ್‌ನಿಂದ ಅಳಿಸಲಾಗುತ್ತದೆ. ಯಾವಾಗ ಬೇಕಾದರೂ ಮತ್ತೆ ಸೇರಿಸಬಹುದು.</string>
+</resources>

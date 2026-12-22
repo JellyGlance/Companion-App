@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="requests_back">رجوع</string>
+    <string name="requests_clear">مسح</string>
+    <string name="requests_cancel">إلغاء</string>
+    <string name="requests_close">إغلاق</string>
+    <string name="requests_done">تم</string>
+    <string name="requests_all">الكل</string>
+    <string name="requests_kind_series">مسلسل</string>
+    <string name="requests_kind_movie">فيلم</string>
+    <string name="requests_request">طلب</string>
+    <string name="requests_someone">شخص ما</string>
+    <string name="requests_error">خطأ</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">طلبه %1$s</string>
+    <string name="requests_runtime_min">%1$d د</string>
+    <string name="requests_open_in_library">فتح في المكتبة</string>
+    <string name="requests_request_number">الطلب #%1$s</string>
+    <string name="requests_request_number_lower">الطلب #%1$s</string>
+    <string name="requests_something_wrong">حدث خطأ ما</string>
+    <string name="requests_action_failed">فشل</string>
+
+    <string name="requests_status_pending">قيد الانتظار</string>
+    <string name="requests_status_approved">تمت الموافقة</string>
+    <string name="requests_status_failed">فشل</string>
+    <string name="requests_status_declined">مرفوض</string>
+    <string name="requests_status_in_progress">قيد التنفيذ</string>
+    <string name="requests_status_processing">قيد المعالجة</string>
+    <string name="requests_status_partial">جزئي</string>
+    <string name="requests_status_requested">مطلوب</string>
+
+    <string name="discover_badge_in_library">في المكتبة</string>
+    <string name="discover_badge_partly_in_library">في المكتبة جزئيًا</string>
+
+    <string name="requests_approved_title">تمت الموافقة على %1$s</string>
+    <string name="requests_declined_title">تم رفض %1$s</string>
+    <string name="requests_retrying_title">إعادة محاولة %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="zero">تمت الموافقة على %d</item>
+        <item quantity="one">تمت الموافقة على %d</item>
+        <item quantity="two">تمت الموافقة على %d</item>
+        <item quantity="few">تمت الموافقة على %d</item>
+        <item quantity="many">تمت الموافقة على %d</item>
+        <item quantity="other">تمت الموافقة على %d</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="zero">تم رفض %d</item>
+        <item quantity="one">تم رفض %d</item>
+        <item quantity="two">تم رفض %d</item>
+        <item quantity="few">تم رفض %d</item>
+        <item quantity="many">تم رفض %d</item>
+        <item quantity="other">تم رفض %d</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="zero">تمت إعادة محاولة %d</item>
+        <item quantity="one">تمت إعادة محاولة %d</item>
+        <item quantity="two">تمت إعادة محاولة %d</item>
+        <item quantity="few">تمت إعادة محاولة %d</item>
+        <item quantity="many">تمت إعادة محاولة %d</item>
+        <item quantity="other">تمت إعادة محاولة %d</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">تمت الموافقة على %1$d، وفشل %2$d</string>
+    <string name="requests_bulk_declined_partial">تم رفض %1$d، وفشل %2$d</string>
+    <string name="requests_bulk_retried_partial">تمت إعادة محاولة %1$d، وفشل %2$d</string>
+
+    <string name="requests_tab_discover">استكشاف</string>
+    <string name="requests_total">الإجمالي</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="zero">لا يرسل JellyGlance عناوين الطلبات إلى مفاتيح API، لذا تظهر أدناه أحدث الطلبات (%d) حسب الرقم. افتح صفحة الويب للقائمة الكاملة.</item>
+        <item quantity="one">لا يرسل JellyGlance عناوين الطلبات إلى مفاتيح API، لذا يظهر أدناه أحدث طلب (%d) حسب الرقم. افتح صفحة الويب للقائمة الكاملة.</item>
+        <item quantity="two">لا يرسل JellyGlance عناوين الطلبات إلى مفاتيح API، لذا يظهر أدناه أحدث طلبين (%d) حسب الرقم. افتح صفحة الويب للقائمة الكاملة.</item>
+        <item quantity="few">لا يرسل JellyGlance عناوين الطلبات إلى مفاتيح API، لذا تظهر أدناه أحدث %d طلبات حسب الرقم. افتح صفحة الويب للقائمة الكاملة.</item>
+        <item quantity="many">لا يرسل JellyGlance عناوين الطلبات إلى مفاتيح API، لذا تظهر أدناه أحدث %d طلبًا حسب الرقم. افتح صفحة الويب للقائمة الكاملة.</item>
+        <item quantity="other">لا يرسل JellyGlance عناوين الطلبات إلى مفاتيح API، لذا تظهر أدناه أحدث %d طلب حسب الرقم. افتح صفحة الويب للقائمة الكاملة.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">فتح الطلبات في JellyGlance</string>
+    <string name="requests_latest">أحدث الطلبات</string>
+    <string name="requests_none">لا توجد طلبات</string>
+    <string name="requests_none_pending">لا توجد طلبات قيد الانتظار</string>
+    <string name="requests_none_approved">لا توجد طلبات موافق عليها</string>
+    <string name="requests_none_available">لا توجد طلبات متاحة</string>
+    <string name="requests_none_failed">لا توجد طلبات فاشلة</string>
+    <string name="requests_none_declined">لا توجد طلبات مرفوضة</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="zero">تم تحديد %d</item>
+        <item quantity="one">تم تحديد %d</item>
+        <item quantity="two">تم تحديد %d</item>
+        <item quantity="few">تم تحديد %d</item>
+        <item quantity="many">تم تحديد %d</item>
+        <item quantity="other">تم تحديد %d</item>
+    </plurals>
+    <string name="requests_select_all_count">الكل (%1$d)</string>
+    <string name="requests_approve_count">موافقة (%1$d)</string>
+    <string name="requests_retry_count">إعادة المحاولة (%1$d)</string>
+    <string name="requests_only_pending_hint">يمكن الموافقة على الطلبات قيد الانتظار أو رفضها فقط، ولا يمكن إعادة محاولة إلا الطلبات الفاشلة.</string>
+    <string name="requests_pending_approval">بانتظار الموافقة</string>
+    <string name="requests_needs_attention">يحتاج إلى انتباه</string>
+    <string name="requests_synced">تمت المزامنة %1$s</string>
+    <string name="requests_read_only">اتصال للقراءة فقط</string>
+    <string name="requests_approve_all_count">الموافقة على الكل (%1$d)</string>
+    <string name="requests_cancel_select">إلغاء التحديد</string>
+    <string name="requests_select">تحديد</string>
+    <string name="requests_rules">القواعد</string>
+    <string name="requests_issues">المشكلات</string>
+    <string name="requests_search_hint">ابحث عن عناوين أو أشخاص</string>
+    <string name="requests_everyone">الجميع</string>
+    <string name="requests_type_tv">تلفزيون</string>
+    <string name="requests_sort_newest">الأحدث</string>
+    <string name="requests_sort_oldest">الأقدم</string>
+    <string name="requests_sort_title">العنوان</string>
+    <string name="requests_sort_requester">مقدّم الطلب</string>
+    <string name="requests_sort_status">الحالة</string>
+    <string name="requests_none_yet">لا توجد طلبات بعد</string>
+    <string name="requests_no_matches">لا شيء يطابق عوامل التصفية هذه</string>
+    <string name="requests_select_for_details">اختر طلبًا لعرض تفاصيله.</string>
+    <string name="requests_confirm_approve_one">الموافقة على %1$s؟</string>
+    <string name="requests_confirm_decline_one">رفض %1$s؟</string>
+    <string name="requests_confirm_retry_one">إعادة محاولة %1$s؟</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="zero">الموافقة على %d طلب؟</item>
+        <item quantity="one">الموافقة على طلب واحد (%d)؟</item>
+        <item quantity="two">الموافقة على طلبين (%d)؟</item>
+        <item quantity="few">الموافقة على %d طلبات؟</item>
+        <item quantity="many">الموافقة على %d طلبًا؟</item>
+        <item quantity="other">الموافقة على %d طلب؟</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="zero">رفض %d طلب؟</item>
+        <item quantity="one">رفض طلب واحد (%d)؟</item>
+        <item quantity="two">رفض طلبين (%d)؟</item>
+        <item quantity="few">رفض %d طلبات؟</item>
+        <item quantity="many">رفض %d طلبًا؟</item>
+        <item quantity="other">رفض %d طلب؟</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="zero">إعادة محاولة %d طلب؟</item>
+        <item quantity="one">إعادة محاولة طلب واحد (%d)؟</item>
+        <item quantity="two">إعادة محاولة طلبين (%d)؟</item>
+        <item quantity="few">إعادة محاولة %d طلبات؟</item>
+        <item quantity="many">إعادة محاولة %d طلبًا؟</item>
+        <item quantity="other">إعادة محاولة %d طلب؟</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="zero">…و%d غيرها</item>
+        <item quantity="one">…و%d آخر</item>
+        <item quantity="two">…و%d آخران</item>
+        <item quantity="few">…و%d أخرى</item>
+        <item quantity="many">…و%d أخرى</item>
+        <item quantity="other">…و%d أخرى</item>
+    </plurals>
+    <string name="requests_decline_note">تُزال الطلبات المرفوضة من قائمة الانتظار في Seerr.</string>
+    <string name="requests_progress">التقدّم</string>
+    <string name="requests_in_jellyfin">في Jellyfin: %1$s</string>
+    <string name="requests_edit">تعديل</string>
+    <string name="requests_open_in">فتح في %1$s</string>
+    <string name="requests_choose">اختر…</string>
+
+    <string name="requests_edit_title">تعديل الطلب</string>
+    <string name="requests_service_server">خادم %1$s</string>
+    <string name="requests_server">الخادم</string>
+    <string name="requests_option_default">%1$s (افتراضي)</string>
+    <string name="requests_quality_profile">ملف الجودة</string>
+    <string name="requests_root_folder">المجلد الجذر</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s متاحة</string>
+    <string name="requests_language_profile">ملف اللغة</string>
+    <string name="requests_tags">الوسوم</string>
+    <string name="requests_updated_in">تم تحديث الطلب في %1$s</string>
+    <string name="requests_saving">جارٍ الحفظ…</string>
+
+    <string name="requests_rules_title">قواعد الطلبات</string>
+    <string name="requests_saved">تم الحفظ</string>
+    <string name="requests_rule_limit">تحديد الطلبات</string>
+    <string name="requests_rule_limit_about">حدّد عدد الأفلام والمسلسلات التي يمكن لكل شخص طلبها.</string>
+    <string name="requests_rule_series">المسلسلات</string>
+    <string name="requests_rule_exempt">المشرفون مستثنون</string>
+    <string name="requests_rule_exempt_about">يمكن للمالكين والمشرفين الطلب دائمًا.</string>
+    <string name="requests_rule_auto_all">الموافقة التلقائية على كل شيء</string>
+    <string name="requests_rule_auto_all_about">تتخطى الطلبات الجديدة قائمة انتظار الموافقة.</string>
+    <string name="requests_rule_as_seerr">الطلب باسم مستخدم Seerr</string>
+    <string name="requests_rule_as_seerr_about">إرسال الطلبات بحساب Seerr الخاص بكل شخص عند وجوده.</string>
+    <string name="requests_usage_period">الاستخدام في هذه الفترة</string>
+    <string name="requests_usage_line">%1$d/%2$d أفلام · %3$d/%4$d مسلسلات</string>
+    <string name="requests_per_person">لكل شخص</string>
+    <string name="requests_person_usage">%1$d أفلام، %2$d مسلسلات في هذه الفترة</string>
+    <string name="requests_person_none">لم يُطلب شيء في هذه الفترة</string>
+    <string name="requests_limit_label">الحد: %1$s</string>
+    <string name="requests_auto_approve_label">الموافقة التلقائية: %1$s</string>
+    <string name="requests_mode_default">افتراضي</string>
+    <string name="requests_mode_custom">مخصص</string>
+    <string name="requests_mode_unlimited">بلا حد</string>
+    <string name="requests_mode_always">دائمًا</string>
+    <string name="requests_mode_never">أبدًا</string>
+    <string name="requests_suffix_movies">أفلام</string>
+    <string name="requests_suffix_series">مسلسلات</string>
+    <string name="requests_suffix_per">كل</string>
+    <string name="requests_suffix_days">أيام</string>
+    <string name="requests_smart_routing_note">يبقى التوجيه الذكي كما هو؛ غيّره في JellyGlance على الويب.</string>
+
+    <string name="requests_load_failed">تعذّر تحميل الطلبات</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="zero">الموافقة على الكل (%d)؟</item>
+        <item quantity="one">الموافقة على الكل (%d)؟</item>
+        <item quantity="two">الموافقة على الكل (%d)؟</item>
+        <item quantity="few">الموافقة على الكل (%d)؟</item>
+        <item quantity="many">الموافقة على الكل (%d)؟</item>
+        <item quantity="other">الموافقة على الكل (%d)؟</item>
+    </plurals>
+    <string name="requests_nothing_waiting">لا يوجد شيء بالانتظار.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="zero">تمت الموافقة على %d طلب.</item>
+        <item quantity="one">تمت الموافقة على طلب واحد (%d).</item>
+        <item quantity="two">تمت الموافقة على طلبين (%d).</item>
+        <item quantity="few">تمت الموافقة على %d طلبات.</item>
+        <item quantity="many">تمت الموافقة على %d طلبًا.</item>
+        <item quantity="other">تمت الموافقة على %d طلب.</item>
+    </plurals>
+    <string name="requests_approved_partial">تمت الموافقة على %1$d، وفشل %2$d.</string>
+    <string name="requests_approve_failed">تعذّرت الموافقة: %1$s</string>
+    <string name="requests_approve_all">الموافقة على الكل</string>
+
+    <string name="share_sign_in">سجّل الدخول إلى JellyGlance لطلب العناوين.</string>
+    <string name="share_shared_title">عنوان تمت مشاركته</string>
+    <string name="share_year">السنة %1$s</string>
+    <string name="share_edit_hint">عدّل وابحث إذا لم يكن هذا صحيحًا</string>
+    <string name="share_looking_up">جارٍ البحث…</string>
+    <string name="share_nothing_found">لم يتم العثور على شيء. جرّب عنوانًا أقصر.</string>
+
+    <string name="discover_search_hint">ابحث عن أفلام ومسلسلات</string>
+    <string name="discover_nothing_found">لم يتم العثور على شيء لـ \"%1$s\"</string>
+    <string name="discover_see_all">عرض الكل</string>
+
+    <string name="search_failed">فشل البحث</string>
+    <string name="search_hint">ابحث عن عناوين وأشخاص وإعدادات</string>
+    <string name="search_intro">ابحث عن فيلم أو مسلسل (في مكتبتك أو لطلبه)، أو شخص، أو أي شاشة أو إعداد في التطبيق.</string>
+    <string name="search_in_app">في التطبيق</string>
+    <string name="search_people">الأشخاص</string>
+    <plurals name="search_plays">
+        <item quantity="zero">%d تشغيل</item>
+        <item quantity="one">%d تشغيل</item>
+        <item quantity="two">%d تشغيلان</item>
+        <item quantity="few">%d تشغيلات</item>
+        <item quantity="many">%d تشغيلًا</item>
+        <item quantity="other">%d تشغيل</item>
+    </plurals>
+    <string name="search_searching">جارٍ البحث…</string>
+    <string name="search_in_library">في مكتبتك</string>
+    <string name="search_titles_failed">تعذّر البحث عن العناوين: %1$s</string>
+    <string name="search_nothing_found">لم يتم العثور على شيء لـ “%1$s”.</string>
+
+    <string name="search_place_statistics_about">مرات التشغيل، الملخص، خريطة الذوق، الأجهزة</string>
+    <string name="search_place_timeline_about">كل ما حدث، حسب اليوم</string>
+    <string name="search_place_transcodes">تحويلات الترميز</string>
+    <string name="search_place_transcodes_about">ما الذي يُحوَّل ترميزه ولماذا</string>
+    <string name="search_place_recent_about">الجديد في المكتبة</string>
+    <string name="search_place_libraries_about">جميع مكتبات Jellyfin</string>
+    <string name="search_place_users_about">الأشخاص ومرات التشغيل ووقت المشاهدة</string>
+    <string name="search_place_upcoming">الإصدارات القادمة</string>
+    <string name="search_place_upcoming_about">تقويم Sonarr / Radarr والمفقود</string>
+    <string name="search_place_issues_about">مشكلات الخادم التي تحتاج إلى انتباه</string>
+    <string name="search_place_rules_about">الحدود والموافقة التلقائية</string>
+    <string name="search_place_repair">مركز الإصلاح</string>
+    <string name="search_place_repair_about">صور مفقودة، مسلسلات فارغة، مهام فاشلة</string>
+    <string name="search_place_reported">المشكلات المُبلَّغ عنها</string>
+    <string name="search_place_reported_about">مشكلات Seerr التي يجب حلها</string>
+    <string name="search_place_tasks">مهام الخادم</string>
+    <string name="search_place_tasks_about">المزامنة والنسخ الاحتياطي والتحديث</string>
+    <string name="search_place_jobs">مهام Jellyfin المجدولة</string>
+    <string name="search_place_jobs_about">فحص المكتبة، البيانات الوصفية، التنظيف</string>
+    <string name="search_place_downloads_about">برامج التنزيل وقائمة الانتظار</string>
+    <string name="search_place_backups_about">النسخ الاحتياطي والاستعادة</string>
+    <string name="search_place_webhooks_about">الإشعارات الصادرة</string>
+    <string name="search_place_keys">مفاتيح API</string>
+    <string name="search_place_keys_about">إنشاء المفاتيح وإبطالها</string>
+    <string name="search_place_logs">سجلات المهام</string>
+    <string name="search_place_logs_about">ما قامت به المزامنات والمهام</string>
+    <string name="search_place_appearance">الإعدادات: المظهر</string>
+    <string name="search_place_appearance_about">السمة والألوان</string>
+    <string name="search_place_notifications">الإعدادات: الإشعارات</string>
+    <string name="search_place_notifications_about">التنبيهات، البث، الطلبات</string>
+    <string name="search_place_home">الإعدادات: تخطيط الرئيسية</string>
+    <string name="search_place_home_about">اختر ما تعرضه الرئيسية</string>
+    <string name="search_place_security">الإعدادات: الخصوصية والأمان</string>
+    <string name="search_place_security_about">قفل التطبيق، تقارير الأعطال</string>
+    <string name="search_place_about">الإعدادات: حول</string>
+    <string name="search_place_about_about">الإصدار، التحديثات، الروابط</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Finnish -->
+<resources>
+    <string name="setupshare_row">Määritä toinen puhelin</string>
+    <string name="setupshare_row_desc">Näytä QR-koodi, jossa on tämä palvelin ja asetuksesi</string>
+    <string name="setupshare_title">Määritä toinen puhelin</string>
+    <string name="setupshare_scan">Skannaa tämä toisen puhelimen kameralla. JellyGlance avautuu tällä palvelimella ja asetuksillasi; kirjaudut silti sisään siellä.</string>
+    <string name="setupshare_no_secrets">API-avaimesi ja kirjautumisesi eivät koskaan sisälly koodiin.</string>
+    <string name="setupshare_qr_desc">QR-koodi toisen puhelimen määrittämiseen</string>
+    <string name="setupshare_prefilled">Palvelin ja asetukset toisesta puhelimestasi. Ne otetaan käyttöön, kun jatkat.</string>
+    <string name="setupshare_apply_title">Käytetäänkö toisen puhelimen asetuksia?</string>
+    <string name="setupshare_apply_text">Vain asetuksesi muuttuvat. Palvelin ja kirjautumisesi pysyvät ennallaan.</string>
+    <string name="setupshare_nothing">Asetuksesi vastaavat jo toista puhelinta.</string>
+    <string name="setupshare_apply">Käytä niitä</string>
+    <string name="backup_header">Asetusten varmuuskopio</string>
+    <string name="backup_save">Varmuuskopioi asetukset</string>
+    <string name="backup_save_desc">Tallenna asetuksesi ja palvelimen osoite tiedostoon. Ei avaimia tai kirjautumista.</string>
+    <string name="backup_restore">Palauta asetukset</string>
+    <string name="backup_restore_desc">Lataa asetukset varmuuskopiotiedostosta</string>
+    <string name="backup_saved">Asetukset tallennettu</string>
+    <string name="backup_save_failed">Varmuuskopion tallennus epäonnistui</string>
+    <string name="backup_bad_file">Tämä ei ole JellyGlancen asetusvarmuuskopio, tai se on uudemmasta versiosta.</string>
+    <string name="backup_restore_title">Palautetaanko asetukset?</string>
+    <string name="backup_will_change">Tämä muuttaa:</string>
+    <string name="backup_restored">Asetukset palautettu</string>
+    <string name="backup_restore_action">Palauta</string>
+    <string name="backup_switch_title">Vaihdetaanko myös palvelin?</string>
+    <string name="backup_switch_text">Varmuuskopio on palvelimelle %1$s, mutta tämä puhelin käyttää palvelinta %2$s. Vaihto vaatii uuden kirjautumisen.</string>
+    <string name="backup_switch_yes">Vaihda palvelin</string>
+    <string name="backup_switch_no">Pidä tämä palvelin</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Teema ja värit</string>
+    <string name="backup_item_widgets">Widgetien ulkoasu</string>
+    <string name="backup_item_dashboard">Koontinäytön kortit</string>
+    <string name="backup_item_home">Etusivun asettelu</string>
+    <string name="backup_item_alerts">Ilmoitukset</string>
+    <string name="backup_item_quiet">Hiljaiset tunnit</string>
+    <string name="backup_item_digest">Kooste ja viikkokooste</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thai -->
+<resources>
+    <string name="setupshare_row">ตั้งค่าโทรศัพท์อีกเครื่อง</string>
+    <string name="setupshare_row_desc">แสดงคิวอาร์โค้ดที่มีเซิร์ฟเวอร์นี้และค่ากำหนดของคุณ</string>
+    <string name="setupshare_title">ตั้งค่าโทรศัพท์อีกเครื่อง</string>
+    <string name="setupshare_scan">สแกนด้วยกล้องของโทรศัพท์อีกเครื่อง ระบบจะเปิด JellyGlance พร้อมเซิร์ฟเวอร์นี้และค่ากำหนดของคุณ แต่คุณยังต้องลงชื่อเข้าใช้ที่เครื่องนั้น</string>
+    <string name="setupshare_no_secrets">คีย์ API และข้อมูลการลงชื่อเข้าใช้จะไม่อยู่ในโค้ดเด็ดขาด</string>
+    <string name="setupshare_qr_desc">คิวอาร์โค้ดสำหรับตั้งค่าโทรศัพท์อีกเครื่อง</string>
+    <string name="setupshare_prefilled">เซิร์ฟเวอร์และค่ากำหนดจากโทรศัพท์อีกเครื่องของคุณ จะถูกนำไปใช้เมื่อคุณดำเนินการต่อ</string>
+    <string name="setupshare_apply_title">ใช้การตั้งค่าจากโทรศัพท์อีกเครื่องไหม</string>
+    <string name="setupshare_apply_text">การดำเนินการนี้เปลี่ยนเฉพาะค่ากำหนดของคุณ เซิร์ฟเวอร์และการลงชื่อเข้าใช้ยังคงเดิม</string>
+    <string name="setupshare_nothing">ค่ากำหนดของคุณตรงกับโทรศัพท์อีกเครื่องอยู่แล้ว</string>
+    <string name="setupshare_apply">ใช้เลย</string>
+    <string name="backup_header">สำรองการตั้งค่า</string>
+    <string name="backup_save">สำรองการตั้งค่า</string>
+    <string name="backup_save_desc">บันทึกค่ากำหนดและที่อยู่เซิร์ฟเวอร์ลงไฟล์ ไม่รวมคีย์หรือข้อมูลการลงชื่อเข้าใช้</string>
+    <string name="backup_restore">กู้คืนการตั้งค่า</string>
+    <string name="backup_restore_desc">โหลดค่ากำหนดจากไฟล์สำรอง</string>
+    <string name="backup_saved">บันทึกการตั้งค่าแล้ว</string>
+    <string name="backup_save_failed">บันทึกไฟล์สำรองไม่ได้</string>
+    <string name="backup_bad_file">ไฟล์นี้ไม่ใช่ไฟล์สำรองการตั้งค่าของ JellyGlance หรือมาจากเวอร์ชันที่ใหม่กว่า</string>
+    <string name="backup_restore_title">กู้คืนการตั้งค่าไหม</string>
+    <string name="backup_will_change">สิ่งที่จะเปลี่ยน:</string>
+    <string name="backup_restored">กู้คืนการตั้งค่าแล้ว</string>
+    <string name="backup_restore_action">กู้คืน</string>
+    <string name="backup_switch_title">สลับเซิร์ฟเวอร์ด้วยไหม</string>
+    <string name="backup_switch_text">ไฟล์สำรองนี้เป็นของ %1$s แต่โทรศัพท์เครื่องนี้ใช้ %2$s การสลับหมายถึงต้องลงชื่อเข้าใช้ใหม่</string>
+    <string name="backup_switch_yes">สลับเซิร์ฟเวอร์</string>
+    <string name="backup_switch_no">ใช้เซิร์ฟเวอร์นี้ต่อ</string>
+    <string name="backup_ok">ตกลง</string>
+    <string name="backup_item_appearance">ธีมและสี</string>
+    <string name="backup_item_widgets">รูปแบบวิดเจ็ต</string>
+    <string name="backup_item_dashboard">การ์ดแดชบอร์ด</string>
+    <string name="backup_item_home">เลย์เอาต์หน้าแรก</string>
+    <string name="backup_item_alerts">การแจ้งเตือน</string>
+    <string name="backup_item_quiet">ช่วงเวลาเงียบ</string>
+    <string name="backup_item_digest">สรุปรายวันและรายสัปดาห์</string>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="history_back">رجوع</string>
+    <string name="history_cancel">إلغاء</string>
+    <string name="history_today">اليوم</string>
+    <string name="history_yesterday">أمس</string>
+    <string name="history_alerts_title">سجل التنبيهات</string>
+    <string name="history_alerts_about">كل إشعار أرسله التطبيق</string>
+    <string name="history_clear">مسح</string>
+    <string name="history_clear_title">مسح سجل التنبيهات؟</string>
+    <string name="history_clear_text">سيؤدي هذا إلى إزالة كل الإدخالات من القائمة. لن تتأثر الإشعارات الموجودة في لوحة الإشعارات.</string>
+    <string name="history_alerts_empty_title">لا توجد تنبيهات بعد</string>
+    <string name="history_alerts_empty_text">ستظهر هنا الإشعارات التي يرسلها التطبيق، الأحدث أولًا، لتتمكن من الرجوع إلى أي شيء أزلته.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="zero">%d تنبيه</item>
+        <item quantity="one">%d تنبيه</item>
+        <item quantity="two">%d تنبيه</item>
+        <item quantity="few">%d تنبيهات</item>
+        <item quantity="many">%d تنبيهًا</item>
+        <item quantity="other">%d تنبيه</item>
+    </plurals>
+    <string name="history_kind_stream">بدأ بث</string>
+    <string name="history_kind_stream_ended">انتهى بث</string>
+    <string name="history_kind_transcode">تحويل الترميز</string>
+    <string name="history_kind_request">طلب جديد</string>
+    <string name="history_kind_ready">جاهز للمشاهدة</string>
+    <string name="history_kind_episode">حلقة جديدة</string>
+    <string name="history_kind_server">مشكلة في الخادم</string>
+    <string name="history_kind_signin">تسجيل الدخول</string>
+    <string name="history_kind_update">تحديث التطبيق</string>
+    <string name="history_kind_digest">الملخص اليومي</string>
+    <string name="history_kind_weekly">الملخص الأسبوعي</string>
+    <string name="history_kind_other">تنبيه</string>
+    <string name="history_health_title">سجل الحالة</string>
+    <string name="history_health_about">مدة التشغيل والحوادث خلال آخر 7 أيام</string>
+    <string name="history_health_week">آخر 7 أيام</string>
+    <string name="history_health_today_strip">اليوم، ساعة بساعة</string>
+    <string name="history_health_incidents">الحوادث</string>
+    <string name="history_health_no_incidents">لا توجد مشكلات خلال آخر 7 أيام.</string>
+    <string name="history_health_uptime">مدة التشغيل %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="zero">من %d فحص</item>
+        <item quantity="one">من %d فحص</item>
+        <item quantity="two">من %d فحص</item>
+        <item quantity="few">من %d فحوصات</item>
+        <item quantity="many">من %d فحصًا</item>
+        <item quantity="other">من %d فحص</item>
+    </plurals>
+    <string name="history_health_empty_title">لا يوجد الكثير لعرضه بعد</string>
+    <string name="history_health_empty_text">تُسجَّل حالة الخادم مع كل فحص في الخلفية. عُد بعد بضع ساعات لترى صورة اليوم، وبعد أسبوع للرسم البياني الكامل.</string>
+    <string name="history_health_ongoing">مستمر</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">يتعذّر الوصول إلى الخادم</string>
+    <string name="history_health_failed">فشلت فحوصات الحالة</string>
+    <string name="history_health_lasted">استمر %1$s</string>
+    <string name="history_health_for">منذ %1$s حتى الآن</string>
+    <string name="history_duration_minutes">%1$d د</string>
+    <string name="history_duration_hours">%1$d س %2$d د</string>
+    <string name="history_duration_days">%1$d ي %2$d س</string>
+    <string name="history_legend_good">سليم</string>
+    <string name="history_legend_warn">بعض المشكلات</string>
+    <string name="history_legend_bad">متوقف غالبًا</string>
+    <string name="history_legend_none">لا توجد بيانات</string>
+    <string name="history_day_chart">مدة التشغيل لكل يوم: %1$s</string>
+</resources>

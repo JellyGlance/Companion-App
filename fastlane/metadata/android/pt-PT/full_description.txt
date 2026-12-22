@@ -1,0 +1,32 @@
+JellyGlance Companion é a aplicação oficial para Android do JellyGlance, o painel para servidores multimédia Jellyfin. Veja quem está a ver o quê, trate dos pedidos, acompanhe o estado do servidor e receba alertas, no telemóvel ou no ecrã principal.
+
+<b>Transmissões</b>
+• Cada transmissão com cartaz, espectador, dispositivo e progresso
+• Pause, avance, envie uma mensagem para o ecrã ou pare uma transmissão
+• Toque num espectador para ver o perfil: o que está a ver, os dispositivos e os favoritos
+
+<b>Pedidos</b>
+• Descubra e pesquise, peça filmes e temporadas
+• Aprove ou recuse na aplicação, numa notificação ou num widget do ecrã principal, um de cada vez ou todos de uma vez
+
+<b>Atividade e estatísticas</b>
+• Histórico de reprodução, resumo, mapa de gostos, estado da biblioteca e mais
+• Um calendário de atividade, esta semana face à anterior e os episódios em falta nas suas séries
+
+<b>Alertas</b>
+• Problemas no servidor, novas transmissões, novos pedidos, transcodificações, pouco espaço em disco, novos episódios das séries que segue
+• Um resumo diário e um resumo semanal, horas de silêncio e alertas instantâneos em segundos
+• Um histórico de todos os alertas recebidos
+
+<b>Widgets</b>
+• Visão geral, A reproduzir, Pedidos pendentes, Estado do servidor, Carga do servidor, Adicionados recentemente, Brevemente, Transferências, Esta noite e Armazenamento
+• Estilos escuro, claro ou Material You
+
+<b>Feito para administradores e famílias</b>
+• Ferramentas de administração: tarefas, transferências, webhooks, integrações, cópias de segurança, convites, tarefas agendadas do Jellyfin e mais
+• Vários servidores com troca rápida e um código QR para configurar outro telemóvel
+• Modo só de leitura para entregar o telemóvel a outra pessoa, e bloqueio da aplicação
+• Continua a mostrar os últimos dados quando o servidor não está acessível
+• Em 54 idiomas, com os 55 temas do JellyGlance ou o seu tema da web
+
+JellyGlance Companion precisa de um servidor JellyGlance. É código aberto sob a licença MIT.

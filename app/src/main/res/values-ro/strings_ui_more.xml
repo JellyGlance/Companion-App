@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">În seara asta</string>
+    <string name="widget_tonight_description">Ce rulează azi și ce s-a adăugat de la miezul nopții</string>
+    <string name="widget_tonight_title">În seara asta</string>
+    <string name="widget_tonight_airing">Difuzat azi</string>
+    <string name="widget_tonight_added">Adăugat azi</string>
+    <string name="widget_tonight_waiting">Încă nedescărcat</string>
+    <string name="widget_tonight_empty">Nimic nou în seara asta</string>
+    <string name="widget_tonight_empty_sub">Nimic nu rulează azi și nimic nu a fost adăugat încă</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d gata</item>
+        <item quantity="few">%d gata</item>
+        <item quantity="other">%d gata</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 gata</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Serverul e inaccesibil din %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Calendar</string>
+    <string name="stats_tab_compare">Săptămâna asta</string>
+    <string name="stats_tab_gaps">Episoade lipsă</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Luna anterioară</string>
+    <string name="calendar_next_month">Luna următoare</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d zi cu redări</item>
+        <item quantity="few">%d zile cu redări</item>
+        <item quantity="other">%d de zile cu redări</item>
+    </plurals>
+    <string name="calendar_no_plays">Nu s-a redat nimic în această zi.</string>
+    <string name="calendar_too_far">Ziua este prea în urmă pentru a lista fiecare redare. Totalurile de mai sus o includ în continuare.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Ultimele șapte zile, inclusiv azi, față de cele șapte dinainte.</string>
+    <string name="compare_last_week">Săptămâna trecută: %1$s</string>
+    <string name="compare_new">Nou</string>
+    <string name="compare_this_week">Săptămâna asta</string>
+    <string name="compare_top_viewers">Top spectatori</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Se verifică fiecare sezon…</string>
+    <string name="gaps_none">Niciun episod lipsă. Toate sezoanele sunt complete.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serial are %2$d episoade lipsă</item>
+        <item quantity="few">%1$d seriale au %2$d episoade lipsă</item>
+        <item quantity="other">%1$d de seriale au %2$d episoade lipsă</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Comparat cu %1$s. Căutarea îi cere să caute episoadele lipsă.</string>
+    <string name="gaps_sonarr_off">Sonarr nu este conectat, așa că golurile se deduc din numerotarea episoadelor.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d episod lipsă</item>
+        <item quantity="few">%d episoade lipsă</item>
+        <item quantity="other">%d de episoade lipsă</item>
+    </plurals>
+    <string name="gaps_season">Sezonul %1$d</string>
+    <string name="gaps_have_of">%1$d din %2$d</string>
+    <string name="gaps_search">Caută lipsurile</string>
+    <string name="gaps_searching">Se întreabă Sonarr…</string>
+    <string name="gaps_search_started">Sonarr caută</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Editează Acțiuni rapide</string>
+    <string name="quick_edit_title">Acțiuni rapide</string>
+    <string name="quick_empty">Nicio acțiune aleasă. Atinge creionul ca să adaugi.</string>
+    <string name="quick_scan_libraries">Scanează bibliotecile</string>
+    <string name="quick_scan_started">Scanarea bibliotecii a pornit</string>
+    <string name="quick_open_streams">Deschide streamurile</string>
+    <string name="quick_pinned_jobs">Sarcini Jellyfin fixate</string>
+    <string name="quick_pin_hint">Fixează orice sarcină din Admin &gt; Sarcini programate Jellyfin ca să apară aici.</string>
+    <string name="quick_save">Salvează</string>
+    <string name="quick_pin_job">Fixează %1$s în Acțiuni rapide</string>
+    <string name="quick_unpin_job">Anulează fixarea %1$s din Acțiuni rapide</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Căutări salvate</string>
+    <string name="search_recent">Recente</string>
+    <string name="search_clear_recent">Șterge</string>
+    <string name="search_forget">Elimină %1$s din căutările recente</string>
+    <string name="search_unsave">Elimină %1$s din căutările salvate</string>
+    <string name="search_save_this">Salvează căutarea</string>
+    <string name="search_unsave_this">Elimină din căutările salvate</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Mod doar în citire</string>
+    <string name="readonly_title">Mod doar în citire</string>
+    <string name="readonly_desc">Doar privești: ascunde acțiunile de aprobare, oprire, mesaje și administrare și le refuză dacă sunt încercate. Dezactivarea cere blocarea ecranului, dacă telefonul are una.</string>
+    <string name="readonly_on">Doar în citire</string>
+    <string name="readonly_unlock_title">Dezactivează modul doar în citire</string>
+    <string name="readonly_unlock_sub">Confirmă că ești tu</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Partajează diagnosticul</string>
+    <string name="diagnostics_building">Se testează conexiunea…</string>
+</resources>

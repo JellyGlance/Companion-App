@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="setupshare_row">إعداد هاتف آخر</string>
+    <string name="setupshare_row_desc">عرض رمز QR يحتوي على هذا الخادم وتفضيلاتك</string>
+    <string name="setupshare_title">إعداد هاتف آخر</string>
+    <string name="setupshare_scan">امسحه بكاميرا الهاتف الآخر. سيفتح JellyGlance بهذا الخادم وتفضيلاتك، ولا يزال عليك تسجيل الدخول هناك.</string>
+    <string name="setupshare_no_secrets">لا يكون مفتاح API وتسجيل دخولك جزءًا من الرمز أبدًا.</string>
+    <string name="setupshare_qr_desc">رمز QR لإعداد هاتف آخر</string>
+    <string name="setupshare_prefilled">الخادم والتفضيلات من هاتفك الآخر. ستُطبَّق عند المتابعة.</string>
+    <string name="setupshare_apply_title">استخدام الإعدادات من هاتف آخر؟</string>
+    <string name="setupshare_apply_text">سيغيّر هذا تفضيلاتك فقط. يبقى الخادم وتسجيل دخولك كما هما.</string>
+    <string name="setupshare_nothing">تفضيلاتك مطابقة للهاتف الآخر بالفعل.</string>
+    <string name="setupshare_apply">استخدامها</string>
+    <string name="backup_header">نسخة احتياطية للإعدادات</string>
+    <string name="backup_save">نسخ الإعدادات احتياطيًا</string>
+    <string name="backup_save_desc">حفظ تفضيلاتك وعنوان الخادم في ملف. بدون مفاتيح أو تسجيل دخول.</string>
+    <string name="backup_restore">استعادة الإعدادات</string>
+    <string name="backup_restore_desc">تحميل التفضيلات من ملف نسخة احتياطية</string>
+    <string name="backup_saved">تم حفظ الإعدادات</string>
+    <string name="backup_save_failed">تعذّر حفظ النسخة الاحتياطية</string>
+    <string name="backup_bad_file">هذه ليست نسخة احتياطية لإعدادات JellyGlance، أو أنها من إصدار أحدث.</string>
+    <string name="backup_restore_title">استعادة الإعدادات؟</string>
+    <string name="backup_will_change">سيتغيّر ما يلي:</string>
+    <string name="backup_restored">تمت استعادة الإعدادات</string>
+    <string name="backup_restore_action">استعادة</string>
+    <string name="backup_switch_title">تبديل الخادم أيضًا؟</string>
+    <string name="backup_switch_text">النسخة الاحتياطية خاصة بـ %1$s، لكن هذا الهاتف يستخدم %2$s. التبديل يعني تسجيل الدخول من جديد.</string>
+    <string name="backup_switch_yes">تبديل الخادم</string>
+    <string name="backup_switch_no">الإبقاء على هذا الخادم</string>
+    <string name="backup_ok">حسنًا</string>
+    <string name="backup_item_appearance">المظهر والألوان</string>
+    <string name="backup_item_widgets">شكل الأدوات</string>
+    <string name="backup_item_dashboard">بطاقات لوحة المعلومات</string>
+    <string name="backup_item_home">تخطيط الشاشة الرئيسية</string>
+    <string name="backup_item_alerts">التنبيهات</string>
+    <string name="backup_item_quiet">ساعات الهدوء</string>
+    <string name="backup_item_digest">الملخص اليومي والأسبوعي</string>
+</resources>

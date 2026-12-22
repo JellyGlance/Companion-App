@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Portugal) -->
+<resources>
+    <string name="setupshare_row">Configurar outro telemóvel</string>
+    <string name="setupshare_row_desc">Mostrar um código QR com este servidor e as suas preferências</string>
+    <string name="setupshare_title">Configurar outro telemóvel</string>
+    <string name="setupshare_scan">Leia-o com a câmara do outro telemóvel. Abre o JellyGlance com este servidor e as suas preferências; continua a ser preciso iniciar sessão lá.</string>
+    <string name="setupshare_no_secrets">A sua chave de API e a sua sessão nunca fazem parte do código.</string>
+    <string name="setupshare_qr_desc">Código QR para configurar outro telemóvel</string>
+    <string name="setupshare_prefilled">Servidor e preferências do seu outro telemóvel. São aplicados quando continuar.</string>
+    <string name="setupshare_apply_title">Usar as definições de outro telemóvel?</string>
+    <string name="setupshare_apply_text">Isto altera apenas as suas preferências. O servidor e a sessão mantêm-se.</string>
+    <string name="setupshare_nothing">As suas preferências já são iguais às do outro telemóvel.</string>
+    <string name="setupshare_apply">Usar</string>
+    <string name="backup_header">Cópia de segurança das definições</string>
+    <string name="backup_save">Fazer cópia das definições</string>
+    <string name="backup_save_desc">Guarde as suas preferências e o endereço do servidor num ficheiro. Sem chaves nem sessão.</string>
+    <string name="backup_restore">Restaurar definições</string>
+    <string name="backup_restore_desc">Carregar preferências de um ficheiro de cópia de segurança</string>
+    <string name="backup_saved">Definições guardadas</string>
+    <string name="backup_save_failed">Não foi possível guardar a cópia de segurança</string>
+    <string name="backup_bad_file">Esta não é uma cópia de segurança de definições do JellyGlance, ou é de uma versão mais recente.</string>
+    <string name="backup_restore_title">Restaurar definições?</string>
+    <string name="backup_will_change">Vai alterar:</string>
+    <string name="backup_restored">Definições restauradas</string>
+    <string name="backup_restore_action">Restaurar</string>
+    <string name="backup_switch_title">Mudar também de servidor?</string>
+    <string name="backup_switch_text">A cópia é de %1$s, mas este telemóvel usa %2$s. Mudar implica iniciar sessão novamente.</string>
+    <string name="backup_switch_yes">Mudar de servidor</string>
+    <string name="backup_switch_no">Manter este servidor</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema e cores</string>
+    <string name="backup_item_widgets">Aspeto dos widgets</string>
+    <string name="backup_item_dashboard">Cartões do painel</string>
+    <string name="backup_item_home">Esquema do ecrã inicial</string>
+    <string name="backup_item_alerts">Alertas</string>
+    <string name="backup_item_quiet">Horas de silêncio</string>
+    <string name="backup_item_digest">Resumo diário e semanal</string>
+</resources>

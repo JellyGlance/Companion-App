@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Polish -->
+<resources>
+    <string name="history_back">Wstecz</string>
+    <string name="history_cancel">Anuluj</string>
+    <string name="history_today">Dzisiaj</string>
+    <string name="history_yesterday">Wczoraj</string>
+    <string name="history_alerts_title">Historia alertów</string>
+    <string name="history_alerts_about">Wszystkie powiadomienia wysłane przez aplikację</string>
+    <string name="history_clear">Wyczyść</string>
+    <string name="history_clear_title">Wyczyścić historię alertów?</string>
+    <string name="history_clear_text">Spowoduje to usunięcie wszystkich wpisów z listy. Powiadomienia na pasku powiadomień pozostaną bez zmian.</string>
+    <string name="history_alerts_empty_title">Brak alertów</string>
+    <string name="history_alerts_empty_text">Tutaj pojawią się powiadomienia wysłane przez aplikację, od najnowszych, więc możesz wrócić do wszystkiego, co zostało odrzucone.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d alert</item>
+        <item quantity="few">%d alerty</item>
+        <item quantity="many">%d alertów</item>
+        <item quantity="other">%d alertu</item>
+    </plurals>
+    <string name="history_kind_stream">Rozpoczęto strumień</string>
+    <string name="history_kind_stream_ended">Zakończono strumień</string>
+    <string name="history_kind_transcode">Transkodowanie</string>
+    <string name="history_kind_request">Nowa prośba</string>
+    <string name="history_kind_ready">Gotowe do oglądania</string>
+    <string name="history_kind_episode">Nowy odcinek</string>
+    <string name="history_kind_server">Problem z serwerem</string>
+    <string name="history_kind_signin">Logowanie</string>
+    <string name="history_kind_update">Aktualizacja aplikacji</string>
+    <string name="history_kind_digest">Dzienne podsumowanie</string>
+    <string name="history_kind_weekly">Podsumowanie tygodnia</string>
+    <string name="history_kind_other">Alert</string>
+    <string name="history_health_title">Historia stanu</string>
+    <string name="history_health_about">Dostępność i incydenty z ostatnich 7 dni</string>
+    <string name="history_health_week">Ostatnie 7 dni</string>
+    <string name="history_health_today_strip">Dzisiaj, godzina po godzinie</string>
+    <string name="history_health_incidents">Incydenty</string>
+    <string name="history_health_no_incidents">Brak problemów w ostatnich 7 dniach.</string>
+    <string name="history_health_uptime">Dostępność: %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Na podstawie %d sprawdzenia</item>
+        <item quantity="few">Na podstawie %d sprawdzeń</item>
+        <item quantity="many">Na podstawie %d sprawdzeń</item>
+        <item quantity="other">Na podstawie %d sprawdzenia</item>
+    </plurals>
+    <string name="history_health_empty_title">Na razie mało danych</string>
+    <string name="history_health_empty_text">Stan serwera jest zapisywany przy każdym sprawdzeniu w tle. Wróć za kilka godzin, by zobaczyć obraz dnia, a za tydzień – pełny wykres.</string>
+    <string name="history_health_ongoing">trwa</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Serwer nieosiągalny</string>
+    <string name="history_health_failed">Sprawdzenia stanu nie powiodły się</string>
+    <string name="history_health_lasted">Trwało %1$s</string>
+    <string name="history_health_for">Trwa już %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d godz. %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d godz.</string>
+    <string name="history_legend_good">Sprawny</string>
+    <string name="history_legend_warn">Drobne problemy</string>
+    <string name="history_legend_bad">Głównie niedostępny</string>
+    <string name="history_legend_none">Brak danych</string>
+    <string name="history_day_chart">Dostępność dziennie: %1$s</string>
+</resources>

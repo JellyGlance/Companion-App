@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">儲存空間</string>
+    <string name="widget_storage_description">磁碟可用空間及預計用滿時間</string>
+    <string name="widget_storage_title">儲存空間</string>
+    <string name="widget_storage_free_pct">可用 %1$d%%</string>
+    <string name="widget_storage_free_of">共 %1$s</string>
+    <string name="widget_storage_empty">尚無磁碟資料</string>
+    <string name="widget_storage_empty_sub">下次檢查後顯示，僅限已登入帳戶</string>
+    <string name="widget_preview_storage_pct" formatted="false">可用 58%</string>
+    <string name="widget_preview_storage_of">共 43.6 TB</string>
+    <string name="settings_low_space">磁碟空間不足</string>
+    <string name="settings_low_space_desc">可用空間低於 %1$d%%，或將在一個月內用滿時</string>
+    <string name="storage_alert_title">僅剩 %1$s 可用（%2$d%%）</string>
+    <string name="storage_alert_text">總容量 %1$s。該清出一些空間了。</string>
+    <plurals name="storage_alert_days">
+        <item quantity="other">依目前速度，約 %d 天後用滿</item>
+    </plurals>
+    <string name="storage_alert_headline">磁碟空間即將不足</string>
+    <string name="storage_alert_caption">儲存空間</string>
+    <string name="storage_free_of">可用 %1$s，共 %2$s</string>
+    <string name="profile_open">開啟 %1$s 的個人檔案</string>
+    <string name="profile_watching_now">正在觀看</string>
+    <string name="profile_this_week">本週</string>
+    <string name="profile_devices">裝置</string>
+    <string name="profile_most_watched">最常觀看</string>
+    <plurals name="profile_based_on">
+        <item quantity="other">根據最近 %d 次播放</item>
+    </plurals>
+    <string name="upcoming_export_all">全部匯出至日曆</string>
+    <string name="history_kind_action">已採取動作</string>
+    <string name="history_kind_storage">磁碟空間不足</string>
+</resources>

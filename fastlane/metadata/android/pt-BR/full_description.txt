@@ -1,0 +1,32 @@
+JellyGlance Companion é o app oficial para Android do JellyGlance, o painel para servidores de mídia Jellyfin. Veja quem está assistindo o quê, gerencie solicitações, acompanhe a saúde do servidor e receba alertas, pelo celular ou pela tela inicial.
+
+<b>Transmissões</b>
+• Cada transmissão com pôster, espectador, dispositivo e progresso
+• Pause, avance, envie uma mensagem na tela ou encerre uma transmissão
+• Toque em um espectador para ver o perfil: o que está assistindo, os dispositivos e os favoritos
+
+<b>Solicitações</b>
+• Descubra e pesquise, solicite filmes e temporadas
+• Aprove ou recuse pelo app, por uma notificação ou por um widget na tela inicial, uma por vez ou todas de uma vez
+
+<b>Atividade e estatísticas</b>
+• Histórico de reprodução, retrospectiva, mapa de gostos, saúde da biblioteca e mais
+• Um calendário de atividade, esta semana contra a anterior e os episódios que faltam nas suas séries
+
+<b>Alertas</b>
+• Problemas no servidor, novas transmissões, novas solicitações, transcodificações, pouco espaço em disco, novos episódios das séries que você acompanha
+• Um resumo diário e um resumo semanal, horário de silêncio e alertas instantâneos em segundos
+• Um histórico de todos os alertas recebidos
+
+<b>Widgets</b>
+• Visão geral, Reproduzindo agora, Solicitações pendentes, Saúde do servidor, Carga do servidor, Adicionados recentemente, Em breve, Downloads, Hoje à noite e Armazenamento
+• Estilos escuro, claro ou Material You
+
+<b>Feito para administradores e famílias</b>
+• Ferramentas de administração: tarefas, downloads, webhooks, integrações, backups, convites, tarefas agendadas do Jellyfin e mais
+• Vários servidores com troca rápida e um QR code para configurar outro celular
+• Modo somente leitura para emprestar o celular a outra pessoa, e bloqueio do app
+• Continua mostrando os últimos dados quando o servidor está fora do ar
+• Em 54 idiomas, com todos os 55 temas do JellyGlance ou o seu tema da web
+
+JellyGlance Companion precisa de um servidor JellyGlance. É código aberto sob a licença MIT.

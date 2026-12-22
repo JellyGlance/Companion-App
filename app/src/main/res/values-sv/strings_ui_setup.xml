@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swedish -->
+<resources>
+    <string name="setupshare_row">Konfigurera en annan telefon</string>
+    <string name="setupshare_row_desc">Visa en QR-kod med den här servern och dina inställningar</string>
+    <string name="setupshare_title">Konfigurera en annan telefon</string>
+    <string name="setupshare_scan">Skanna den med den andra telefonens kamera. Den öppnar JellyGlance med den här servern och dina inställningar; du loggar fortfarande in där.</string>
+    <string name="setupshare_no_secrets">Din API-nyckel och inloggning ingår aldrig i koden.</string>
+    <string name="setupshare_qr_desc">QR-kod för att konfigurera en annan telefon</string>
+    <string name="setupshare_prefilled">Server och inställningar från din andra telefon. De tillämpas när du fortsätter.</string>
+    <string name="setupshare_apply_title">Använda inställningar från en annan telefon?</string>
+    <string name="setupshare_apply_text">Det här ändrar bara dina inställningar. Servern och inloggningen förblir som de är.</string>
+    <string name="setupshare_nothing">Dina inställningar matchar redan den andra telefonen.</string>
+    <string name="setupshare_apply">Använd dem</string>
+    <string name="backup_header">Säkerhetskopia av inställningar</string>
+    <string name="backup_save">Säkerhetskopiera inställningar</string>
+    <string name="backup_save_desc">Spara dina inställningar och serveradressen i en fil. Inga nycklar eller inloggning.</string>
+    <string name="backup_restore">Återställ inställningar</string>
+    <string name="backup_restore_desc">Läs in inställningar från en säkerhetskopia</string>
+    <string name="backup_saved">Inställningarna har sparats</string>
+    <string name="backup_save_failed">Kunde inte spara säkerhetskopian</string>
+    <string name="backup_bad_file">Det här är inte en säkerhetskopia av JellyGlance-inställningar, eller så kommer den från en nyare version.</string>
+    <string name="backup_restore_title">Återställa inställningar?</string>
+    <string name="backup_will_change">Det här ändras:</string>
+    <string name="backup_restored">Inställningarna har återställts</string>
+    <string name="backup_restore_action">Återställ</string>
+    <string name="backup_switch_title">Byta server också?</string>
+    <string name="backup_switch_text">Säkerhetskopian gäller %1$s, men den här telefonen använder %2$s. Att byta innebär att du måste logga in igen.</string>
+    <string name="backup_switch_yes">Byt server</string>
+    <string name="backup_switch_no">Behåll den här servern</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema och färger</string>
+    <string name="backup_item_widgets">Widgetutseende</string>
+    <string name="backup_item_dashboard">Instrumentpanelens kort</string>
+    <string name="backup_item_home">Startsidans layout</string>
+    <string name="backup_item_alerts">Aviseringar</string>
+    <string name="backup_item_quiet">Tysta timmar</string>
+    <string name="backup_item_digest">Sammanfattning och veckosammanfattning</string>
+</resources>

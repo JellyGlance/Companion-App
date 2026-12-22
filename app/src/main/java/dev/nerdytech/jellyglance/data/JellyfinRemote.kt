@@ -92,12 +92,14 @@ class JellyfinRemote(private val settings: () -> AppSettings, private val userDe
     /** Seeks a session to [ticks] (100ns units). */
     suspend fun seek(sessionId: String, ticks: Long) {
         val s = settings()
+        if (s.readOnly) throw ApiException(ApiException.Kind.FORBIDDEN, ReadOnly.MESSAGE)
         call(s.jellyfinUrl, "POST", "/Sessions/${URLEncoder.encode(sessionId, "UTF-8")}/Playing/Seek?seekPositionTicks=${ticks.coerceAtLeast(0)}", token = s.jellyfinToken)
     }
 
     /** Pause, Unpause or PlayPause a Jellyfin session (needs the Jellyfin link; admins can control anyone). */
     suspend fun playstate(sessionId: String, command: String) {
         val s = settings()
+        if (s.readOnly) throw ApiException(ApiException.Kind.FORBIDDEN, ReadOnly.MESSAGE)
         call(s.jellyfinUrl, "POST", "/Sessions/${URLEncoder.encode(sessionId, "UTF-8")}/Playing/$command", token = s.jellyfinToken)
     }
 

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thai -->
+<resources>
+    <string name="history_back">กลับ</string>
+    <string name="history_cancel">ยกเลิก</string>
+    <string name="history_today">วันนี้</string>
+    <string name="history_yesterday">เมื่อวาน</string>
+    <string name="history_alerts_title">ประวัติการแจ้งเตือน</string>
+    <string name="history_alerts_about">การแจ้งเตือนทั้งหมดที่แอปเคยส่ง</string>
+    <string name="history_clear">ล้าง</string>
+    <string name="history_clear_title">ล้างประวัติการแจ้งเตือนไหม</string>
+    <string name="history_clear_text">การดำเนินการนี้จะลบทุกรายการออกจากรายการ การแจ้งเตือนที่ยังอยู่ในแถบแจ้งเตือนจะไม่ได้รับผลกระทบ</string>
+    <string name="history_alerts_empty_title">ยังไม่มีการแจ้งเตือน</string>
+    <string name="history_alerts_empty_text">การแจ้งเตือนที่แอปส่งจะแสดงที่นี่ โดยเรียงจากใหม่สุด เพื่อให้คุณย้อนดูสิ่งที่ปัดทิ้งไปได้</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d การแจ้งเตือน</item>
+    </plurals>
+    <string name="history_kind_stream">เริ่มสตรีม</string>
+    <string name="history_kind_stream_ended">สตรีมสิ้นสุด</string>
+    <string name="history_kind_transcode">ทรานส์โค้ด</string>
+    <string name="history_kind_request">คำขอใหม่</string>
+    <string name="history_kind_ready">พร้อมดู</string>
+    <string name="history_kind_episode">ตอนใหม่</string>
+    <string name="history_kind_server">ปัญหาเซิร์ฟเวอร์</string>
+    <string name="history_kind_signin">การลงชื่อเข้าใช้</string>
+    <string name="history_kind_update">อัปเดตแอป</string>
+    <string name="history_kind_digest">สรุปรายวัน</string>
+    <string name="history_kind_weekly">สรุปรายสัปดาห์</string>
+    <string name="history_kind_other">การแจ้งเตือน</string>
+    <string name="history_health_title">ประวัติสถานะ</string>
+    <string name="history_health_about">เวลาทำงานและเหตุขัดข้องในช่วง 7 วันที่ผ่านมา</string>
+    <string name="history_health_week">7 วันที่ผ่านมา</string>
+    <string name="history_health_today_strip">วันนี้ รายชั่วโมง</string>
+    <string name="history_health_incidents">เหตุขัดข้อง</string>
+    <string name="history_health_no_incidents">ไม่มีปัญหาในช่วง 7 วันที่ผ่านมา</string>
+    <string name="history_health_uptime">เวลาทำงาน %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">จากการตรวจ %d ครั้ง</item>
+    </plurals>
+    <string name="history_health_empty_title">ยังมีข้อมูลไม่มาก</string>
+    <string name="history_health_empty_text">สถานะเซิร์ฟเวอร์จะถูกบันทึกทุกครั้งที่ตรวจเบื้องหลัง กลับมาดูอีกในไม่กี่ชั่วโมงเพื่อดูภาพรวมของวัน และอีกหนึ่งสัปดาห์เพื่อดูกราฟเต็ม</string>
+    <string name="history_health_ongoing">ยังดำเนินอยู่</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">เชื่อมต่อเซิร์ฟเวอร์ไม่ได้</string>
+    <string name="history_health_failed">การตรวจสถานะล้มเหลว</string>
+    <string name="history_health_lasted">นาน %1$s</string>
+    <string name="history_health_for">นาน %1$s แล้ว</string>
+    <string name="history_duration_minutes">%1$d นาที</string>
+    <string name="history_duration_hours">%1$d ชม. %2$d นาที</string>
+    <string name="history_duration_days">%1$d วัน %2$d ชม.</string>
+    <string name="history_legend_good">ปกติ</string>
+    <string name="history_legend_warn">มีปัญหาบ้าง</string>
+    <string name="history_legend_bad">ล่มเกือบตลอด</string>
+    <string name="history_legend_none">ไม่มีข้อมูล</string>
+    <string name="history_day_chart">เวลาทำงานต่อวัน: %1$s</string>
+</resources>

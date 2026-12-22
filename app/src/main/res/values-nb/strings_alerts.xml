@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian Bokmål -->
+<resources>
+    <string name="channel_alerts_name">Servervarsler</string>
+    <string name="channel_alerts_description">Mislykte helsesjekker, nedlastinger som har stoppet opp og åpne problemer</string>
+    <string name="channel_streams_name">Nye strømmer</string>
+    <string name="channel_streams_description">Noen har begynt å spille av på Jellyfin</string>
+    <string name="channel_requests_name">Nye forespørsler</string>
+    <string name="channel_requests_description">Noen har bedt om en film eller serie (Godkjenn / Avslå fra varselet)</string>
+    <string name="channel_updates_name">Appoppdateringer</string>
+    <string name="channel_updates_description">En ny versjon av JellyGlance Companion er ute</string>
+    <string name="channel_transcodes_name">Transkoding</string>
+    <string name="channel_transcodes_description">En strøm har begynt å konvertere video, noe som belaster serveren</string>
+    <string name="channel_episodes_name">Nye episoder</string>
+    <string name="channel_episodes_description">En ny episode av en serie du følger er klar til å ses</string>
+    <string name="channel_digest_name">Daglig sammendrag</string>
+    <string name="channel_digest_description">Et kveldssammendrag av dagens avspillinger og nye titler</string>
+    <string name="channel_instant_name">Direktevarsler</string>
+    <string name="channel_instant_description">Vises mens JellyGlance holder en direkte tilkobling åpen for direktevarsler</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d til</item>
+        <item quantity="other">+%d til</item>
+    </plurals>
+    <string name="notif_error_fallback">feil</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d strøm spilles av</item>
+        <item quantity="other">%d strømmer spilles av</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s sluttet å se</string>
+    <string name="notif_stream_paused">Satt på pause</string>
+    <string name="notif_stream_on_device">på %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s på %2$s</string>
+    <string name="notif_stream_follow_live">Følg direkte</string>
+    <string name="notif_stream_message">Melding</string>
+    <string name="notif_stream_message_to">Melding til %1$s</string>
+    <string name="notif_stream_stop">Stopp</string>
+    <string name="notif_stream_stop_failed">Kunne ikke stoppe %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Kunne ikke sende melding til %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Stopper %1$s for %2$s</string>
+    <string name="notif_stream_message_sent">Melding sendt til %1$s</string>
+
+    <string name="notif_follow_live">Følger direkte</string>
+    <string name="notif_follow_stop">Slutt å følge</string>
+
+    <string name="notif_request_series">Serie</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d ny forespørsel</item>
+        <item quantity="other">%d nye forespørsler</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Godkjenn alle %d</item>
+        <item quantity="other">Godkjenn alle %d</item>
+    </plurals>
+    <string name="notif_request_by">Forespurt av %1$s</string>
+    <string name="notif_request_someone">noen</string>
+    <string name="notif_request_approve">Godkjenn</string>
+    <string name="notif_request_decline">Avslå</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Godkjente %d forespørsel</item>
+        <item quantity="other">Godkjente %d forespørsler</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Godkjente %1$d, %2$d mislyktes</string>
+    <string name="notif_request_approve_failed">Kunne ikke godkjenne: %1$s</string>
+    <string name="notif_request_approved">Godkjente %1$s</string>
+    <string name="notif_request_declined">Avslo %1$s</string>
+    <string name="notif_request_approve_title_failed">Kunne ikke godkjenne %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Kunne ikke avslå %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d forespørsel er klar til å ses</item>
+        <item quantity="other">%d forespørsler er klare til å ses</item>
+    </plurals>
+    <string name="notif_ready_status">Klar til å ses</string>
+
+    <string name="notif_transcode_original">Original</string>
+    <string name="notif_transcode_lower">lavere kvalitet</string>
+    <string name="notif_transcode_why">Årsak: %1$s</string>
+    <string name="notif_transcode_hardware">Maskinvare: %1$s</string>
+    <string name="notif_transcode_software">Programvaretranskoding (CPU)</string>
+    <string name="notif_transcode_4k">4K-transkoding</string>
+    <string name="notif_transcode_headline">Transkoder</string>
+    <string name="notif_transcode_title_4k">4K-transkoding: %1$s</string>
+    <string name="notif_transcode_title">Transkoder: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$dt %2$dm</string>
+    <string name="notif_digest_minutes">%1$dm</string>
+    <string name="notif_digest_watched_by">Sett av %1$s</string>
+    <string name="notif_digest_watched">%1$s sett</string>
+    <string name="notif_digest_most_watched">Mest sett: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Mest sett: %1$s (%2$d avspilling)</item>
+        <item quantity="other">Mest sett: %1$s (%2$d avspillinger)</item>
+    </plurals>
+    <string name="notif_digest_new">Nytt: %1$s</string>
+    <string name="notif_digest_this_week">Denne uken: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Denne uken: %1$s · toppseer %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d avspilling</item>
+        <item quantity="other">%d avspillinger</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d ny tittel</item>
+        <item quantity="other">%d nye titler</item>
+    </plurals>
+    <string name="notif_digest_title">I dag: %1$s</string>
+    <string name="notif_digest_quiet">En rolig dag</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d avspilling i dag</item>
+        <item quantity="other">%d avspillinger i dag</item>
+    </plurals>
+    <string name="notif_digest_caption">Dagen din på JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s sett totalt</string>
+    <string name="notif_week_top">Topp: %1$s</string>
+    <string name="notif_week_added">Lagt til: %1$s</string>
+    <string name="notif_week_busiest">Travleste dag: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d avspilling</item>
+        <item quantity="other">%d avspillinger</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d ny</item>
+        <item quantity="other">%d nye</item>
+    </plurals>
+    <string name="notif_week_title">Uken din: %1$s</string>
+    <string name="notif_week_quiet">En rolig uke</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d avspilling denne uken</item>
+        <item quantity="other">%d avspillinger denne uken</item>
+    </plurals>
+    <string name="notif_week_caption">Uken din på JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d ny episode</item>
+        <item quantity="other">%d nye episoder</item>
+    </plurals>
+    <string name="notif_episode_new">Ny episode · %1$s</string>
+
+    <string name="notif_session_sign_in">Logg på</string>
+    <string name="notif_session_soon_title">Påloggingen din utløper snart</string>
+    <string name="notif_session_soon_text">Logg på igjen for at varsler, moduler og Godkjenn-knapper skal fortsette å virke.</string>
+    <string name="notif_session_soon_headline">Påloggingen utløper snart</string>
+    <string name="notif_session_ends_at">utløper kl. %1$s</string>
+    <string name="notif_session_soon_row_stop">Varsler, moduler og Godkjenn-knapper stopper når den utløper</string>
+    <string name="notif_session_soon_row_renew">Logg på igjen nå for å holde dem i gang</string>
+    <string name="notif_session_out_title">Du er logget av</string>
+    <string name="notif_session_out_text">Varsler, moduler og Godkjenn-knapper er satt på pause til du logger på igjen.</string>
+    <string name="notif_session_out_headline">Logget av</string>
+    <string name="notif_session_ended">økten din er avsluttet</string>
+    <string name="notif_session_out_row_paused">Varsler, moduler og Godkjenn-knapper er satt på pause</string>
+    <string name="notif_session_out_row_tap">Trykk på Logg på for å fortsette der du slapp</string>
+
+    <string name="notif_update_action">Oppdater</string>
+    <string name="notif_update_skip">Hopp over denne versjonen</string>
+    <string name="notif_update_title">Oppdatering tilgjengelig</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · du har %2$s</string>
+    <string name="notif_update_caption">Oppdatering av JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: helsesjekken mislykkes</string>
+    <string name="notif_problems_offline">JellyGlance kan ikke nås</string>
+    <string name="notif_problems_open">Åpne oversikten</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d ting trenger oppmerksomhet</item>
+        <item quantity="other">%d ting trenger oppmerksomhet</item>
+    </plurals>
+    <string name="notif_problems_tap">Trykk for å åpne oversikten</string>
+    <string name="notif_problems_headline">Trenger oppmerksomhet</string>
+    <string name="notif_problems_caption">På JellyGlance-serveren din</string>
+
+    <string name="notif_instant_title">Direktevarsler er på</string>
+    <string name="notif_instant_text">Følger med på nye strømmer og forespørsler</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Godkjenn alle %d</item>
+        <item quantity="other">Godkjenn alle %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Godkjenn %d ventende forespørsel</item>
+        <item quantity="other">Godkjenn alle %d ventende forespørsler</item>
+    </plurals>
+
+    <string name="widget_refresh">Oppdater</string>
+    <string name="widget_offline">Frakoblet</string>
+    <string name="widget_healthy">I orden</string>
+    <string name="widget_problem">Problem</string>
+    <string name="widget_streams">Strømmer</string>
+    <string name="widget_downloads">Nedlastinger</string>
+    <string name="widget_requests">Forespørsler</string>
+    <string name="widget_series">Serie</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Kan ikke oppdatere: %1$s</string>
+    <string name="widget_nothing_playing">Ingenting spilles av</string>
+
+    <string name="widget_now_playing">Spilles nå</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d direkte</item>
+        <item quantity="other">%d direkte</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Ingenting spilles av</string>
+    <string name="widget_nothing_is_playing_sub">Strømmer dukker opp her når de starter</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d venter</item>
+        <item quantity="other">%d venter</item>
+    </plurals>
+    <string name="widget_admins_only">Kun for administratorer</string>
+    <string name="widget_admins_only_sub">Logg på som JellyGlance-administrator for å godkjenne her</string>
+    <string name="widget_caught_up">Alt er unnagjort</string>
+    <string name="widget_caught_up_sub">Ingen forespørsler venter</string>
+    <string name="widget_someone">Noen</string>
+    <string name="widget_approve">Godkjenn</string>
+    <string name="widget_decline">Avslå</string>
+    <string name="widget_the_request">forespørselen</string>
+
+    <string name="widget_load_title">Serverbelastning</string>
+    <string name="widget_load_idle">Inaktiv</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d transkoder</item>
+        <item quantity="other">%d transkoder</item>
+    </plurals>
+    <string name="widget_load_all_direct">Alt direkte</string>
+    <string name="widget_load_mbps_out">Mbps ut</string>
+    <string name="widget_load_chart">Båndbredde de siste seks timene</string>
+    <string name="widget_load_transcode">Transkoding</string>
+    <string name="widget_load_transcode_hw">Transkoding · %1$d HW</string>
+    <string name="widget_load_direct">Direkte</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Nylig lagt til</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d i dag</item>
+        <item quantity="other">%d i dag</item>
+    </plurals>
+    <string name="widget_recent_empty">Ingenting nytt ennå</string>
+    <string name="widget_recent_empty_sub">Nye titler dukker opp her</string>
+
+    <string name="widget_upcoming_title">Kommende</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d denne uken</item>
+        <item quantity="other">%d denne uken</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Ingenting planlagt</string>
+    <string name="widget_upcoming_empty_sub">Utgivelser fra Sonarr og Radarr dukker opp her</string>
+    <string name="widget_upcoming_downloaded">Lastet ned</string>
+    <string name="widget_today">I dag</string>
+    <string name="widget_today_at">I dag %1$s</string>
+    <string name="widget_tomorrow">I morgen</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d stoppet opp</item>
+        <item quantity="other">%d stoppet opp</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktiv</item>
+        <item quantity="other">%d aktive</item>
+    </plurals>
+    <string name="widget_downloads_empty">Ingenting lastes ned</string>
+    <string name="widget_downloads_empty_sub">Aktive nedlastinger dukker opp her</string>
+    <string name="widget_downloads_stalled_label">Stoppet opp</string>
+
+    <string name="widget_preview_live">2 direkte</string>
+    <string name="widget_preview_transcoding">1 transkoder</string>
+    <string name="widget_preview_today">3 i dag</string>
+    <string name="widget_preview_this_week">4 denne uken</string>
+    <string name="widget_preview_pending">2 venter</string>
+    <string name="widget_preview_active">2 aktive</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serie · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serie · 2022</string>
+    <string name="widget_preview_today_time">I dag 21:00</string>
+    <string name="widget_preview_friday">fre.</string>
+    <string name="widget_preview_movie_release">Filmutgivelse</string>
+</resources>

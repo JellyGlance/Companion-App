@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Opslag</string>
+    <string name="widget_storage_description">Vrije schijfruimte en hoe lang tot die vol is</string>
+    <string name="widget_storage_title">Opslag</string>
+    <string name="widget_storage_free_pct">%1$d%% vrij</string>
+    <string name="widget_storage_free_of">vrij van %1$s</string>
+    <string name="widget_storage_empty">Nog geen schijfgegevens</string>
+    <string name="widget_storage_empty_sub">Ze verschijnen na de volgende controle, voor ingelogde accounts</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% vrij</string>
+    <string name="widget_preview_storage_of">vrij van 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Weinig schijfruimte</string>
+    <string name="settings_low_space_desc">Als de vrije ruimte onder %1$d%% zakt, of binnen een maand vol raakt</string>
+    <string name="storage_alert_title">Nog maar %1$s vrij (%2$d%%)</string>
+    <string name="storage_alert_text">Van %1$s in totaal. Tijd om ruimte te maken.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Vol over ongeveer %d dag in het huidige tempo</item>
+        <item quantity="other">Vol over ongeveer %d dagen in het huidige tempo</item>
+    </plurals>
+    <string name="storage_alert_headline">Schijfruimte raakt op</string>
+    <string name="storage_alert_caption">Opslag</string>
+    <string name="storage_free_of">%1$s vrij van %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Profiel van %1$s openen</string>
+    <string name="profile_watching_now">Kijkt nu</string>
+    <string name="profile_this_week">Deze week</string>
+    <string name="profile_devices">Apparaten</string>
+    <string name="profile_most_watched">Meest bekeken</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Op basis van de laatste weergave</item>
+        <item quantity="other">Op basis van de laatste %d weergaven</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Alles naar kalender exporteren</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Actie uitgevoerd</string>
+    <string name="history_kind_storage">Weinig schijfruimte</string>
+</resources>
