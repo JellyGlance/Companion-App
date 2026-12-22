@@ -464,10 +464,16 @@ private suspend fun AppViewModel.stopStreamsWithMessage(targets: List<Stream>, t
 internal fun requireUnlock(ctx: Context, title: String, subtitle: String, onUnlocked: () -> Unit) {
     val activity = generateSequence(ctx) { (it as? android.content.ContextWrapper)?.baseContext }
         .filterIsInstance<androidx.fragment.app.FragmentActivity>().firstOrNull() ?: return
-    val allowed = BiometricManager.Authenticators.BIOMETRIC_WEAK or BiometricManager.Authenticators.DEVICE_CREDENTIAL
+    val allowed = if (android.os.Build.VERSION.SDK_INT >= 30) BiometricManager.Authenticators.BIOMETRIC_STRONG or BiometricManager.Authenticators.DEVICE_CREDENTIAL
+    else BiometricManager.Authenticators.BIOMETRIC_WEAK or BiometricManager.Authenticators.DEVICE_CREDENTIAL
     if (BiometricManager.from(activity).canAuthenticate(allowed) == BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED) return onUnlocked()
     val info = BiometricPrompt.PromptInfo.Builder().setTitle(title).setSubtitle(subtitle).setAllowedAuthenticators(allowed).build()
-    BiometricPrompt(activity, ContextCompat.getMainExecutor(activity), object : BiometricPrompt.AuthenticationCallback() {
-        override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) = onUnlocked()
-    }).authenticate(info)
+    // Android 11+: the unlock must also unlock a hardware-backed key and use it (see UnlockKey), the same as the app lock.
+    val cipher = if (android.os.Build.VERSION.SDK_INT >= 30) runCatching { dev.nerdytech.jellyglance.data.UnlockKey.cipher("jellyglance-confirm") }.getOrNull() else null
+    val prompt = BiometricPrompt(activity, ContextCompat.getMainExecutor(activity), object : BiometricPrompt.AuthenticationCallback() {
+        override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+            if (cipher == null || dev.nerdytech.jellyglance.data.UnlockKey.proven(result.cryptoObject?.cipher)) onUnlocked()
+        }
+    })
+    if (cipher != null) prompt.authenticate(info, BiometricPrompt.CryptoObject(cipher)) else prompt.authenticate(info)
 }
