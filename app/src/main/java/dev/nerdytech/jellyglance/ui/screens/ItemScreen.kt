@@ -71,6 +71,8 @@ import dev.nerdytech.jellyglance.ui.components.Pill
 import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.ui.theme.Warn
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 
 /** A library title: backdrop, poster, and what JellyGlance knows about it across Seerr, the Arrs and download clients. */
@@ -86,6 +88,8 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
     var refreshing by remember { mutableStateOf(false) }
+    val refreshingMsg = stringResource(R.string.item_refreshing_metadata)
+    val refreshFailedMsg = stringResource(R.string.item_refresh_failed)
 
     LaunchedEffect(route) { vm.refresh(listOf(route)) }
     // The synced Arr calendar carries plot overviews; borrow one when the title matches.
@@ -109,7 +113,7 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
                     onClick = onBack,
                     modifier = Modifier.windowInsetsPadding(WindowInsets.statusBars).padding(8.dp)
                         .clip(CircleShape).background(Color.Black.copy(alpha = 0.35f)),
-                ) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back", tint = Color.White) }
+                ) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back), tint = Color.White) }
             }
             Column(
                 Modifier.align(Alignment.CenterHorizontally).widthIn(max = 640.dp).fillMaxWidth().padding(horizontal = 16.dp).offset(y = (-72).dp),
@@ -133,21 +137,21 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
                             refreshing = true
                             scope.launch {
                                 vm.refreshItem(itemId)
-                                    .onSuccess { snackbar.showSnackbar("Jellyfin is refreshing the metadata") }
-                                    .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: "Refresh failed") }
+                                    .onSuccess { snackbar.showSnackbar(refreshingMsg) }
+                                    .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: refreshFailedMsg) }
                                 refreshing = false
                             }
                         }, enabled = !refreshing) {
                             if (refreshing) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp) else Icon(Icons.Rounded.Refresh, null, Modifier.size(18.dp))
                             Spacer(Modifier.width(6.dp))
-                            Text("Refresh metadata")
+                            Text(stringResource(R.string.item_refresh_metadata))
                         }
                         OutlinedButton(onClick = {
                             runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("$base/libraries/item/${Uri.encode(itemId)}"))) }
                         }) {
                             Icon(Icons.AutoMirrored.Rounded.OpenInNew, null, Modifier.size(18.dp))
                             Spacer(Modifier.width(6.dp))
-                            Text("Web")
+                            Text(stringResource(R.string.item_web))
                         }
                     }
                 }
@@ -162,8 +166,8 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
                     onRefresh = {
                         scope.launch {
                             vm.refreshItem(itemId)
-                                .onSuccess { snackbar.showSnackbar("Jellyfin is refreshing the metadata") }
-                                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: "Refresh failed") }
+                                .onSuccess { snackbar.showSnackbar(refreshingMsg) }
+                                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: refreshFailedMsg) }
                         }
                     },
                 )
@@ -171,15 +175,15 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
 
                 glance?.let { g ->
                     Spacer(Modifier.height(16.dp))
-                    InfoCard(Icons.Rounded.Inbox, "Request", Color(Category.REQUESTS.color)) {
-                        if (g.request == null) Text("Not requested through Seerr", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    InfoCard(Icons.Rounded.Inbox, stringResource(R.string.item_request), Color(Category.REQUESTS.color)) {
+                        if (g.request == null) Text(stringResource(R.string.item_not_requested), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         else Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Pill(g.request.statusLabel, if (g.request.statusLabel == "Available") Good else Color(Category.REQUESTS.color))
                             Text(g.request.source, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
-                    InfoCard(Icons.Rounded.Download, "Download", Color(Category.DOWNLOADS.color)) {
-                        if (g.download == null) Text("Not in the download queue", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    InfoCard(Icons.Rounded.Download, stringResource(R.string.item_download), Color(Category.DOWNLOADS.color)) {
+                        if (g.download == null) Text(stringResource(R.string.item_not_in_queue), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         else {
                             Text(g.download.name, style = MaterialTheme.typography.bodySmall, maxLines = 2)
                             Spacer(Modifier.height(6.dp))
@@ -187,17 +191,17 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
                             Text("${(g.download.progress * 100).toInt()}% · ${g.download.state}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
-                    InfoCard(Icons.Rounded.CalendarMonth, "Release", Color(Category.CALENDAR.color)) {
-                        if (g.arr == null) Text("No upcoming release in the Arr calendar", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    InfoCard(Icons.Rounded.CalendarMonth, stringResource(R.string.item_release), Color(Category.CALENDAR.color)) {
+                        if (g.arr == null) Text(stringResource(R.string.item_no_upcoming_release), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         else Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             Text(g.arr.date?.let { Fields.formatString(it) } ?: "", style = MaterialTheme.typography.bodySmall)
                             Text(g.arr.service, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                            Pill(if (g.arr.hasFile) "On disk" else "Missing", if (g.arr.hasFile) Good else Warn)
+                            Pill(if (g.arr.hasFile) stringResource(R.string.item_on_disk) else stringResource(R.string.item_missing), if (g.arr.hasFile) Good else Warn)
                         }
                     }
                     if (g.tools.isNotEmpty()) {
                         Text(
-                            "Also connected: " + g.tools.joinToString(", "),
+                            stringResource(R.string.item_also_connected, g.tools.joinToString(", ")),
                             style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.padding(top = 8.dp, start = 4.dp),
                         )

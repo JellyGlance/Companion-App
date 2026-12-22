@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">ਸਟੋਰੇਜ</string>
+    <string name="widget_storage_description">ਖਾਲੀ ਡਿਸਕ ਥਾਂ ਅਤੇ ਭਰਨ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਬਾਕੀ</string>
+    <string name="widget_storage_title">ਸਟੋਰੇਜ</string>
+    <string name="widget_storage_free_pct">%1$d%% ਖਾਲੀ</string>
+    <string name="widget_storage_free_of">%1$s ਵਿੱਚੋਂ ਖਾਲੀ</string>
+    <string name="widget_storage_empty">ਅਜੇ ਕੋਈ ਡਿਸਕ ਅੰਕੜੇ ਨਹੀਂ</string>
+    <string name="widget_storage_empty_sub">ਸਾਈਨ ਇਨ ਕੀਤੇ ਖਾਤਿਆਂ ਲਈ, ਅਗਲੀ ਜਾਂਚ ਤੋਂ ਬਾਅਦ ਦਿਖਾਈ ਦੇਣਗੇ</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ਖਾਲੀ</string>
+    <string name="widget_preview_storage_of">43.6 TB ਵਿੱਚੋਂ ਖਾਲੀ</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">ਘੱਟ ਡਿਸਕ ਥਾਂ</string>
+    <string name="settings_low_space_desc">ਜਦੋਂ ਖਾਲੀ ਥਾਂ %1$d%% ਤੋਂ ਘੱਟ ਜਾਵੇ, ਜਾਂ ਇੱਕ ਮਹੀਨੇ ਵਿੱਚ ਭਰ ਜਾਵੇਗੀ</string>
+    <string name="storage_alert_title">ਸਿਰਫ਼ %1$s ਖਾਲੀ (%2$d%%)</string>
+    <string name="storage_alert_text">ਕੁੱਲ %1$s ਵਿੱਚੋਂ। ਕੁਝ ਥਾਂ ਖਾਲੀ ਕਰਨ ਦਾ ਸਮਾਂ।</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">ਮੌਜੂਦਾ ਰਫ਼ਤਾਰ ਨਾਲ ਲਗਭਗ %d ਦਿਨ ਵਿੱਚ ਭਰ ਜਾਵੇਗੀ</item>
+        <item quantity="other">ਮੌਜੂਦਾ ਰਫ਼ਤਾਰ ਨਾਲ ਲਗਭਗ %d ਦਿਨਾਂ ਵਿੱਚ ਭਰ ਜਾਵੇਗੀ</item>
+    </plurals>
+    <string name="storage_alert_headline">ਡਿਸਕ ਥਾਂ ਘੱਟ ਰਹੀ ਹੈ</string>
+    <string name="storage_alert_caption">ਸਟੋਰੇਜ</string>
+    <string name="storage_free_of">%2$s ਵਿੱਚੋਂ %1$s ਖਾਲੀ</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s ਦੀ ਪ੍ਰੋਫਾਈਲ ਖੋਲ੍ਹੋ</string>
+    <string name="profile_watching_now">ਹੁਣ ਦੇਖ ਰਹੇ ਹਨ</string>
+    <string name="profile_this_week">ਇਸ ਹਫ਼ਤੇ</string>
+    <string name="profile_devices">ਡਿਵਾਈਸਾਂ</string>
+    <string name="profile_most_watched">ਸਭ ਤੋਂ ਵੱਧ ਦੇਖਿਆ</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">ਉਨ੍ਹਾਂ ਦੇ ਆਖਰੀ %d ਪਲੇ ਤੋਂ</item>
+        <item quantity="other">ਉਨ੍ਹਾਂ ਦੇ ਆਖਰੀ %d ਪਲੇ ਤੋਂ</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">ਸਭ ਕੈਲੰਡਰ ਵਿੱਚ ਐਕਸਪੋਰਟ ਕਰੋ</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">ਕਾਰਵਾਈ ਕੀਤੀ ਗਈ</string>
+    <string name="history_kind_storage">ਘੱਟ ਡਿਸਕ ਥਾਂ</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Remote controls on each stream card -->
+    <string name="streamctl_pause">Pause</string>
+    <string name="streamctl_resume">Resume</string>
+    <string name="streamctl_back_30">Back 30 seconds</string>
+    <string name="streamctl_forward_30">Forward 30 seconds</string>
+    <string name="streamctl_seek">Playback position</string>
+    <string name="streamctl_command_failed">The player didn\'t accept that command</string>
+
+    <!-- Top bar -->
+    <string name="streamctl_more">More options</string>
+
+    <!-- Message everyone -->
+    <string name="streamctl_message_all">Message everyone</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="other">%1$d streams</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} and {time} are filled in for each stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d player can\'t show messages and will be skipped.</item>
+        <item quantity="other">%1$d players can\'t show messages and will be skipped.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Sent to %1$d stream</item>
+        <item quantity="other">Sent to %1$d streams</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Sent to %1$d · %2$d stream didn\'t get it</item>
+        <item quantity="other">Sent to %1$d · %2$d streams didn\'t get it</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Couldn\'t send the message: %1$s</string>
+
+    <!-- Stop all streams -->
+    <string name="streamctl_stop_all">Stop all streams</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">This stops %1$d stream for the person watching it.</item>
+        <item quantity="other">This stops all %1$d streams for everyone watching.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Stop %1$d stream</item>
+        <item quantity="other">Stop %1$d streams</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Confirm it\'s you</string>
+    <string name="streamctl_unlock_subtitle">Unlock to stop every stream</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Stopped %1$d stream</item>
+        <item quantity="other">Stopped %1$d streams</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Stopped %1$d · %2$d stream couldn\'t be stopped</item>
+        <item quantity="other">Stopped %1$d · %2$d streams couldn\'t be stopped</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Couldn\'t stop the streams: %1$s</string>
+</resources>

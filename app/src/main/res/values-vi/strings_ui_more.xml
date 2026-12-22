@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Tối nay</string>
+    <string name="widget_tonight_description">Những gì phát sóng hôm nay và những gì được thêm từ nửa đêm</string>
+    <string name="widget_tonight_title">Tối nay</string>
+    <string name="widget_tonight_airing">Phát sóng hôm nay</string>
+    <string name="widget_tonight_added">Thêm hôm nay</string>
+    <string name="widget_tonight_waiting">Chưa tải xuống</string>
+    <string name="widget_tonight_empty">Tối nay không có gì mới</string>
+    <string name="widget_tonight_empty_sub">Hôm nay không có gì phát sóng và chưa có gì được thêm</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="other">%d sẵn sàng</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 sẵn sàng</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Không kết nối được máy chủ từ %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Lịch</string>
+    <string name="stats_tab_compare">Tuần này</string>
+    <string name="stats_tab_gaps">Tập bị thiếu</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Tháng trước</string>
+    <string name="calendar_next_month">Tháng sau</string>
+    <plurals name="calendar_active_days">
+        <item quantity="other">%d ngày có lượt phát</item>
+    </plurals>
+    <string name="calendar_no_plays">Không có gì được phát vào ngày này.</string>
+    <string name="calendar_too_far">Ngày đó quá xa để liệt kê từng lượt phát. Tổng số ở trên vẫn được tính.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Bảy ngày gần nhất, tính cả hôm nay, so với bảy ngày trước đó.</string>
+    <string name="compare_last_week">Tuần trước: %1$s</string>
+    <string name="compare_new">Mới</string>
+    <string name="compare_this_week">Tuần này</string>
+    <string name="compare_top_viewers">Người xem nhiều nhất</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Đang kiểm tra mọi mùa…</string>
+    <string name="gaps_none">Không thiếu tập nào. Mọi mùa đều đầy đủ.</string>
+    <plurals name="gaps_summary">
+        <item quantity="other">%1$d phim bộ thiếu %2$d tập</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Đối chiếu với %1$s. Tìm kiếm sẽ yêu cầu nó tìm các tập bị thiếu.</string>
+    <string name="gaps_sonarr_off">Sonarr chưa kết nối, nên chỗ thiếu được xác định theo số thứ tự tập.</string>
+    <plurals name="gaps_missing">
+        <item quantity="other">Thiếu %d tập</item>
+    </plurals>
+    <string name="gaps_season">Mùa %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">Tìm tập thiếu</string>
+    <string name="gaps_searching">Đang hỏi Sonarr…</string>
+    <string name="gaps_search_started">Sonarr đang tìm</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Sửa Thao tác nhanh</string>
+    <string name="quick_edit_title">Thao tác nhanh</string>
+    <string name="quick_empty">Chưa chọn thao tác nào. Chạm vào bút chì để thêm.</string>
+    <string name="quick_scan_libraries">Quét thư viện</string>
+    <string name="quick_scan_started">Đã bắt đầu quét thư viện</string>
+    <string name="quick_open_streams">Mở luồng phát</string>
+    <string name="quick_pinned_jobs">Tác vụ Jellyfin đã ghim</string>
+    <string name="quick_pin_hint">Ghim bất kỳ tác vụ nào từ Quản trị &gt; Tác vụ định kỳ của Jellyfin để thêm vào đây.</string>
+    <string name="quick_save">Lưu</string>
+    <string name="quick_pin_job">Ghim %1$s vào Thao tác nhanh</string>
+    <string name="quick_unpin_job">Bỏ ghim %1$s khỏi Thao tác nhanh</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Tìm kiếm đã lưu</string>
+    <string name="search_recent">Gần đây</string>
+    <string name="search_clear_recent">Xóa</string>
+    <string name="search_forget">Xóa %1$s khỏi tìm kiếm gần đây</string>
+    <string name="search_unsave">Xóa %1$s khỏi tìm kiếm đã lưu</string>
+    <string name="search_save_this">Lưu tìm kiếm này</string>
+    <string name="search_unsave_this">Xóa khỏi tìm kiếm đã lưu</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Chế độ chỉ đọc</string>
+    <string name="readonly_title">Chế độ chỉ đọc</string>
+    <string name="readonly_desc">Chỉ xem, không chạm: ẩn các thao tác phê duyệt, dừng, nhắn tin và quản trị, đồng thời từ chối nếu bị thử. Khi tắt sẽ yêu cầu khóa màn hình, nếu điện thoại có.</string>
+    <string name="readonly_on">Chỉ đọc</string>
+    <string name="readonly_unlock_title">Tắt chế độ chỉ đọc</string>
+    <string name="readonly_unlock_sub">Xác nhận đó là bạn</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Chia sẻ chẩn đoán</string>
+    <string name="diagnostics_building">Đang kiểm tra kết nối…</string>
+</resources>

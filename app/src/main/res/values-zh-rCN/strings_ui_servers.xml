@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Simplified) -->
+<resources>
+    <string name="servers_row">服务器</string>
+    <string name="servers_row_summary_one">仅此服务器。添加其他服务器即可来回切换</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">%d 个已保存的服务器</item>
+    </plurals>
+    <string name="servers_title">服务器</string>
+    <string name="servers_current">当前使用</string>
+    <string name="servers_signed_in_as">已登录为 %1$s</string>
+    <string name="servers_api_key">已通过 API 密钥连接</string>
+    <string name="servers_add">添加其他服务器</string>
+    <string name="servers_close">关闭</string>
+    <string name="servers_cancel">取消</string>
+    <string name="servers_switch">切换</string>
+    <string name="servers_switch_title">切换到 %1$s？</string>
+    <string name="servers_switch_text">你的仪表板、小组件和通知将显示此服务器。它自己的登录状态会一并保留；如已过期，系统会要求你重新登录。</string>
+    <string name="servers_remove">移除</string>
+    <string name="servers_remove_named">移除 %1$s</string>
+    <string name="servers_remove_title">移除 %1$s？</string>
+    <string name="servers_remove_text">其保存的登录信息将从这部手机中删除。你可以随时重新添加。</string>
+</resources>

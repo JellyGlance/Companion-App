@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swahili -->
+<resources>
+    <string name="servers_row">Seva</string>
+    <string name="servers_row_summary_one">Seva hii pekee. Ongeza nyingine ili ubadilishe kati yao</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">Seva %d iliyohifadhiwa</item>
+        <item quantity="other">Seva %d zilizohifadhiwa</item>
+    </plurals>
+    <string name="servers_title">Seva</string>
+    <string name="servers_current">Inatumika sasa</string>
+    <string name="servers_signed_in_as">Umeingia kama %1$s</string>
+    <string name="servers_api_key">Imeunganishwa kwa ufunguo wa API</string>
+    <string name="servers_add">Ongeza seva nyingine</string>
+    <string name="servers_close">Funga</string>
+    <string name="servers_cancel">Ghairi</string>
+    <string name="servers_switch">Badilisha</string>
+    <string name="servers_switch_title">Ungependa kubadilisha hadi %1$s?</string>
+    <string name="servers_switch_text">Dashibodi, wijeti na arifa zako zitaonyesha seva hii. Kuingia kwake kunakuja nayo; ikiwa muda wake umeisha, utaombwa kuingia tena.</string>
+    <string name="servers_remove">Ondoa</string>
+    <string name="servers_remove_named">Ondoa %1$s</string>
+    <string name="servers_remove_title">Ungependa kuondoa %1$s?</string>
+    <string name="servers_remove_text">Kuingia kwake kulikohifadhiwa kunafutwa kutoka simu hii. Unaweza kuiongeza tena wakati wowote.</string>
+</resources>

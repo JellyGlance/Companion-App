@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">הערב</string>
+    <string name="widget_tonight_description">מה משודר היום ומה נוסף מאז חצות</string>
+    <string name="widget_tonight_title">הערב</string>
+    <string name="widget_tonight_airing">משודר היום</string>
+    <string name="widget_tonight_added">נוסף היום</string>
+    <string name="widget_tonight_waiting">עדיין לא הורד</string>
+    <string name="widget_tonight_empty">אין חדש הערב</string>
+    <string name="widget_tonight_empty_sub">שום דבר לא משודר היום ועדיין לא נוסף דבר</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d מוכן</item>
+        <item quantity="two">%d מוכנים</item>
+        <item quantity="other">%d מוכנים</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 מוכנים</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">אין חיבור לשרת מאז %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">לוח שנה</string>
+    <string name="stats_tab_compare">השבוע</string>
+    <string name="stats_tab_gaps">פרקים חסרים</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">החודש הקודם</string>
+    <string name="calendar_next_month">החודש הבא</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">יום %d עם צפיות</item>
+        <item quantity="two">%d ימים עם צפיות</item>
+        <item quantity="other">%d ימים עם צפיות</item>
+    </plurals>
+    <string name="calendar_no_plays">לא הייתה צפייה ביום הזה.</string>
+    <string name="calendar_too_far">היום הזה רחוק מדי כדי לפרט כל צפייה. הסיכומים למעלה עדיין כוללים אותו.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">שבעת הימים האחרונים, כולל היום, לעומת שבעת הימים שלפניהם.</string>
+    <string name="compare_last_week">שבוע שעבר: %1$s</string>
+    <string name="compare_new">חדש</string>
+    <string name="compare_this_week">השבוע</string>
+    <string name="compare_top_viewers">הצופים המובילים</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">בודק כל עונה…</string>
+    <string name="gaps_none">אין פרקים חסרים. כל העונות שלמות.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">ב-%1$d סדרה חסרים %2$d פרקים</item>
+        <item quantity="two">ב-%1$d סדרות חסרים %2$d פרקים</item>
+        <item quantity="other">ב-%1$d סדרות חסרים %2$d פרקים</item>
+    </plurals>
+    <string name="gaps_sonarr_on">הושווה מול %1$s. חיפוש יבקש ממנו לחפש את הפרקים החסרים.</string>
+    <string name="gaps_sonarr_off">Sonarr לא מחובר, לכן הפערים מזוהים לפי מספור הפרקים.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">חסר פרק %d</item>
+        <item quantity="two">חסרים %d פרקים</item>
+        <item quantity="other">חסרים %d פרקים</item>
+    </plurals>
+    <string name="gaps_season">עונה %1$d</string>
+    <string name="gaps_have_of">%1$d מתוך %2$d</string>
+    <string name="gaps_search">חיפוש החסרים</string>
+    <string name="gaps_searching">פונה אל Sonarr…</string>
+    <string name="gaps_search_started">Sonarr מחפש</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">עריכת פעולות מהירות</string>
+    <string name="quick_edit_title">פעולות מהירות</string>
+    <string name="quick_empty">לא נבחרו פעולות. יש להקיש על העיפרון כדי להוסיף.</string>
+    <string name="quick_scan_libraries">סריקת ספריות</string>
+    <string name="quick_scan_started">סריקת הספרייה התחילה</string>
+    <string name="quick_open_streams">פתיחת הזרמות</string>
+    <string name="quick_pinned_jobs">משימות Jellyfin מוצמדות</string>
+    <string name="quick_pin_hint">אפשר להצמיד כל משימה מתוך מנהל &gt; משימות מתוזמנות של Jellyfin כדי להוסיף אותה לכאן.</string>
+    <string name="quick_save">שמירה</string>
+    <string name="quick_pin_job">הצמדת %1$s לפעולות מהירות</string>
+    <string name="quick_unpin_job">ביטול הצמדת %1$s מפעולות מהירות</string>
+
+    <!-- Search history -->
+    <string name="search_saved">חיפושים שמורים</string>
+    <string name="search_recent">אחרונים</string>
+    <string name="search_clear_recent">ניקוי</string>
+    <string name="search_forget">הסרת %1$s מהחיפושים האחרונים</string>
+    <string name="search_unsave">הסרת %1$s מהחיפושים השמורים</string>
+    <string name="search_save_this">שמירת החיפוש</string>
+    <string name="search_unsave_this">הסרה מהחיפושים השמורים</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">מצב קריאה בלבד</string>
+    <string name="readonly_title">מצב קריאה בלבד</string>
+    <string name="readonly_desc">להסתכל בלי לגעת: מסתיר פעולות אישור, עצירה, הודעה וניהול, ודוחה אותן אם מנסים. כיבוי המצב דורש את נעילת המסך, אם יש כזו בטלפון.</string>
+    <string name="readonly_on">קריאה בלבד</string>
+    <string name="readonly_unlock_title">כיבוי מצב קריאה בלבד</string>
+    <string name="readonly_unlock_sub">אימות זהות</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">שיתוף אבחון</string>
+    <string name="diagnostics_building">בודק את החיבור…</string>
+</resources>

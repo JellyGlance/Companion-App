@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persian -->
+<resources>
+    <string name="history_back">بازگشت</string>
+    <string name="history_cancel">لغو</string>
+    <string name="history_today">امروز</string>
+    <string name="history_yesterday">دیروز</string>
+    <string name="history_alerts_title">تاریخچهٔ هشدارها</string>
+    <string name="history_alerts_about">همهٔ اعلان‌هایی که برنامه فرستاده</string>
+    <string name="history_clear">پاک کردن</string>
+    <string name="history_clear_title">تاریخچهٔ هشدارها پاک شود؟</string>
+    <string name="history_clear_text">همهٔ موارد از فهرست حذف می‌شوند. اعلان‌هایی که هنوز در کشوی اعلان هستند دست نمی‌خورند.</string>
+    <string name="history_alerts_empty_title">هنوز هشداری نیست</string>
+    <string name="history_alerts_empty_text">اعلان‌هایی که برنامه می‌فرستد اینجا فهرست می‌شوند، جدیدترین اول، تا بتوانید هر چیزی را که کنار زده‌اید دوباره ببینید.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d هشدار</item>
+        <item quantity="other">%d هشدار</item>
+    </plurals>
+    <string name="history_kind_stream">استریم شروع شد</string>
+    <string name="history_kind_stream_ended">استریم تمام شد</string>
+    <string name="history_kind_transcode">تبدیل کدک</string>
+    <string name="history_kind_request">درخواست جدید</string>
+    <string name="history_kind_ready">آمادهٔ تماشا</string>
+    <string name="history_kind_episode">قسمت جدید</string>
+    <string name="history_kind_server">مشکل سرور</string>
+    <string name="history_kind_signin">ورود</string>
+    <string name="history_kind_update">به‌روزرسانی برنامه</string>
+    <string name="history_kind_digest">خلاصهٔ روزانه</string>
+    <string name="history_kind_weekly">مرور هفتگی</string>
+    <string name="history_kind_other">هشدار</string>
+    <string name="history_health_title">تاریخچهٔ سلامت</string>
+    <string name="history_health_about">زمان فعالیت و رخدادها در ۷ روز گذشته</string>
+    <string name="history_health_week">۷ روز گذشته</string>
+    <string name="history_health_today_strip">امروز، ساعت به ساعت</string>
+    <string name="history_health_incidents">رخدادها</string>
+    <string name="history_health_no_incidents">در ۷ روز گذشته مشکلی نبوده است.</string>
+    <string name="history_health_uptime">%1$s زمان فعالیت</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">از %d بررسی</item>
+        <item quantity="other">از %d بررسی</item>
+    </plurals>
+    <string name="history_health_empty_title">هنوز چیز زیادی برای نمایش نیست</string>
+    <string name="history_health_empty_text">سلامت سرور با هر بررسی پس‌زمینه ثبت می‌شود. چند ساعت دیگر برای تصویر روز و یک هفتهٔ دیگر برای نمودار کامل برگردید.</string>
+    <string name="history_health_ongoing">در جریان</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">سرور در دسترس نیست</string>
+    <string name="history_health_failed">بررسی‌های سلامت ناموفق بود</string>
+    <string name="history_health_lasted">مدت: %1$s</string>
+    <string name="history_health_for">تاکنون %1$s</string>
+    <string name="history_duration_minutes">%1$d دقیقه</string>
+    <string name="history_duration_hours">%1$d ساعت %2$d دقیقه</string>
+    <string name="history_duration_days">%1$d روز %2$d ساعت</string>
+    <string name="history_legend_good">سالم</string>
+    <string name="history_legend_warn">برخی مشکلات</string>
+    <string name="history_legend_bad">بیشتر از کار افتاده</string>
+    <string name="history_legend_none">بدون داده</string>
+    <string name="history_day_chart">زمان فعالیت روزانه: %1$s</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Italian -->
+<resources>
+    <string name="servers_row">Server</string>
+    <string name="servers_row_summary_one">Solo questo server. Aggiungine un altro per passare dall\'uno all\'altro</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d server salvato</item>
+        <item quantity="many">%d server salvati</item>
+        <item quantity="other">%d server salvati</item>
+    </plurals>
+    <string name="servers_title">Server</string>
+    <string name="servers_current">In uso ora</string>
+    <string name="servers_signed_in_as">Accesso come %1$s</string>
+    <string name="servers_api_key">Connesso con una chiave API</string>
+    <string name="servers_add">Aggiungi un altro server</string>
+    <string name="servers_close">Chiudi</string>
+    <string name="servers_cancel">Annulla</string>
+    <string name="servers_switch">Cambia</string>
+    <string name="servers_switch_title">Passare a %1$s?</string>
+    <string name="servers_switch_text">Dashboard, widget e avvisi mostreranno questo server. Il suo accesso viene mantenuto; se è scaduto, ti verrà chiesto di accedere di nuovo.</string>
+    <string name="servers_remove">Rimuovi</string>
+    <string name="servers_remove_named">Rimuovi %1$s</string>
+    <string name="servers_remove_title">Rimuovere %1$s?</string>
+    <string name="servers_remove_text">L\'accesso salvato viene eliminato da questo telefono. Puoi aggiungerlo di nuovo in qualsiasi momento.</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovenian -->
+<resources>
+    <string name="servers_row">Strežniki</string>
+    <string name="servers_row_summary_one">Samo ta strežnik. Dodajte še enega za preklapljanje med njima</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d shranjen strežnik</item>
+        <item quantity="two">%d shranjena strežnika</item>
+        <item quantity="few">%d shranjeni strežniki</item>
+        <item quantity="other">%d shranjenih strežnikov</item>
+    </plurals>
+    <string name="servers_title">Strežniki</string>
+    <string name="servers_current">Trenutno v uporabi</string>
+    <string name="servers_signed_in_as">Prijavljeni kot %1$s</string>
+    <string name="servers_api_key">Povezano s ključem API</string>
+    <string name="servers_add">Dodaj še en strežnik</string>
+    <string name="servers_close">Zapri</string>
+    <string name="servers_cancel">Prekliči</string>
+    <string name="servers_switch">Preklopi</string>
+    <string name="servers_switch_title">Preklopim na %1$s?</string>
+    <string name="servers_switch_text">Nadzorna plošča, pripomočki in opozorila bodo prikazovali ta strežnik. Njegova prijava gre zraven; če je potekla, se boste morali znova prijaviti.</string>
+    <string name="servers_remove">Odstrani</string>
+    <string name="servers_remove_named">Odstrani %1$s</string>
+    <string name="servers_remove_title">Odstranim %1$s?</string>
+    <string name="servers_remove_text">Njegova shranjena prijava se izbriše s tega telefona. Kadar koli ga lahko znova dodate.</string>
+</resources>

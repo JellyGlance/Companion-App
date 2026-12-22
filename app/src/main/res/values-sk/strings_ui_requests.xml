@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovak -->
+<resources>
+    <string name="requests_back">Späť</string>
+    <string name="requests_clear">Vymazať</string>
+    <string name="requests_cancel">Zrušiť</string>
+    <string name="requests_close">Zavrieť</string>
+    <string name="requests_done">Hotovo</string>
+    <string name="requests_all">Všetky</string>
+    <string name="requests_kind_series">Seriál</string>
+    <string name="requests_kind_movie">Film</string>
+    <string name="requests_request">Požiadať</string>
+    <string name="requests_someone">niekto</string>
+    <string name="requests_error">chyba</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Požiadal(a): %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Otvoriť v knižnici</string>
+    <string name="requests_request_number">Žiadosť #%1$s</string>
+    <string name="requests_request_number_lower">žiadosť #%1$s</string>
+    <string name="requests_something_wrong">Niečo sa pokazilo</string>
+    <string name="requests_action_failed">Zlyhalo</string>
+
+    <string name="requests_status_pending">Čaká</string>
+    <string name="requests_status_approved">Schválené</string>
+    <string name="requests_status_failed">Zlyhalo</string>
+    <string name="requests_status_declined">Zamietnuté</string>
+    <string name="requests_status_in_progress">Prebieha</string>
+    <string name="requests_status_processing">Spracúva sa</string>
+    <string name="requests_status_partial">Čiastočne</string>
+    <string name="requests_status_requested">Vyžiadané</string>
+
+    <string name="discover_badge_in_library">V knižnici</string>
+    <string name="discover_badge_partly_in_library">Čiastočne v knižnici</string>
+
+    <string name="requests_approved_title">Schválené: %1$s</string>
+    <string name="requests_declined_title">Zamietnuté: %1$s</string>
+    <string name="requests_retrying_title">Opakuje sa: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">Schválená %d</item>
+        <item quantity="few">Schválené %d</item>
+        <item quantity="many">Schválených %d</item>
+        <item quantity="other">Schválených %d</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">Zamietnutá %d</item>
+        <item quantity="few">Zamietnuté %d</item>
+        <item quantity="many">Zamietnutých %d</item>
+        <item quantity="other">Zamietnutých %d</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">Zopakovaná %d</item>
+        <item quantity="few">Zopakované %d</item>
+        <item quantity="many">Zopakovaných %d</item>
+        <item quantity="other">Zopakovaných %d</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">Schválené: %1$d, zlyhalo: %2$d</string>
+    <string name="requests_bulk_declined_partial">Zamietnuté: %1$d, zlyhalo: %2$d</string>
+    <string name="requests_bulk_retried_partial">Zopakované: %1$d, zlyhalo: %2$d</string>
+
+    <string name="requests_tab_discover">Objavovať</string>
+    <string name="requests_total">Spolu</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance neposiela názvy žiadostí kľúčom API, preto je nižšie najnovšia %d žiadosť podľa čísla. Celý zoznam nájdete na webovej stránke.</item>
+        <item quantity="few">JellyGlance neposiela názvy žiadostí kľúčom API, preto sú nižšie najnovšie %d žiadosti podľa čísla. Celý zoznam nájdete na webovej stránke.</item>
+        <item quantity="many">JellyGlance neposiela názvy žiadostí kľúčom API, preto je nižšie najnovších %d žiadosti podľa čísla. Celý zoznam nájdete na webovej stránke.</item>
+        <item quantity="other">JellyGlance neposiela názvy žiadostí kľúčom API, preto je nižšie najnovších %d žiadostí podľa čísla. Celý zoznam nájdete na webovej stránke.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Otvoriť žiadosti v JellyGlance</string>
+    <string name="requests_latest">NAJNOVŠIE ŽIADOSTI</string>
+    <string name="requests_none">Žiadne žiadosti</string>
+    <string name="requests_none_pending">Žiadne čakajúce žiadosti</string>
+    <string name="requests_none_approved">Žiadne schválené žiadosti</string>
+    <string name="requests_none_available">Žiadne dostupné žiadosti</string>
+    <string name="requests_none_failed">Žiadne neúspešné žiadosti</string>
+    <string name="requests_none_declined">Žiadne zamietnuté žiadosti</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">Vybraná %d</item>
+        <item quantity="few">Vybrané %d</item>
+        <item quantity="many">Vybraných %d</item>
+        <item quantity="other">Vybraných %d</item>
+    </plurals>
+    <string name="requests_select_all_count">Všetky (%1$d)</string>
+    <string name="requests_approve_count">Schváliť (%1$d)</string>
+    <string name="requests_retry_count">Zopakovať (%1$d)</string>
+    <string name="requests_only_pending_hint">Schváliť alebo zamietnuť možno iba čakajúce žiadosti a zopakovať iba neúspešné.</string>
+    <string name="requests_pending_approval">Čaká na schválenie</string>
+    <string name="requests_needs_attention">Vyžaduje pozornosť</string>
+    <string name="requests_synced">Synchronizované %1$s</string>
+    <string name="requests_read_only">pripojenie iba na čítanie</string>
+    <string name="requests_approve_all_count">Schváliť všetky (%1$d)</string>
+    <string name="requests_cancel_select">Zrušiť výber</string>
+    <string name="requests_select">Vybrať</string>
+    <string name="requests_rules">Pravidlá</string>
+    <string name="requests_issues">Problémy</string>
+    <string name="requests_search_hint">Hľadať názvy alebo ľudí</string>
+    <string name="requests_everyone">Všetci</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Najnovšie</string>
+    <string name="requests_sort_oldest">Najstaršie</string>
+    <string name="requests_sort_title">Názov</string>
+    <string name="requests_sort_requester">Žiadateľ</string>
+    <string name="requests_sort_status">Stav</string>
+    <string name="requests_none_yet">Zatiaľ žiadne žiadosti</string>
+    <string name="requests_no_matches">Týmto filtrom nič nezodpovedá</string>
+    <string name="requests_select_for_details">Vyberte žiadosť a zobrazte jej podrobnosti.</string>
+    <string name="requests_confirm_approve_one">Schváliť %1$s?</string>
+    <string name="requests_confirm_decline_one">Zamietnuť %1$s?</string>
+    <string name="requests_confirm_retry_one">Zopakovať %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Schváliť %d žiadosť?</item>
+        <item quantity="few">Schváliť %d žiadosti?</item>
+        <item quantity="many">Schváliť %d žiadosti?</item>
+        <item quantity="other">Schváliť %d žiadostí?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Zamietnuť %d žiadosť?</item>
+        <item quantity="few">Zamietnuť %d žiadosti?</item>
+        <item quantity="many">Zamietnuť %d žiadosti?</item>
+        <item quantity="other">Zamietnuť %d žiadostí?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Zopakovať %d žiadosť?</item>
+        <item quantity="few">Zopakovať %d žiadosti?</item>
+        <item quantity="many">Zopakovať %d žiadosti?</item>
+        <item quantity="other">Zopakovať %d žiadostí?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…a ďalšia %d</item>
+        <item quantity="few">…a ďalšie %d</item>
+        <item quantity="many">…a ďalších %d</item>
+        <item quantity="other">…a ďalších %d</item>
+    </plurals>
+    <string name="requests_decline_note">Zamietnuté žiadosti sa odstránia z frontu v Seerr.</string>
+    <string name="requests_progress">Priebeh</string>
+    <string name="requests_in_jellyfin">V Jellyfin: %1$s</string>
+    <string name="requests_edit">Upraviť</string>
+    <string name="requests_open_in">Otvoriť v %1$s</string>
+    <string name="requests_choose">Vybrať…</string>
+
+    <string name="requests_edit_title">Upraviť žiadosť</string>
+    <string name="requests_service_server">Server %1$s</string>
+    <string name="requests_server">Server</string>
+    <string name="requests_option_default">%1$s (predvolené)</string>
+    <string name="requests_quality_profile">Profil kvality</string>
+    <string name="requests_root_folder">Koreňový priečinok</string>
+    <string name="requests_root_folder_free">%1$s  ·  voľné %2$s</string>
+    <string name="requests_language_profile">Jazykový profil</string>
+    <string name="requests_tags">Štítky</string>
+    <string name="requests_updated_in">Žiadosť aktualizovaná v %1$s</string>
+    <string name="requests_saving">Ukladá sa…</string>
+
+    <string name="requests_rules_title">Pravidlá žiadostí</string>
+    <string name="requests_saved">Uložené</string>
+    <string name="requests_rule_limit">Obmedziť žiadosti</string>
+    <string name="requests_rule_limit_about">Nastavte, koľko filmov a seriálov môže každý požiadať.</string>
+    <string name="requests_rule_series">Seriály</string>
+    <string name="requests_rule_exempt">Správcovia bez obmedzenia</string>
+    <string name="requests_rule_exempt_about">Vlastníci a správcovia môžu žiadať vždy.</string>
+    <string name="requests_rule_auto_all">Automaticky schvaľovať všetko</string>
+    <string name="requests_rule_auto_all_about">Nové žiadosti preskočia front na schválenie.</string>
+    <string name="requests_rule_as_seerr">Žiadať ako používateľ Seerr</string>
+    <string name="requests_rule_as_seerr_about">Odosielať žiadosti z vlastného účtu Seerr každej osoby, ak existuje.</string>
+    <string name="requests_usage_period">Využitie v tomto období</string>
+    <string name="requests_usage_line">Filmy %1$d/%2$d · seriály %3$d/%4$d</string>
+    <string name="requests_per_person">Podľa osoby</string>
+    <string name="requests_person_usage">Filmy: %1$d, seriály: %2$d v tomto období</string>
+    <string name="requests_person_none">V tomto období nič nevyžiadané</string>
+    <string name="requests_limit_label">Limit: %1$s</string>
+    <string name="requests_auto_approve_label">Automatické schválenie: %1$s</string>
+    <string name="requests_mode_default">Predvolené</string>
+    <string name="requests_mode_custom">Vlastné</string>
+    <string name="requests_mode_unlimited">Bez limitu</string>
+    <string name="requests_mode_always">Vždy</string>
+    <string name="requests_mode_never">Nikdy</string>
+    <string name="requests_suffix_movies">filmov</string>
+    <string name="requests_suffix_series">seriálov</string>
+    <string name="requests_suffix_per">za</string>
+    <string name="requests_suffix_days">dní</string>
+    <string name="requests_smart_routing_note">Inteligentné smerovanie zostáva bez zmeny; zmeníte ho v JellyGlance na webe.</string>
+
+    <string name="requests_load_failed">Žiadosti sa nepodarilo načítať</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Schváliť všetky (%d)?</item>
+        <item quantity="few">Schváliť všetky (%d)?</item>
+        <item quantity="many">Schváliť všetky (%d)?</item>
+        <item quantity="other">Schváliť všetky (%d)?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Nič nečaká.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Schválená %d žiadosť.</item>
+        <item quantity="few">Schválené %d žiadosti.</item>
+        <item quantity="many">Schválených %d žiadosti.</item>
+        <item quantity="other">Schválených %d žiadostí.</item>
+    </plurals>
+    <string name="requests_approved_partial">Schválené: %1$d, zlyhalo: %2$d.</string>
+    <string name="requests_approve_failed">Nepodarilo sa schváliť: %1$s</string>
+    <string name="requests_approve_all">Schváliť všetky</string>
+
+    <string name="share_sign_in">Prihláste sa do JellyGlance a žiadajte o tituly.</string>
+    <string name="share_shared_title">Zdieľaný titul</string>
+    <string name="share_year">Rok %1$s</string>
+    <string name="share_edit_hint">Ak to nesedí, upravte a vyhľadajte</string>
+    <string name="share_looking_up">Vyhľadáva sa…</string>
+    <string name="share_nothing_found">Nič sa nenašlo. Skúste kratší názov.</string>
+
+    <string name="discover_search_hint">Hľadať filmy a seriály</string>
+    <string name="discover_nothing_found">Pre „%1$s“ sa nič nenašlo</string>
+    <string name="discover_see_all">Zobraziť všetko</string>
+
+    <string name="search_failed">Vyhľadávanie zlyhalo</string>
+    <string name="search_hint">Hľadať názvy, ľudí, nastavenia</string>
+    <string name="search_intro">Nájdite film alebo seriál (v knižnici alebo na vyžiadanie), osobu alebo ľubovoľnú obrazovku či nastavenie v aplikácii.</string>
+    <string name="search_in_app">V aplikácii</string>
+    <string name="search_people">Ľudia</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d prehratie</item>
+        <item quantity="few">%d prehratia</item>
+        <item quantity="many">%d prehratia</item>
+        <item quantity="other">%d prehratí</item>
+    </plurals>
+    <string name="search_searching">Vyhľadáva sa…</string>
+    <string name="search_in_library">Vo vašej knižnici</string>
+    <string name="search_titles_failed">Názvy sa nepodarilo vyhľadať: %1$s</string>
+    <string name="search_nothing_found">Pre „%1$s“ sa nič nenašlo.</string>
+
+    <string name="search_place_statistics_about">Prehratia, rekapitulácia, mapa vkusu, zariadenia</string>
+    <string name="search_place_timeline_about">Všetko, čo sa stalo, po dňoch</string>
+    <string name="search_place_transcodes">Prekódovanie</string>
+    <string name="search_place_transcodes_about">Čo sa prekóduje a prečo</string>
+    <string name="search_place_recent_about">Novinky v knižnici</string>
+    <string name="search_place_libraries_about">Všetky knižnice Jellyfin</string>
+    <string name="search_place_users_about">Ľudia, prehratia a čas pozerania</string>
+    <string name="search_place_upcoming">Nadchádzajúce vydania</string>
+    <string name="search_place_upcoming_about">Kalendár Sonarr / Radarr a chýbajúce</string>
+    <string name="search_place_issues_about">Problémy servera, ktoré vyžadujú pozornosť</string>
+    <string name="search_place_rules_about">Limity a automatické schválenie</string>
+    <string name="search_place_repair">Centrum opráv</string>
+    <string name="search_place_repair_about">Chýbajúce obrázky, prázdne seriály, zlyhané úlohy</string>
+    <string name="search_place_reported">Nahlásené problémy</string>
+    <string name="search_place_reported_about">Problémy Seerr na vyriešenie</string>
+    <string name="search_place_tasks">Úlohy servera</string>
+    <string name="search_place_tasks_about">Synchronizácie, zálohy a obnovenia</string>
+    <string name="search_place_jobs">Plánované úlohy Jellyfin</string>
+    <string name="search_place_jobs_about">Skenovanie knižnice, metadáta, čistenie</string>
+    <string name="search_place_downloads_about">Klienti sťahovania a front</string>
+    <string name="search_place_backups_about">Zálohovanie a obnovenie</string>
+    <string name="search_place_webhooks_about">Odchádzajúce upozornenia</string>
+    <string name="search_place_keys">Kľúče API</string>
+    <string name="search_place_keys_about">Vytváranie a odvolávanie kľúčov</string>
+    <string name="search_place_logs">Záznamy úloh</string>
+    <string name="search_place_logs_about">Čo urobili synchronizácie a úlohy</string>
+    <string name="search_place_appearance">Nastavenia: Vzhľad</string>
+    <string name="search_place_appearance_about">Motív a farby</string>
+    <string name="search_place_notifications">Nastavenia: Upozornenia</string>
+    <string name="search_place_notifications_about">Upozornenia, streamy, žiadosti</string>
+    <string name="search_place_home">Nastavenia: Rozloženie domovskej obrazovky</string>
+    <string name="search_place_home_about">Vyberte, čo zobrazí domovská obrazovka</string>
+    <string name="search_place_security">Nastavenia: Súkromie a zabezpečenie</string>
+    <string name="search_place_security_about">Zámok aplikácie, hlásenia o chybách</string>
+    <string name="search_place_about">Nastavenia: Informácie</string>
+    <string name="search_place_about_about">Verzia, aktualizácie, odkazy</string>
+</resources>

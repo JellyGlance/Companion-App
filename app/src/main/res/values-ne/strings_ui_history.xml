@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nepali -->
+<resources>
+    <string name="history_back">पछाडि</string>
+    <string name="history_cancel">रद्द गर्नुहोस्</string>
+    <string name="history_today">आज</string>
+    <string name="history_yesterday">हिजो</string>
+    <string name="history_alerts_title">अलर्ट इतिहास</string>
+    <string name="history_alerts_about">एपले पठाएका सबै सूचनाहरू</string>
+    <string name="history_clear">खाली गर्नुहोस्</string>
+    <string name="history_clear_title">अलर्ट इतिहास खाली गर्ने?</string>
+    <string name="history_clear_text">यसले सूचीबाट सबै प्रविष्टिहरू हटाउँछ। सूचना प्यानलमा रहेका सूचनाहरूमा असर पर्दैन।</string>
+    <string name="history_alerts_empty_title">अहिलेसम्म कुनै अलर्ट छैन</string>
+    <string name="history_alerts_empty_text">एपले पठाउने सूचनाहरू यहाँ नयाँ पहिले क्रममा देखिनेछन्, ताकि स्वाइप गरेर हटाएका कुरा पनि फेरि हेर्न सकियोस्।</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d अलर्ट</item>
+        <item quantity="other">%d अलर्टहरू</item>
+    </plurals>
+    <string name="history_kind_stream">स्ट्रिम सुरु भयो</string>
+    <string name="history_kind_stream_ended">स्ट्रिम सकियो</string>
+    <string name="history_kind_transcode">ट्रान्सकोड</string>
+    <string name="history_kind_request">नयाँ अनुरोध</string>
+    <string name="history_kind_ready">हेर्न तयार</string>
+    <string name="history_kind_episode">नयाँ एपिसोड</string>
+    <string name="history_kind_server">सर्भर समस्या</string>
+    <string name="history_kind_signin">साइन इन</string>
+    <string name="history_kind_update">एप अपडेट</string>
+    <string name="history_kind_digest">दैनिक सारांश</string>
+    <string name="history_kind_weekly">साप्ताहिक सारांश</string>
+    <string name="history_kind_other">अलर्ट</string>
+    <string name="history_health_title">स्वास्थ्य इतिहास</string>
+    <string name="history_health_about">पछिल्लो 7 दिनको अपटाइम र घटनाहरू</string>
+    <string name="history_health_week">पछिल्लो 7 दिन</string>
+    <string name="history_health_today_strip">आज, घण्टाअनुसार</string>
+    <string name="history_health_incidents">घटनाहरू</string>
+    <string name="history_health_no_incidents">पछिल्लो 7 दिनमा कुनै समस्या भएन।</string>
+    <string name="history_health_uptime">%1$s अपटाइम</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d जाँचबाट</item>
+        <item quantity="other">%d जाँचहरूबाट</item>
+    </plurals>
+    <string name="history_health_empty_title">अहिले देखाउन धेरै छैन</string>
+    <string name="history_health_empty_text">प्रत्येक पृष्ठभूमि जाँचसँगै सर्भरको स्वास्थ्य रेकर्ड हुन्छ। दिनको चित्रका लागि केही घण्टापछि र पूरा चार्टका लागि एक हप्तापछि फर्कनुहोस्।</string>
+    <string name="history_health_ongoing">जारी छ</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">सर्भरमा पुग्न सकिएन</string>
+    <string name="history_health_failed">स्वास्थ्य जाँच असफल भयो</string>
+    <string name="history_health_lasted">%1$s सम्म रह्यो</string>
+    <string name="history_health_for">अहिलेसम्म %1$s</string>
+    <string name="history_duration_minutes">%1$d मिनेट</string>
+    <string name="history_duration_hours">%1$d घण्टा %2$d मिनेट</string>
+    <string name="history_duration_days">%1$d दिन %2$d घण्टा</string>
+    <string name="history_legend_good">स्वस्थ</string>
+    <string name="history_legend_warn">केही समस्या</string>
+    <string name="history_legend_bad">प्रायः बन्द</string>
+    <string name="history_legend_none">डेटा छैन</string>
+    <string name="history_day_chart">दैनिक अपटाइम: %1$s</string>
+</resources>

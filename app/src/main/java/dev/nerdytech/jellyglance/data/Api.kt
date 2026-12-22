@@ -39,6 +39,22 @@ class ApiException(
     }
 }
 
+/**
+ * Read-only mode: every call that changes something on the server is refused here, whichever screen,
+ * widget or notification it comes from. Reads that happen to be POSTs (statistics, item details) still go.
+ */
+object ReadOnly {
+    const val MESSAGE = "Read-only mode is on. Turn it off in Settings > Privacy & security to make changes."
+    private val READ_POSTS = listOf("/stats/", "/auth/", "/api/get")
+    private val WRITE_GETS = listOf("/startTask", "/stopTask", "/beginBackup", "/beginSync")
+
+    fun blocks(method: String, route: String): Boolean {
+        val path = route.substringBefore('?')
+        return if (method.startsWith("GET")) WRITE_GETS.any { path.endsWith(it) }
+        else READ_POSTS.none { path.startsWith(it) }
+    }
+}
+
 /** Minimal JellyGlance client: GET widget routes and POST control actions with x-api-token. */
 class JellyGlanceApi(
     private val settings: () -> AppSettings,
@@ -94,6 +110,11 @@ class JellyGlanceApi(
         post(Catalogue.STOP_STREAM, JSONObject().put("sessionId", sessionId))
     }
 
+    /** Pauses or resumes a stream through JellyGlance (Jellyfin's Playing/Pause and Playing/Unpause). */
+    suspend fun pauseSession(sessionId: String, paused: Boolean) {
+        post("/api/widgets/sessions/pause", JSONObject().put("sessionId", sessionId).put("paused", paused))
+    }
+
     /** Pops a message up over playback on a Jellyfin client (header shows as "JellyGlance"). */
     suspend fun sendSessionMessage(sessionId: String, text: String) {
         post("/api/sessions/message", JSONObject().put("sessionId", sessionId).put("header", "JellyGlance").put("text", text))
@@ -127,6 +148,7 @@ class JellyGlanceApi(
         val s = override ?: settings()
         val base = s.baseUrl.trim().trimEnd('/')
         if (base.isBlank()) throw ApiException(ApiException.Kind.NOT_CONFIGURED)
+        if (s.readOnly && ReadOnly.blocks(method, route)) throw ApiException(ApiException.Kind.FORBIDDEN, ReadOnly.MESSAGE)
         val url = try {
             URL(base + (if (route.startsWith('/')) route else "/$route")).also {
                 if (it.protocol != "http" && it.protocol != "https") throw IOException()

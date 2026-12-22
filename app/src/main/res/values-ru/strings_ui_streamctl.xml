@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian -->
+<resources>
+    <string name="streamctl_pause">Пауза</string>
+    <string name="streamctl_resume">Продолжить</string>
+    <string name="streamctl_back_30">Назад на 30 секунд</string>
+    <string name="streamctl_forward_30">Вперёд на 30 секунд</string>
+    <string name="streamctl_seek">Позиция воспроизведения</string>
+    <string name="streamctl_command_failed">Плеер не принял эту команду</string>
+    <string name="streamctl_more">Ещё</string>
+    <string name="streamctl_message_all">Сообщение всем</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d поток</item>
+        <item quantity="few">%1$d потока</item>
+        <item quantity="many">%1$d потоков</item>
+        <item quantity="other">%1$d потока</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} и {time} подставляются для каждого потока.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d плеер не показывает сообщения и будет пропущен.</item>
+        <item quantity="few">%1$d плеера не показывают сообщения и будут пропущены.</item>
+        <item quantity="many">%1$d плееров не показывают сообщения и будут пропущены.</item>
+        <item quantity="other">%1$d плеера не показывают сообщения и будут пропущены.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Отправлено в %1$d поток</item>
+        <item quantity="few">Отправлено в %1$d потока</item>
+        <item quantity="many">Отправлено в %1$d потоков</item>
+        <item quantity="other">Отправлено в %1$d потока</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Отправлено: %1$d · %2$d поток не получил сообщение</item>
+        <item quantity="few">Отправлено: %1$d · %2$d потока не получили сообщение</item>
+        <item quantity="many">Отправлено: %1$d · %2$d потоков не получили сообщение</item>
+        <item quantity="other">Отправлено: %1$d · %2$d потока не получили сообщение</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Не удалось отправить сообщение: %1$s</string>
+    <string name="streamctl_stop_all">Остановить все потоки</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Будет остановлен %1$d поток у того, кто его смотрит.</item>
+        <item quantity="few">Будут остановлены все %1$d потока у всех зрителей.</item>
+        <item quantity="many">Будут остановлены все %1$d потоков у всех зрителей.</item>
+        <item quantity="other">Будут остановлены все %1$d потока у всех зрителей.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Остановить %1$d поток</item>
+        <item quantity="few">Остановить %1$d потока</item>
+        <item quantity="many">Остановить %1$d потоков</item>
+        <item quantity="other">Остановить %1$d потока</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Подтвердите, что это вы</string>
+    <string name="streamctl_unlock_subtitle">Разблокируйте, чтобы остановить все потоки</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Остановлен %1$d поток</item>
+        <item quantity="few">Остановлено %1$d потока</item>
+        <item quantity="many">Остановлено %1$d потоков</item>
+        <item quantity="other">Остановлено %1$d потока</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Остановлено: %1$d · %2$d поток остановить не удалось</item>
+        <item quantity="few">Остановлено: %1$d · %2$d потока остановить не удалось</item>
+        <item quantity="many">Остановлено: %1$d · %2$d потоков остановить не удалось</item>
+        <item quantity="other">Остановлено: %1$d · %2$d потока остановить не удалось</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Не удалось остановить потоки: %1$s</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Yaddaş</string>
+    <string name="widget_storage_description">Boş disk sahəsi və dolmasına qalan vaxt</string>
+    <string name="widget_storage_title">Yaddaş</string>
+    <string name="widget_storage_free_pct">%1$d%% boş</string>
+    <string name="widget_storage_free_of">%1$s-dən boş</string>
+    <string name="widget_storage_empty">Hələ disk məlumatı yoxdur</string>
+    <string name="widget_storage_empty_sub">Növbəti yoxlamadan sonra daxil olmuş hesablar üçün görünəcək</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% boş</string>
+    <string name="widget_preview_storage_of">43.6 TB-dən boş</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Disk sahəsi azdır</string>
+    <string name="settings_low_space_desc">Boş sahə %1$d%%-dən aşağı düşəndə və ya bir ay ərzində dolacaqsa</string>
+    <string name="storage_alert_title">Yalnız %1$s boşdur (%2$d%%)</string>
+    <string name="storage_alert_text">Cəmi %1$s-dən. Bir az yer açmaq vaxtıdır.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Cari sürətlə təxminən %d gün ərzində dolacaq</item>
+        <item quantity="other">Cari sürətlə təxminən %d gün ərzində dolacaq</item>
+    </plurals>
+    <string name="storage_alert_headline">Disk sahəsi azalır</string>
+    <string name="storage_alert_caption">Yaddaş</string>
+    <string name="storage_free_of">%2$s-dən %1$s boşdur</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s profilini aç</string>
+    <string name="profile_watching_now">İndi izləyir</string>
+    <string name="profile_this_week">Bu həftə</string>
+    <string name="profile_devices">Cihazlar</string>
+    <string name="profile_most_watched">Ən çox izlənən</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Son oynatmaya əsasən</item>
+        <item quantity="other">Son %d oynatmaya əsasən</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Hamısını təqvimə ixrac et</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Tədbir görüldü</string>
+    <string name="history_kind_storage">Disk sahəsi azdır</string>
+</resources>

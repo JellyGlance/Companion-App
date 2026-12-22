@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="streamctl_pause">Fasilə</string>
+    <string name="streamctl_resume">Davam et</string>
+    <string name="streamctl_back_30">30 saniyə geri</string>
+    <string name="streamctl_forward_30">30 saniyə irəli</string>
+    <string name="streamctl_seek">Oxutma mövqeyi</string>
+    <string name="streamctl_command_failed">Pleyer bu əmri qəbul etmədi</string>
+    <string name="streamctl_more">Digər seçimlər</string>
+    <string name="streamctl_message_all">Hamıya mesaj</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d yayım</item>
+        <item quantity="other">%1$d yayım</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} və {time} hər yayım üçün doldurulur.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d pleyer mesaj göstərə bilmir və ötürüləcək.</item>
+        <item quantity="other">%1$d pleyer mesaj göstərə bilmir və ötürüləcək.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d yayıma göndərildi</item>
+        <item quantity="other">%1$d yayıma göndərildi</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d yayıma göndərildi · %2$d yayım onu almadı</item>
+        <item quantity="other">%1$d yayıma göndərildi · %2$d yayım onu almadı</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Mesaj göndərilmədi: %1$s</string>
+    <string name="streamctl_stop_all">Bütün yayımları dayandır</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Bu, %1$d yayımı izləyən şəxs üçün dayandırır.</item>
+        <item quantity="other">Bu, bütün %1$d yayımı izləyən hər kəs üçün dayandırır.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d yayımı dayandır</item>
+        <item quantity="other">%1$d yayımı dayandır</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Sən olduğunu təsdiqlə</string>
+    <string name="streamctl_unlock_subtitle">Bütün yayımları dayandırmaq üçün kilidi aç</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d yayım dayandırıldı</item>
+        <item quantity="other">%1$d yayım dayandırıldı</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d dayandırıldı · %2$d yayımı dayandırmaq olmadı</item>
+        <item quantity="other">%1$d dayandırıldı · %2$d yayımı dayandırmaq olmadı</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Yayımları dayandırmaq olmadı: %1$s</string>
+</resources>

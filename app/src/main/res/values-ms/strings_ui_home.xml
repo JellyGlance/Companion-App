@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malay -->
+<resources>
+    <string name="common_failed">Gagal</string>
+    <string name="common_sign_in">Log masuk</string>
+    <string name="common_today">Hari ini</string>
+    <string name="common_tomorrow">Esok</string>
+    <string name="common_yesterday">Semalam</string>
+    <string name="common_pending">Belum selesai</string>
+    <string name="common_approved">Diluluskan</string>
+    <string name="common_declined">Ditolak</string>
+    <string name="common_retrying">Mencuba semula</string>
+    <string name="common_resumed">Disambung</string>
+    <string name="common_paused">Dijeda</string>
+    <string name="common_resume">Sambung</string>
+    <string name="common_pause">Jeda</string>
+    <string name="common_more">Lagi</string>
+    <string name="common_more_count">+%1$d lagi</string>
+    <plurals name="home_signin_ends_minutes">
+        <item quantity="other">Log masuk anda tamat dalam %d min. Log masuk semula supaya pemberitahuan dan widget terus berfungsi.</item>
+    </plurals>
+    <string name="home_offline_showing_since">Luar talian · memaparkan data JellyGlance dari %1$s</string>
+    <string name="home_session_expired_api_key">Sesi JellyGlance anda telah tamat. Menggunakan kunci API buat masa ini.</string>
+    <string name="home_plays">Main</string>
+    <string name="home_viewers">Penonton</string>
+    <plurals name="home_plays_24h">
+        <item quantity="other">%1$s main dalam 24j</item>
+    </plurals>
+    <string name="home_duration_this_week">%1$s minggu ini</string>
+    <plurals name="home_users_count">
+        <item quantity="other">%d pengguna</item>
+    </plurals>
+    <string name="home_snack_sync_started">Penyegerakan Jellyfin dimulakan</string>
+    <string name="home_snack_testing_integrations">Menguji integrasi</string>
+    <string name="home_snack_backup_started">Sandaran dimulakan</string>
+    <string name="home_library">Pustaka</string>
+    <string name="home_shows">Rancangan</string>
+    <string name="home_episodes">Episod</string>
+    <string name="home_added_this_week">+%1$d ditambah minggu ini</string>
+    <string name="home_on_disk">%1$s pada cakera</string>
+    <string name="home_incoming">~%1$s akan tiba</string>
+    <plurals name="home_stalled_count">
+        <item quantity="other">%d tersekat</item>
+    </plurals>
+    <string name="home_nothing_downloading">Tiada muat turun</string>
+    <string name="home_in_queue">%1$d dalam baris gilir</string>
+    <plurals name="home_open_issues">
+        <item quantity="other">%d isu terbuka</item>
+    </plurals>
+    <string name="home_latest">Terkini</string>
+    <string name="home_needs_action">Perlu tindakan</string>
+    <string name="home_request_number">Permintaan #%1$s</string>
+    <string name="home_open_requests_web">Buka permintaan dalam JellyGlance</string>
+    <string name="home_coming_up">Akan datang</string>
+    <string name="home_today_count">%1$d hari ini</string>
+    <string name="home_calendar_older_only">Widget kalendar hanya menyenaraikan keluaran lama. Gunakan kunci akses penuh untuk melihat apa yang akan datang.</string>
+    <string name="home_nothing_scheduled">Tiada yang dijadualkan</string>
+    <plurals name="home_see_all_upcoming">
+        <item quantity="other">Lihat semua %d akan datang</item>
+    </plurals>
+    <plurals name="home_missed_releases">
+        <item quantity="other">%1$s dikeluarkan dalam 5 minggu lepas tetapi belum ada fail</item>
+    </plurals>
+    <string name="home_pinned_widgets">WIDGET DISEMATKAN</string>
+    <string name="home_pin_more_widgets">Sematkan lebih banyak widget</string>
+    <string name="home_good_morning">Selamat pagi</string>
+    <string name="home_good_afternoon">Selamat petang</string>
+    <string name="home_good_evening">Selamat malam</string>
+    <string name="home_search_everything">Cari semua</string>
+    <string name="home_status_offline">Luar talian</string>
+    <string name="home_status_checking">Menyemak</string>
+    <string name="home_status_jellyfin_down">Jellyfin tergendala</string>
+    <string name="home_status_attention">Perhatian</string>
+    <string name="home_status_healthy">Sihat</string>
+    <plurals name="home_issues_need_attention">
+        <item quantity="other">%d isu perlu perhatian</item>
+    </plurals>
+    <string name="home_review">Semak</string>
+    <string name="home_nothing_playing">Tiada yang dimainkan</string>
+    <plurals name="home_playing_now">
+        <item quantity="other">%d sedang dimainkan</item>
+    </plurals>
+    <plurals name="home_transcoding_count">
+        <item quantity="other">%d sedang ditranskod</item>
+    </plurals>
+    <string name="home_streams_empty">Strim muncul di sini sebaik sahaja seseorang menekan main.</string>
+    <string name="common_cancel">Batal</string>
+    <string name="common_edit">Edit</string>
+    <string name="myglance_account_not_found">Akaun Jellyfin anda tidak ditemui dalam JellyGlance.</string>
+    <string name="myglance_update_failed">Tidak dapat mengemas kini Jellyfin</string>
+    <string name="myglance_mark_watched">Tanda sudah ditonton</string>
+    <string name="myglance_mark_unwatched">Tanda belum ditonton</string>
+    <string name="myglance_favourite">Kegemaran</string>
+    <string name="myglance_remove_favourite">Alih keluar daripada kegemaran</string>
+    <string name="myglance_add_watchlist">Tambah ke senarai tontonan</string>
+    <string name="myglance_remove_watchlist">Alih keluar daripada senarai tontonan</string>
+    <string name="myglance_title">MY GLANCE</string>
+    <string name="myglance_you">Anda</string>
+    <string name="myglance_viewer">Penonton</string>
+    <string name="myglance_nothing_playing">Tiada yang dimainkan pada akaun anda.</string>
+    <string name="myglance_continue">Teruskan</string>
+    <string name="myglance_achievements">Pencapaian</string>
+    <string name="myglance_earned_of_total">%1$d daripada %2$d</string>
+    <string name="myglance_totals_so_far">%1$s filem, %2$s episod dan %3$s jam setakat ini.</string>
+    <string name="myglance_year_goals">Matlamat %1$d</string>
+    <string name="myglance_set_goals">Tetapkan matlamat</string>
+    <string name="myglance_no_goals">Belum ada matlamat.</string>
+    <string name="myglance_goal_progress">%1$s: %2$s daripada %3$s · %4$s</string>
+    <string name="myglance_next_tier_at">peringkat seterusnya pada %1$s</string>
+    <string name="myglance_locked">Dikunci</string>
+    <string name="myglance_show_fewer">Tunjuk kurang</string>
+    <plurals name="myglance_show_all_badges">
+        <item quantity="other">Tunjuk semua %d lencana</item>
+    </plurals>
+    <string name="myglance_your_taste">Citarasa anda</string>
+    <string name="myglance_rail_continue">Teruskan menonton</string>
+    <string name="myglance_rail_continue_sub">Sambung dari tempat anda berhenti</string>
+    <string name="myglance_rail_next_up">Seterusnya</string>
+    <string name="myglance_rail_next_up_sub">Episod belum ditonton seterusnya daripada rancangan anda</string>
+    <string name="myglance_rail_picks">Dipilih untuk anda</string>
+    <string name="myglance_rail_picks_sub">Tajuk belum ditonton yang sepadan dengan tontonan utama anda</string>
+    <string name="myglance_rail_because">Kerana anda menonton %1$s</string>
+    <string name="myglance_rail_because_sub">Genre serupa yang belum anda mainkan</string>
+    <string name="myglance_coming_up_sub">Keluaran baharu untuk tajuk yang anda ikuti</string>
+    <string name="myglance_rail_watchlist_sub">Disimpan dalam Jellyfin</string>
+    <string name="myglance_rail_stale">Lama dalam senarai tontonan</string>
+    <string name="myglance_rail_stale_sub">Disimpan lebih 30 hari lalu dan masih belum ditonton</string>
+    <string name="myglance_rail_favourites_sub">Kegemaran Jellyfin anda</string>
+    <string name="myglance_rail_recent">Baru ditonton</string>
+    <string name="myglance_rail_recent_sub">Apa yang anda habiskan baru-baru ini</string>
+    <string name="myglance_my_requests">Permintaan saya</string>
+    <string name="myglance_open_title">Buka tajuk</string>
+    <string name="myglance_hours">Jam</string>
+    <string name="myglance_goals_saved">Matlamat disimpan</string>
+    <string name="myglance_goals_save_failed">Tidak dapat menyimpan matlamat</string>
+    <string name="common_back">Kembali</string>
+    <string name="stats_tab_overview">Gambaran keseluruhan</string>
+    <string name="stats_tab_recap">Imbasan</string>
+    <string name="stats_tab_taste_map">Peta citarasa</string>
+    <string name="stats_tab_up_next">Seterusnya</string>
+    <string name="stats_tab_library_health">Kesihatan pustaka</string>
+    <string name="stats_tab_devices">Peranti</string>
+    <plurals name="stats_days_count">
+        <item quantity="other">%d hari</item>
+    </plurals>
+    <string name="stats_recap_title">%1$s anda di Jellyfin</string>
+    <string name="stats_label_plays">main</string>
+    <string name="stats_label_watched">ditonton</string>
+    <string name="stats_label_active_days">hari aktif</string>
+    <string name="stats_label_titles">tajuk</string>
+    <string name="stats_label_people">orang</string>
+    <string name="stats_longest_binge">Maraton terpanjang</string>
+    <plurals name="stats_binge_line">
+        <item quantity="other">%1$s: %2$d episod, %3$s pada %4$s</item>
+    </plurals>
+    <string name="stats_top_shows">Rancangan teratas</string>
+    <string name="stats_top_movies">Filem teratas</string>
+    <plurals name="stats_plays_count">
+        <item quantity="other">%d main</item>
+    </plurals>
+    <string name="stats_by_month">Mengikut bulan</string>
+    <string name="stats_time_of_day">Masa dalam hari</string>
+    <string name="stats_genres">Genre</string>
+    <string name="stats_who_watched_most">Siapa paling banyak menonton</string>
+    <string name="stats_apps">Apl</string>
+    <plurals name="stats_plays_and_time">
+        <item quantity="other">%1$d main · %2$s</item>
+    </plurals>
+    <string name="stats_most_watched">Paling ditonton: %1$s</string>
+    <string name="stats_who_watches_alike">Siapa menonton serupa</string>
+    <string name="stats_both_like">Kedua-duanya suka %1$s</string>
+    <plurals name="stats_stalled_days">
+        <item quantity="other">Terhenti (tiada main dalam %d hari)</item>
+    </plurals>
+    <string name="stats_next_episode">Seterusnya: S%1$dE%2$d %3$s · %4$d/%5$d · %6$s</string>
+    <string name="stats_label_files">fail</string>
+    <string name="stats_label_on_disk">pada cakera</string>
+    <string name="stats_label_never_watched">tidak pernah ditonton</string>
+    <plurals name="stats_unwatched_for_days">
+        <item quantity="other">Belum ditonton selama %d+ hari</item>
+    </plurals>
+    <string name="stats_always_transcoded">Sentiasa ditranskod</string>
+    <string name="stats_duplicates">Pendua</string>
+    <plurals name="stats_copies_line">
+        <item quantity="other">%1$s (%2$s) · %3$d salinan</item>
+    </plurals>
+    <string name="stats_largest_files">Fail terbesar</string>
+    <string name="stats_label_transcodes">transkod</string>
+    <string name="stats_label_transcoded">ditranskod</string>
+    <string name="stats_peak_at_once">Puncak: %1$d serentak, %2$s</string>
+    <string name="stats_daily_plays">Main harian</string>
+    <string name="stats_playback_method">Kaedah main balik</string>
+    <string name="stats_why_transcoded">Sebab ditranskod</string>
+    <string name="stats_codecs">Codec</string>
+    <string name="stats_n_transcoded">%1$d ditranskod</string>
+    <string name="stats_label_devices">peranti</string>
+    <string name="stats_label_struggling">bermasalah</string>
+    <string name="stats_seen">dilihat %1$s</string>
+    <string name="stats_pct_direct">%1$s terus</string>
+    <string name="stats_days_short">%1$dh</string>
+    <string name="stats_time">Masa</string>
+    <string name="stats_total_plays">Jumlah main</string>
+    <string name="stats_direct_play">Main terus</string>
+    <string name="stats_transcode">Transkod</string>
+    <string name="stats_top_library">Pustaka teratas</string>
+    <string name="stats_most_active">Paling aktif</string>
+    <string name="stats_top_client">Klien teratas</string>
+    <string name="stats_daily_watch_time">Masa tontonan harian</string>
+    <string name="stats_by_weekday">Mengikut hari</string>
+    <string name="stats_by_hour">Mengikut jam</string>
+    <string name="stats_hour_short">%1$dj</string>
+    <string name="stats_most_viewed_movies">Filem paling banyak ditonton</string>
+    <string name="stats_most_viewed_series">Siri paling banyak ditonton</string>
+    <string name="stats_most_popular_movies">Filem paling popular</string>
+    <string name="stats_most_popular_series">Siri paling popular</string>
+    <plurals name="stats_viewers_count">
+        <item quantity="other">%d penonton</item>
+    </plurals>
+    <string name="stats_clients">Klien</string>
+    <string name="stats_by_media_type">Mengikut jenis media</string>
+    <string name="stats_time_in_total">%1$s keseluruhan</string>
+    <plurals name="stats_plays_in_total">
+        <item quantity="other">%1$s main keseluruhan</item>
+    </plurals>
+    <string name="stats_peak">Puncak: %1$s · %2$s</string>
+    <string name="home_hour_am">%1$d pg</string>
+    <string name="home_hour_pm">%1$d ptg</string>
+    <string name="home_last_stream">Strim terakhir %1$s: %2$s menonton %3$s pada %4$s.</string>
+    <string name="home_peak_hours">Waktu puncak</string>
+    <plurals name="home_peak_hours_range">
+        <item quantity="other">%1$d hari lepas · %2$s main</item>
+    </plurals>
+    <plurals name="home_peak_busiest">
+        <item quantity="other">Paling sibuk %1$s %2$s · %3$d main</item>
+    </plurals>
+    <string name="home_peak_quietest">Paling lengang %1$s %2$s · sesuai untuk penyelenggaraan</string>
+    <string name="home_runway_over_year">Ruang cukup untuk lebih setahun</string>
+    <plurals name="home_runway_days_left">
+        <item quantity="other">Ruang tinggal kira-kira %d hari</item>
+    </plurals>
+    <string name="home_runway_no_history">Belum cukup sejarah untuk ramalan</string>
+    <string name="home_disk_runway">Jangkaan ruang cakera</string>
+    <string name="home_runway_range">Julat %1$d–%2$d hari</string>
+    <string name="home_runway_per_day">%1$s sehari</string>
+    <string name="home_runway_confidence">Keyakinan %1$s</string>
+    <string name="home_free_of_total">%1$s kosong daripada %2$s</string>
+    <string name="home_hall_of_fame">Dewan kemasyhuran</string>
+    <plurals name="home_plays_and_hours">
+        <item quantity="other">%1$s main · %2$s j</item>
+    </plurals>
+    <plurals name="home_plays_formatted">
+        <item quantity="other">%1$s main</item>
+    </plurals>
+    <string name="home_this_week">Minggu ini</string>
+    <string name="home_top_title">Tajuk teratas</string>
+    <string name="home_quiet_this_week">Lengang minggu ini: %1$s</string>
+    <string name="home_plays_today">Main hari ini</string>
+    <string name="home_hours_today">Jam hari ini</string>
+    <string name="home_hours_unit">j</string>
+    <string name="home_active_today">Aktif hari ini</string>
+    <string name="home_compared_last_week">Berbanding hari yang sama minggu lepas</string>
+    <string name="home_milestones">Pencapaian penting</string>
+    <string name="home_milestones_unlocked">%1$d daripada %2$d dibuka</string>
+    <string name="home_watch_tonight">Tonton malam ini</string>
+    <string name="home_watch_tonight_sub">Sedang ditonton di rumah</string>
+    <string name="home_quick_actions">Tindakan pantas</string>
+    <string name="home_sync_jellyfin">Segerakkan Jellyfin</string>
+    <string name="home_test_integrations">Uji integrasi</string>
+    <string name="home_run_backup">Jalankan sandaran</string>
+    <string name="home_open_requests">Buka permintaan</string>
+    <string name="home_connected_apps">Apl bersambung</string>
+    <plurals name="home_apps_all_healthy">
+        <item quantity="other">Kesemua %d sihat</item>
+    </plurals>
+    <string name="home_apps_failing">%1$d daripada %2$d gagal</string>
+    <string name="common_clear">Kosongkan</string>
+    <string name="common_never">Tidak pernah</string>
+    <string name="activity_filter_all">Semua</string>
+    <string name="activity_transcodes">Transkod</string>
+    <string name="activity_watched_today">Ditonton hari ini</string>
+    <string name="activity_plays_24h">Main dalam 24j</string>
+    <string name="activity_new">Baharu</string>
+    <string name="activity_live_now">Langsung · %1$d</string>
+    <string name="activity_history">Sejarah</string>
+    <string name="activity_search_hint">Cari tajuk atau orang</string>
+    <string name="activity_thats_everything">Itu sahaja</string>
+    <string name="activity_no_plays_yet">Belum ada main direkodkan</string>
+    <string name="activity_nothing_matches">Tiada padanan untuk \"%1$s\"</string>
+    <string name="activity_earlier">Sebelum ini</string>
+    <string name="activity_direct">Terus</string>
+    <string name="activity_watched_this_week">Ditonton minggu ini</string>
+    <string name="activity_hours_value">%1$s j</string>
+    <string name="activity_watched_all_time">Ditonton sepanjang masa</string>
+    <string name="activity_recent_plays">Main terkini</string>
+    <string name="activity_no_playback_yet">Belum ada main balik direkodkan</string>
+    <string name="activity_top_titles_week">Tajuk teratas minggu ini</string>
+    <string name="activity_not_enough_plays">Belum cukup main</string>
+    <string name="activity_top_viewers_week">Penonton teratas minggu ini</string>
+    <string name="activity_users_trailing">%1$d aktif hari ini · %2$d jumlah</string>
+    <plurals name="streams_streaming_count">
+        <item quantity="other">%d sedang distrim</item>
+    </plurals>
+    <string name="streams_full_key_hint">Poster, kemajuan dan status jeda memerlukan kunci API akses penuh. Kunci widget hanya mendapat tajuk, penonton dan peranti.</string>
+    <string name="streams_stop_title">Hentikan strim?</string>
+    <string name="streams_stop_message">Ini menamatkan main balik %1$s untuk %2$s pada %3$s.</string>
+    <string name="streams_no_session_id">Strim ini tiada ID sesi, jadi ia tidak boleh dihentikan dari sini.</string>
+    <string name="streams_stopped">%1$s dihentikan</string>
+    <string name="streams_stop_failed">Tidak dapat menghentikan strim</string>
+    <string name="streams_empty_title">Tiada yang dimainkan</string>
+    <string name="streams_empty_body">JellyGlance sentiasa memantau strim baharu. Tarik ke bawah untuk menyemak semula.</string>
+    <string name="streams_detail_client">Klien</string>
+    <string name="streams_detail_device">Peranti</string>
+    <string name="streams_detail_playback">Main balik</string>
+    <string name="streams_detail_quality">Kualiti</string>
+    <string name="streams_detail_transcode_reason">Sebab transkod</string>
+    <string name="streams_details">Butiran</string>
+    <string name="streams_open_title">Buka tajuk ini</string>
+    <string name="streams_message">Mesej</string>
+    <plurals name="users_plays_watched">
+        <item quantity="other">%1$s main · %2$s ditonton</item>
+    </plurals>
+    <string name="users_last_watched">Terakhir: %1$s</string>
+    <string name="users_last_seen">Kali terakhir dilihat</string>
+    <string name="users_watch_history">Sejarah tontonan</string>
+    <string name="common_load_more">Muat lagi</string>
+    <string name="users_no_plays">Tiada main direkodkan.</string>
+    <string name="common_loading_short">Memuatkan</string>
+    <string name="common_loading">Memuatkan…</string>
+    <string name="common_unknown_title">Tajuk tidak diketahui</string>
+    <string name="common_plain_http_what">log masuk dan kunci API anda</string>
+    <string name="common_plain_http_warning">Tidak disulitkan melalui http://: sesiapa pada rangkaian antara anda dan pelayan boleh membaca %1$s. Tidak mengapa pada rangkaian rumah atau VPN; gunakan https:// untuk apa-apa yang boleh dicapai dari internet.</string>
+    <string name="common_connected">Bersambung</string>
+    <string name="common_connected_version">Bersambung. Jellyfin %1$s</string>
+</resources>

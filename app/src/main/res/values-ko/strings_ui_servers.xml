@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Korean -->
+<resources>
+    <string name="servers_row">서버</string>
+    <string name="servers_row_summary_one">이 서버만 있어요. 다른 서버를 추가하면 전환할 수 있어요</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">저장된 서버 %d개</item>
+    </plurals>
+    <string name="servers_title">서버</string>
+    <string name="servers_current">현재 사용 중</string>
+    <string name="servers_signed_in_as">%1$s(으)로 로그인됨</string>
+    <string name="servers_api_key">API 키로 연결됨</string>
+    <string name="servers_add">다른 서버 추가</string>
+    <string name="servers_close">닫기</string>
+    <string name="servers_cancel">취소</string>
+    <string name="servers_switch">전환</string>
+    <string name="servers_switch_title">%1$s(으)로 전환할까요?</string>
+    <string name="servers_switch_text">대시보드, 위젯, 알림에 이 서버가 표시돼요. 이 서버의 로그인 정보도 함께 적용되며, 만료된 경우 다시 로그인하라는 요청이 표시돼요.</string>
+    <string name="servers_remove">삭제</string>
+    <string name="servers_remove_named">%1$s 삭제</string>
+    <string name="servers_remove_title">%1$s을(를) 삭제할까요?</string>
+    <string name="servers_remove_text">저장된 로그인 정보가 이 휴대폰에서 삭제돼요. 언제든 다시 추가할 수 있어요.</string>
+</resources>

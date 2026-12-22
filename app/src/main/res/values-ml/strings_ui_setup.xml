@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam -->
+<resources>
+    <string name="setupshare_row">മറ്റൊരു ഫോൺ സജ്ജമാക്കുക</string>
+    <string name="setupshare_row_desc">ഈ സെർവറും നിങ്ങളുടെ മുൻഗണനകളും അടങ്ങിയ QR കോഡ് കാണിക്കുക</string>
+    <string name="setupshare_title">മറ്റൊരു ഫോൺ സജ്ജമാക്കുക</string>
+    <string name="setupshare_scan">മറ്റേ ഫോണിന്റെ ക്യാമറ ഉപയോഗിച്ച് ഇത് സ്കാൻ ചെയ്യുക. ഈ സെർവറും നിങ്ങളുടെ മുൻഗണനകളുമായി JellyGlance തുറക്കും; സൈൻ ഇൻ അവിടെ തന്നെ ചെയ്യണം.</string>
+    <string name="setupshare_no_secrets">നിങ്ങളുടെ API കീയും സൈൻ ഇന്നും ഒരിക്കലും കോഡിൽ ഉൾപ്പെടില്ല.</string>
+    <string name="setupshare_qr_desc">മറ്റൊരു ഫോൺ സജ്ജമാക്കാനുള്ള QR കോഡ്</string>
+    <string name="setupshare_prefilled">നിങ്ങളുടെ മറ്റേ ഫോണിൽ നിന്നുള്ള സെർവറും മുൻഗണനകളും. തുടരുമ്പോൾ അവ പ്രയോഗിക്കും.</string>
+    <string name="setupshare_apply_title">മറ്റൊരു ഫോണിലെ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കണോ?</string>
+    <string name="setupshare_apply_text">ഇത് നിങ്ങളുടെ മുൻഗണനകൾ മാത്രം മാറ്റും. സെർവറും സൈൻ ഇന്നും അതേപടി തുടരും.</string>
+    <string name="setupshare_nothing">നിങ്ങളുടെ മുൻഗണനകൾ ഇതിനകം മറ്റേ ഫോണുമായി യോജിക്കുന്നു.</string>
+    <string name="setupshare_apply">ഉപയോഗിക്കുക</string>
+    <string name="backup_header">ക്രമീകരണ ബാക്കപ്പ്</string>
+    <string name="backup_save">ക്രമീകരണങ്ങൾ ബാക്കപ്പ് ചെയ്യുക</string>
+    <string name="backup_save_desc">നിങ്ങളുടെ മുൻഗണനകളും സെർവർ വിലാസവും ഒരു ഫയലിൽ സംരക്ഷിക്കുക. കീകളോ സൈൻ ഇന്നോ ഇല്ല.</string>
+    <string name="backup_restore">ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
+    <string name="backup_restore_desc">ബാക്കപ്പ് ഫയലിൽ നിന്ന് മുൻഗണനകൾ ലോഡ് ചെയ്യുക</string>
+    <string name="backup_saved">ക്രമീകരണങ്ങൾ സംരക്ഷിച്ചു</string>
+    <string name="backup_save_failed">ബാക്കപ്പ് സംരക്ഷിക്കാനായില്ല</string>
+    <string name="backup_bad_file">ഇതൊരു JellyGlance ക്രമീകരണ ബാക്കപ്പ് അല്ല, അല്ലെങ്കിൽ പുതിയ പതിപ്പിൽ നിന്നുള്ളതാണ്.</string>
+    <string name="backup_restore_title">ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കണോ?</string>
+    <string name="backup_will_change">ഇവ മാറും:</string>
+    <string name="backup_restored">ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിച്ചു</string>
+    <string name="backup_restore_action">പുനഃസ്ഥാപിക്കുക</string>
+    <string name="backup_switch_title">സെർവറും മാറ്റണോ?</string>
+    <string name="backup_switch_text">ബാക്കപ്പ് %1$s നുള്ളതാണ്, എന്നാൽ ഈ ഫോൺ %2$s ഉപയോഗിക്കുന്നു. മാറ്റിയാൽ വീണ്ടും സൈൻ ഇൻ ചെയ്യണം.</string>
+    <string name="backup_switch_yes">സെർവർ മാറ്റുക</string>
+    <string name="backup_switch_no">ഈ സെർവർ നിലനിർത്തുക</string>
+    <string name="backup_ok">ശരി</string>
+    <string name="backup_item_appearance">തീമും നിറങ്ങളും</string>
+    <string name="backup_item_widgets">വിജറ്റ് രൂപം</string>
+    <string name="backup_item_dashboard">ഡാഷ്ബോർഡ് കാർഡുകൾ</string>
+    <string name="backup_item_home">ഹോം ലേഔട്ട്</string>
+    <string name="backup_item_alerts">അലേർട്ടുകൾ</string>
+    <string name="backup_item_quiet">നിശബ്ദ സമയം</string>
+    <string name="backup_item_digest">സംഗ്രഹവും ആഴ്ചത്തെ സംഗ്രഹവും</string>
+</resources>

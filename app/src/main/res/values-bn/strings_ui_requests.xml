@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bengali -->
+<resources>
+    <string name="requests_back">ফিরে যান</string>
+    <string name="requests_clear">মুছুন</string>
+    <string name="requests_cancel">বাতিল</string>
+    <string name="requests_close">বন্ধ করুন</string>
+    <string name="requests_done">হয়ে গেছে</string>
+    <string name="requests_all">সব</string>
+    <string name="requests_kind_series">সিরিজ</string>
+    <string name="requests_kind_movie">মুভি</string>
+    <string name="requests_request">অনুরোধ করুন</string>
+    <string name="requests_someone">কেউ একজন</string>
+    <string name="requests_error">ত্রুটি</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">%1$s অনুরোধ করেছেন</string>
+    <string name="requests_runtime_min">%1$d মিনিট</string>
+    <string name="requests_open_in_library">লাইব্রেরিতে খুলুন</string>
+    <string name="requests_request_number">অনুরোধ #%1$s</string>
+    <string name="requests_request_number_lower">অনুরোধ #%1$s</string>
+    <string name="requests_something_wrong">কিছু একটা ভুল হয়েছে</string>
+    <string name="requests_action_failed">ব্যর্থ</string>
+
+    <string name="requests_status_pending">অপেক্ষমাণ</string>
+    <string name="requests_status_approved">অনুমোদিত</string>
+    <string name="requests_status_failed">ব্যর্থ</string>
+    <string name="requests_status_declined">প্রত্যাখ্যাত</string>
+    <string name="requests_status_in_progress">চলছে</string>
+    <string name="requests_status_processing">প্রক্রিয়াকরণ হচ্ছে</string>
+    <string name="requests_status_partial">আংশিক</string>
+    <string name="requests_status_requested">অনুরোধ করা হয়েছে</string>
+
+    <string name="discover_badge_in_library">লাইব্রেরিতে আছে</string>
+    <string name="discover_badge_partly_in_library">আংশিক লাইব্রেরিতে আছে</string>
+
+    <string name="requests_approved_title">%1$s অনুমোদিত হয়েছে</string>
+    <string name="requests_declined_title">%1$s প্রত্যাখ্যাত হয়েছে</string>
+    <string name="requests_retrying_title">%1$s আবার চেষ্টা করা হচ্ছে</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%dটি অনুমোদিত</item>
+        <item quantity="other">%dটি অনুমোদিত</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%dটি প্রত্যাখ্যাত</item>
+        <item quantity="other">%dটি প্রত্যাখ্যাত</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%dটি আবার চেষ্টা করা হয়েছে</item>
+        <item quantity="other">%dটি আবার চেষ্টা করা হয়েছে</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$dটি অনুমোদিত, %2$dটি ব্যর্থ</string>
+    <string name="requests_bulk_declined_partial">%1$dটি প্রত্যাখ্যাত, %2$dটি ব্যর্থ</string>
+    <string name="requests_bulk_retried_partial">%1$dটি আবার চেষ্টা করা হয়েছে, %2$dটি ব্যর্থ</string>
+
+    <string name="requests_tab_discover">আবিষ্কার</string>
+    <string name="requests_total">মোট</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance API কী-তে অনুরোধের শিরোনাম পাঠায় না, তাই নিচে নম্বর অনুযায়ী সর্বশেষ %dটি দেখানো হচ্ছে। সম্পূর্ণ তালিকার জন্য ওয়েব পেজ খুলুন।</item>
+        <item quantity="other">JellyGlance API কী-তে অনুরোধের শিরোনাম পাঠায় না, তাই নিচে নম্বর অনুযায়ী সর্বশেষ %dটি দেখানো হচ্ছে। সম্পূর্ণ তালিকার জন্য ওয়েব পেজ খুলুন।</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">JellyGlance-এ অনুরোধগুলো খুলুন</string>
+    <string name="requests_latest">সর্বশেষ অনুরোধ</string>
+    <string name="requests_none">কোনো অনুরোধ নেই</string>
+    <string name="requests_none_pending">কোনো অপেক্ষমাণ অনুরোধ নেই</string>
+    <string name="requests_none_approved">কোনো অনুমোদিত অনুরোধ নেই</string>
+    <string name="requests_none_available">কোনো উপলব্ধ অনুরোধ নেই</string>
+    <string name="requests_none_failed">কোনো ব্যর্থ অনুরোধ নেই</string>
+    <string name="requests_none_declined">কোনো প্রত্যাখ্যাত অনুরোধ নেই</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%dটি নির্বাচিত</item>
+        <item quantity="other">%dটি নির্বাচিত</item>
+    </plurals>
+    <string name="requests_select_all_count">সব %1$dটি</string>
+    <string name="requests_approve_count">%1$dটি অনুমোদন করুন</string>
+    <string name="requests_retry_count">%1$dটি আবার চেষ্টা করুন</string>
+    <string name="requests_only_pending_hint">শুধু অপেক্ষমাণ অনুরোধ অনুমোদন বা প্রত্যাখ্যান করা যায়, আর শুধু ব্যর্থগুলো আবার চেষ্টা করা যায়।</string>
+    <string name="requests_pending_approval">অনুমোদনের অপেক্ষায়</string>
+    <string name="requests_needs_attention">মনোযোগ প্রয়োজন</string>
+    <string name="requests_synced">সিঙ্ক হয়েছে %1$s</string>
+    <string name="requests_read_only">শুধু-পঠন সংযোগ</string>
+    <string name="requests_approve_all_count">সব %1$dটি অনুমোদন করুন</string>
+    <string name="requests_cancel_select">নির্বাচন বাতিল</string>
+    <string name="requests_select">নির্বাচন করুন</string>
+    <string name="requests_rules">নিয়ম</string>
+    <string name="requests_issues">সমস্যা</string>
+    <string name="requests_search_hint">শিরোনাম বা ব্যক্তি খুঁজুন</string>
+    <string name="requests_everyone">সবাই</string>
+    <string name="requests_type_tv">টিভি</string>
+    <string name="requests_sort_newest">নতুনতম</string>
+    <string name="requests_sort_oldest">পুরোনোতম</string>
+    <string name="requests_sort_title">শিরোনাম</string>
+    <string name="requests_sort_requester">অনুরোধকারী</string>
+    <string name="requests_sort_status">অবস্থা</string>
+    <string name="requests_none_yet">এখনও কোনো অনুরোধ নেই</string>
+    <string name="requests_no_matches">এই ফিল্টারগুলোর সাথে কিছু মেলেনি</string>
+    <string name="requests_select_for_details">বিস্তারিত দেখতে একটি অনুরোধ নির্বাচন করুন।</string>
+    <string name="requests_confirm_approve_one">%1$s অনুমোদন করবেন?</string>
+    <string name="requests_confirm_decline_one">%1$s প্রত্যাখ্যান করবেন?</string>
+    <string name="requests_confirm_retry_one">%1$s আবার চেষ্টা করবেন?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">%dটি অনুরোধ অনুমোদন করবেন?</item>
+        <item quantity="other">%dটি অনুরোধ অনুমোদন করবেন?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">%dটি অনুরোধ প্রত্যাখ্যান করবেন?</item>
+        <item quantity="other">%dটি অনুরোধ প্রত্যাখ্যান করবেন?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">%dটি অনুরোধ আবার চেষ্টা করবেন?</item>
+        <item quantity="other">%dটি অনুরোধ আবার চেষ্টা করবেন?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…এবং আরও %dটি</item>
+        <item quantity="other">…এবং আরও %dটি</item>
+    </plurals>
+    <string name="requests_decline_note">প্রত্যাখ্যাত অনুরোধগুলো Seerr-এর সারি থেকে সরিয়ে দেওয়া হয়।</string>
+    <string name="requests_progress">অগ্রগতি</string>
+    <string name="requests_in_jellyfin">Jellyfin-এ: %1$s</string>
+    <string name="requests_edit">সম্পাদনা</string>
+    <string name="requests_open_in">%1$s-এ খুলুন</string>
+    <string name="requests_choose">বেছে নিন…</string>
+
+    <string name="requests_edit_title">অনুরোধ সম্পাদনা</string>
+    <string name="requests_service_server">%1$s সার্ভার</string>
+    <string name="requests_server">সার্ভার</string>
+    <string name="requests_option_default">%1$s (ডিফল্ট)</string>
+    <string name="requests_quality_profile">কোয়ালিটি প্রোফাইল</string>
+    <string name="requests_root_folder">রুট ফোল্ডার</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s খালি</string>
+    <string name="requests_language_profile">ভাষা প্রোফাইল</string>
+    <string name="requests_tags">ট্যাগ</string>
+    <string name="requests_updated_in">%1$s-এ অনুরোধ আপডেট হয়েছে</string>
+    <string name="requests_saving">সংরক্ষণ হচ্ছে…</string>
+
+    <string name="requests_rules_title">অনুরোধের নিয়ম</string>
+    <string name="requests_saved">সংরক্ষিত</string>
+    <string name="requests_rule_limit">অনুরোধ সীমিত করুন</string>
+    <string name="requests_rule_limit_about">প্রত্যেকে কতগুলো মুভি ও সিরিজ অনুরোধ করতে পারবে তা নির্ধারণ করুন।</string>
+    <string name="requests_rule_series">সিরিজ</string>
+    <string name="requests_rule_exempt">অ্যাডমিনরা ছাড় পান</string>
+    <string name="requests_rule_exempt_about">মালিক ও অ্যাডমিনরা সবসময় অনুরোধ করতে পারেন।</string>
+    <string name="requests_rule_auto_all">সব স্বয়ংক্রিয়ভাবে অনুমোদন</string>
+    <string name="requests_rule_auto_all_about">নতুন অনুরোধ অনুমোদনের সারি এড়িয়ে যায়।</string>
+    <string name="requests_rule_as_seerr">Seerr ব্যবহারকারী হিসেবে অনুরোধ</string>
+    <string name="requests_rule_as_seerr_about">প্রত্যেকের নিজস্ব Seerr অ্যাকাউন্ট থাকলে সেটি দিয়ে অনুরোধ পাঠান।</string>
+    <string name="requests_usage_period">এই সময়কালের ব্যবহার</string>
+    <string name="requests_usage_line">%1$d/%2$d মুভি · %3$d/%4$d সিরিজ</string>
+    <string name="requests_per_person">প্রতি ব্যক্তি</string>
+    <string name="requests_person_usage">এই সময়কালে %1$d মুভি, %2$d সিরিজ</string>
+    <string name="requests_person_none">এই সময়কালে কিছু অনুরোধ করা হয়নি</string>
+    <string name="requests_limit_label">সীমা: %1$s</string>
+    <string name="requests_auto_approve_label">স্বয়ংক্রিয় অনুমোদন: %1$s</string>
+    <string name="requests_mode_default">ডিফল্ট</string>
+    <string name="requests_mode_custom">কাস্টম</string>
+    <string name="requests_mode_unlimited">কোনো সীমা নেই</string>
+    <string name="requests_mode_always">সবসময়</string>
+    <string name="requests_mode_never">কখনও না</string>
+    <string name="requests_suffix_movies">মুভি</string>
+    <string name="requests_suffix_series">সিরিজ</string>
+    <string name="requests_suffix_per">প্রতি</string>
+    <string name="requests_suffix_days">দিনে</string>
+    <string name="requests_smart_routing_note">স্মার্ট রাউটিং যেমন আছে তেমনই থাকবে; ওয়েবে JellyGlance-এ এটি পরিবর্তন করুন।</string>
+
+    <string name="requests_load_failed">অনুরোধ লোড করা যায়নি</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">সব %dটি অনুমোদন করবেন?</item>
+        <item quantity="other">সব %dটি অনুমোদন করবেন?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">কিছুই অপেক্ষায় নেই।</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">%dটি অনুরোধ অনুমোদিত হয়েছে।</item>
+        <item quantity="other">%dটি অনুরোধ অনুমোদিত হয়েছে।</item>
+    </plurals>
+    <string name="requests_approved_partial">%1$dটি অনুমোদিত, %2$dটি ব্যর্থ।</string>
+    <string name="requests_approve_failed">অনুমোদন করা যায়নি: %1$s</string>
+    <string name="requests_approve_all">সব অনুমোদন করুন</string>
+
+    <string name="share_sign_in">শিরোনাম অনুরোধ করতে JellyGlance-এ সাইন ইন করুন।</string>
+    <string name="share_shared_title">শেয়ার করা শিরোনাম</string>
+    <string name="share_year">বছর %1$s</string>
+    <string name="share_edit_hint">ঠিক না হলে সম্পাদনা করে খুঁজুন</string>
+    <string name="share_looking_up">খোঁজা হচ্ছে…</string>
+    <string name="share_nothing_found">কিছু পাওয়া যায়নি। ছোট শিরোনাম দিয়ে চেষ্টা করুন।</string>
+
+    <string name="discover_search_hint">মুভি ও শো খুঁজুন</string>
+    <string name="discover_nothing_found">\"%1$s\"-এর জন্য কিছু পাওয়া যায়নি</string>
+    <string name="discover_see_all">সব দেখুন</string>
+
+    <string name="search_failed">খোঁজা ব্যর্থ হয়েছে</string>
+    <string name="search_hint">শিরোনাম, ব্যক্তি, সেটিংস খুঁজুন</string>
+    <string name="search_intro">একটি মুভি বা সিরিজ (আপনার লাইব্রেরিতে বা অনুরোধের জন্য), একজন ব্যক্তি, অথবা অ্যাপের যেকোনো স্ক্রিন বা সেটিং খুঁজুন।</string>
+    <string name="search_in_app">অ্যাপে</string>
+    <string name="search_people">ব্যক্তি</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d বার চালানো</item>
+        <item quantity="other">%d বার চালানো</item>
+    </plurals>
+    <string name="search_searching">খোঁজা হচ্ছে…</string>
+    <string name="search_in_library">আপনার লাইব্রেরিতে</string>
+    <string name="search_titles_failed">শিরোনাম খোঁজা যায়নি: %1$s</string>
+    <string name="search_nothing_found">“%1$s”-এর জন্য কিছু পাওয়া যায়নি।</string>
+
+    <string name="search_place_statistics_about">প্লে, সারসংক্ষেপ, রুচির মানচিত্র, ডিভাইস</string>
+    <string name="search_place_timeline_about">যা যা ঘটেছে, দিন অনুযায়ী</string>
+    <string name="search_place_transcodes">ট্রান্সকোড</string>
+    <string name="search_place_transcodes_about">কী ট্রান্সকোড হচ্ছে এবং কেন</string>
+    <string name="search_place_recent_about">লাইব্রেরিতে নতুন</string>
+    <string name="search_place_libraries_about">সব Jellyfin লাইব্রেরি</string>
+    <string name="search_place_users_about">ব্যক্তি, প্লে ও দেখার সময়</string>
+    <string name="search_place_upcoming">আসন্ন রিলিজ</string>
+    <string name="search_place_upcoming_about">Sonarr / Radarr ক্যালেন্ডার ও অনুপস্থিত</string>
+    <string name="search_place_issues_about">মনোযোগ প্রয়োজন এমন সার্ভার সমস্যা</string>
+    <string name="search_place_rules_about">সীমা ও স্বয়ংক্রিয় অনুমোদন</string>
+    <string name="search_place_repair">মেরামত কেন্দ্র</string>
+    <string name="search_place_repair_about">অনুপস্থিত ছবি, খালি সিরিজ, ব্যর্থ টাস্ক</string>
+    <string name="search_place_reported">রিপোর্ট করা সমস্যা</string>
+    <string name="search_place_reported_about">সমাধানের জন্য Seerr সমস্যা</string>
+    <string name="search_place_tasks">সার্ভার টাস্ক</string>
+    <string name="search_place_tasks_about">সিঙ্ক, ব্যাকআপ ও রিফ্রেশ</string>
+    <string name="search_place_jobs">Jellyfin নির্ধারিত টাস্ক</string>
+    <string name="search_place_jobs_about">লাইব্রেরি স্ক্যান, মেটাডেটা, পরিষ্কার</string>
+    <string name="search_place_downloads_about">ডাউনলোড ক্লায়েন্ট ও সারি</string>
+    <string name="search_place_backups_about">ব্যাকআপ ও পুনরুদ্ধার</string>
+    <string name="search_place_webhooks_about">বহির্গামী বিজ্ঞপ্তি</string>
+    <string name="search_place_keys">API কী</string>
+    <string name="search_place_keys_about">কী তৈরি ও বাতিল করুন</string>
+    <string name="search_place_logs">টাস্ক লগ</string>
+    <string name="search_place_logs_about">সিঙ্ক ও টাস্ক কী করেছে</string>
+    <string name="search_place_appearance">সেটিংস: চেহারা</string>
+    <string name="search_place_appearance_about">থিম ও রং</string>
+    <string name="search_place_notifications">সেটিংস: বিজ্ঞপ্তি</string>
+    <string name="search_place_notifications_about">সতর্কতা, স্ট্রিম, অনুরোধ</string>
+    <string name="search_place_home">সেটিংস: হোম লেআউট</string>
+    <string name="search_place_home_about">হোমে কী দেখাবে বেছে নিন</string>
+    <string name="search_place_security">সেটিংস: গোপনীয়তা ও নিরাপত্তা</string>
+    <string name="search_place_security_about">অ্যাপ লক, ক্র্যাশ রিপোর্ট</string>
+    <string name="search_place_about">সেটিংস: সম্পর্কে</string>
+    <string name="search_place_about_about">সংস্করণ, আপডেট, লিংক</string>
+</resources>

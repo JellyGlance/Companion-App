@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filipino -->
+<resources>
+    <string name="channel_alerts_name">Mga alerto ng server</string>
+    <string name="channel_alerts_description">Mga pumapalyang health check, natigil na download at bukas na isyu</string>
+    <string name="channel_streams_name">Mga bagong stream</string>
+    <string name="channel_streams_description">May nagsimulang manood sa Jellyfin</string>
+    <string name="channel_requests_name">Mga bagong request</string>
+    <string name="channel_requests_description">May nag-request ng pelikula o serye (Aprubahan / Tanggihan mula sa notification)</string>
+    <string name="channel_updates_name">Mga update ng app</string>
+    <string name="channel_updates_description">May bagong bersyon ng JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Mga transcode</string>
+    <string name="channel_transcodes_description">May stream na nagsimulang mag-convert ng video, na nagpapabigat sa server</string>
+    <string name="channel_episodes_name">Mga bagong episode</string>
+    <string name="channel_episodes_description">Handa nang panoorin ang bagong episode ng palabas na sinusubaybayan mo</string>
+    <string name="channel_digest_name">Araw-araw na buod</string>
+    <string name="channel_digest_description">Buod tuwing gabi ng mga pinanood at bagong title sa araw na iyon</string>
+    <string name="channel_instant_name">Mga instant na alerto</string>
+    <string name="channel_instant_description">Ipinapakita habang may bukas na live na koneksyon ang JellyGlance para sa mga instant na alerto</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d pa</item>
+        <item quantity="other">+%d pa</item>
+    </plurals>
+    <string name="notif_error_fallback">error</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d stream ang nagpe-play</item>
+        <item quantity="other">%d stream ang nagpe-play</item>
+    </plurals>
+    <string name="notif_stream_stopped">Huminto sa panonood si %1$s</string>
+    <string name="notif_stream_paused">Naka-pause</string>
+    <string name="notif_stream_on_device">sa %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s sa %2$s</string>
+    <string name="notif_stream_follow_live">Sundan nang live</string>
+    <string name="notif_stream_message">Mensahe</string>
+    <string name="notif_stream_message_to">Mensahe para kay %1$s</string>
+    <string name="notif_stream_stop">Ihinto</string>
+    <string name="notif_stream_stop_failed">Hindi maihinto ang %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Hindi mapadalhan ng mensahe si %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Hinihinto ang %1$s para kay %2$s</string>
+    <string name="notif_stream_message_sent">Naipadala ang mensahe kay %1$s</string>
+
+    <string name="notif_follow_live">Sinusundan nang live</string>
+    <string name="notif_follow_stop">Ihinto ang pagsunod</string>
+
+    <string name="notif_request_series">Serye</string>
+    <string name="notif_request_movie">Pelikula</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d bagong request</item>
+        <item quantity="other">%d bagong request</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Aprubahan ang %d</item>
+        <item quantity="other">Aprubahan lahat ng %d</item>
+    </plurals>
+    <string name="notif_request_by">Ni-request ni %1$s</string>
+    <string name="notif_request_someone">isang tao</string>
+    <string name="notif_request_approve">Aprubahan</string>
+    <string name="notif_request_decline">Tanggihan</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Naaprubahan ang %d request</item>
+        <item quantity="other">Naaprubahan ang %d request</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Naaprubahan ang %1$d, %2$d ang pumalya</string>
+    <string name="notif_request_approve_failed">Hindi maaprubahan: %1$s</string>
+    <string name="notif_request_approved">Naaprubahan ang %1$s</string>
+    <string name="notif_request_declined">Tinanggihan ang %1$s</string>
+    <string name="notif_request_approve_title_failed">Hindi maaprubahan ang %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Hindi matanggihan ang %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d request ang handa nang panoorin</item>
+        <item quantity="other">%d request ang handa nang panoorin</item>
+    </plurals>
+    <string name="notif_ready_status">Handa nang panoorin</string>
+
+    <string name="notif_transcode_original">Orihinal</string>
+    <string name="notif_transcode_lower">mas mababang kalidad</string>
+    <string name="notif_transcode_why">Dahilan: %1$s</string>
+    <string name="notif_transcode_hardware">Hardware: %1$s</string>
+    <string name="notif_transcode_software">Software transcode (CPU)</string>
+    <string name="notif_transcode_4k">4K transcode</string>
+    <string name="notif_transcode_headline">Nagta-transcode</string>
+    <string name="notif_transcode_title_4k">4K transcode: %1$s</string>
+    <string name="notif_transcode_title">Nagta-transcode: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$dh %2$dm</string>
+    <string name="notif_digest_minutes">%1$dm</string>
+    <string name="notif_digest_watched_by">Pinanood ni %1$s</string>
+    <string name="notif_digest_watched">%1$s ang napanood</string>
+    <string name="notif_digest_most_watched">Pinakapinanood: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Pinakapinanood: %1$s (%2$d play)</item>
+        <item quantity="other">Pinakapinanood: %1$s (%2$d play)</item>
+    </plurals>
+    <string name="notif_digest_new">Bago: %1$s</string>
+    <string name="notif_digest_this_week">Ngayong linggo: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Ngayong linggo: %1$s · nangungunang manonood si %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d play</item>
+        <item quantity="other">%d play</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d bagong title</item>
+        <item quantity="other">%d bagong title</item>
+    </plurals>
+    <string name="notif_digest_title">Ngayong araw: %1$s</string>
+    <string name="notif_digest_quiet">Tahimik na araw</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d play ngayong araw</item>
+        <item quantity="other">%d play ngayong araw</item>
+    </plurals>
+    <string name="notif_digest_caption">Ang araw mo sa JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s ang kabuuang napanood</string>
+    <string name="notif_week_top">Nangunguna: %1$s</string>
+    <string name="notif_week_added">Idinagdag: %1$s</string>
+    <string name="notif_week_busiest">Pinakaabalang araw: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d play</item>
+        <item quantity="other">%d play</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d bago</item>
+        <item quantity="other">%d bago</item>
+    </plurals>
+    <string name="notif_week_title">Ang linggo mo: %1$s</string>
+    <string name="notif_week_quiet">Tahimik na linggo</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d play ngayong linggo</item>
+        <item quantity="other">%d play ngayong linggo</item>
+    </plurals>
+    <string name="notif_week_caption">Ang linggo mo sa JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d bagong episode</item>
+        <item quantity="other">%d bagong episode</item>
+    </plurals>
+    <string name="notif_episode_new">Bagong episode · %1$s</string>
+
+    <string name="notif_session_sign_in">Mag-sign in</string>
+    <string name="notif_session_soon_title">Malapit nang matapos ang sign-in mo</string>
+    <string name="notif_session_soon_text">Mag-sign in ulit para patuloy na gumana ang mga alerto, widget at button na Aprubahan.</string>
+    <string name="notif_session_soon_headline">Malapit nang matapos ang sign-in</string>
+    <string name="notif_session_ends_at">matatapos nang %1$s</string>
+    <string name="notif_session_soon_row_stop">Hihinto ang mga alerto, widget at button na Aprubahan kapag natapos ito</string>
+    <string name="notif_session_soon_row_renew">Mag-sign in ulit ngayon para tuloy-tuloy ang mga ito</string>
+    <string name="notif_session_out_title">Na-sign out ka</string>
+    <string name="notif_session_out_text">Naka-pause ang mga alerto, widget at button na Aprubahan hanggang mag-sign in ka ulit.</string>
+    <string name="notif_session_out_headline">Na-sign out</string>
+    <string name="notif_session_ended">natapos na ang session mo</string>
+    <string name="notif_session_out_row_paused">Naka-pause ang mga alerto, widget at button na Aprubahan</string>
+    <string name="notif_session_out_row_tap">I-tap ang Mag-sign in para ituloy kung saan ka huminto</string>
+
+    <string name="notif_update_action">I-update</string>
+    <string name="notif_update_skip">Laktawan ang bersyong ito</string>
+    <string name="notif_update_title">May available na update</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · %2$s ang nasa iyo</string>
+    <string name="notif_update_caption">Update ng JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: pumapalya ang health check</string>
+    <string name="notif_problems_offline">Hindi maabot ang JellyGlance</string>
+    <string name="notif_problems_open">Buksan ang dashboard</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d bagay ang kailangang asikasuhin</item>
+        <item quantity="other">%d bagay ang kailangang asikasuhin</item>
+    </plurals>
+    <string name="notif_problems_tap">I-tap para buksan ang dashboard</string>
+    <string name="notif_problems_headline">Kailangang asikasuhin</string>
+    <string name="notif_problems_caption">Sa JellyGlance server mo</string>
+
+    <string name="notif_instant_title">Naka-on ang mga instant na alerto</string>
+    <string name="notif_instant_text">Nagbabantay ng mga bagong stream at request</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Aprubahan ang %d</item>
+        <item quantity="other">Aprubahan lahat ng %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Aprubahan ang %d nakabinbing request</item>
+        <item quantity="other">Aprubahan lahat ng %d nakabinbing request</item>
+    </plurals>
+
+    <string name="widget_refresh">I-refresh</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">Maayos</string>
+    <string name="widget_problem">May problema</string>
+    <string name="widget_streams">Mga stream</string>
+    <string name="widget_downloads">Mga download</string>
+    <string name="widget_requests">Mga request</string>
+    <string name="widget_series">Serye</string>
+    <string name="widget_movie">Pelikula</string>
+
+    <string name="widget_cant_refresh">Hindi ma-refresh: %1$s</string>
+    <string name="widget_nothing_playing">Walang nagpe-play</string>
+
+    <string name="widget_now_playing">Nagpe-play ngayon</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d live</item>
+        <item quantity="other">%d live</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Walang nagpe-play</string>
+    <string name="widget_nothing_is_playing_sub">Lalabas dito ang mga stream kapag nagsimula na</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d nakabinbin</item>
+        <item quantity="other">%d nakabinbin</item>
+    </plurals>
+    <string name="widget_admins_only">Para sa admin lang</string>
+    <string name="widget_admins_only_sub">Mag-sign in bilang JellyGlance admin para makapag-apruba dito</string>
+    <string name="widget_caught_up">Tapos na lahat</string>
+    <string name="widget_caught_up_sub">Walang naghihintay na request</string>
+    <string name="widget_someone">Isang tao</string>
+    <string name="widget_approve">Aprubahan</string>
+    <string name="widget_decline">Tanggihan</string>
+    <string name="widget_the_request">ang request</string>
+
+    <string name="widget_load_title">Load ng server</string>
+    <string name="widget_load_idle">Idle</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d nagta-transcode</item>
+        <item quantity="other">%d nagta-transcode</item>
+    </plurals>
+    <string name="widget_load_all_direct">Lahat direct</string>
+    <string name="widget_load_mbps_out">Mbps palabas</string>
+    <string name="widget_load_chart">Bandwidth sa nakaraang anim na oras</string>
+    <string name="widget_load_transcode">Transcode</string>
+    <string name="widget_load_transcode_hw">Transcode · %1$d HW</string>
+    <string name="widget_load_direct">Direct</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Bagong dagdag</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d ngayong araw</item>
+        <item quantity="other">%d ngayong araw</item>
+    </plurals>
+    <string name="widget_recent_empty">Wala pang bago</string>
+    <string name="widget_recent_empty_sub">Lalabas dito ang mga bagong title</string>
+
+    <string name="widget_upcoming_title">Paparating</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d ngayong linggo</item>
+        <item quantity="other">%d ngayong linggo</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Walang naka-iskedyul</string>
+    <string name="widget_upcoming_empty_sub">Lalabas dito ang mga release mula sa Sonarr at Radarr</string>
+    <string name="widget_upcoming_downloaded">Na-download na</string>
+    <string name="widget_today">Ngayong araw</string>
+    <string name="widget_today_at">Ngayong araw %1$s</string>
+    <string name="widget_tomorrow">Bukas</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d natigil</item>
+        <item quantity="other">%d natigil</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktibo</item>
+        <item quantity="other">%d aktibo</item>
+    </plurals>
+    <string name="widget_downloads_empty">Walang dina-download</string>
+    <string name="widget_downloads_empty_sub">Lalabas dito ang mga aktibong download</string>
+    <string name="widget_downloads_stalled_label">Natigil</string>
+
+    <string name="widget_preview_live">2 live</string>
+    <string name="widget_preview_transcoding">1 nagta-transcode</string>
+    <string name="widget_preview_today">3 ngayong araw</string>
+    <string name="widget_preview_this_week">4 ngayong linggo</string>
+    <string name="widget_preview_pending">2 nakabinbin</string>
+    <string name="widget_preview_active">2 aktibo</string>
+    <string name="widget_preview_movie_year">Pelikula · 2024</string>
+    <string name="widget_preview_series_year">Serye · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Pelikula · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serye · 2022</string>
+    <string name="widget_preview_today_time">Ngayong araw 21:00</string>
+    <string name="widget_preview_friday">Biy</string>
+    <string name="widget_preview_movie_release">Labas ng pelikula</string>
+</resources>

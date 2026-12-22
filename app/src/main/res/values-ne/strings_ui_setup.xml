@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nepali -->
+<resources>
+    <string name="setupshare_row">अर्को फोन सेटअप गर्नुहोस्</string>
+    <string name="setupshare_row_desc">यो सर्भर र तपाईंका प्राथमिकतासहितको QR कोड देखाउनुहोस्</string>
+    <string name="setupshare_title">अर्को फोन सेटअप गर्नुहोस्</string>
+    <string name="setupshare_scan">अर्को फोनको क्यामेराले यो स्क्यान गर्नुहोस्। यसले यो सर्भर र तपाईंका प्राथमिकतासहित JellyGlance खोल्छ; साइन इन भने त्यहीँ गर्नुपर्छ।</string>
+    <string name="setupshare_no_secrets">तपाईंको API कुञ्जी र साइन इन कहिल्यै कोडमा समावेश हुँदैनन्।</string>
+    <string name="setupshare_qr_desc">अर्को फोन सेटअप गर्ने QR कोड</string>
+    <string name="setupshare_prefilled">तपाईंको अर्को फोनबाट आएका सर्भर र प्राथमिकताहरू। जारी राख्दा यी लागू हुन्छन्।</string>
+    <string name="setupshare_apply_title">अर्को फोनका सेटिङहरू प्रयोग गर्ने?</string>
+    <string name="setupshare_apply_text">यसले तपाईंका प्राथमिकताहरू मात्र परिवर्तन गर्छ। सर्भर र साइन इन जस्ताको तस्तै रहन्छन्।</string>
+    <string name="setupshare_nothing">तपाईंका प्राथमिकताहरू पहिले नै अर्को फोनसँग मेल खान्छन्।</string>
+    <string name="setupshare_apply">प्रयोग गर्नुहोस्</string>
+    <string name="backup_header">सेटिङ ब्याकअप</string>
+    <string name="backup_save">सेटिङहरूको ब्याकअप लिनुहोस्</string>
+    <string name="backup_save_desc">तपाईंका प्राथमिकता र सर्भर ठेगाना फाइलमा सुरक्षित गर्नुहोस्। कुञ्जी वा साइन इन समावेश हुँदैन।</string>
+    <string name="backup_restore">सेटिङहरू पुनर्स्थापना गर्नुहोस्</string>
+    <string name="backup_restore_desc">ब्याकअप फाइलबाट प्राथमिकताहरू लोड गर्नुहोस्</string>
+    <string name="backup_saved">सेटिङहरू सुरक्षित गरियो</string>
+    <string name="backup_save_failed">ब्याकअप सुरक्षित गर्न सकिएन</string>
+    <string name="backup_bad_file">यो JellyGlance सेटिङ ब्याकअप होइन, वा यो नयाँ संस्करणको हो।</string>
+    <string name="backup_restore_title">सेटिङहरू पुनर्स्थापना गर्ने?</string>
+    <string name="backup_will_change">यी परिवर्तन हुनेछन्:</string>
+    <string name="backup_restored">सेटिङहरू पुनर्स्थापना गरियो</string>
+    <string name="backup_restore_action">पुनर्स्थापना गर्नुहोस्</string>
+    <string name="backup_switch_title">सर्भर पनि बदल्ने?</string>
+    <string name="backup_switch_text">ब्याकअप %1$s का लागि हो, तर यो फोनले %2$s प्रयोग गर्छ। बदल्दा फेरि साइन इन गर्नुपर्छ।</string>
+    <string name="backup_switch_yes">सर्भर बदल्नुहोस्</string>
+    <string name="backup_switch_no">यही सर्भर राख्नुहोस्</string>
+    <string name="backup_ok">ठिक छ</string>
+    <string name="backup_item_appearance">थिम र रङहरू</string>
+    <string name="backup_item_widgets">विजेटको रूप</string>
+    <string name="backup_item_dashboard">ड्यासबोर्ड कार्डहरू</string>
+    <string name="backup_item_home">होम लेआउट</string>
+    <string name="backup_item_alerts">अलर्टहरू</string>
+    <string name="backup_item_quiet">शान्त समय</string>
+    <string name="backup_item_digest">सारांश र साप्ताहिक सारांश</string>
+</resources>

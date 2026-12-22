@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ukrainian -->
+<resources>
+    <string name="setupshare_row">Налаштувати інший телефон</string>
+    <string name="setupshare_row_desc">Показати QR-код із цим сервером і вашими налаштуваннями</string>
+    <string name="setupshare_title">Налаштувати інший телефон</string>
+    <string name="setupshare_scan">Відскануйте це камерою іншого телефона. JellyGlance відкриється з цим сервером і вашими налаштуваннями; увійти потрібно буде там.</string>
+    <string name="setupshare_no_secrets">Ваш API-ключ і дані входу ніколи не потрапляють у код.</string>
+    <string name="setupshare_qr_desc">QR-код для налаштування іншого телефона</string>
+    <string name="setupshare_prefilled">Сервер і налаштування з вашого іншого телефона. Їх буде застосовано, коли ви продовжите.</string>
+    <string name="setupshare_apply_title">Використати налаштування з іншого телефона?</string>
+    <string name="setupshare_apply_text">Змінюються лише ваші налаштування. Сервер і вхід залишаться без змін.</string>
+    <string name="setupshare_nothing">Ваші налаштування вже збігаються з іншим телефоном.</string>
+    <string name="setupshare_apply">Використати</string>
+    <string name="backup_header">Резервна копія налаштувань</string>
+    <string name="backup_save">Зберегти налаштування</string>
+    <string name="backup_save_desc">Зберегти налаштування та адресу сервера у файл. Без ключів і даних входу.</string>
+    <string name="backup_restore">Відновити налаштування</string>
+    <string name="backup_restore_desc">Завантажити налаштування з резервної копії</string>
+    <string name="backup_saved">Налаштування збережено</string>
+    <string name="backup_save_failed">Не вдалося зберегти резервну копію</string>
+    <string name="backup_bad_file">Це не резервна копія налаштувань JellyGlance або вона з новішої версії.</string>
+    <string name="backup_restore_title">Відновити налаштування?</string>
+    <string name="backup_will_change">Буде змінено:</string>
+    <string name="backup_restored">Налаштування відновлено</string>
+    <string name="backup_restore_action">Відновити</string>
+    <string name="backup_switch_title">Також змінити сервер?</string>
+    <string name="backup_switch_text">Резервна копія для %1$s, а цей телефон використовує %2$s. Після перемикання потрібно буде увійти знову.</string>
+    <string name="backup_switch_yes">Змінити сервер</string>
+    <string name="backup_switch_no">Залишити цей сервер</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Тема й кольори</string>
+    <string name="backup_item_widgets">Вигляд віджетів</string>
+    <string name="backup_item_dashboard">Картки панелі</string>
+    <string name="backup_item_home">Макет головної</string>
+    <string name="backup_item_alerts">Сповіщення</string>
+    <string name="backup_item_quiet">Тихі години</string>
+    <string name="backup_item_digest">Підсумок і тижневий огляд</string>
+</resources>

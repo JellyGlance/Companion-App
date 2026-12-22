@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Portugal) -->
+<resources>
+    <string name="streamctl_pause">Pausa</string>
+    <string name="streamctl_resume">Retomar</string>
+    <string name="streamctl_back_30">Recuar 30 segundos</string>
+    <string name="streamctl_forward_30">Avançar 30 segundos</string>
+    <string name="streamctl_seek">Posição da reprodução</string>
+    <string name="streamctl_command_failed">O leitor não aceitou esse comando</string>
+    <string name="streamctl_more">Mais opções</string>
+    <string name="streamctl_message_all">Mensagem para todos</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d transmissão</item>
+        <item quantity="many">%1$d transmissões</item>
+        <item quantity="other">%1$d transmissões</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} e {time} são preenchidos para cada transmissão.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d leitor não consegue mostrar mensagens e será ignorado.</item>
+        <item quantity="many">%1$d leitores não conseguem mostrar mensagens e serão ignorados.</item>
+        <item quantity="other">%1$d leitores não conseguem mostrar mensagens e serão ignorados.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Enviada para %1$d transmissão</item>
+        <item quantity="many">Enviada para %1$d transmissões</item>
+        <item quantity="other">Enviada para %1$d transmissões</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Enviada para %1$d · %2$d transmissão não a recebeu</item>
+        <item quantity="many">Enviada para %1$d · %2$d transmissões não a receberam</item>
+        <item quantity="other">Enviada para %1$d · %2$d transmissões não a receberam</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Não foi possível enviar a mensagem: %1$s</string>
+    <string name="streamctl_stop_all">Parar todas as transmissões</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Isto para %1$d transmissão para a pessoa que a está a ver.</item>
+        <item quantity="many">Isto para todas as %1$d transmissões para todos os que estão a ver.</item>
+        <item quantity="other">Isto para todas as %1$d transmissões para todos os que estão a ver.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Parar %1$d transmissão</item>
+        <item quantity="many">Parar %1$d transmissões</item>
+        <item quantity="other">Parar %1$d transmissões</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Confirme que é você</string>
+    <string name="streamctl_unlock_subtitle">Desbloqueie para parar todas as transmissões</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d transmissão parada</item>
+        <item quantity="many">%1$d transmissões paradas</item>
+        <item quantity="other">%1$d transmissões paradas</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Paradas: %1$d · não foi possível parar %2$d transmissão</item>
+        <item quantity="many">Paradas: %1$d · não foi possível parar %2$d transmissões</item>
+        <item quantity="other">Paradas: %1$d · não foi possível parar %2$d transmissões</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Não foi possível parar as transmissões: %1$s</string>
+</resources>

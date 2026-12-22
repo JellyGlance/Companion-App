@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Romanian -->
+<resources>
+    <string name="streamctl_pause">Pauză</string>
+    <string name="streamctl_resume">Reia</string>
+    <string name="streamctl_back_30">Înapoi 30 de secunde</string>
+    <string name="streamctl_forward_30">Înainte 30 de secunde</string>
+    <string name="streamctl_seek">Poziția redării</string>
+    <string name="streamctl_command_failed">Playerul nu a acceptat comanda</string>
+    <string name="streamctl_more">Mai multe opțiuni</string>
+    <string name="streamctl_message_all">Mesaj pentru toți</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="few">%1$d streamuri</item>
+        <item quantity="other">%1$d de streamuri</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} și {time} se completează pentru fiecare stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d player nu poate afișa mesaje și va fi omis.</item>
+        <item quantity="few">%1$d playere nu pot afișa mesaje și vor fi omise.</item>
+        <item quantity="other">%1$d de playere nu pot afișa mesaje și vor fi omise.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Trimis către %1$d stream</item>
+        <item quantity="few">Trimis către %1$d streamuri</item>
+        <item quantity="other">Trimis către %1$d de streamuri</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Trimis către %1$d · %2$d stream nu l-a primit</item>
+        <item quantity="few">Trimis către %1$d · %2$d streamuri nu l-au primit</item>
+        <item quantity="other">Trimis către %1$d · %2$d de streamuri nu l-au primit</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Mesajul nu a putut fi trimis: %1$s</string>
+    <string name="streamctl_stop_all">Oprește toate streamurile</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Se oprește %1$d stream pentru persoana care îl urmărește.</item>
+        <item quantity="few">Se opresc toate cele %1$d streamuri pentru toți cei care urmăresc.</item>
+        <item quantity="other">Se opresc toate cele %1$d de streamuri pentru toți cei care urmăresc.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Oprește %1$d stream</item>
+        <item quantity="few">Oprește %1$d streamuri</item>
+        <item quantity="other">Oprește %1$d de streamuri</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Confirmă că ești tu</string>
+    <string name="streamctl_unlock_subtitle">Deblochează pentru a opri toate streamurile</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">S-a oprit %1$d stream</item>
+        <item quantity="few">S-au oprit %1$d streamuri</item>
+        <item quantity="other">S-au oprit %1$d de streamuri</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Oprite: %1$d · %2$d stream nu a putut fi oprit</item>
+        <item quantity="few">Oprite: %1$d · %2$d streamuri nu au putut fi oprite</item>
+        <item quantity="other">Oprite: %1$d · %2$d de streamuri nu au putut fi oprite</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Streamurile nu au putut fi oprite: %1$s</string>
+</resources>

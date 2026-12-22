@@ -1,6 +1,7 @@
 package dev.nerdytech.jellyglance.ui.components
 
 import androidx.compose.animation.animateColorAsState
+import dev.nerdytech.jellyglance.data.displayName
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -118,7 +119,7 @@ fun WidgetCard(def: WidgetDef, state: RouteState?, pinned: String?, onClick: () 
                     IconChip(def, accent, 28)
                     Spacer(Modifier.width(8.dp))
                     Text(
-                        def.name, style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        def.displayName(), style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis,
                         color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f),
                     )
                     if (state?.error != null && flat != null) StatusDot(MaterialTheme.colorScheme.error)
@@ -138,7 +139,7 @@ fun WidgetCard(def: WidgetDef, state: RouteState?, pinned: String?, onClick: () 
                     }
                     else -> {
                         Text("…", style = MaterialTheme.typography.headlineMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        Text("Loading", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.common_loading_short), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
                 if (history != null) {
@@ -176,6 +177,35 @@ fun Sparkline(values: List<Double>, color: Color, modifier: Modifier = Modifier)
 @Composable
 fun StatusDot(color: Color, size: Int = 8) {
     Box(Modifier.size(size.dp).clip(CircleShape).background(color))
+}
+
+/**
+ * Offline with a saved copy: what's shown is from [updatedAt], not now. Used instead of [ErrorBanner]
+ * when there is something to show, so the screen stays useful without pretending to be live.
+ */
+@Composable
+fun StaleBanner(updatedAt: Long, modifier: Modifier = Modifier) {
+    Row(
+        modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(horizontal = 14.dp, vertical = 10.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(Icons.Rounded.CloudOff, null, tint = dev.nerdytech.jellyglance.ui.theme.Warn, modifier = Modifier.size(18.dp))
+        Spacer(Modifier.width(10.dp))
+        Text(
+            androidx.compose.ui.res.stringResource(
+                dev.nerdytech.jellyglance.R.string.home_offline_showing_since,
+                dev.nerdytech.jellyglance.data.Fields.relative(java.time.Instant.ofEpochMilli(updatedAt)),
+            ),
+            style = MaterialTheme.typography.bodySmall,
+        )
+    }
+}
+
+/** A failed route: [StaleBanner] when its last good copy is still shown, otherwise [ErrorBanner]. */
+@Composable
+fun RouteProblem(state: dev.nerdytech.jellyglance.data.RouteState?, modifier: Modifier = Modifier) {
+    val e = state?.error ?: return
+    if (state.data != null && state.updatedAt > 0) StaleBanner(state.updatedAt, modifier) else ErrorBanner(e, modifier)
 }
 
 @Composable

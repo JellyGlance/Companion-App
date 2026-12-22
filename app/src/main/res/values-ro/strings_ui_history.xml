@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Romanian -->
+<resources>
+    <string name="history_back">Înapoi</string>
+    <string name="history_cancel">Anulează</string>
+    <string name="history_today">Astăzi</string>
+    <string name="history_yesterday">Ieri</string>
+    <string name="history_alerts_title">Istoricul alertelor</string>
+    <string name="history_alerts_about">Toate notificările trimise de aplicație</string>
+    <string name="history_clear">Șterge</string>
+    <string name="history_clear_title">Ștergi istoricul alertelor?</string>
+    <string name="history_clear_text">Se elimină toate intrările din listă. Notificările încă afișate în bara de notificări rămân neatinse.</string>
+    <string name="history_alerts_empty_title">Nicio alertă încă</string>
+    <string name="history_alerts_empty_text">Notificările trimise de aplicație vor apărea aici, cele mai noi primele, ca să poți reveni la orice ai închis.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d alertă</item>
+        <item quantity="few">%d alerte</item>
+        <item quantity="other">%d de alerte</item>
+    </plurals>
+    <string name="history_kind_stream">Stream pornit</string>
+    <string name="history_kind_stream_ended">Stream încheiat</string>
+    <string name="history_kind_transcode">Transcodare</string>
+    <string name="history_kind_request">Cerere nouă</string>
+    <string name="history_kind_ready">Gata de vizionat</string>
+    <string name="history_kind_episode">Episod nou</string>
+    <string name="history_kind_server">Problemă la server</string>
+    <string name="history_kind_signin">Autentificare</string>
+    <string name="history_kind_update">Actualizare aplicație</string>
+    <string name="history_kind_digest">Rezumat zilnic</string>
+    <string name="history_kind_weekly">Recapitulare săptămânală</string>
+    <string name="history_kind_other">Alertă</string>
+    <string name="history_health_title">Istoricul stării</string>
+    <string name="history_health_about">Disponibilitate și incidente în ultimele 7 zile</string>
+    <string name="history_health_week">Ultimele 7 zile</string>
+    <string name="history_health_today_strip">Astăzi, oră cu oră</string>
+    <string name="history_health_incidents">Incidente</string>
+    <string name="history_health_no_incidents">Nicio problemă în ultimele 7 zile.</string>
+    <string name="history_health_uptime">Disponibilitate %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Din %d verificare</item>
+        <item quantity="few">Din %d verificări</item>
+        <item quantity="other">Din %d de verificări</item>
+    </plurals>
+    <string name="history_health_empty_title">Încă nu sunt multe de arătat</string>
+    <string name="history_health_empty_text">Starea serverului se înregistrează la fiecare verificare în fundal. Revino peste câteva ore pentru imaginea zilei și peste o săptămână pentru graficul complet.</string>
+    <string name="history_health_ongoing">în curs</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server inaccesibil</string>
+    <string name="history_health_failed">Verificările stării au eșuat</string>
+    <string name="history_health_lasted">A durat %1$s</string>
+    <string name="history_health_for">De %1$s până acum</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d z %2$d h</string>
+    <string name="history_legend_good">Funcțional</string>
+    <string name="history_legend_warn">Unele probleme</string>
+    <string name="history_legend_bad">Mai mult indisponibil</string>
+    <string name="history_legend_none">Fără date</string>
+    <string name="history_day_chart">Disponibilitate pe zi: %1$s</string>
+</resources>

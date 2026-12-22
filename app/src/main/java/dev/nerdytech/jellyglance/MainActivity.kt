@@ -39,9 +39,14 @@ class MainActivity : FragmentActivity() {
         installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        startTab.value = requestFrom(intent)
+        // Only on a fresh start: when Android rebuilds the screen (dark mode, rotation) the intent is
+        // the old one, and following it again would jump back to that tab.
+        if (savedInstanceState == null) startTab.value = requestFrom(intent)
         locked.value = lockOn
-        setContent { JellyGlanceRoot(startTab.value, locked = locked.value, onUnlock = ::unlock) }
+        setContent {
+            JellyGlanceRoot(startTab.value, locked = locked.value, onUnlock = ::unlock)
+            dev.nerdytech.jellyglance.ui.screens.SetupLinkPrompt(androidx.lifecycle.viewmodel.compose.viewModel(), locked.value)
+        }
     }
 
     override fun onStart() {
@@ -115,12 +120,18 @@ class MainActivity : FragmentActivity() {
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        setIntent(intent)
         // TabRequest carries a timestamp, so the same shortcut twice in a row still navigates.
         startTab.value = requestFrom(intent)
     }
 
     /** A tab from a shortcut/notification, or a title shared from another app ("Share to JellyGlance"). */
     private fun requestFrom(intent: Intent?): TabRequest? {
+        // jellyglance://setup from another phone's QR code: held for SetupScreen / SetupLinkPrompt, not a tab.
+        if (intent?.action == Intent.ACTION_VIEW && intent.data?.scheme == "jellyglance") {
+            dev.nerdytech.jellyglance.data.SettingsBackup.parseLink(intent.data)?.let { dev.nerdytech.jellyglance.data.SettingsBackup.pending.value = it }
+            return null
+        }
         if (intent?.action == Intent.ACTION_SEND) {
             val text = listOfNotNull(intent.getStringExtra(Intent.EXTRA_SUBJECT), intent.getStringExtra(Intent.EXTRA_TEXT)).joinToString("\n")
             if (text.isNotBlank()) return TabRequest("share", share = text)

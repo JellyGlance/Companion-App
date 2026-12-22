@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Japanese -->
+<resources>
+    <string name="history_back">戻る</string>
+    <string name="history_cancel">キャンセル</string>
+    <string name="history_today">今日</string>
+    <string name="history_yesterday">昨日</string>
+    <string name="history_alerts_title">通知履歴</string>
+    <string name="history_alerts_about">アプリが送信したすべての通知</string>
+    <string name="history_clear">消去</string>
+    <string name="history_clear_title">通知履歴を消去しますか？</string>
+    <string name="history_clear_text">リストからすべての項目を削除します。通知シェードに残っている通知はそのままです。</string>
+    <string name="history_alerts_empty_title">通知はまだありません</string>
+    <string name="history_alerts_empty_text">アプリが送信した通知は新しい順にここに表示されるので、スワイプで消したものもあとで確認できます。</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d件の通知</item>
+    </plurals>
+    <string name="history_kind_stream">ストリーム開始</string>
+    <string name="history_kind_stream_ended">ストリーム終了</string>
+    <string name="history_kind_transcode">トランスコード</string>
+    <string name="history_kind_request">新しいリクエスト</string>
+    <string name="history_kind_ready">視聴可能</string>
+    <string name="history_kind_episode">新しいエピソード</string>
+    <string name="history_kind_server">サーバーの問題</string>
+    <string name="history_kind_signin">サインイン</string>
+    <string name="history_kind_update">アプリの更新</string>
+    <string name="history_kind_digest">デイリーダイジェスト</string>
+    <string name="history_kind_weekly">週間まとめ</string>
+    <string name="history_kind_other">通知</string>
+    <string name="history_health_title">稼働履歴</string>
+    <string name="history_health_about">過去7日間の稼働率とインシデント</string>
+    <string name="history_health_week">過去7日間</string>
+    <string name="history_health_today_strip">今日（1時間ごと）</string>
+    <string name="history_health_incidents">インシデント</string>
+    <string name="history_health_no_incidents">過去7日間に問題はありません。</string>
+    <string name="history_health_uptime">稼働率 %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">%d回のチェックに基づく</item>
+    </plurals>
+    <string name="history_health_empty_title">まだ表示できるデータがほとんどありません</string>
+    <string name="history_health_empty_text">サーバーの状態はバックグラウンドチェックのたびに記録されます。数時間後には1日の様子が、1週間後には完全なグラフが表示されます。</string>
+    <string name="history_health_ongoing">継続中</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">サーバーに接続できません</string>
+    <string name="history_health_failed">ヘルスチェックに失敗</string>
+    <string name="history_health_lasted">継続時間 %1$s</string>
+    <string name="history_health_for">%1$s継続中</string>
+    <string name="history_duration_minutes">%1$d分</string>
+    <string name="history_duration_hours">%1$d時間%2$d分</string>
+    <string name="history_duration_days">%1$d日%2$d時間</string>
+    <string name="history_legend_good">正常</string>
+    <string name="history_legend_warn">一部問題あり</string>
+    <string name="history_legend_bad">ほぼ停止</string>
+    <string name="history_legend_none">データなし</string>
+    <string name="history_day_chart">日ごとの稼働率: %1$s</string>
+</resources>

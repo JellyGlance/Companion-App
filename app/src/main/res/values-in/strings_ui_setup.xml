@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indonesian -->
+<resources>
+    <string name="setupshare_row">Siapkan ponsel lain</string>
+    <string name="setupshare_row_desc">Tampilkan kode QR berisi server ini dan preferensi Anda</string>
+    <string name="setupshare_title">Siapkan ponsel lain</string>
+    <string name="setupshare_scan">Pindai ini dengan kamera ponsel lain. JellyGlance akan terbuka dengan server ini dan preferensi Anda; Anda tetap perlu masuk di sana.</string>
+    <string name="setupshare_no_secrets">Kunci API dan login Anda tidak pernah disertakan dalam kode.</string>
+    <string name="setupshare_qr_desc">Kode QR untuk menyiapkan ponsel lain</string>
+    <string name="setupshare_prefilled">Server dan preferensi dari ponsel Anda yang lain. Akan diterapkan saat Anda melanjutkan.</string>
+    <string name="setupshare_apply_title">Gunakan pengaturan dari ponsel lain?</string>
+    <string name="setupshare_apply_text">Ini hanya mengubah preferensi Anda. Server dan login Anda tetap sama.</string>
+    <string name="setupshare_nothing">Preferensi Anda sudah sama dengan ponsel lain.</string>
+    <string name="setupshare_apply">Gunakan</string>
+    <string name="backup_header">Cadangan pengaturan</string>
+    <string name="backup_save">Cadangkan pengaturan</string>
+    <string name="backup_save_desc">Simpan preferensi dan alamat server ke file. Tanpa kunci atau login.</string>
+    <string name="backup_restore">Pulihkan pengaturan</string>
+    <string name="backup_restore_desc">Muat preferensi dari file cadangan</string>
+    <string name="backup_saved">Pengaturan disimpan</string>
+    <string name="backup_save_failed">Tidak bisa menyimpan cadangan</string>
+    <string name="backup_bad_file">Ini bukan cadangan pengaturan JellyGlance, atau berasal dari versi yang lebih baru.</string>
+    <string name="backup_restore_title">Pulihkan pengaturan?</string>
+    <string name="backup_will_change">Yang akan berubah:</string>
+    <string name="backup_restored">Pengaturan dipulihkan</string>
+    <string name="backup_restore_action">Pulihkan</string>
+    <string name="backup_switch_title">Ganti server juga?</string>
+    <string name="backup_switch_text">Cadangan ini untuk %1$s, tetapi ponsel ini menggunakan %2$s. Mengganti berarti harus masuk lagi.</string>
+    <string name="backup_switch_yes">Ganti server</string>
+    <string name="backup_switch_no">Tetap di server ini</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema dan warna</string>
+    <string name="backup_item_widgets">Tampilan widget</string>
+    <string name="backup_item_dashboard">Kartu dasbor</string>
+    <string name="backup_item_home">Tata letak beranda</string>
+    <string name="backup_item_alerts">Notifikasi</string>
+    <string name="backup_item_quiet">Jam tenang</string>
+    <string name="backup_item_digest">Ringkasan dan rekap mingguan</string>
+</resources>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Šovakar logrīks, aktivitātes kalendārs, nedēļu salīdzinājums, trūkstošās epizodes, Ātrās darbības, meklēšanas vēsture, tikai lasīšanas režīms, diagnostika. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Šovakar</string>
+    <string name="widget_tonight_description">Kas tiek rādīts šodien un kas pievienots kopš pusnakts</string>
+    <string name="widget_tonight_title">Šovakar</string>
+    <string name="widget_tonight_airing">Rāda šodien</string>
+    <string name="widget_tonight_added">Pievienots šodien</string>
+    <string name="widget_tonight_waiting">Vēl nav lejupielādēts</string>
+    <string name="widget_tonight_empty">Šovakar nekā jauna</string>
+    <string name="widget_tonight_empty_sub">Šodien nekas netiek rādīts un nekas vēl nav pievienots</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="zero">%d gatavu</item>
+        <item quantity="one">%d gatavs</item>
+        <item quantity="other">%d gatavi</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 gatavi</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Serveris nav sasniedzams kopš %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalendārs</string>
+    <string name="stats_tab_compare">Šī nedēļa</string>
+    <string name="stats_tab_gaps">Trūkstošās epizodes</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Iepriekšējais mēnesis</string>
+    <string name="calendar_next_month">Nākamais mēnesis</string>
+    <plurals name="calendar_active_days">
+        <item quantity="zero">%d dienu ar atskaņojumiem</item>
+        <item quantity="one">%d diena ar atskaņojumiem</item>
+        <item quantity="other">%d dienas ar atskaņojumiem</item>
+    </plurals>
+    <string name="calendar_no_plays">Šajā dienā nekas netika atskaņots.</string>
+    <string name="calendar_too_far">Šī diena ir pārāk sen, lai uzskaitītu katru atskaņojumu. Kopsummas augstāk joprojām tiek skaitītas.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Pēdējās septiņas dienas, ieskaitot šodienu, salīdzinot ar septiņām iepriekšējām.</string>
+    <string name="compare_last_week">Pagājušā nedēļa: %1$s</string>
+    <string name="compare_new">Jauns</string>
+    <string name="compare_this_week">Šī nedēļa</string>
+    <string name="compare_top_viewers">Aktīvākie skatītāji</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Pārbauda katru sezonu…</string>
+    <string name="gaps_none">Nav trūkstošu epizožu. Visas sezonas ir pilnas.</string>
+    <plurals name="gaps_summary">
+        <item quantity="zero">%1$d seriāliem trūkst %2$d epizožu</item>
+        <item quantity="one">%1$d seriālam trūkst %2$d epizožu</item>
+        <item quantity="other">%1$d seriāliem trūkst %2$d epizožu</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Salīdzināts ar %1$s. Meklēšana lūdz to atrast trūkstošās epizodes.</string>
+    <string name="gaps_sonarr_off">Sonarr nav pievienots, tāpēc robi tiek atrasti pēc epizožu numerācijas.</string>
+    <plurals name="gaps_missing">
+        <item quantity="zero">Trūkst %d epizožu</item>
+        <item quantity="one">Trūkst %d epizodes</item>
+        <item quantity="other">Trūkst %d epizožu</item>
+    </plurals>
+    <string name="gaps_season">%1$d. sezona</string>
+    <string name="gaps_have_of">%1$d no %2$d</string>
+    <string name="gaps_search">Meklēt trūkstošās</string>
+    <string name="gaps_searching">Vaicā Sonarr…</string>
+    <string name="gaps_search_started">Sonarr meklē</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Rediģēt ātrās darbības</string>
+    <string name="quick_edit_title">Ātrās darbības</string>
+    <string name="quick_empty">Nav izvēlētu darbību. Pieskarieties zīmulim, lai pievienotu.</string>
+    <string name="quick_scan_libraries">Skenēt bibliotēkas</string>
+    <string name="quick_scan_started">Bibliotēku skenēšana sākta</string>
+    <string name="quick_open_streams">Atvērt straumes</string>
+    <string name="quick_pinned_jobs">Piespraustie Jellyfin uzdevumi</string>
+    <string name="quick_pin_hint">Piespraudiet jebkuru uzdevumu sadaļā Administrators &gt; Jellyfin ieplānotie uzdevumi, lai to pievienotu šeit.</string>
+    <string name="quick_save">Saglabāt</string>
+    <string name="quick_pin_job">Piespraust %1$s ātrajām darbībām</string>
+    <string name="quick_unpin_job">Atspraust %1$s no ātrajām darbībām</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Saglabātie meklējumi</string>
+    <string name="search_recent">Nesenie</string>
+    <string name="search_clear_recent">Notīrīt</string>
+    <string name="search_forget">Noņemt %1$s no nesenajiem meklējumiem</string>
+    <string name="search_unsave">Noņemt %1$s no saglabātajiem meklējumiem</string>
+    <string name="search_save_this">Saglabāt šo meklējumu</string>
+    <string name="search_unsave_this">Noņemt no saglabātajiem meklējumiem</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Tikai lasīšanas režīms</string>
+    <string name="readonly_title">Tikai lasīšanas režīms</string>
+    <string name="readonly_desc">Skatīties, bet neaiztikt: paslēpj apstiprināšanas, apturēšanas, ziņojumu un administratora darbības un atsaka tās, ja tiek mēģināts. Izslēdzot tiek prasīta ekrāna bloķēšana, ja tālrunī tā ir.</string>
+    <string name="readonly_on">Tikai lasāms</string>
+    <string name="readonly_unlock_title">Izslēgt tikai lasīšanas režīmu</string>
+    <string name="readonly_unlock_sub">Apstipriniet, ka tas esat jūs</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Kopīgot diagnostiku</string>
+    <string name="diagnostics_building">Pārbauda savienojumu…</string>
+</resources>

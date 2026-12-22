@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu -->
+<resources>
+    <string name="setupshare_row">మరో ఫోన్‌ను సెటప్ చేయి</string>
+    <string name="setupshare_row_desc">ఈ సర్వర్, మీ ప్రాధాన్యతలతో QR కోడ్ చూపు</string>
+    <string name="setupshare_title">మరో ఫోన్‌ను సెటప్ చేయి</string>
+    <string name="setupshare_scan">మరో ఫోన్ కెమెరాతో దీన్ని స్కాన్ చేయండి. ఇది ఈ సర్వర్, మీ ప్రాధాన్యతలతో JellyGlanceను తెరుస్తుంది; సైన్ ఇన్ మాత్రం అక్కడే చేయాలి.</string>
+    <string name="setupshare_no_secrets">మీ API కీ, సైన్ ఇన్ ఎప్పుడూ కోడ్‌లో ఉండవు.</string>
+    <string name="setupshare_qr_desc">మరో ఫోన్‌ను సెటప్ చేయడానికి QR కోడ్</string>
+    <string name="setupshare_prefilled">మీ మరో ఫోన్ నుండి వచ్చిన సర్వర్, ప్రాధాన్యతలు. మీరు కొనసాగించినప్పుడు ఇవి వర్తిస్తాయి.</string>
+    <string name="setupshare_apply_title">మరో ఫోన్ సెట్టింగ్‌లను ఉపయోగించాలా?</string>
+    <string name="setupshare_apply_text">ఇది మీ ప్రాధాన్యతలను మాత్రమే మారుస్తుంది. సర్వర్, మీ సైన్ ఇన్ అలాగే ఉంటాయి.</string>
+    <string name="setupshare_nothing">మీ ప్రాధాన్యతలు ఇప్పటికే మరో ఫోన్‌తో సరిపోలుతున్నాయి.</string>
+    <string name="setupshare_apply">ఉపయోగించు</string>
+    <string name="backup_header">సెట్టింగ్‌ల బ్యాకప్</string>
+    <string name="backup_save">సెట్టింగ్‌లను బ్యాకప్ చేయి</string>
+    <string name="backup_save_desc">మీ ప్రాధాన్యతలు, సర్వర్ చిరునామాను ఫైల్‌లో సేవ్ చేయండి. కీలు లేదా సైన్ ఇన్ ఉండవు.</string>
+    <string name="backup_restore">సెట్టింగ్‌లను పునరుద్ధరించు</string>
+    <string name="backup_restore_desc">బ్యాకప్ ఫైల్ నుండి ప్రాధాన్యతలను లోడ్ చేయి</string>
+    <string name="backup_saved">సెట్టింగ్‌లు సేవ్ అయ్యాయి</string>
+    <string name="backup_save_failed">బ్యాకప్‌ను సేవ్ చేయలేకపోయాం</string>
+    <string name="backup_bad_file">ఇది JellyGlance సెట్టింగ్‌ల బ్యాకప్ కాదు, లేదా కొత్త వెర్షన్ నుండి వచ్చింది.</string>
+    <string name="backup_restore_title">సెట్టింగ్‌లను పునరుద్ధరించాలా?</string>
+    <string name="backup_will_change">ఇవి మారుతాయి:</string>
+    <string name="backup_restored">సెట్టింగ్‌లు పునరుద్ధరించబడ్డాయి</string>
+    <string name="backup_restore_action">పునరుద్ధరించు</string>
+    <string name="backup_switch_title">సర్వర్‌ను కూడా మార్చాలా?</string>
+    <string name="backup_switch_text">ఈ బ్యాకప్ %1$s కోసం, కానీ ఈ ఫోన్ %2$s ఉపయోగిస్తోంది. మారిస్తే మళ్లీ సైన్ ఇన్ చేయాలి.</string>
+    <string name="backup_switch_yes">సర్వర్ మార్చు</string>
+    <string name="backup_switch_no">ఈ సర్వర్‌నే ఉంచు</string>
+    <string name="backup_ok">సరే</string>
+    <string name="backup_item_appearance">థీమ్, రంగులు</string>
+    <string name="backup_item_widgets">విడ్జెట్ రూపం</string>
+    <string name="backup_item_dashboard">డ్యాష్‌బోర్డ్ కార్డ్‌లు</string>
+    <string name="backup_item_home">హోమ్ లేఅవుట్</string>
+    <string name="backup_item_alerts">అలర్ట్‌లు</string>
+    <string name="backup_item_quiet">నిశ్శబ్ద సమయం</string>
+    <string name="backup_item_digest">సారాంశం, వారపు సమీక్ష</string>
+</resources>

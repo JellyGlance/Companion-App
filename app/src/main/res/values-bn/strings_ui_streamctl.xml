@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bengali -->
+<resources>
+    <string name="streamctl_pause">বিরতি</string>
+    <string name="streamctl_resume">আবার চালান</string>
+    <string name="streamctl_back_30">৩০ সেকেন্ড পিছনে</string>
+    <string name="streamctl_forward_30">৩০ সেকেন্ড সামনে</string>
+    <string name="streamctl_seek">প্লেব্যাকের অবস্থান</string>
+    <string name="streamctl_command_failed">প্লেয়ার কমান্ডটি গ্রহণ করেনি</string>
+    <string name="streamctl_more">আরও বিকল্প</string>
+    <string name="streamctl_message_all">সবাইকে বার্তা</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$dটি স্ট্রিম</item>
+        <item quantity="other">%1$dটি স্ট্রিম</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">প্রতিটি স্ট্রিমের জন্য {user}, {title}, {device} ও {time} পূরণ হয়ে যায়।</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$dটি প্লেয়ার বার্তা দেখাতে পারে না, তাই বাদ দেওয়া হবে।</item>
+        <item quantity="other">%1$dটি প্লেয়ার বার্তা দেখাতে পারে না, তাই বাদ দেওয়া হবে।</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$dটি স্ট্রিমে পাঠানো হয়েছে</item>
+        <item quantity="other">%1$dটি স্ট্রিমে পাঠানো হয়েছে</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$dটিতে পাঠানো হয়েছে · %2$dটি স্ট্রিম পায়নি</item>
+        <item quantity="other">%1$dটিতে পাঠানো হয়েছে · %2$dটি স্ট্রিম পায়নি</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">বার্তা পাঠানো যায়নি: %1$s</string>
+    <string name="streamctl_stop_all">সব স্ট্রিম বন্ধ করুন</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">এটি যিনি দেখছেন তার জন্য %1$dটি স্ট্রিম বন্ধ করবে।</item>
+        <item quantity="other">এটি সব দর্শকের জন্য %1$dটি স্ট্রিমই বন্ধ করবে।</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$dটি স্ট্রিম বন্ধ করুন</item>
+        <item quantity="other">%1$dটি স্ট্রিম বন্ধ করুন</item>
+    </plurals>
+    <string name="streamctl_unlock_title">নিশ্চিত করুন এটি আপনি</string>
+    <string name="streamctl_unlock_subtitle">সব স্ট্রিম বন্ধ করতে আনলক করুন</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$dটি স্ট্রিম বন্ধ হয়েছে</item>
+        <item quantity="other">%1$dটি স্ট্রিম বন্ধ হয়েছে</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$dটি বন্ধ হয়েছে · %2$dটি স্ট্রিম বন্ধ করা যায়নি</item>
+        <item quantity="other">%1$dটি বন্ধ হয়েছে · %2$dটি স্ট্রিম বন্ধ করা যায়নি</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">স্ট্রিমগুলো বন্ধ করা যায়নি: %1$s</string>
+</resources>

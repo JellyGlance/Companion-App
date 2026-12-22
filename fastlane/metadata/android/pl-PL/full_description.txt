@@ -1,0 +1,32 @@
+JellyGlance Companion to oficjalna aplikacja na Androida dla JellyGlance, panelu dla serwerów multimedialnych Jellyfin. Zobacz, kto co ogląda, obsługuj prośby, śledź stan serwera i otrzymuj alerty, z telefonu lub ekranu głównego.
+
+<b>Strumienie</b>
+• Każdy strumień z plakatem, widzem, urządzeniem i postępem
+• Wstrzymuj, przewijaj, wysyłaj wiadomość na ekran lub zatrzymuj strumień
+• Dotknij widza, aby zobaczyć jego profil: co ogląda, jego urządzenia i ulubione
+
+<b>Prośby</b>
+• Odkrywaj i wyszukuj, proś o filmy i sezony
+• Zatwierdzaj lub odrzucaj w aplikacji, z powiadomienia lub widżetu na ekranie głównym, pojedynczo lub wszystkie naraz
+
+<b>Aktywność i statystyki</b>
+• Historia odtwarzania, podsumowanie, mapa gustów, kondycja biblioteki i więcej
+• Kalendarz aktywności, ten tydzień w porównaniu z poprzednim oraz brakujące odcinki seriali
+
+<b>Alerty</b>
+• Problemy z serwerem, nowe strumienie, nowe prośby, transkodowanie, mało miejsca na dysku, nowe odcinki obserwowanych seriali
+• Dzienne podsumowanie i podsumowanie tygodnia, godziny ciszy oraz natychmiastowe alerty w kilka sekund
+• Historia wszystkich otrzymanych alertów
+
+<b>Widżety</b>
+• W skrócie, Teraz odtwarzane, Oczekujące prośby, Kondycja serwera, Obciążenie serwera, Ostatnio dodane, Nadchodzące, Pobieranie, Dziś wieczorem i Pamięć
+• Styl ciemny, jasny lub Material You
+
+<b>Dla administratorów i rodzin</b>
+• Narzędzia administratora: zadania, pobieranie, webhooki, integracje, kopie zapasowe, zaproszenia, zaplanowane zadania Jellyfin i więcej
+• Kilka serwerów z szybkim przełącznikiem i kod QR do skonfigurowania kolejnego telefonu
+• Tryb tylko do odczytu, gdy dajesz telefon komuś innemu, oraz blokada aplikacji
+• Pokazuje ostatnie dane, gdy serwer jest nieosiągalny
+• W 54 językach, ze wszystkimi 55 motywami JellyGlance lub Twoim motywem z wersji webowej
+
+JellyGlance Companion wymaga serwera JellyGlance. Jest oprogramowaniem open source na licencji MIT.

@@ -24,6 +24,7 @@ import androidx.glance.layout.Box
 import androidx.glance.layout.Column
 import androidx.glance.layout.Row
 import androidx.glance.layout.Spacer
+import androidx.glance.layout.fillMaxHeight
 import androidx.glance.layout.fillMaxSize
 import androidx.glance.layout.fillMaxWidth
 import androidx.glance.layout.height
@@ -76,58 +77,74 @@ class GlanceWidget : GlanceAppWidget() {
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         provideContent {
             val v = androidx.glance.currentState(WidgetLists.VERSION) ?: 0L
+            W.load(context)
             Content(androidx.compose.runtime.remember(v) { WidgetSnapshot.load(context) })
         }
     }
 
+    override val sizeMode = androidx.glance.appwidget.SizeMode.Exact
+
+    /**
+     * Server status in the header, a tile each for streams, downloads and requests (each opens
+     * its tab), and what's playing (or when it last refreshed) along the bottom.
+     */
     @Composable
     private fun Content(s: WidgetSnapshot) {
-        val bg = ColorProvider(Color(0xFF1A1B24))
-        val fg = ColorProvider(Color(0xFFF2F0FA))
-        val dim = ColorProvider(Color(0xFFA39FBA))
-        val brand = ColorProvider(Color(0xFFB596FF))
-        Column(
-            modifier = GlanceModifier.fillMaxSize().background(bg).cornerRadius(24.dp).padding(14.dp)
-                .clickable(actionStartActivity<MainActivity>()),
-        ) {
-            Row(modifier = GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                Image(ImageProvider(R.drawable.jelly_logo), contentDescription = null, modifier = GlanceModifier.size(22.dp))
-                Spacer(GlanceModifier.width(6.dp))
-                Text("JellyGlance", style = TextStyle(color = fg, fontSize = 14.sp, fontWeight = FontWeight.Bold), modifier = GlanceModifier.defaultWeight())
-                Box(
-                    modifier = GlanceModifier.size(10.dp).cornerRadius(5.dp)
-                        .background(ColorProvider(if (s.error.isNotBlank()) Color(0xFF8A8799) else if (s.healthOk) Color(0xFF2FBF71) else Color(0xFFE5484D))),
-                ) {}
-                Spacer(GlanceModifier.width(8.dp))
-                Image(
-                    ImageProvider(android.R.drawable.ic_popup_sync), contentDescription = "Refresh",
-                    modifier = GlanceModifier.size(20.dp).clickable(actionRunCallback<RefreshAction>()),
-                )
-            }
+        val context = androidx.glance.LocalContext.current
+        val offline = s.error.isNotBlank()
+        val (status, color) = when {
+            offline -> context.getString(R.string.widget_offline) to W.GreyC
+            s.health == "—" -> "…" to W.GreyC
+            s.healthOk -> context.getString(R.string.widget_healthy) to W.GoodC
+            else -> context.getString(R.string.widget_problem) to W.BadC
+        }
+        val tall = androidx.glance.LocalSize.current.height >= 150.dp
+        Frame(GlanceModifier.clickable(actionStartActivity<MainActivity>()), alert = !offline && !s.healthOk, offlineBanner = false) {
+            Header(context.getString(R.string.app_name), status, color)
             Spacer(GlanceModifier.height(10.dp))
-            Row(modifier = GlanceModifier.fillMaxWidth()) {
-                Stat("Streams", s.streams, brand, dim, GlanceModifier.defaultWeight())
-                Stat("Downloads", s.downloads, fg, dim, GlanceModifier.defaultWeight())
-                Stat("Requests", s.requests, fg, dim, GlanceModifier.defaultWeight())
+            Row(modifier = GlanceModifier.fillMaxWidth().defaultWeight()) {
+                Stat(R.drawable.ic_np_play, context.getString(R.string.widget_streams), s.streams, GlanceModifier.defaultWeight(), openTab(context, "streams"))
+                Spacer(GlanceModifier.width(8.dp))
+                Stat(R.drawable.ic_nt_update, context.getString(R.string.widget_downloads), s.downloads, GlanceModifier.defaultWeight(), openTab(context, "dashboard"))
+                Spacer(GlanceModifier.width(8.dp))
+                Stat(R.drawable.ic_w_inbox, context.getString(R.string.widget_requests), s.requests, GlanceModifier.defaultWeight(), openTab(context, "requests"))
             }
             Spacer(GlanceModifier.height(8.dp))
-            val footer = when {
-                s.error.isNotBlank() -> "Can't refresh: ${s.error}"
-                s.topStream.isNotBlank() -> "▶ ${s.topStream}"
-                else -> s.health
-            }
-            Text(footer, style = TextStyle(color = dim, fontSize = 12.sp), maxLines = 1)
-            if (s.updatedAt > 0) {
-                Text("Updated " + Fields.relative(Instant.ofEpochMilli(s.updatedAt)), style = TextStyle(color = dim, fontSize = 10.sp), maxLines = 1)
+            Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                when {
+                    offline -> {
+                        Icon(R.drawable.ic_nt_offline, ColorProvider(W.BadC), 14.dp)
+                        Spacer(GlanceModifier.width(6.dp))
+                        Text(if (W.offlineSince > 0) unreachableSince(context, W.offlineSince) else context.getString(R.string.widget_cant_refresh, s.error), style = TextStyle(color = W.Dim, fontSize = 12.sp), maxLines = 1, modifier = GlanceModifier.defaultWeight())
+                    }
+                    s.topStream.isNotBlank() -> {
+                        Icon(R.drawable.ic_np_play, W.Brand, 14.dp)
+                        Spacer(GlanceModifier.width(6.dp))
+                        Text(s.topStream, style = TextStyle(color = W.Fg, fontSize = 12.sp), maxLines = 1, modifier = GlanceModifier.defaultWeight())
+                    }
+                    else -> Text(context.getString(R.string.widget_nothing_playing), style = TextStyle(color = W.Dim, fontSize = 12.sp), maxLines = 1, modifier = GlanceModifier.defaultWeight())
+                }
+                if (s.updatedAt > 0 && tall) {
+                    Spacer(GlanceModifier.width(8.dp))
+                    Text(Fields.relative(Instant.ofEpochMilli(s.updatedAt)), style = TextStyle(color = W.Faint, fontSize = 10.sp), maxLines = 1)
+                }
             }
         }
     }
 
     @Composable
-    private fun Stat(label: String, value: String, valueColor: ColorProvider, labelColor: ColorProvider, modifier: GlanceModifier) {
-        Column(modifier = modifier) {
-            Text(value, style = TextStyle(color = valueColor, fontSize = 22.sp, fontWeight = FontWeight.Bold), maxLines = 1)
-            Text(label, style = TextStyle(color = labelColor, fontSize = 11.sp), maxLines = 1)
+    private fun Stat(icon: Int, label: String, value: String, modifier: GlanceModifier, open: android.content.Intent) {
+        Column(
+            modifier = modifier.fillMaxHeight().cornerRadius(16.dp).background(W.Surface).padding(10.dp)
+                .clickable(androidx.glance.appwidget.action.actionStartActivity(open)),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Box(GlanceModifier.size(26.dp).cornerRadius(13.dp).background(ColorProvider(Color(0x338B5CF8))), contentAlignment = Alignment.Center) {
+                Icon(icon, W.Brand, 15.dp)
+            }
+            Spacer(GlanceModifier.height(6.dp))
+            Text(value, style = TextStyle(color = W.Fg, fontSize = 22.sp, fontWeight = FontWeight.Bold), maxLines = 1)
+            Text(label, style = TextStyle(color = W.Dim, fontSize = 11.sp), maxLines = 2)
         }
     }
 }

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indonesian -->
+<resources>
+    <string name="streamctl_pause">Jeda</string>
+    <string name="streamctl_resume">Lanjutkan</string>
+    <string name="streamctl_back_30">Mundur 30 detik</string>
+    <string name="streamctl_forward_30">Maju 30 detik</string>
+    <string name="streamctl_seek">Posisi pemutaran</string>
+    <string name="streamctl_command_failed">Pemutar tidak menerima perintah itu</string>
+    <string name="streamctl_more">Opsi lainnya</string>
+    <string name="streamctl_message_all">Kirim pesan ke semua</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d stream</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device}, dan {time} diisi untuk setiap stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">%1$d pemutar tidak bisa menampilkan pesan dan akan dilewati.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">Terkirim ke %1$d stream</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">Terkirim ke %1$d · %2$d stream tidak menerimanya</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Tidak bisa mengirim pesan: %1$s</string>
+    <string name="streamctl_stop_all">Hentikan semua stream</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">Ini menghentikan %1$d stream untuk semua yang menonton.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">Hentikan %1$d stream</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Konfirmasi bahwa ini Anda</string>
+    <string name="streamctl_unlock_subtitle">Buka kunci untuk menghentikan semua stream</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">%1$d stream dihentikan</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">%1$d dihentikan · %2$d stream tidak bisa dihentikan</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Tidak bisa menghentikan stream: %1$s</string>
+</resources>

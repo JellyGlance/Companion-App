@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Danish -->
+<resources>
+    <string name="history_back">Tilbage</string>
+    <string name="history_cancel">Annuller</string>
+    <string name="history_today">I dag</string>
+    <string name="history_yesterday">I går</string>
+    <string name="history_alerts_title">Advarselshistorik</string>
+    <string name="history_alerts_about">Alle notifikationer, appen har sendt</string>
+    <string name="history_clear">Ryd</string>
+    <string name="history_clear_title">Ryd advarselshistorik?</string>
+    <string name="history_clear_text">Dette fjerner alle poster fra listen. Notifikationer i panelet berøres ikke.</string>
+    <string name="history_alerts_empty_title">Ingen advarsler endnu</string>
+    <string name="history_alerts_empty_text">Notifikationer fra appen vises her, nyeste først, så du kan se tilbage på alt, du har swipet væk.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d advarsel</item>
+        <item quantity="other">%d advarsler</item>
+    </plurals>
+    <string name="history_kind_stream">Stream startet</string>
+    <string name="history_kind_stream_ended">Stream afsluttet</string>
+    <string name="history_kind_transcode">Transkodning</string>
+    <string name="history_kind_request">Ny anmodning</string>
+    <string name="history_kind_ready">Klar til at se</string>
+    <string name="history_kind_episode">Nyt afsnit</string>
+    <string name="history_kind_server">Serverproblem</string>
+    <string name="history_kind_signin">Login</string>
+    <string name="history_kind_update">Appopdatering</string>
+    <string name="history_kind_digest">Dagligt overblik</string>
+    <string name="history_kind_weekly">Ugentligt overblik</string>
+    <string name="history_kind_other">Advarsel</string>
+    <string name="history_health_title">Tilstandshistorik</string>
+    <string name="history_health_about">Oppetid og hændelser de seneste 7 dage</string>
+    <string name="history_health_week">Seneste 7 dage</string>
+    <string name="history_health_today_strip">I dag, time for time</string>
+    <string name="history_health_incidents">Hændelser</string>
+    <string name="history_health_no_incidents">Ingen problemer de seneste 7 dage.</string>
+    <string name="history_health_uptime">%1$s oppetid</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Fra %d tjek</item>
+        <item quantity="other">Fra %d tjek</item>
+    </plurals>
+    <string name="history_health_empty_title">Ikke meget at vise endnu</string>
+    <string name="history_health_empty_text">Servertilstanden registreres ved hvert baggrundstjek. Kom tilbage om et par timer for et billede af dagen og om en uge for hele diagrammet.</string>
+    <string name="history_health_ongoing">igangværende</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Serveren kan ikke nås</string>
+    <string name="history_health_failed">Tilstandstjek mislykkedes</string>
+    <string name="history_health_lasted">Varede %1$s</string>
+    <string name="history_health_for">I %1$s indtil videre</string>
+    <string name="history_duration_minutes">%1$d min.</string>
+    <string name="history_duration_hours">%1$d t. %2$d min.</string>
+    <string name="history_duration_days">%1$d d. %2$d t.</string>
+    <string name="history_legend_good">Sund</string>
+    <string name="history_legend_warn">Nogle problemer</string>
+    <string name="history_legend_bad">Mest nede</string>
+    <string name="history_legend_none">Ingen data</string>
+    <string name="history_day_chart">Oppetid pr. dag: %1$s</string>
+</resources>

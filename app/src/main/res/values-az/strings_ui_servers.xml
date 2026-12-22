@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="servers_row">Serverlər</string>
+    <string name="servers_row_summary_one">Yalnız bu server. Aralarında keçid etmək üçün başqasını əlavə et</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d saxlanmış server</item>
+        <item quantity="other">%d saxlanmış server</item>
+    </plurals>
+    <string name="servers_title">Serverlər</string>
+    <string name="servers_current">Hazırda istifadədə</string>
+    <string name="servers_signed_in_as">%1$s kimi daxil olunub</string>
+    <string name="servers_api_key">API açarı ilə qoşulub</string>
+    <string name="servers_add">Başqa server əlavə et</string>
+    <string name="servers_close">Bağla</string>
+    <string name="servers_cancel">Ləğv et</string>
+    <string name="servers_switch">Keç</string>
+    <string name="servers_switch_title">%1$s serverinə keçilsin?</string>
+    <string name="servers_switch_text">İdarə panelin, vidcetlərin və xəbərdarlıqların bu serveri göstərəcək. Onun öz girişi də onunla gəlir; vaxtı bitibsə, yenidən daxil olmağın istəniləcək.</string>
+    <string name="servers_remove">Sil</string>
+    <string name="servers_remove_named">%1$s sil</string>
+    <string name="servers_remove_title">%1$s silinsin?</string>
+    <string name="servers_remove_text">Onun saxlanmış girişi bu telefondan silinir. İstədiyin vaxt onu yenidən əlavə edə bilərsən.</string>
+</resources>

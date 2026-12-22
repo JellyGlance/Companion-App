@@ -1,0 +1,32 @@
+A JellyGlance Companion a JellyGlance hivatalos Android-alkalmazása, amely a Jellyfin médiaszerverek irányítópultja. Lásd, ki mit néz, kezeld a kéréseket, kövesd a szerver állapotát és kapj értesítéseket a telefonodon vagy a kezdőképernyőn.
+
+<b>Streamek</b>
+• Minden stream plakáttal, nézővel, eszközzel és állapotsávval
+• Szüneteltetés, tekerés, üzenet küldése a képernyőre vagy a stream leállítása
+• Koppints egy nézőre a profiljáért: mit néz, milyen eszközei és kedvencei vannak
+
+<b>Kérések</b>
+• Felfedezés és keresés, filmek és évadok kérése
+• Jóváhagyás vagy elutasítás az appból, értesítésből vagy widgetről, egyenként vagy egyszerre
+
+<b>Aktivitás és statisztika</b>
+• Lejátszási előzmények, összefoglaló, ízléstérkép, könyvtárállapot és még sok más
+• Aktivitási naptár, az aktuális hét az előzőhöz képest, és a sorozataidból hiányzó epizódok
+
+<b>Értesítések</b>
+• Szerverproblémák, új streamek, új kérések, átkódolások, kevés lemezterület, a követett sorozatok új epizódjai
+• Napi és heti összefoglaló, csendes órák és azonnali értesítések másodperceken belül
+• Minden beérkezett értesítés előzménye
+
+<b>Widgetek</b>
+• Áttekintés, Most megy, Függő kérések, Szerver állapota, Szerverterhelés, Nemrég hozzáadott, Hamarosan, Letöltések, Ma este és Tárhely
+• Sötét, világos vagy Material You stílus
+
+<b>Adminoknak és családoknak</b>
+• Admin eszközök: feladatok, letöltések, webhookok, integrációk, biztonsági mentések, meghívók, Jellyfin ütemezett feladatok és még sok más
+• Több szerver gyors váltással, és QR-kód egy másik telefon beállításához
+• Csak olvasható mód, ha másnak adod a telefont, és alkalmazászár
+• A szerver elérhetetlensége esetén is mutatja a legutóbbi adatokat
+• 54 nyelven, mind az 55 JellyGlance témával vagy a webes témáddal
+
+A JellyGlance Companion működéséhez JellyGlance szerver kell. Nyílt forráskódú, MIT licenc alatt.

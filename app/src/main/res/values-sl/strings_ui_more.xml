@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Nocoj</string>
+    <string name="widget_tonight_description">Kaj je danes na sporedu in kaj je bilo dodano od polnoči</string>
+    <string name="widget_tonight_title">Nocoj</string>
+    <string name="widget_tonight_airing">Danes na sporedu</string>
+    <string name="widget_tonight_added">Dodano danes</string>
+    <string name="widget_tonight_waiting">Še ni preneseno</string>
+    <string name="widget_tonight_empty">Nocoj nič novega</string>
+    <string name="widget_tonight_empty_sub">Danes ni nič na sporedu in še nič ni bilo dodano</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">Pripravljeno: %d</item>
+        <item quantity="two">Pripravljeno: %d</item>
+        <item quantity="few">Pripravljeno: %d</item>
+        <item quantity="other">Pripravljeno: %d</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">Pripravljeno: 2</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Strežnik ni dosegljiv od %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Koledar</string>
+    <string name="stats_tab_compare">Ta teden</string>
+    <string name="stats_tab_gaps">Manjkajoče epizode</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Prejšnji mesec</string>
+    <string name="calendar_next_month">Naslednji mesec</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dan s predvajanji</item>
+        <item quantity="two">%d dneva s predvajanji</item>
+        <item quantity="few">%d dnevi s predvajanji</item>
+        <item quantity="other">%d dni s predvajanji</item>
+    </plurals>
+    <string name="calendar_no_plays">Ta dan ni bilo nič predvajano.</string>
+    <string name="calendar_too_far">Ta dan je predaleč nazaj za prikaz vsakega predvajanja. Zgornji seštevki ga še vedno upoštevajo.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Zadnjih sedem dni, vključno z današnjim, v primerjavi s sedmimi pred tem.</string>
+    <string name="compare_last_week">Prejšnji teden: %1$s</string>
+    <string name="compare_new">Novo</string>
+    <string name="compare_this_week">Ta teden</string>
+    <string name="compare_top_viewers">Najbolj aktivni gledalci</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Preverjanje vseh sezon…</string>
+    <string name="gaps_none">Ni manjkajočih epizod. Vse sezone so popolne.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">Serije: %1$d, manjkajoče epizode: %2$d</item>
+        <item quantity="two">Serije: %1$d, manjkajoče epizode: %2$d</item>
+        <item quantity="few">Serije: %1$d, manjkajoče epizode: %2$d</item>
+        <item quantity="other">Serije: %1$d, manjkajoče epizode: %2$d</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Primerjano s %1$s. Iskanje ga prosi, naj poišče manjkajoče epizode.</string>
+    <string name="gaps_sonarr_off">Sonarr ni povezan, zato se vrzeli iščejo po številčenju epizod.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Manjka %d epizoda</item>
+        <item quantity="two">Manjkata %d epizodi</item>
+        <item quantity="few">Manjkajo %d epizode</item>
+        <item quantity="other">Manjka %d epizod</item>
+    </plurals>
+    <string name="gaps_season">Sezona %1$d</string>
+    <string name="gaps_have_of">%1$d od %2$d</string>
+    <string name="gaps_search">Poišči manjkajoče</string>
+    <string name="gaps_searching">Sprašujem Sonarr…</string>
+    <string name="gaps_search_started">Sonarr išče</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Uredi Hitra dejanja</string>
+    <string name="quick_edit_title">Hitra dejanja</string>
+    <string name="quick_empty">Ni izbranih dejanj. Tapnite svinčnik, da jih dodate.</string>
+    <string name="quick_scan_libraries">Preglej knjižnice</string>
+    <string name="quick_scan_started">Pregled knjižnice se je začel</string>
+    <string name="quick_open_streams">Odpri pretoke</string>
+    <string name="quick_pinned_jobs">Pripeta opravila Jellyfin</string>
+    <string name="quick_pin_hint">Pripnite katero koli opravilo iz Skrbnik &gt; Načrtovana opravila Jellyfin, da ga dodate sem.</string>
+    <string name="quick_save">Shrani</string>
+    <string name="quick_pin_job">Pripni %1$s v Hitra dejanja</string>
+    <string name="quick_unpin_job">Odpni %1$s iz Hitrih dejanj</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Shranjena iskanja</string>
+    <string name="search_recent">Nedavno</string>
+    <string name="search_clear_recent">Počisti</string>
+    <string name="search_forget">Odstrani %1$s iz nedavnih iskanj</string>
+    <string name="search_unsave">Odstrani %1$s iz shranjenih iskanj</string>
+    <string name="search_save_this">Shrani to iskanje</string>
+    <string name="search_unsave_this">Odstrani iz shranjenih iskanj</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Način samo za branje</string>
+    <string name="readonly_title">Način samo za branje</string>
+    <string name="readonly_desc">Glej, a ne dotikaj se: skrije dejanja odobritve, ustavitve, sporočil in skrbništva ter jih ob poskusu zavrne. Za izklop je potrebno zaklepanje zaslona, če ga telefon ima.</string>
+    <string name="readonly_on">Samo za branje</string>
+    <string name="readonly_unlock_title">Izklopi način samo za branje</string>
+    <string name="readonly_unlock_sub">Potrdite, da ste to vi</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Deli diagnostiko</string>
+    <string name="diagnostics_building">Preizkušanje povezave…</string>
+</resources>

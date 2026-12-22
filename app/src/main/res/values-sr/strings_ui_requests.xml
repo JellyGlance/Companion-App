@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Serbian (Cyrillic) -->
+<resources>
+    <string name="requests_back">Назад</string>
+    <string name="requests_clear">Обриши</string>
+    <string name="requests_cancel">Откажи</string>
+    <string name="requests_close">Затвори</string>
+    <string name="requests_done">Готово</string>
+    <string name="requests_all">Сви</string>
+    <string name="requests_kind_series">Серија</string>
+    <string name="requests_kind_movie">Филм</string>
+    <string name="requests_request">Затражи</string>
+    <string name="requests_someone">неко</string>
+    <string name="requests_error">грешка</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Затражио/ла: %1$s</string>
+    <string name="requests_runtime_min">%1$d мин</string>
+    <string name="requests_open_in_library">Отвори у библиотеци</string>
+    <string name="requests_request_number">Захтев #%1$s</string>
+    <string name="requests_request_number_lower">захтев #%1$s</string>
+    <string name="requests_something_wrong">Нешто је пошло наопако</string>
+    <string name="requests_action_failed">Неуспешно</string>
+
+    <string name="requests_status_pending">На чекању</string>
+    <string name="requests_status_approved">Одобрено</string>
+    <string name="requests_status_failed">Неуспешно</string>
+    <string name="requests_status_declined">Одбијено</string>
+    <string name="requests_status_in_progress">У току</string>
+    <string name="requests_status_processing">Обрада</string>
+    <string name="requests_status_partial">Делимично</string>
+    <string name="requests_status_requested">Затражено</string>
+
+    <string name="discover_badge_in_library">У библиотеци</string>
+    <string name="discover_badge_partly_in_library">Делимично у библиотеци</string>
+
+    <string name="requests_approved_title">Одобрено: %1$s</string>
+    <string name="requests_declined_title">Одбијено: %1$s</string>
+    <string name="requests_retrying_title">Поновни покушај: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">Одобрен %d</item>
+        <item quantity="few">Одобрена %d</item>
+        <item quantity="other">Одобрено %d</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">Одбијен %d</item>
+        <item quantity="few">Одбијена %d</item>
+        <item quantity="other">Одбијено %d</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">Поновљен %d</item>
+        <item quantity="few">Поновљена %d</item>
+        <item quantity="other">Поновљено %d</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">Одобрено: %1$d, неуспешно: %2$d</string>
+    <string name="requests_bulk_declined_partial">Одбијено: %1$d, неуспешно: %2$d</string>
+    <string name="requests_bulk_retried_partial">Поновљено: %1$d, неуспешно: %2$d</string>
+
+    <string name="requests_tab_discover">Откриј</string>
+    <string name="requests_total">Укупно</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance не шаље наслове захтева API кључевима, па је испод најновији %d захтев по броју. Отворите веб страницу за целу листу.</item>
+        <item quantity="few">JellyGlance не шаље наслове захтева API кључевима, па су испод најновија %d захтева по броју. Отворите веб страницу за целу листу.</item>
+        <item quantity="other">JellyGlance не шаље наслове захтева API кључевима, па је испод најновијих %d захтева по броју. Отворите веб страницу за целу листу.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Отвори захтеве у JellyGlance</string>
+    <string name="requests_latest">НАЈНОВИЈИ ЗАХТЕВИ</string>
+    <string name="requests_none">Нема захтева</string>
+    <string name="requests_none_pending">Нема захтева на чекању</string>
+    <string name="requests_none_approved">Нема одобрених захтева</string>
+    <string name="requests_none_available">Нема доступних захтева</string>
+    <string name="requests_none_failed">Нема неуспешних захтева</string>
+    <string name="requests_none_declined">Нема одбијених захтева</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">Изабран %d</item>
+        <item quantity="few">Изабрана %d</item>
+        <item quantity="other">Изабрано %d</item>
+    </plurals>
+    <string name="requests_select_all_count">Сви (%1$d)</string>
+    <string name="requests_approve_count">Одобри (%1$d)</string>
+    <string name="requests_retry_count">Понови (%1$d)</string>
+    <string name="requests_only_pending_hint">Само захтеви на чекању могу да се одобре или одбију, а само неуспешни да се понове.</string>
+    <string name="requests_pending_approval">Чека одобрење</string>
+    <string name="requests_needs_attention">Захтева пажњу</string>
+    <string name="requests_synced">Синхронизовано %1$s</string>
+    <string name="requests_read_only">веза само за читање</string>
+    <string name="requests_approve_all_count">Одобри све (%1$d)</string>
+    <string name="requests_cancel_select">Откажи избор</string>
+    <string name="requests_select">Изабери</string>
+    <string name="requests_rules">Правила</string>
+    <string name="requests_issues">Проблеми</string>
+    <string name="requests_search_hint">Претражи наслове или особе</string>
+    <string name="requests_everyone">Сви</string>
+    <string name="requests_type_tv">ТВ</string>
+    <string name="requests_sort_newest">Најновије</string>
+    <string name="requests_sort_oldest">Најстарије</string>
+    <string name="requests_sort_title">Наслов</string>
+    <string name="requests_sort_requester">Подносилац</string>
+    <string name="requests_sort_status">Статус</string>
+    <string name="requests_none_yet">Још нема захтева</string>
+    <string name="requests_no_matches">Ништа не одговара овим филтерима</string>
+    <string name="requests_select_for_details">Изаберите захтев да видите детаље.</string>
+    <string name="requests_confirm_approve_one">Одобрити %1$s?</string>
+    <string name="requests_confirm_decline_one">Одбити %1$s?</string>
+    <string name="requests_confirm_retry_one">Поновити %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Одобрити %d захтев?</item>
+        <item quantity="few">Одобрити %d захтева?</item>
+        <item quantity="other">Одобрити %d захтева?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Одбити %d захтев?</item>
+        <item quantity="few">Одбити %d захтева?</item>
+        <item quantity="other">Одбити %d захтева?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Поновити %d захтев?</item>
+        <item quantity="few">Поновити %d захтева?</item>
+        <item quantity="other">Поновити %d захтева?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…и још %d</item>
+        <item quantity="few">…и још %d</item>
+        <item quantity="other">…и још %d</item>
+    </plurals>
+    <string name="requests_decline_note">Одбијени захтеви се уклањају из реда у Seerr-у.</string>
+    <string name="requests_progress">Напредак</string>
+    <string name="requests_in_jellyfin">У Jellyfin-у: %1$s</string>
+    <string name="requests_edit">Измени</string>
+    <string name="requests_open_in">Отвори у %1$s</string>
+    <string name="requests_choose">Изабери…</string>
+
+    <string name="requests_edit_title">Измени захтев</string>
+    <string name="requests_service_server">%1$s сервер</string>
+    <string name="requests_server">Сервер</string>
+    <string name="requests_option_default">%1$s (подразумевано)</string>
+    <string name="requests_quality_profile">Профил квалитета</string>
+    <string name="requests_root_folder">Основна фасцикла</string>
+    <string name="requests_root_folder_free">%1$s  ·  слободно %2$s</string>
+    <string name="requests_language_profile">Језички профил</string>
+    <string name="requests_tags">Ознаке</string>
+    <string name="requests_updated_in">Захтев ажуриран у %1$s</string>
+    <string name="requests_saving">Чување…</string>
+
+    <string name="requests_rules_title">Правила захтева</string>
+    <string name="requests_saved">Сачувано</string>
+    <string name="requests_rule_limit">Ограничи захтеве</string>
+    <string name="requests_rule_limit_about">Одредите колико филмова и серија свака особа може да затражи.</string>
+    <string name="requests_rule_series">Серије</string>
+    <string name="requests_rule_exempt">Администратори су изузети</string>
+    <string name="requests_rule_exempt_about">Власници и администратори увек могу да траже.</string>
+    <string name="requests_rule_auto_all">Аутоматски одобри све</string>
+    <string name="requests_rule_auto_all_about">Нови захтеви прескачу ред за одобрење.</string>
+    <string name="requests_rule_as_seerr">Тражи као Seerr корисник</string>
+    <string name="requests_rule_as_seerr_about">Шаљи захтеве преко сопственог Seerr налога сваке особе, ако постоји.</string>
+    <string name="requests_usage_period">Потрошња у овом периоду</string>
+    <string name="requests_usage_line">Филмови %1$d/%2$d · серије %3$d/%4$d</string>
+    <string name="requests_per_person">По особи</string>
+    <string name="requests_person_usage">Филмови: %1$d, серије: %2$d у овом периоду</string>
+    <string name="requests_person_none">Ништа није затражено у овом периоду</string>
+    <string name="requests_limit_label">Ограничење: %1$s</string>
+    <string name="requests_auto_approve_label">Аутоматско одобрење: %1$s</string>
+    <string name="requests_mode_default">Подразумевано</string>
+    <string name="requests_mode_custom">Прилагођено</string>
+    <string name="requests_mode_unlimited">Без ограничења</string>
+    <string name="requests_mode_always">Увек</string>
+    <string name="requests_mode_never">Никад</string>
+    <string name="requests_suffix_movies">филмова</string>
+    <string name="requests_suffix_series">серија</string>
+    <string name="requests_suffix_per">на</string>
+    <string name="requests_suffix_days">дана</string>
+    <string name="requests_smart_routing_note">Паметно усмеравање остаје непромењено; промените га у JellyGlance на вебу.</string>
+
+    <string name="requests_load_failed">Учитавање захтева није успело</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Одобрити све (%d)?</item>
+        <item quantity="few">Одобрити све (%d)?</item>
+        <item quantity="other">Одобрити све (%d)?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Ништа не чека.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Одобрен је %d захтев.</item>
+        <item quantity="few">Одобрена су %d захтева.</item>
+        <item quantity="other">Одобрено је %d захтева.</item>
+    </plurals>
+    <string name="requests_approved_partial">Одобрено: %1$d, неуспешно: %2$d.</string>
+    <string name="requests_approve_failed">Одобравање није успело: %1$s</string>
+    <string name="requests_approve_all">Одобри све</string>
+
+    <string name="share_sign_in">Пријавите се у JellyGlance да бисте тражили наслове.</string>
+    <string name="share_shared_title">Дељени наслов</string>
+    <string name="share_year">Година %1$s</string>
+    <string name="share_edit_hint">Измените и претражите ако ово није тачно</string>
+    <string name="share_looking_up">Тражење…</string>
+    <string name="share_nothing_found">Ништа није пронађено. Пробајте краћи наслов.</string>
+
+    <string name="discover_search_hint">Претражи филмове и серије</string>
+    <string name="discover_nothing_found">Ништа није пронађено за „%1$s”</string>
+    <string name="discover_see_all">Прикажи све</string>
+
+    <string name="search_failed">Претрага није успела</string>
+    <string name="search_hint">Претражи наслове, особе, подешавања</string>
+    <string name="search_intro">Пронађите филм или серију (у библиотеци или за захтев), особу или било који екран или подешавање у апликацији.</string>
+    <string name="search_in_app">У апликацији</string>
+    <string name="search_people">Особе</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d пуштање</item>
+        <item quantity="few">%d пуштања</item>
+        <item quantity="other">%d пуштања</item>
+    </plurals>
+    <string name="search_searching">Претрага…</string>
+    <string name="search_in_library">У вашој библиотеци</string>
+    <string name="search_titles_failed">Претрага наслова није успела: %1$s</string>
+    <string name="search_nothing_found">Ништа није пронађено за „%1$s”.</string>
+
+    <string name="search_place_statistics_about">Пуштања, преглед, мапа укуса, уређаји</string>
+    <string name="search_place_timeline_about">Све што се десило, по данима</string>
+    <string name="search_place_transcodes">Транскодирање</string>
+    <string name="search_place_transcodes_about">Шта се транскодира и зашто</string>
+    <string name="search_place_recent_about">Ново у библиотеци</string>
+    <string name="search_place_libraries_about">Све Jellyfin библиотеке</string>
+    <string name="search_place_users_about">Особе, пуштања и време гледања</string>
+    <string name="search_place_upcoming">Предстојећа издања</string>
+    <string name="search_place_upcoming_about">Sonarr / Radarr календар и недостајуће</string>
+    <string name="search_place_issues_about">Проблеми сервера којима треба пажња</string>
+    <string name="search_place_rules_about">Ограничења и аутоматско одобрење</string>
+    <string name="search_place_repair">Центар за поправке</string>
+    <string name="search_place_repair_about">Недостајуће слике, празне серије, неуспели задаци</string>
+    <string name="search_place_reported">Пријављени проблеми</string>
+    <string name="search_place_reported_about">Seerr проблеми за решавање</string>
+    <string name="search_place_tasks">Задаци сервера</string>
+    <string name="search_place_tasks_about">Синхронизације, резервне копије и освежавања</string>
+    <string name="search_place_jobs">Заказани задаци Jellyfin-а</string>
+    <string name="search_place_jobs_about">Скенирање библиотеке, метаподаци, чишћење</string>
+    <string name="search_place_downloads_about">Клијенти за преузимање и ред</string>
+    <string name="search_place_backups_about">Резервна копија и враћање</string>
+    <string name="search_place_webhooks_about">Одлазна обавештења</string>
+    <string name="search_place_keys">API кључеви</string>
+    <string name="search_place_keys_about">Прављење и опозив кључева</string>
+    <string name="search_place_logs">Евиденције задатака</string>
+    <string name="search_place_logs_about">Шта су урадиле синхронизације и задаци</string>
+    <string name="search_place_appearance">Подешавања: Изглед</string>
+    <string name="search_place_appearance_about">Тема и боје</string>
+    <string name="search_place_notifications">Подешавања: Обавештења</string>
+    <string name="search_place_notifications_about">Упозорења, стримови, захтеви</string>
+    <string name="search_place_home">Подешавања: Распоред почетног екрана</string>
+    <string name="search_place_home_about">Изаберите шта приказује почетни екран</string>
+    <string name="search_place_security">Подешавања: Приватност и безбедност</string>
+    <string name="search_place_security_about">Закључавање апликације, извештаји о падовима</string>
+    <string name="search_place_about">Подешавања: О апликацији</string>
+    <string name="search_place_about_about">Верзија, ажурирања, линкови</string>
+</resources>

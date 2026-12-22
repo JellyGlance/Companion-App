@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Armazenamento</string>
+    <string name="widget_storage_description">Espaço livre em disco e quanto tempo falta até encher</string>
+    <string name="widget_storage_title">Armazenamento</string>
+    <string name="widget_storage_free_pct">%1$d%% livre</string>
+    <string name="widget_storage_free_of">livres de %1$s</string>
+    <string name="widget_storage_empty">Ainda sem dados de disco</string>
+    <string name="widget_storage_empty_sub">Aparecem após a próxima verificação, para contas com sessão iniciada</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% livre</string>
+    <string name="widget_preview_storage_of">livres de 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Pouco espaço em disco</string>
+    <string name="settings_low_space_desc">Quando o espaço livre descer abaixo de %1$d%% ou o disco ficar cheio dentro de um mês</string>
+    <string name="storage_alert_title">Apenas %1$s livres (%2$d%%)</string>
+    <string name="storage_alert_text">De %1$s no total. Está na altura de libertar espaço.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Cheio dentro de cerca de %d dia ao ritmo atual</item>
+        <item quantity="many">Cheio dentro de cerca de %d de dias ao ritmo atual</item>
+        <item quantity="other">Cheio dentro de cerca de %d dias ao ritmo atual</item>
+    </plurals>
+    <string name="storage_alert_headline">O espaço em disco está a esgotar-se</string>
+    <string name="storage_alert_caption">Armazenamento</string>
+    <string name="storage_free_of">%1$s livres de %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Abrir o perfil de %1$s</string>
+    <string name="profile_watching_now">A ver agora</string>
+    <string name="profile_this_week">Esta semana</string>
+    <string name="profile_devices">Dispositivos</string>
+    <string name="profile_most_watched">Mais vistos</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Das últimas %d reproduções</item>
+        <item quantity="many">Das últimas %d de reproduções</item>
+        <item quantity="other">Das últimas %d reproduções</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Exportar tudo para o calendário</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Ação efetuada</string>
+    <string name="history_kind_storage">Pouco espaço em disco</string>
+</resources>

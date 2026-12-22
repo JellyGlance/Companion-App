@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="setupshare_row">Ρύθμιση άλλου τηλεφώνου</string>
+    <string name="setupshare_row_desc">Εμφάνιση κωδικού QR με αυτόν τον διακομιστή και τις προτιμήσεις σας</string>
+    <string name="setupshare_title">Ρύθμιση άλλου τηλεφώνου</string>
+    <string name="setupshare_scan">Σαρώστε τον με την κάμερα του άλλου τηλεφώνου. Ανοίγει το JellyGlance με αυτόν τον διακομιστή και τις προτιμήσεις σας· τη σύνδεση την κάνετε εκεί.</string>
+    <string name="setupshare_no_secrets">Το κλειδί API και η σύνδεσή σας δεν περιλαμβάνονται ποτέ στον κωδικό.</string>
+    <string name="setupshare_qr_desc">Κωδικός QR για ρύθμιση άλλου τηλεφώνου</string>
+    <string name="setupshare_prefilled">Διακομιστής και προτιμήσεις από το άλλο σας τηλέφωνο. Εφαρμόζονται όταν συνεχίσετε.</string>
+    <string name="setupshare_apply_title">Χρήση ρυθμίσεων από άλλο τηλέφωνο;</string>
+    <string name="setupshare_apply_text">Αλλάζουν μόνο οι προτιμήσεις σας. Ο διακομιστής και η σύνδεσή σας μένουν ως έχουν.</string>
+    <string name="setupshare_nothing">Οι προτιμήσεις σας ταιριάζουν ήδη με το άλλο τηλέφωνο.</string>
+    <string name="setupshare_apply">Χρήση</string>
+    <string name="backup_header">Αντίγραφο ρυθμίσεων</string>
+    <string name="backup_save">Αντίγραφο ασφαλείας ρυθμίσεων</string>
+    <string name="backup_save_desc">Αποθήκευση προτιμήσεων και διεύθυνσης διακομιστή σε αρχείο. Χωρίς κλειδιά ή σύνδεση.</string>
+    <string name="backup_restore">Επαναφορά ρυθμίσεων</string>
+    <string name="backup_restore_desc">Φόρτωση προτιμήσεων από αρχείο αντιγράφου</string>
+    <string name="backup_saved">Οι ρυθμίσεις αποθηκεύτηκαν</string>
+    <string name="backup_save_failed">Δεν ήταν δυνατή η αποθήκευση του αντιγράφου</string>
+    <string name="backup_bad_file">Αυτό δεν είναι αντίγραφο ρυθμίσεων του JellyGlance ή είναι από νεότερη έκδοση.</string>
+    <string name="backup_restore_title">Επαναφορά ρυθμίσεων;</string>
+    <string name="backup_will_change">Θα αλλάξουν:</string>
+    <string name="backup_restored">Οι ρυθμίσεις επανήλθαν</string>
+    <string name="backup_restore_action">Επαναφορά</string>
+    <string name="backup_switch_title">Αλλαγή και διακομιστή;</string>
+    <string name="backup_switch_text">Το αντίγραφο αφορά το %1$s, αλλά αυτό το τηλέφωνο χρησιμοποιεί το %2$s. Η αλλαγή σημαίνει νέα σύνδεση.</string>
+    <string name="backup_switch_yes">Αλλαγή διακομιστή</string>
+    <string name="backup_switch_no">Διατήρηση διακομιστή</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Θέμα και χρώματα</string>
+    <string name="backup_item_widgets">Εμφάνιση widget</string>
+    <string name="backup_item_dashboard">Κάρτες πίνακα ελέγχου</string>
+    <string name="backup_item_home">Διάταξη αρχικής</string>
+    <string name="backup_item_alerts">Ειδοποιήσεις</string>
+    <string name="backup_item_quiet">Ώρες ησυχίας</string>
+    <string name="backup_item_digest">Ημερήσια σύνοψη και εβδομαδιαία ανασκόπηση</string>
+</resources>

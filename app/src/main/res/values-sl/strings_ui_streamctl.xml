@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovenian -->
+<resources>
+    <string name="streamctl_pause">Začasno ustavi</string>
+    <string name="streamctl_resume">Nadaljuj</string>
+    <string name="streamctl_back_30">Nazaj za 30 sekund</string>
+    <string name="streamctl_forward_30">Naprej za 30 sekund</string>
+    <string name="streamctl_seek">Položaj predvajanja</string>
+    <string name="streamctl_command_failed">Predvajalnik ni sprejel tega ukaza</string>
+    <string name="streamctl_more">Več možnosti</string>
+    <string name="streamctl_message_all">Sporočilo vsem</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d pretok</item>
+        <item quantity="two">%1$d pretoka</item>
+        <item quantity="few">%1$d pretoki</item>
+        <item quantity="other">%1$d pretokov</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} in {time} se izpolnijo za vsak pretok.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d predvajalnik ne more prikazati sporočil in bo preskočen.</item>
+        <item quantity="two">%1$d predvajalnika ne moreta prikazati sporočil in bosta preskočena.</item>
+        <item quantity="few">%1$d predvajalniki ne morejo prikazati sporočil in bodo preskočeni.</item>
+        <item quantity="other">%1$d predvajalnikov ne more prikazati sporočil in bo preskočenih.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Poslano na %1$d pretok</item>
+        <item quantity="two">Poslano na %1$d pretoka</item>
+        <item quantity="few">Poslano na %1$d pretoke</item>
+        <item quantity="other">Poslano na %1$d pretokov</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Poslano: %1$d · %2$d pretok ni prejel sporočila</item>
+        <item quantity="two">Poslano: %1$d · %2$d pretoka nista prejela sporočila</item>
+        <item quantity="few">Poslano: %1$d · %2$d pretoki niso prejeli sporočila</item>
+        <item quantity="other">Poslano: %1$d · %2$d pretokov ni prejelo sporočila</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Sporočila ni bilo mogoče poslati: %1$s</string>
+    <string name="streamctl_stop_all">Ustavi vse pretoke</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">S tem ustavite %1$d pretok za osebo, ki ga gleda.</item>
+        <item quantity="two">S tem ustavite oba %1$d pretoka za vse gledalce.</item>
+        <item quantity="few">S tem ustavite vse %1$d pretoke za vse gledalce.</item>
+        <item quantity="other">S tem ustavite vseh %1$d pretokov za vse gledalce.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Ustavi %1$d pretok</item>
+        <item quantity="two">Ustavi %1$d pretoka</item>
+        <item quantity="few">Ustavi %1$d pretoke</item>
+        <item quantity="other">Ustavi %1$d pretokov</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Potrdite, da ste to vi</string>
+    <string name="streamctl_unlock_subtitle">Odklenite, da ustavite vse pretoke</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Ustavljen %1$d pretok</item>
+        <item quantity="two">Ustavljena %1$d pretoka</item>
+        <item quantity="few">Ustavljeni %1$d pretoki</item>
+        <item quantity="other">Ustavljenih %1$d pretokov</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Ustavljeno: %1$d · %2$d pretoka ni bilo mogoče ustaviti</item>
+        <item quantity="two">Ustavljeno: %1$d · %2$d pretokov ni bilo mogoče ustaviti</item>
+        <item quantity="few">Ustavljeno: %1$d · %2$d pretokov ni bilo mogoče ustaviti</item>
+        <item quantity="other">Ustavljeno: %1$d · %2$d pretokov ni bilo mogoče ustaviti</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Pretokov ni bilo mogoče ustaviti: %1$s</string>
+</resources>

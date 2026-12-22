@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Polish -->
+<resources>
+    <string name="servers_row">Serwery</string>
+    <string name="servers_row_summary_one">Tylko ten serwer. Dodaj kolejny, aby się między nimi przełączać</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d zapisany serwer</item>
+        <item quantity="few">%d zapisane serwery</item>
+        <item quantity="many">%d zapisanych serwerów</item>
+        <item quantity="other">%d zapisanego serwera</item>
+    </plurals>
+    <string name="servers_title">Serwery</string>
+    <string name="servers_current">W użyciu</string>
+    <string name="servers_signed_in_as">Zalogowano jako %1$s</string>
+    <string name="servers_api_key">Połączono kluczem API</string>
+    <string name="servers_add">Dodaj kolejny serwer</string>
+    <string name="servers_close">Zamknij</string>
+    <string name="servers_cancel">Anuluj</string>
+    <string name="servers_switch">Przełącz</string>
+    <string name="servers_switch_title">Przełączyć na %1$s?</string>
+    <string name="servers_switch_text">Pulpit, widżety i alerty będą pokazywać ten serwer. Jego logowanie przechodzi razem z nim; jeśli wygasło, poprosimy o ponowne zalogowanie.</string>
+    <string name="servers_remove">Usuń</string>
+    <string name="servers_remove_named">Usuń %1$s</string>
+    <string name="servers_remove_title">Usunąć %1$s?</string>
+    <string name="servers_remove_text">Zapisane logowanie zostanie usunięte z tego telefonu. Możesz dodać ten serwer ponownie w każdej chwili.</string>
+</resources>

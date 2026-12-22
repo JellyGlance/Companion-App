@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Lagring</string>
+    <string name="widget_storage_description">Ledig diskplass og hvor lenge til den er full</string>
+    <string name="widget_storage_title">Lagring</string>
+    <string name="widget_storage_free_pct">%1$d%% ledig</string>
+    <string name="widget_storage_free_of">ledig av %1$s</string>
+    <string name="widget_storage_empty">Ingen disktall ennå</string>
+    <string name="widget_storage_empty_sub">De vises etter neste sjekk, for påloggede kontoer</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ledig</string>
+    <string name="widget_preview_storage_of">ledig av 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Lite diskplass</string>
+    <string name="settings_low_space_desc">Når ledig plass faller under %1$d%%, eller disken blir full innen en måned</string>
+    <string name="storage_alert_title">Bare %1$s ledig (%2$d%%)</string>
+    <string name="storage_alert_text">Av %1$s totalt. På tide å rydde litt plass.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Full om omtrent %d dag i nåværende tempo</item>
+        <item quantity="other">Full om omtrent %d dager i nåværende tempo</item>
+    </plurals>
+    <string name="storage_alert_headline">Lite diskplass igjen</string>
+    <string name="storage_alert_caption">Lagring</string>
+    <string name="storage_free_of">%1$s ledig av %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Åpne profilen til %1$s</string>
+    <string name="profile_watching_now">Ser nå</string>
+    <string name="profile_this_week">Denne uken</string>
+    <string name="profile_devices">Enheter</string>
+    <string name="profile_most_watched">Mest sett</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Fra siste avspilling</item>
+        <item quantity="other">Fra de siste %d avspillingene</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Eksporter alt til kalender</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Handling utført</string>
+    <string name="history_kind_storage">Lite diskplass</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Αποθηκευτικός χώρος</string>
+    <string name="widget_storage_description">Ελεύθερος χώρος δίσκου και πότε θα γεμίσει</string>
+    <string name="widget_storage_title">Αποθηκευτικός χώρος</string>
+    <string name="widget_storage_free_pct">%1$d%% ελεύθερα</string>
+    <string name="widget_storage_free_of">ελεύθερα από %1$s</string>
+    <string name="widget_storage_empty">Δεν υπάρχουν ακόμη στοιχεία δίσκου</string>
+    <string name="widget_storage_empty_sub">Εμφανίζονται μετά τον επόμενο έλεγχο, για συνδεδεμένους λογαριασμούς</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% ελεύθερα</string>
+    <string name="widget_preview_storage_of">ελεύθερα από 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Λίγος χώρος στον δίσκο</string>
+    <string name="settings_low_space_desc">Όταν ο ελεύθερος χώρος πέσει κάτω από %1$d%% ή ο δίσκος θα γεμίσει μέσα σε έναν μήνα</string>
+    <string name="storage_alert_title">Μόνο %1$s ελεύθερα (%2$d%%)</string>
+    <string name="storage_alert_text">Από %1$s συνολικά. Ώρα να κάνετε λίγο χώρο.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Γεμίζει σε περίπου %d ημέρα με τον τρέχοντα ρυθμό</item>
+        <item quantity="other">Γεμίζει σε περίπου %d ημέρες με τον τρέχοντα ρυθμό</item>
+    </plurals>
+    <string name="storage_alert_headline">Ο χώρος στον δίσκο τελειώνει</string>
+    <string name="storage_alert_caption">Αποθηκευτικός χώρος</string>
+    <string name="storage_free_of">%1$s ελεύθερα από %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Άνοιγμα προφίλ του χρήστη %1$s</string>
+    <string name="profile_watching_now">Παρακολουθεί τώρα</string>
+    <string name="profile_this_week">Αυτή την εβδομάδα</string>
+    <string name="profile_devices">Συσκευές</string>
+    <string name="profile_most_watched">Πιο πολλές προβολές</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Από την τελευταία αναπαραγωγή</item>
+        <item quantity="other">Από τις τελευταίες %d αναπαραγωγές</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Εξαγωγή όλων στο ημερολόγιο</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Έγινε ενέργεια</string>
+    <string name="history_kind_storage">Λίγος χώρος στον δίσκο</string>
+</resources>

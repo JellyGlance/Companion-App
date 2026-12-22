@@ -74,6 +74,9 @@ import dev.nerdytech.jellyglance.ui.components.Pill
 import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.ui.theme.Warn
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 
 /** A Seerr title: details, ratings, cast, trailer, and the request button (with a season picker for TV). */
@@ -105,11 +108,14 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
             runCatching { vm.discover.request(item, selected) }
                 .onSuccess { r ->
                     requested = true
-                    status = if (r == "approved") "Approved" else "Requested"
+                    status = ctx.getString(if (r == "approved") R.string.item_status_approved else R.string.item_status_requested)
                     vm.requestsChanged()
-                    snackbar.showSnackbar(if (r == "approved") "Requested and approved: ${item.title}" else "Requested ${item.title}. Waiting for approval.")
+                    snackbar.showSnackbar(
+                        if (r == "approved") ctx.getString(R.string.item_requested_and_approved, item.title)
+                        else ctx.getString(R.string.item_requested_waiting, item.title),
+                    )
                 }
-                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: "Request failed") }
+                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.let { it.detail.ifBlank { it.kind.message } } ?: ctx.getString(R.string.item_request_failed)) }
             requesting = false
         }
     }
@@ -130,7 +136,7 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
                 IconButton(
                     onClick = onBack,
                     modifier = Modifier.windowInsetsPadding(WindowInsets.statusBars).padding(8.dp).clip(CircleShape).background(Color.Black.copy(alpha = 0.35f)),
-                ) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back", tint = Color.White) }
+                ) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back), tint = Color.White) }
             }
             Column(Modifier.align(Alignment.CenterHorizontally).widthIn(max = 680.dp).fillMaxWidth().padding(horizontal = 16.dp).offset(y = (-70).dp)) {
                 Row(verticalAlignment = Alignment.Bottom) {
@@ -141,8 +147,8 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
                         Text(
                             listOfNotNull(
                                 (d?.year ?: item.year).takeIf { it.isNotBlank() },
-                                if (item.mediaType == "tv") "Series" else "Movie",
-                                d?.runtime?.takeIf { it > 0 }?.let { "$it min" },
+                                if (item.mediaType == "tv") stringResource(R.string.item_type_series) else stringResource(R.string.item_type_movie),
+                                d?.runtime?.takeIf { it > 0 }?.let { stringResource(R.string.item_runtime_minutes, it) },
                             ).joinToString(" · "),
                             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
@@ -153,17 +159,17 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     when {
                         libraryId != null && (item.inLibrary || d?.availability == "Available") ->
-                            Button(onClick = { openItem(libraryId, item.title) }) { Icon(Icons.Rounded.Movie, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text("In your library") }
-                        requested -> FilledTonalButton(onClick = {}, enabled = false) { Icon(Icons.Rounded.Check, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(status ?: "Requested") }
+                            Button(onClick = { openItem(libraryId, item.title) }) { Icon(Icons.Rounded.Movie, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.item_in_your_library)) }
+                        requested -> FilledTonalButton(onClick = {}, enabled = false) { Icon(Icons.Rounded.Check, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(status ?: stringResource(R.string.item_status_requested)) }
                         else -> Button(onClick = ::startRequest, enabled = !requesting) {
                             if (requesting) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp) else Icon(Icons.Rounded.Add, null, Modifier.size(18.dp))
                             Spacer(Modifier.width(6.dp))
-                            Text("Request")
+                            Text(stringResource(R.string.item_request_action))
                         }
                     }
                     trailer?.let { key ->
                         OutlinedButton(onClick = { dev.nerdytech.jellyglance.ui.Links.youtube(ctx, key) }) {
-                            Icon(Icons.Rounded.PlayArrow, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text("Trailer")
+                            Icon(Icons.Rounded.PlayArrow, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(stringResource(R.string.item_trailer))
                         }
                     }
                 }
@@ -172,7 +178,7 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
                     use?.limit?.let { limit ->
                         Spacer(Modifier.height(8.dp))
                         Text(
-                            "You've used ${use.used} of $limit ${if (item.mediaType == "tv") "show" else "movie"} requests in the last ${use.days} days.",
+                            pluralStringResource(if (item.mediaType == "tv") R.plurals.item_quota_tv else R.plurals.item_quota_movie, limit, use.used, limit, use.days),
                             style = MaterialTheme.typography.labelMedium, color = if (use.used >= limit) Warn else MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
@@ -202,7 +208,7 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
                 }
                 if (d != null && d.cast.isNotEmpty()) {
                     Spacer(Modifier.height(18.dp))
-                    Text("Cast", style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(R.string.item_cast), style = MaterialTheme.typography.titleMedium)
                     Spacer(Modifier.height(8.dp))
                     LazyRow(horizontalArrangement = Arrangement.spacedBy(12.dp), contentPadding = PaddingValues(end = 16.dp)) {
                         items(d.cast) { c ->
@@ -228,18 +234,18 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
             val list = seasons
             val chosen = remember(list) { mutableStateOf(list?.map { it.number }?.toSet() ?: emptySet()) }
             Column(Modifier.padding(horizontal = 20.dp).padding(bottom = 24.dp)) {
-                Text("Request ${item.title}", style = MaterialTheme.typography.titleLarge)
-                Text("Choose the seasons to request.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(stringResource(R.string.item_request_title, item.title), style = MaterialTheme.typography.titleLarge)
+                Text(stringResource(R.string.item_choose_seasons), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Spacer(Modifier.height(8.dp))
                 when {
                     list == null -> dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(16.dp))
-                    list.isEmpty() -> Text("Couldn't load the season list from Seerr.", color = MaterialTheme.colorScheme.error)
+                    list.isEmpty() -> Text(stringResource(R.string.item_seasons_load_failed), color = MaterialTheme.colorScheme.error)
                     else -> {
                         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.clickable {
                             chosen.value = if (chosen.value.size == list.size) emptySet() else list.map { it.number }.toSet()
                         }) {
                             Checkbox(checked = chosen.value.size == list.size, onCheckedChange = null)
-                            Text("All seasons", style = MaterialTheme.typography.bodyLarge)
+                            Text(stringResource(R.string.item_all_seasons), style = MaterialTheme.typography.bodyLarge)
                         }
                         list.forEach { s ->
                             Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().clickable {
@@ -247,17 +253,17 @@ fun MediaScreen(vm: AppViewModel, item: MediaItem, openItem: (String, String) ->
                             }) {
                                 Checkbox(checked = s.number in chosen.value, onCheckedChange = null)
                                 Text(s.title, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
-                                if (s.episodes > 0) Text("${s.episodes} episodes", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                if (s.episodes > 0) Text(pluralStringResource(R.plurals.item_episodes_count, s.episodes, s.episodes), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
                     }
                 }
                 Spacer(Modifier.height(12.dp))
                 Row {
-                    TextButton(onClick = { picking = false }) { Text("Cancel") }
+                    TextButton(onClick = { picking = false }) { Text(stringResource(R.string.item_cancel)) }
                     Spacer(Modifier.weight(1f))
                     Button(onClick = { send(chosen.value.sorted()) }, enabled = chosen.value.isNotEmpty()) {
-                        Text("Request ${chosen.value.size} season${if (chosen.value.size == 1) "" else "s"}")
+                        Text(pluralStringResource(R.plurals.item_request_seasons, chosen.value.size, chosen.value.size))
                     }
                 }
             }

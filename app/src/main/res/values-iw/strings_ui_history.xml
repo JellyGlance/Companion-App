@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hebrew -->
+<resources>
+    <string name="history_back">חזרה</string>
+    <string name="history_cancel">ביטול</string>
+    <string name="history_today">היום</string>
+    <string name="history_yesterday">אתמול</string>
+    <string name="history_alerts_title">היסטוריית התראות</string>
+    <string name="history_alerts_about">כל ההתראות שהאפליקציה שלחה</string>
+    <string name="history_clear">ניקוי</string>
+    <string name="history_clear_title">לנקות את היסטוריית ההתראות?</string>
+    <string name="history_clear_text">פעולה זו מסירה את כל הרשומות מהרשימה. התראות שעדיין במגירת ההתראות לא יושפעו.</string>
+    <string name="history_alerts_empty_title">אין עדיין התראות</string>
+    <string name="history_alerts_empty_text">התראות שהאפליקציה שולחת יופיעו כאן, מהחדשה לישנה, כך שאפשר לחזור לכל מה שהחלקת הצידה.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">התראה %d</item>
+        <item quantity="two">%d התראות</item>
+        <item quantity="other">%d התראות</item>
+    </plurals>
+    <string name="history_kind_stream">סטרים התחיל</string>
+    <string name="history_kind_stream_ended">סטרים הסתיים</string>
+    <string name="history_kind_transcode">המרת קידוד</string>
+    <string name="history_kind_request">בקשה חדשה</string>
+    <string name="history_kind_ready">מוכן לצפייה</string>
+    <string name="history_kind_episode">פרק חדש</string>
+    <string name="history_kind_server">בעיה בשרת</string>
+    <string name="history_kind_signin">התחברות</string>
+    <string name="history_kind_update">עדכון אפליקציה</string>
+    <string name="history_kind_digest">סיכום יומי</string>
+    <string name="history_kind_weekly">סיכום שבועי</string>
+    <string name="history_kind_other">התראה</string>
+    <string name="history_health_title">היסטוריית תקינות</string>
+    <string name="history_health_about">זמינות ותקלות ב-7 הימים האחרונים</string>
+    <string name="history_health_week">7 הימים האחרונים</string>
+    <string name="history_health_today_strip">היום, שעה אחר שעה</string>
+    <string name="history_health_incidents">תקלות</string>
+    <string name="history_health_no_incidents">לא היו בעיות ב-7 הימים האחרונים.</string>
+    <string name="history_health_uptime">זמינות %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">מתוך בדיקה %d</item>
+        <item quantity="two">מתוך %d בדיקות</item>
+        <item quantity="other">מתוך %d בדיקות</item>
+    </plurals>
+    <string name="history_health_empty_title">אין עדיין הרבה להציג</string>
+    <string name="history_health_empty_text">תקינות השרת נרשמת בכל בדיקת רקע. כדאי לחזור בעוד כמה שעות לתמונה של היום, ובעוד שבוע לתרשים המלא.</string>
+    <string name="history_health_ongoing">נמשך</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">השרת לא זמין</string>
+    <string name="history_health_failed">בדיקות התקינות נכשלו</string>
+    <string name="history_health_lasted">נמשך %1$s</string>
+    <string name="history_health_for">נמשך כבר %1$s</string>
+    <string name="history_duration_minutes">%1$d דק\'</string>
+    <string name="history_duration_hours">%1$d שע\' %2$d דק\'</string>
+    <string name="history_duration_days">%1$d ימים %2$d שע\'</string>
+    <string name="history_legend_good">תקין</string>
+    <string name="history_legend_warn">בעיות מסוימות</string>
+    <string name="history_legend_bad">מושבת רוב הזמן</string>
+    <string name="history_legend_none">אין נתונים</string>
+    <string name="history_day_chart">זמינות לפי יום: %1$s</string>
+</resources>

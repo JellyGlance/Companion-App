@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- I kveld-widget, aktivitetskalender, ukesammenligning, manglende episoder, Hurtighandlinger, søkehistorikk, skrivebeskyttet modus, diagnostikk. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">I kveld</string>
+    <string name="widget_tonight_description">Hva som sendes i dag og hva som er lagt til siden midnatt</string>
+    <string name="widget_tonight_title">I kveld</string>
+    <string name="widget_tonight_airing">Sendes i dag</string>
+    <string name="widget_tonight_added">Lagt til i dag</string>
+    <string name="widget_tonight_waiting">Ikke lastet ned ennå</string>
+    <string name="widget_tonight_empty">Ingenting nytt i kveld</string>
+    <string name="widget_tonight_empty_sub">Ingenting sendes i dag, og ingenting er lagt til ennå</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d klar</item>
+        <item quantity="other">%d klare</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 klare</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Får ikke kontakt med serveren siden %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalender</string>
+    <string name="stats_tab_compare">Denne uken</string>
+    <string name="stats_tab_gaps">Manglende episoder</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Forrige måned</string>
+    <string name="calendar_next_month">Neste måned</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dag med avspillinger</item>
+        <item quantity="other">%d dager med avspillinger</item>
+    </plurals>
+    <string name="calendar_no_plays">Ingenting ble spilt av denne dagen.</string>
+    <string name="calendar_too_far">Den dagen er for langt tilbake til å liste hver avspilling. Totalene over teller fortsatt.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">De siste sju dagene, i dag inkludert, mot de sju før.</string>
+    <string name="compare_last_week">Forrige uke: %1$s</string>
+    <string name="compare_new">Ny</string>
+    <string name="compare_this_week">Denne uken</string>
+    <string name="compare_top_viewers">Mest aktive seere</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Sjekker hver sesong…</string>
+    <string name="gaps_none">Ingen manglende episoder. Alle sesonger er komplette.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serie mangler %2$d episoder</item>
+        <item quantity="other">%1$d serier mangler %2$d episoder</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Sammenlignet med %1$s. Søk ber den lete etter de manglende episodene.</string>
+    <string name="gaps_sonarr_off">Sonarr er ikke tilkoblet, så hull finnes ut fra episodenummereringen.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d episode mangler</item>
+        <item quantity="other">%d episoder mangler</item>
+    </plurals>
+    <string name="gaps_season">Sesong %1$d</string>
+    <string name="gaps_have_of">%1$d av %2$d</string>
+    <string name="gaps_search">Søk etter manglende</string>
+    <string name="gaps_searching">Spør Sonarr…</string>
+    <string name="gaps_search_started">Sonarr søker</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Rediger hurtighandlinger</string>
+    <string name="quick_edit_title">Hurtighandlinger</string>
+    <string name="quick_empty">Ingen handlinger valgt. Trykk på blyanten for å legge til.</string>
+    <string name="quick_scan_libraries">Skann bibliotek</string>
+    <string name="quick_scan_started">Biblioteksskanning startet</string>
+    <string name="quick_open_streams">Åpne strømmer</string>
+    <string name="quick_pinned_jobs">Festede Jellyfin-oppgaver</string>
+    <string name="quick_pin_hint">Fest en oppgave fra Administrator &gt; Planlagte Jellyfin-oppgaver for å legge den til her.</string>
+    <string name="quick_save">Lagre</string>
+    <string name="quick_pin_job">Fest %1$s til hurtighandlinger</string>
+    <string name="quick_unpin_job">Løsne %1$s fra hurtighandlinger</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Lagrede søk</string>
+    <string name="search_recent">Nylige</string>
+    <string name="search_clear_recent">Tøm</string>
+    <string name="search_forget">Fjern %1$s fra nylige søk</string>
+    <string name="search_unsave">Fjern %1$s fra lagrede søk</string>
+    <string name="search_save_this">Lagre dette søket</string>
+    <string name="search_unsave_this">Fjern fra lagrede søk</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Skrivebeskyttet modus</string>
+    <string name="readonly_title">Skrivebeskyttet modus</string>
+    <string name="readonly_desc">Se, men ikke rør: skjuler godkjenning, stopp, meldinger og administratorhandlinger, og avviser dem hvis de prøves. Å slå det av krever skjermlåsen din, hvis telefonen har en.</string>
+    <string name="readonly_on">Skrivebeskyttet</string>
+    <string name="readonly_unlock_title">Slå av skrivebeskyttet modus</string>
+    <string name="readonly_unlock_sub">Bekreft at det er deg</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Del diagnostikk</string>
+    <string name="diagnostics_building">Tester tilkoblingen…</string>
+</resources>

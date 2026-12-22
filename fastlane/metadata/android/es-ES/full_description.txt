@@ -1,0 +1,32 @@
+JellyGlance Companion es la app oficial de Android para JellyGlance, el panel para servidores multimedia Jellyfin. Mira quién está viendo qué, gestiona solicitudes, sigue el estado de tu servidor y recibe alertas, desde el móvil o la pantalla de inicio.
+
+<b>Reproducciones</b>
+• Cada reproducción con póster, espectador, dispositivo y progreso
+• Pausa, avanza, envía un mensaje en pantalla o detén una reproducción
+• Toca a un espectador para ver su perfil: qué está viendo, sus dispositivos y favoritos
+
+<b>Solicitudes</b>
+• Descubre y busca, solicita películas y temporadas
+• Aprueba o rechaza desde la app, una notificación o un widget, de una en una o todas a la vez
+
+<b>Actividad y estadísticas</b>
+• Historial de reproducción, resumen, mapa de gustos, salud de la biblioteca y más
+• Un calendario de actividad, esta semana frente a la anterior y los episodios que faltan en tus series
+
+<b>Alertas</b>
+• Problemas del servidor, nuevas reproducciones, nuevas solicitudes, transcodificaciones, poco espacio en disco, nuevos episodios de las series que sigues
+• Un resumen diario y otro semanal, horas de silencio y alertas instantáneas en segundos
+• Un historial de alertas con todo lo que ha llegado
+
+<b>Widgets</b>
+• De un vistazo, Reproduciendo, Solicitudes pendientes, Salud del servidor, Carga del servidor, Añadido recientemente, Próximamente, Descargas, Esta noche y Almacenamiento
+• Estilos oscuro, claro o Material You
+
+<b>Para administradores y familias</b>
+• Herramientas de administración: tareas, descargas, webhooks, integraciones, copias de seguridad, invitaciones, tareas programadas de Jellyfin y más
+• Varios servidores con cambio rápido, y un código QR para configurar otro móvil
+• Modo de solo lectura para prestar el móvil a otra persona, y bloqueo de la app
+• Sigue mostrando los últimos datos cuando no se puede acceder al servidor
+• En 54 idiomas, con los 55 temas de JellyGlance o tu tema web
+
+JellyGlance Companion necesita un servidor JellyGlance. Es de código abierto con licencia MIT.

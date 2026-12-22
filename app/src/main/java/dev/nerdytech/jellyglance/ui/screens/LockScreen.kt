@@ -18,6 +18,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.ui.components.Wordmark
@@ -30,10 +31,10 @@ fun LockScreen(onUnlock: () -> Unit) {
         Spacer(Modifier.height(12.dp))
         Wordmark(30.dp)
         Spacer(Modifier.height(8.dp))
-        Text("Locked", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text(stringResource(R.string.lock_locked), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(28.dp))
         Button(onClick = onUnlock) {
-            Icon(Icons.Rounded.Fingerprint, null); Spacer(Modifier.width(8.dp)); Text("Unlock")
+            Icon(Icons.Rounded.Fingerprint, null); Spacer(Modifier.width(8.dp)); Text(stringResource(R.string.lock_unlock))
         }
     }
 }

@@ -1,0 +1,1 @@
+Serverul tău Jellyfin în buzunar: stream-uri, cereri, statistici, alerte.

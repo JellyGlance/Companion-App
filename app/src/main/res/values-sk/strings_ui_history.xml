@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovak -->
+<resources>
+    <string name="history_back">Späť</string>
+    <string name="history_cancel">Zrušiť</string>
+    <string name="history_today">Dnes</string>
+    <string name="history_yesterday">Včera</string>
+    <string name="history_alerts_title">História upozornení</string>
+    <string name="history_alerts_about">Všetky upozornenia, ktoré aplikácia odoslala</string>
+    <string name="history_clear">Vymazať</string>
+    <string name="history_clear_title">Vymazať históriu upozornení?</string>
+    <string name="history_clear_text">Odstránia sa všetky položky zo zoznamu. Upozornenia na lište zostanú nedotknuté.</string>
+    <string name="history_alerts_empty_title">Zatiaľ žiadne upozornenia</string>
+    <string name="history_alerts_empty_text">Upozornenia, ktoré aplikácia odošle, sa zobrazia tu, od najnovších, aby ste sa mohli vrátiť ku všetkému, čo ste zrušili.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d upozornenie</item>
+        <item quantity="few">%d upozornenia</item>
+        <item quantity="many">%d upozornenia</item>
+        <item quantity="other">%d upozornení</item>
+    </plurals>
+    <string name="history_kind_stream">Stream spustený</string>
+    <string name="history_kind_stream_ended">Stream ukončený</string>
+    <string name="history_kind_transcode">Prekódovanie</string>
+    <string name="history_kind_request">Nová žiadosť</string>
+    <string name="history_kind_ready">Pripravené na sledovanie</string>
+    <string name="history_kind_episode">Nová epizóda</string>
+    <string name="history_kind_server">Problém so serverom</string>
+    <string name="history_kind_signin">Prihlásenie</string>
+    <string name="history_kind_update">Aktualizácia aplikácie</string>
+    <string name="history_kind_digest">Denný prehľad</string>
+    <string name="history_kind_weekly">Týždenný súhrn</string>
+    <string name="history_kind_other">Upozornenie</string>
+    <string name="history_health_title">História stavu</string>
+    <string name="history_health_about">Dostupnosť a incidenty za posledných 7 dní</string>
+    <string name="history_health_week">Posledných 7 dní</string>
+    <string name="history_health_today_strip">Dnes, hodinu po hodine</string>
+    <string name="history_health_incidents">Incidenty</string>
+    <string name="history_health_no_incidents">Za posledných 7 dní žiadne problémy.</string>
+    <string name="history_health_uptime">Dostupnosť %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Z %d kontroly</item>
+        <item quantity="few">Z %d kontrol</item>
+        <item quantity="many">Z %d kontroly</item>
+        <item quantity="other">Z %d kontrol</item>
+    </plurals>
+    <string name="history_health_empty_title">Zatiaľ nie je čo ukázať</string>
+    <string name="history_health_empty_text">Stav servera sa zaznamenáva pri každej kontrole na pozadí. Vráťte sa o pár hodín pre prehľad dňa a o týždeň pre celý graf.</string>
+    <string name="history_health_ongoing">prebieha</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server je nedostupný</string>
+    <string name="history_health_failed">Kontroly stavu zlyhali</string>
+    <string name="history_health_lasted">Trvalo %1$s</string>
+    <string name="history_health_for">Zatiaľ %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">V poriadku</string>
+    <string name="history_legend_warn">Niektoré problémy</string>
+    <string name="history_legend_bad">Väčšinou nedostupný</string>
+    <string name="history_legend_none">Žiadne údaje</string>
+    <string name="history_day_chart">Dostupnosť za deň: %1$s</string>
+</resources>

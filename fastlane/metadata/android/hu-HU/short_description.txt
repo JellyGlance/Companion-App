@@ -1,0 +1,1 @@
+Jellyfin szervered a zsebedben: streamek, kérések, statisztika, értesítések.

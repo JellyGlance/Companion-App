@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swedish -->
+<resources>
+    <string name="servers_row">Servrar</string>
+    <string name="servers_row_summary_one">Bara den här servern. Lägg till en till för att växla mellan dem</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d sparad server</item>
+        <item quantity="other">%d sparade servrar</item>
+    </plurals>
+    <string name="servers_title">Servrar</string>
+    <string name="servers_current">Används nu</string>
+    <string name="servers_signed_in_as">Inloggad som %1$s</string>
+    <string name="servers_api_key">Ansluten med en API-nyckel</string>
+    <string name="servers_add">Lägg till en server</string>
+    <string name="servers_close">Stäng</string>
+    <string name="servers_cancel">Avbryt</string>
+    <string name="servers_switch">Byt</string>
+    <string name="servers_switch_title">Byta till %1$s?</string>
+    <string name="servers_switch_text">Instrumentpanelen, widgetarna och aviseringarna visar den här servern. Dess inloggning följer med; om den har gått ut blir du ombedd att logga in igen.</string>
+    <string name="servers_remove">Ta bort</string>
+    <string name="servers_remove_named">Ta bort %1$s</string>
+    <string name="servers_remove_title">Ta bort %1$s?</string>
+    <string name="servers_remove_text">Dess sparade inloggning raderas från den här telefonen. Du kan lägga till den igen när som helst.</string>
+</resources>

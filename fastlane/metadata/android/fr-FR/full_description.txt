@@ -1,0 +1,32 @@
+JellyGlance Companion est l'application Android officielle de JellyGlance, le tableau de bord des serveurs multimédias Jellyfin. Voyez qui regarde quoi, gérez les demandes, suivez la santé de votre serveur et recevez des alertes, depuis votre téléphone ou votre écran d'accueil.
+
+<b>Lectures</b>
+• Chaque lecture avec affiche, spectateur, appareil et progression
+• Mettre en pause, avancer, envoyer un message à l'écran ou arrêter une lecture
+• Touchez un spectateur pour voir son profil : ce qu'il regarde, ses appareils et ses favoris
+
+<b>Demandes</b>
+• Découvrir et rechercher, demander des films et des saisons
+• Approuver ou refuser depuis l'app, une notification ou un widget, une par une ou toutes à la fois
+
+<b>Activité et statistiques</b>
+• Historique de lecture, récap, carte des goûts, santé de la bibliothèque et plus encore
+• Un calendrier d'activité, cette semaine face à la précédente, et les épisodes manquants de vos séries
+
+<b>Alertes</b>
+• Problèmes serveur, nouvelles lectures, nouvelles demandes, transcodages, espace disque faible, nouveaux épisodes des séries suivies
+• Un résumé quotidien et un récap hebdomadaire, des heures calmes et des alertes instantanées en quelques secondes
+• Un historique de toutes les alertes reçues
+
+<b>Widgets</b>
+• En un coup d'œil, Lecture en cours, Demandes en attente, Santé du serveur, Charge du serveur, Ajouts récents, À venir, Téléchargements, Ce soir et Stockage
+• Styles sombre, clair ou Material You
+
+<b>Pensé pour les admins et les familles</b>
+• Outils d'admin : tâches, téléchargements, webhooks, intégrations, sauvegardes, invitations, tâches planifiées Jellyfin et plus encore
+• Plusieurs serveurs avec un sélecteur rapide, et un QR code pour configurer un autre téléphone
+• Mode lecture seule pour prêter le téléphone, et verrouillage de l'app
+• Affiche toujours les dernières données quand le serveur est injoignable
+• En 54 langues, avec les 55 thèmes JellyGlance ou votre thème web
+
+JellyGlance Companion nécessite un serveur JellyGlance. Il est open source sous licence MIT.

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Penyimpanan</string>
+    <string name="widget_storage_description">Ruang disk kosong dan berapa lama sampai penuh</string>
+    <string name="widget_storage_title">Penyimpanan</string>
+    <string name="widget_storage_free_pct">%1$d%% kosong</string>
+    <string name="widget_storage_free_of">kosong dari %1$s</string>
+    <string name="widget_storage_empty">Belum ada data disk</string>
+    <string name="widget_storage_empty_sub">Muncul setelah pemeriksaan berikutnya, untuk akun yang sudah masuk</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% kosong</string>
+    <string name="widget_preview_storage_of">kosong dari 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Ruang disk menipis</string>
+    <string name="settings_low_space_desc">Saat ruang kosong turun di bawah %1$d%%, atau akan penuh dalam sebulan</string>
+    <string name="storage_alert_title">Hanya %1$s kosong (%2$d%%)</string>
+    <string name="storage_alert_text">Dari total %1$s. Saatnya mengosongkan ruang.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="other">Penuh dalam sekitar %d hari dengan laju saat ini</item>
+    </plurals>
+    <string name="storage_alert_headline">Ruang disk hampir habis</string>
+    <string name="storage_alert_caption">Penyimpanan</string>
+    <string name="storage_free_of">%1$s kosong dari %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Buka profil %1$s</string>
+    <string name="profile_watching_now">Sedang menonton</string>
+    <string name="profile_this_week">Minggu ini</string>
+    <string name="profile_devices">Perangkat</string>
+    <string name="profile_most_watched">Paling sering ditonton</string>
+    <plurals name="profile_based_on">
+        <item quantity="other">Dari %d pemutaran terakhirnya</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Ekspor semua ke kalender</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Tindakan diambil</string>
+    <string name="history_kind_storage">Ruang disk menipis</string>
+</resources>

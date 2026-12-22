@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lithuanian -->
+<resources>
+    <string name="setupshare_row">Nustatyti kitą telefoną</string>
+    <string name="setupshare_row_desc">Rodyti QR kodą su šiuo serveriu ir jūsų nuostatomis</string>
+    <string name="setupshare_title">Nustatyti kitą telefoną</string>
+    <string name="setupshare_scan">Nuskaitykite tai kito telefono kamera. Bus atidaryta JellyGlance su šiuo serveriu ir jūsų nuostatomis; prisijungti vis tiek reikės ten.</string>
+    <string name="setupshare_no_secrets">Jūsų API raktas ir prisijungimas niekada neįtraukiami į kodą.</string>
+    <string name="setupshare_qr_desc">QR kodas kitam telefonui nustatyti</string>
+    <string name="setupshare_prefilled">Serveris ir nuostatos iš kito telefono. Jie pritaikomi, kai tęsiate.</string>
+    <string name="setupshare_apply_title">Naudoti kito telefono nustatymus?</string>
+    <string name="setupshare_apply_text">Keičiamos tik jūsų nuostatos. Serveris ir prisijungimas lieka nepakitę.</string>
+    <string name="setupshare_nothing">Jūsų nuostatos jau sutampa su kito telefono.</string>
+    <string name="setupshare_apply">Naudoti</string>
+    <string name="backup_header">Nustatymų atsarginė kopija</string>
+    <string name="backup_save">Kurti atsarginę kopiją</string>
+    <string name="backup_save_desc">Išsaugokite nuostatas ir serverio adresą faile. Be raktų ir prisijungimo.</string>
+    <string name="backup_restore">Atkurti nustatymus</string>
+    <string name="backup_restore_desc">Įkelti nuostatas iš atsarginės kopijos failo</string>
+    <string name="backup_saved">Nustatymai išsaugoti</string>
+    <string name="backup_save_failed">Nepavyko išsaugoti atsarginės kopijos</string>
+    <string name="backup_bad_file">Tai ne JellyGlance nustatymų atsarginė kopija arba ji iš naujesnės versijos.</string>
+    <string name="backup_restore_title">Atkurti nustatymus?</string>
+    <string name="backup_will_change">Bus pakeista:</string>
+    <string name="backup_restored">Nustatymai atkurti</string>
+    <string name="backup_restore_action">Atkurti</string>
+    <string name="backup_switch_title">Pakeisti ir serverį?</string>
+    <string name="backup_switch_text">Atsarginė kopija skirta %1$s, bet šis telefonas naudoja %2$s. Pakeitus reikės prisijungti iš naujo.</string>
+    <string name="backup_switch_yes">Pakeisti serverį</string>
+    <string name="backup_switch_no">Palikti šį serverį</string>
+    <string name="backup_ok">Gerai</string>
+    <string name="backup_item_appearance">Tema ir spalvos</string>
+    <string name="backup_item_widgets">Valdiklių išvaizda</string>
+    <string name="backup_item_dashboard">Skydelio kortelės</string>
+    <string name="backup_item_home">Pradžios išdėstymas</string>
+    <string name="backup_item_alerts">Įspėjimai</string>
+    <string name="backup_item_quiet">Tylos valandos</string>
+    <string name="backup_item_digest">Suvestinė ir savaitės apžvalga</string>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Тази вечер</string>
+    <string name="widget_tonight_description">Какво се излъчва днес и какво е добавено след полунощ</string>
+    <string name="widget_tonight_title">Тази вечер</string>
+    <string name="widget_tonight_airing">Излъчва се днес</string>
+    <string name="widget_tonight_added">Добавено днес</string>
+    <string name="widget_tonight_waiting">Още не е изтеглено</string>
+    <string name="widget_tonight_empty">Нищо ново тази вечер</string>
+    <string name="widget_tonight_empty_sub">Днес нищо не се излъчва и още нищо не е добавено</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d готов</item>
+        <item quantity="other">%d готови</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 готови</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Няма връзка със сървъра от %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Календар</string>
+    <string name="stats_tab_compare">Тази седмица</string>
+    <string name="stats_tab_gaps">Липсващи епизоди</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Предишен месец</string>
+    <string name="calendar_next_month">Следващ месец</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d ден с пускания</item>
+        <item quantity="other">%d дни с пускания</item>
+    </plurals>
+    <string name="calendar_no_plays">В този ден нищо не е пускано.</string>
+    <string name="calendar_too_far">Този ден е твърде назад, за да се изброи всяко пускане. Сборовете горе пак се отчитат.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Последните седем дни, включително днес, спрямо предишните седем.</string>
+    <string name="compare_last_week">Миналата седмица: %1$s</string>
+    <string name="compare_new">Ново</string>
+    <string name="compare_this_week">Тази седмица</string>
+    <string name="compare_top_viewers">Най-активни зрители</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Проверка на всеки сезон…</string>
+    <string name="gaps_none">Няма липсващи епизоди. Всеки сезон е пълен.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">На %1$d сериал липсват %2$d епизода</item>
+        <item quantity="other">На %1$d сериала липсват %2$d епизода</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Сравнено с %1$s. Търсенето го кара да потърси липсващите епизоди.</string>
+    <string name="gaps_sonarr_off">Sonarr не е свързан, затова пропуските се откриват по номерацията на епизодите.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Липсва %d епизод</item>
+        <item quantity="other">Липсват %d епизода</item>
+    </plurals>
+    <string name="gaps_season">Сезон %1$d</string>
+    <string name="gaps_have_of">%1$d от %2$d</string>
+    <string name="gaps_search">Търси липсващите</string>
+    <string name="gaps_searching">Запитване към Sonarr…</string>
+    <string name="gaps_search_started">Sonarr търси</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Редактирай бързите действия</string>
+    <string name="quick_edit_title">Бързи действия</string>
+    <string name="quick_empty">Няма избрани действия. Докоснете молива, за да добавите.</string>
+    <string name="quick_scan_libraries">Сканирай библиотеките</string>
+    <string name="quick_scan_started">Сканирането на библиотеките започна</string>
+    <string name="quick_open_streams">Отвори потоците</string>
+    <string name="quick_pinned_jobs">Закачени задачи на Jellyfin</string>
+    <string name="quick_pin_hint">Закачете задача от Администратор &gt; Планирани задачи на Jellyfin, за да я добавите тук.</string>
+    <string name="quick_save">Запази</string>
+    <string name="quick_pin_job">Закачи %1$s в бързите действия</string>
+    <string name="quick_unpin_job">Откачи %1$s от бързите действия</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Запазени търсения</string>
+    <string name="search_recent">Скорошни</string>
+    <string name="search_clear_recent">Изчисти</string>
+    <string name="search_forget">Премахни %1$s от скорошните търсения</string>
+    <string name="search_unsave">Премахни %1$s от запазените търсения</string>
+    <string name="search_save_this">Запази това търсене</string>
+    <string name="search_unsave_this">Премахни от запазените търсения</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Режим само за четене</string>
+    <string name="readonly_title">Режим само за четене</string>
+    <string name="readonly_desc">Гледай, но не пипай: скрива одобряването, спирането, съобщенията и администраторските действия и ги отказва при опит. Изключването изисква заключването на екрана, ако телефонът има такова.</string>
+    <string name="readonly_on">Само за четене</string>
+    <string name="readonly_unlock_title">Изключи режима само за четене</string>
+    <string name="readonly_unlock_sub">Потвърдете, че сте вие</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Сподели диагностика</string>
+    <string name="diagnostics_building">Проверка на връзката…</string>
+</resources>

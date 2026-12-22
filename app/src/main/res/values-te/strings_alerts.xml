@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu -->
+<resources>
+    <string name="channel_alerts_name">సర్వర్ హెచ్చరికలు</string>
+    <string name="channel_alerts_description">హెల్త్ చెక్ వైఫల్యాలు, నిలిచిపోయిన డౌన్‌లోడ్‌లు మరియు పరిష్కరించని సమస్యలు</string>
+    <string name="channel_streams_name">కొత్త స్ట్రీమ్‌లు</string>
+    <string name="channel_streams_description">ఎవరో Jellyfin‌లో ప్లే చేయడం ప్రారంభించారు</string>
+    <string name="channel_requests_name">కొత్త అభ్యర్థనలు</string>
+    <string name="channel_requests_description">ఎవరో సినిమా లేదా సిరీస్‌ను అభ్యర్థించారు (నోటిఫికేషన్ నుండే ఆమోదించండి / తిరస్కరించండి)</string>
+    <string name="channel_updates_name">యాప్ అప్‌డేట్‌లు</string>
+    <string name="channel_updates_description">JellyGlance Companion కొత్త వెర్షన్ వచ్చింది</string>
+    <string name="channel_transcodes_name">ట్రాన్స్‌కోడ్‌లు</string>
+    <string name="channel_transcodes_description">ఒక స్ట్రీమ్ వీడియోను మార్చడం ప్రారంభించింది, ఇది సర్వర్‌పై భారం పెంచుతుంది</string>
+    <string name="channel_episodes_name">కొత్త ఎపిసోడ్‌లు</string>
+    <string name="channel_episodes_description">మీరు ఫాలో చేసే షో కొత్త ఎపిసోడ్ చూడటానికి సిద్ధంగా ఉంది</string>
+    <string name="channel_digest_name">రోజువారీ సారాంశం</string>
+    <string name="channel_digest_description">రోజులోని ప్లేలు మరియు కొత్త టైటిల్స్ యొక్క సాయంత్రం సారాంశం</string>
+    <string name="channel_instant_name">తక్షణ హెచ్చరికలు</string>
+    <string name="channel_instant_description">తక్షణ హెచ్చరికల కోసం JellyGlance లైవ్ కనెక్షన్‌ను తెరిచి ఉంచినప్పుడు చూపబడుతుంది</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+మరో %d</item>
+        <item quantity="other">+మరో %d</item>
+    </plurals>
+    <string name="notif_error_fallback">లోపం</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d స్ట్రీమ్ ప్లే అవుతోంది</item>
+        <item quantity="other">%d స్ట్రీమ్‌లు ప్లే అవుతున్నాయి</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s చూడటం ఆపేశారు</string>
+    <string name="notif_stream_paused">పాజ్ చేయబడింది</string>
+    <string name="notif_stream_on_device">%1$s‌లో</string>
+    <string name="notif_stream_viewer_on">%1$s · %2$s‌లో</string>
+    <string name="notif_stream_follow_live">లైవ్‌గా ఫాలో చేయండి</string>
+    <string name="notif_stream_message">సందేశం</string>
+    <string name="notif_stream_message_to">%1$s‌కు సందేశం</string>
+    <string name="notif_stream_stop">ఆపు</string>
+    <string name="notif_stream_stop_failed">%1$s‌ను ఆపలేకపోయాం: %2$s</string>
+    <string name="notif_stream_message_failed">%1$s‌కు సందేశం పంపలేకపోయాం: %2$s</string>
+    <string name="notif_stream_stopping">%2$s కోసం %1$s ఆపుతోంది</string>
+    <string name="notif_stream_message_sent">%1$s‌కు సందేశం పంపబడింది</string>
+
+    <string name="notif_follow_live">లైవ్‌గా ఫాలో అవుతోంది</string>
+    <string name="notif_follow_stop">ఫాలో చేయడం ఆపు</string>
+
+    <string name="notif_request_series">సిరీస్</string>
+    <string name="notif_request_movie">సినిమా</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d కొత్త అభ్యర్థన</item>
+        <item quantity="other">%d కొత్త అభ్యర్థనలు</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">మొత్తం %d ఆమోదించు</item>
+        <item quantity="other">మొత్తం %d ఆమోదించు</item>
+    </plurals>
+    <string name="notif_request_by">అభ్యర్థించినవారు: %1$s</string>
+    <string name="notif_request_someone">ఎవరో</string>
+    <string name="notif_request_approve">ఆమోదించు</string>
+    <string name="notif_request_decline">తిరస్కరించు</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d అభ్యర్థన ఆమోదించబడింది</item>
+        <item quantity="other">%d అభ్యర్థనలు ఆమోదించబడ్డాయి</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d ఆమోదించబడ్డాయి, %2$d విఫలమయ్యాయి</string>
+    <string name="notif_request_approve_failed">ఆమోదించలేకపోయాం: %1$s</string>
+    <string name="notif_request_approved">%1$s ఆమోదించబడింది</string>
+    <string name="notif_request_declined">%1$s తిరస్కరించబడింది</string>
+    <string name="notif_request_approve_title_failed">%1$s‌ను ఆమోదించలేకపోయాం: %2$s</string>
+    <string name="notif_request_decline_title_failed">%1$s‌ను తిరస్కరించలేకపోయాం: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d అభ్యర్థన చూడటానికి సిద్ధంగా ఉంది</item>
+        <item quantity="other">%d అభ్యర్థనలు చూడటానికి సిద్ధంగా ఉన్నాయి</item>
+    </plurals>
+    <string name="notif_ready_status">చూడటానికి సిద్ధం</string>
+
+    <string name="notif_transcode_original">ఒరిజినల్</string>
+    <string name="notif_transcode_lower">తక్కువ నాణ్యత</string>
+    <string name="notif_transcode_why">కారణం: %1$s</string>
+    <string name="notif_transcode_hardware">హార్డ్‌వేర్: %1$s</string>
+    <string name="notif_transcode_software">సాఫ్ట్‌వేర్ ట్రాన్స్‌కోడ్ (CPU)</string>
+    <string name="notif_transcode_4k">4K ట్రాన్స్‌కోడ్</string>
+    <string name="notif_transcode_headline">ట్రాన్స్‌కోడ్ అవుతోంది</string>
+    <string name="notif_transcode_title_4k">4K ట్రాన్స్‌కోడ్: %1$s</string>
+    <string name="notif_transcode_title">ట్రాన్స్‌కోడ్ అవుతోంది: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$dగం %2$dని</string>
+    <string name="notif_digest_minutes">%1$dని</string>
+    <string name="notif_digest_watched_by">చూసినవారు: %1$s</string>
+    <string name="notif_digest_watched">%1$s చూశారు</string>
+    <string name="notif_digest_most_watched">ఎక్కువగా చూసినది: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">ఎక్కువగా చూసినది: %1$s (%2$d ప్లే)</item>
+        <item quantity="other">ఎక్కువగా చూసినది: %1$s (%2$d ప్లేలు)</item>
+    </plurals>
+    <string name="notif_digest_new">కొత్తవి: %1$s</string>
+    <string name="notif_digest_this_week">ఈ వారం: %1$s</string>
+    <string name="notif_digest_this_week_viewer">ఈ వారం: %1$s · టాప్ వీక్షకులు %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d ప్లే</item>
+        <item quantity="other">%d ప్లేలు</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d కొత్త టైటిల్</item>
+        <item quantity="other">%d కొత్త టైటిల్స్</item>
+    </plurals>
+    <string name="notif_digest_title">ఈరోజు: %1$s</string>
+    <string name="notif_digest_quiet">ప్రశాంతమైన రోజు</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">ఈరోజు %d ప్లే</item>
+        <item quantity="other">ఈరోజు %d ప్లేలు</item>
+    </plurals>
+    <string name="notif_digest_caption">JellyGlance‌లో మీ రోజు · %1$s</string>
+
+    <string name="notif_week_total">మొత్తం %1$s చూశారు</string>
+    <string name="notif_week_top">టాప్: %1$s</string>
+    <string name="notif_week_added">జోడించినవి: %1$s</string>
+    <string name="notif_week_busiest">అత్యంత బిజీ రోజు: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d ప్లే</item>
+        <item quantity="other">%d ప్లేలు</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d కొత్తది</item>
+        <item quantity="other">%d కొత్తవి</item>
+    </plurals>
+    <string name="notif_week_title">మీ వారం: %1$s</string>
+    <string name="notif_week_quiet">ప్రశాంతమైన వారం</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">ఈ వారం %d ప్లే</item>
+        <item quantity="other">ఈ వారం %d ప్లేలు</item>
+    </plurals>
+    <string name="notif_week_caption">JellyGlance‌లో మీ వారం</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d కొత్త ఎపిసోడ్</item>
+        <item quantity="other">%d కొత్త ఎపిసోడ్‌లు</item>
+    </plurals>
+    <string name="notif_episode_new">కొత్త ఎపిసోడ్ · %1$s</string>
+
+    <string name="notif_session_sign_in">సైన్ ఇన్ చేయండి</string>
+    <string name="notif_session_soon_title">మీ సైన్-ఇన్ త్వరలో ముగుస్తుంది</string>
+    <string name="notif_session_soon_text">హెచ్చరికలు, విడ్జెట్‌లు మరియు ఆమోదించు బటన్‌లు పని చేస్తూ ఉండటానికి మళ్లీ సైన్ ఇన్ చేయండి.</string>
+    <string name="notif_session_soon_headline">సైన్-ఇన్ త్వరలో ముగుస్తుంది</string>
+    <string name="notif_session_ends_at">%1$s‌కు ముగుస్తుంది</string>
+    <string name="notif_session_soon_row_stop">ముగిసినప్పుడు హెచ్చరికలు, విడ్జెట్‌లు మరియు ఆమోదించు బటన్‌లు ఆగిపోతాయి</string>
+    <string name="notif_session_soon_row_renew">అవి కొనసాగడానికి ఇప్పుడే మళ్లీ సైన్ ఇన్ చేయండి</string>
+    <string name="notif_session_out_title">మీరు సైన్ అవుట్ అయ్యారు</string>
+    <string name="notif_session_out_text">మీరు మళ్లీ సైన్ ఇన్ చేసే వరకు హెచ్చరికలు, విడ్జెట్‌లు మరియు ఆమోదించు బటన్‌లు పాజ్ చేయబడ్డాయి.</string>
+    <string name="notif_session_out_headline">సైన్ అవుట్ అయ్యారు</string>
+    <string name="notif_session_ended">మీ సెషన్ ముగిసింది</string>
+    <string name="notif_session_out_row_paused">హెచ్చరికలు, విడ్జెట్‌లు మరియు ఆమోదించు బటన్‌లు పాజ్ చేయబడ్డాయి</string>
+    <string name="notif_session_out_row_tap">ఆపిన చోటు నుండి కొనసాగించడానికి సైన్ ఇన్ చేయండిని నొక్కండి</string>
+
+    <string name="notif_update_action">అప్‌డేట్ చేయి</string>
+    <string name="notif_update_skip">ఈ వెర్షన్‌ను దాటవేయి</string>
+    <string name="notif_update_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · మీ దగ్గర %2$s ఉంది</string>
+    <string name="notif_update_caption">JellyGlance Companion అప్‌డేట్</string>
+
+    <string name="notif_problems_health">%1$s: హెల్త్ చెక్ విఫలమవుతోంది</string>
+    <string name="notif_problems_offline">JellyGlance అందుబాటులో లేదు</string>
+    <string name="notif_problems_open">డాష్‌బోర్డ్ తెరవండి</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d అంశానికి శ్రద్ధ అవసరం</item>
+        <item quantity="other">%d అంశాలకు శ్రద్ధ అవసరం</item>
+    </plurals>
+    <string name="notif_problems_tap">డాష్‌బోర్డ్ తెరవడానికి నొక్కండి</string>
+    <string name="notif_problems_headline">శ్రద్ధ అవసరం</string>
+    <string name="notif_problems_caption">మీ JellyGlance సర్వర్‌లో</string>
+
+    <string name="notif_instant_title">తక్షణ హెచ్చరికలు ఆన్‌లో ఉన్నాయి</string>
+    <string name="notif_instant_text">కొత్త స్ట్రీమ్‌లు మరియు అభ్యర్థనల కోసం గమనిస్తోంది</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">మొత్తం %d ఆమోదించు</item>
+        <item quantity="other">మొత్తం %d ఆమోదించు</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">పెండింగ్‌లో ఉన్న %d అభ్యర్థనను ఆమోదించు</item>
+        <item quantity="other">పెండింగ్‌లో ఉన్న మొత్తం %d అభ్యర్థనలను ఆమోదించు</item>
+    </plurals>
+
+    <string name="widget_refresh">రిఫ్రెష్ చేయి</string>
+    <string name="widget_offline">ఆఫ్‌లైన్</string>
+    <string name="widget_healthy">బాగుంది</string>
+    <string name="widget_problem">సమస్య</string>
+    <string name="widget_streams">స్ట్రీమ్‌లు</string>
+    <string name="widget_downloads">డౌన్‌లోడ్‌లు</string>
+    <string name="widget_requests">అభ్యర్థనలు</string>
+    <string name="widget_series">సిరీస్</string>
+    <string name="widget_movie">సినిమా</string>
+
+    <string name="widget_cant_refresh">రిఫ్రెష్ చేయలేకపోయాం: %1$s</string>
+    <string name="widget_nothing_playing">ఏదీ ప్లే కావడం లేదు</string>
+
+    <string name="widget_now_playing">ఇప్పుడు ప్లే అవుతోంది</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d లైవ్</item>
+        <item quantity="other">%d లైవ్</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">ఏదీ ప్లే కావడం లేదు</string>
+    <string name="widget_nothing_is_playing_sub">స్ట్రీమ్‌లు ప్రారంభమైనప్పుడు ఇక్కడ కనిపిస్తాయి</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d పెండింగ్</item>
+        <item quantity="other">%d పెండింగ్</item>
+    </plurals>
+    <string name="widget_admins_only">అడ్మిన్‌లకు మాత్రమే</string>
+    <string name="widget_admins_only_sub">ఇక్కడ ఆమోదించడానికి JellyGlance అడ్మిన్‌గా సైన్ ఇన్ చేయండి</string>
+    <string name="widget_caught_up">అన్నీ పూర్తయ్యాయి</string>
+    <string name="widget_caught_up_sub">వేచి ఉన్న అభ్యర్థనలు లేవు</string>
+    <string name="widget_someone">ఎవరో</string>
+    <string name="widget_approve">ఆమోదించు</string>
+    <string name="widget_decline">తిరస్కరించు</string>
+    <string name="widget_the_request">అభ్యర్థన</string>
+
+    <string name="widget_load_title">సర్వర్ లోడ్</string>
+    <string name="widget_load_idle">ఖాళీగా ఉంది</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d ట్రాన్స్‌కోడ్ అవుతోంది</item>
+        <item quantity="other">%d ట్రాన్స్‌కోడ్ అవుతున్నాయి</item>
+    </plurals>
+    <string name="widget_load_all_direct">అన్నీ డైరెక్ట్</string>
+    <string name="widget_load_mbps_out">Mbps అవుట్</string>
+    <string name="widget_load_chart">గత ఆరు గంటల బ్యాండ్‌విడ్త్</string>
+    <string name="widget_load_transcode">ట్రాన్స్‌కోడ్</string>
+    <string name="widget_load_transcode_hw">ట్రాన్స్‌కోడ్ · %1$d HW</string>
+    <string name="widget_load_direct">డైరెక్ట్</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">ఇటీవల జోడించినవి</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">ఈరోజు %d</item>
+        <item quantity="other">ఈరోజు %d</item>
+    </plurals>
+    <string name="widget_recent_empty">ఇంకా కొత్తవి ఏమీ లేవు</string>
+    <string name="widget_recent_empty_sub">కొత్త టైటిల్స్ ఇక్కడ కనిపిస్తాయి</string>
+
+    <string name="widget_upcoming_title">రాబోయేవి</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">ఈ వారం %d</item>
+        <item quantity="other">ఈ వారం %d</item>
+    </plurals>
+    <string name="widget_upcoming_empty">ఏదీ షెడ్యూల్ కాలేదు</string>
+    <string name="widget_upcoming_empty_sub">Sonarr మరియు Radarr నుండి విడుదలలు ఇక్కడ కనిపిస్తాయి</string>
+    <string name="widget_upcoming_downloaded">డౌన్‌లోడ్ అయింది</string>
+    <string name="widget_today">ఈరోజు</string>
+    <string name="widget_today_at">ఈరోజు %1$s</string>
+    <string name="widget_tomorrow">రేపు</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d నిలిచిపోయింది</item>
+        <item quantity="other">%d నిలిచిపోయాయి</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d యాక్టివ్</item>
+        <item quantity="other">%d యాక్టివ్</item>
+    </plurals>
+    <string name="widget_downloads_empty">ఏదీ డౌన్‌లోడ్ కావడం లేదు</string>
+    <string name="widget_downloads_empty_sub">యాక్టివ్ డౌన్‌లోడ్‌లు ఇక్కడ కనిపిస్తాయి</string>
+    <string name="widget_downloads_stalled_label">నిలిచిపోయింది</string>
+
+    <string name="widget_preview_live">2 లైవ్</string>
+    <string name="widget_preview_transcoding">1 ట్రాన్స్‌కోడ్ అవుతోంది</string>
+    <string name="widget_preview_today">ఈరోజు 3</string>
+    <string name="widget_preview_this_week">ఈ వారం 4</string>
+    <string name="widget_preview_pending">2 పెండింగ్</string>
+    <string name="widget_preview_active">2 యాక్టివ్</string>
+    <string name="widget_preview_movie_year">సినిమా · 2024</string>
+    <string name="widget_preview_series_year">సిరీస్ · 2022</string>
+    <string name="widget_preview_request_movie">Sam · సినిమా · 2024</string>
+    <string name="widget_preview_request_series">Kim · సిరీస్ · 2022</string>
+    <string name="widget_preview_today_time">ఈరోజు 21:00</string>
+    <string name="widget_preview_friday">శుక్ర</string>
+    <string name="widget_preview_movie_release">సినిమా విడుదల</string>
+</resources>

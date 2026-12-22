@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Brazil) -->
+<resources>
+    <string name="requests_back">Voltar</string>
+    <string name="requests_clear">Limpar</string>
+    <string name="requests_cancel">Cancelar</string>
+    <string name="requests_close">Fechar</string>
+    <string name="requests_done">Concluído</string>
+    <string name="requests_all">Todos</string>
+    <string name="requests_kind_series">Série</string>
+    <string name="requests_kind_movie">Filme</string>
+    <string name="requests_request">Pedir</string>
+    <string name="requests_someone">alguém</string>
+    <string name="requests_error">erro</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Pedido por %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Abrir na biblioteca</string>
+    <string name="requests_request_number">Pedido nº %1$s</string>
+    <string name="requests_request_number_lower">pedido nº %1$s</string>
+    <string name="requests_something_wrong">Algo deu errado</string>
+    <string name="requests_action_failed">Falhou</string>
+
+    <string name="requests_status_pending">Pendente</string>
+    <string name="requests_status_approved">Aprovado</string>
+    <string name="requests_status_failed">Falhou</string>
+    <string name="requests_status_declined">Recusado</string>
+    <string name="requests_status_in_progress">Em andamento</string>
+    <string name="requests_status_processing">Processando</string>
+    <string name="requests_status_partial">Parcial</string>
+    <string name="requests_status_requested">Pedido</string>
+
+    <string name="discover_badge_in_library">Na biblioteca</string>
+    <string name="discover_badge_partly_in_library">Parcialmente na biblioteca</string>
+
+    <string name="requests_approved_title">%1$s aprovado</string>
+    <string name="requests_declined_title">%1$s recusado</string>
+    <string name="requests_retrying_title">Tentando de novo: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d aprovado</item>
+        <item quantity="many">%d aprovados</item>
+        <item quantity="other">%d aprovados</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d recusado</item>
+        <item quantity="many">%d recusados</item>
+        <item quantity="other">%d recusados</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d tentado de novo</item>
+        <item quantity="many">%d tentados de novo</item>
+        <item quantity="other">%d tentados de novo</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d aprovados, %2$d falharam</string>
+    <string name="requests_bulk_declined_partial">%1$d recusados, %2$d falharam</string>
+    <string name="requests_bulk_retried_partial">%1$d tentados de novo, %2$d falharam</string>
+
+    <string name="requests_tab_discover">Descobrir</string>
+    <string name="requests_total">Total</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">O JellyGlance não envia os títulos dos pedidos para chaves de API, então abaixo está o último %d por número. Abra a página web para ver a lista completa.</item>
+        <item quantity="many">O JellyGlance não envia os títulos dos pedidos para chaves de API, então abaixo estão os últimos %d por número. Abra a página web para ver a lista completa.</item>
+        <item quantity="other">O JellyGlance não envia os títulos dos pedidos para chaves de API, então abaixo estão os últimos %d por número. Abra a página web para ver a lista completa.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Abrir pedidos no JellyGlance</string>
+    <string name="requests_latest">ÚLTIMOS PEDIDOS</string>
+    <string name="requests_none">Nenhum pedido</string>
+    <string name="requests_none_pending">Nenhum pedido pendente</string>
+    <string name="requests_none_approved">Nenhum pedido aprovado</string>
+    <string name="requests_none_available">Nenhum pedido disponível</string>
+    <string name="requests_none_failed">Nenhum pedido com falha</string>
+    <string name="requests_none_declined">Nenhum pedido recusado</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d selecionado</item>
+        <item quantity="many">%d selecionados</item>
+        <item quantity="other">%d selecionados</item>
+    </plurals>
+    <string name="requests_select_all_count">Todos (%1$d)</string>
+    <string name="requests_approve_count">Aprovar %1$d</string>
+    <string name="requests_retry_count">Tentar de novo %1$d</string>
+    <string name="requests_only_pending_hint">Só pedidos pendentes podem ser aprovados ou recusados, e só os com falha podem ser tentados de novo.</string>
+    <string name="requests_pending_approval">Aguardando aprovação</string>
+    <string name="requests_needs_attention">Requer atenção</string>
+    <string name="requests_synced">Sincronizado %1$s</string>
+    <string name="requests_read_only">conexão somente leitura</string>
+    <string name="requests_approve_all_count">Aprovar todos (%1$d)</string>
+    <string name="requests_cancel_select">Cancelar seleção</string>
+    <string name="requests_select">Selecionar</string>
+    <string name="requests_rules">Regras</string>
+    <string name="requests_issues">Problemas</string>
+    <string name="requests_search_hint">Buscar títulos ou pessoas</string>
+    <string name="requests_everyone">Todos</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Mais recentes</string>
+    <string name="requests_sort_oldest">Mais antigos</string>
+    <string name="requests_sort_title">Título</string>
+    <string name="requests_sort_requester">Solicitante</string>
+    <string name="requests_sort_status">Status</string>
+    <string name="requests_none_yet">Nenhum pedido ainda</string>
+    <string name="requests_no_matches">Nada corresponde a esses filtros</string>
+    <string name="requests_select_for_details">Selecione um pedido para ver os detalhes.</string>
+    <string name="requests_confirm_approve_one">Aprovar %1$s?</string>
+    <string name="requests_confirm_decline_one">Recusar %1$s?</string>
+    <string name="requests_confirm_retry_one">Tentar %1$s de novo?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Aprovar %d pedido?</item>
+        <item quantity="many">Aprovar %d pedidos?</item>
+        <item quantity="other">Aprovar %d pedidos?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Recusar %d pedido?</item>
+        <item quantity="many">Recusar %d pedidos?</item>
+        <item quantity="other">Recusar %d pedidos?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Tentar %d pedido de novo?</item>
+        <item quantity="many">Tentar %d pedidos de novo?</item>
+        <item quantity="other">Tentar %d pedidos de novo?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…e mais %d</item>
+        <item quantity="many">…e mais %d</item>
+        <item quantity="other">…e mais %d</item>
+    </plurals>
+    <string name="requests_decline_note">Pedidos recusados são removidos da fila no Seerr.</string>
+    <string name="requests_progress">Progresso</string>
+    <string name="requests_in_jellyfin">No Jellyfin: %1$s</string>
+    <string name="requests_edit">Editar</string>
+    <string name="requests_open_in">Abrir no %1$s</string>
+    <string name="requests_choose">Escolher…</string>
+
+    <string name="requests_edit_title">Editar pedido</string>
+    <string name="requests_service_server">Servidor %1$s</string>
+    <string name="requests_server">Servidor</string>
+    <string name="requests_option_default">%1$s (padrão)</string>
+    <string name="requests_quality_profile">Perfil de qualidade</string>
+    <string name="requests_root_folder">Pasta raiz</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s livres</string>
+    <string name="requests_language_profile">Perfil de idioma</string>
+    <string name="requests_tags">Tags</string>
+    <string name="requests_updated_in">Pedido atualizado no %1$s</string>
+    <string name="requests_saving">Salvando…</string>
+
+    <string name="requests_rules_title">Regras de pedidos</string>
+    <string name="requests_saved">Salvo</string>
+    <string name="requests_rule_limit">Limitar pedidos</string>
+    <string name="requests_rule_limit_about">Defina quantos filmes e séries cada pessoa pode pedir.</string>
+    <string name="requests_rule_series">Séries</string>
+    <string name="requests_rule_exempt">Admins são isentos</string>
+    <string name="requests_rule_exempt_about">Donos e admins sempre podem pedir.</string>
+    <string name="requests_rule_auto_all">Aprovar tudo automaticamente</string>
+    <string name="requests_rule_auto_all_about">Novos pedidos pulam a fila de aprovação.</string>
+    <string name="requests_rule_as_seerr">Pedir como o usuário do Seerr</string>
+    <string name="requests_rule_as_seerr_about">Enviar pedidos pela conta Seerr de cada pessoa, quando existir.</string>
+    <string name="requests_usage_period">Uso neste período</string>
+    <string name="requests_usage_line">%1$d/%2$d filmes · %3$d/%4$d séries</string>
+    <string name="requests_per_person">Por pessoa</string>
+    <string name="requests_person_usage">%1$d filmes, %2$d séries neste período</string>
+    <string name="requests_person_none">Nenhum pedido neste período</string>
+    <string name="requests_limit_label">Limite: %1$s</string>
+    <string name="requests_auto_approve_label">Aprovação automática: %1$s</string>
+    <string name="requests_mode_default">Padrão</string>
+    <string name="requests_mode_custom">Personalizado</string>
+    <string name="requests_mode_unlimited">Sem limite</string>
+    <string name="requests_mode_always">Sempre</string>
+    <string name="requests_mode_never">Nunca</string>
+    <string name="requests_suffix_movies">filmes</string>
+    <string name="requests_suffix_series">séries</string>
+    <string name="requests_suffix_per">a cada</string>
+    <string name="requests_suffix_days">dias</string>
+    <string name="requests_smart_routing_note">O roteamento inteligente é mantido como está; altere-o no JellyGlance na web.</string>
+
+    <string name="requests_load_failed">Não foi possível carregar os pedidos</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Aprovar todos os %d?</item>
+        <item quantity="many">Aprovar todos os %d?</item>
+        <item quantity="other">Aprovar todos os %d?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Nada aguardando.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">%d pedido aprovado.</item>
+        <item quantity="many">%d pedidos aprovados.</item>
+        <item quantity="other">%d pedidos aprovados.</item>
+    </plurals>
+    <string name="requests_approved_partial">%1$d aprovados, %2$d falharam.</string>
+    <string name="requests_approve_failed">Não foi possível aprovar: %1$s</string>
+    <string name="requests_approve_all">Aprovar todos</string>
+
+    <string name="share_sign_in">Entre no JellyGlance para pedir títulos.</string>
+    <string name="share_shared_title">Título compartilhado</string>
+    <string name="share_year">Ano %1$s</string>
+    <string name="share_edit_hint">Edite e busque se não estiver certo</string>
+    <string name="share_looking_up">Procurando…</string>
+    <string name="share_nothing_found">Nada encontrado. Tente um título mais curto.</string>
+
+    <string name="discover_search_hint">Buscar filmes e séries</string>
+    <string name="discover_nothing_found">Nada encontrado para \"%1$s\"</string>
+    <string name="discover_see_all">Ver tudo</string>
+
+    <string name="search_failed">A busca falhou</string>
+    <string name="search_hint">Buscar títulos, pessoas, configurações</string>
+    <string name="search_intro">Encontre um filme ou série (na sua biblioteca ou para pedir), uma pessoa ou qualquer tela ou configuração do app.</string>
+    <string name="search_in_app">No app</string>
+    <string name="search_people">Pessoas</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d reprodução</item>
+        <item quantity="many">%d reproduções</item>
+        <item quantity="other">%d reproduções</item>
+    </plurals>
+    <string name="search_searching">Buscando…</string>
+    <string name="search_in_library">Na sua biblioteca</string>
+    <string name="search_titles_failed">Não foi possível buscar títulos: %1$s</string>
+    <string name="search_nothing_found">Nada encontrado para “%1$s”.</string>
+
+    <string name="search_place_statistics_about">Reproduções, retrospectiva, mapa de gostos, dispositivos</string>
+    <string name="search_place_timeline_about">Tudo o que aconteceu, por dia</string>
+    <string name="search_place_transcodes">Transcodificações</string>
+    <string name="search_place_transcodes_about">O que está sendo transcodificado e por quê</string>
+    <string name="search_place_recent_about">Novidades na biblioteca</string>
+    <string name="search_place_libraries_about">Todas as bibliotecas do Jellyfin</string>
+    <string name="search_place_users_about">Pessoas, reproduções e tempo assistido</string>
+    <string name="search_place_upcoming">Próximos lançamentos</string>
+    <string name="search_place_upcoming_about">Calendário e faltantes do Sonarr / Radarr</string>
+    <string name="search_place_issues_about">Problemas do servidor que precisam de atenção</string>
+    <string name="search_place_rules_about">Limites e aprovação automática</string>
+    <string name="search_place_repair">Central de reparos</string>
+    <string name="search_place_repair_about">Artes faltando, séries vazias, tarefas com falha</string>
+    <string name="search_place_reported">Problemas relatados</string>
+    <string name="search_place_reported_about">Problemas do Seerr a resolver</string>
+    <string name="search_place_tasks">Tarefas do servidor</string>
+    <string name="search_place_tasks_about">Sincronizações, backups e atualizações</string>
+    <string name="search_place_jobs">Tarefas agendadas do Jellyfin</string>
+    <string name="search_place_jobs_about">Varredura da biblioteca, metadados, limpeza</string>
+    <string name="search_place_downloads_about">Clientes de download e fila</string>
+    <string name="search_place_backups_about">Fazer backup e restaurar</string>
+    <string name="search_place_webhooks_about">Notificações enviadas</string>
+    <string name="search_place_keys">Chaves de API</string>
+    <string name="search_place_keys_about">Criar e revogar chaves</string>
+    <string name="search_place_logs">Logs de tarefas</string>
+    <string name="search_place_logs_about">O que as sincronizações e tarefas fizeram</string>
+    <string name="search_place_appearance">Configurações: Aparência</string>
+    <string name="search_place_appearance_about">Tema e cores</string>
+    <string name="search_place_notifications">Configurações: Notificações</string>
+    <string name="search_place_notifications_about">Alertas, streams, pedidos</string>
+    <string name="search_place_home">Configurações: Layout do Início</string>
+    <string name="search_place_home_about">Escolha o que o Início mostra</string>
+    <string name="search_place_security">Configurações: Privacidade e segurança</string>
+    <string name="search_place_security_about">Bloqueio do app, relatórios de falhas</string>
+    <string name="search_place_about">Configurações: Sobre</string>
+    <string name="search_place_about_about">Versão, atualizações, links</string>
+</resources>

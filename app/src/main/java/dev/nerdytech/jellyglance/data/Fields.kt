@@ -155,17 +155,21 @@ object Fields {
         return s
     }
 
+    /** "5 min ago", "in 2 hours", "12 Jan 2026": Android's own wording, so it follows the app's language. */
     fun relative(t: Instant): String {
-        val diff = (System.currentTimeMillis() - t.toEpochMilli()) / 1000
-        val a = abs(diff)
-        val txt = when {
-            a < 60 -> return "just now"
-            a < 3600 -> "${a / 60}m"
-            a < 86400 -> "${a / 3600}h"
-            a < 86400 * 14 -> "${a / 86400}d"
-            else -> return DateTimeFormatter.ofPattern("d MMM yyyy").withZone(ZoneId.systemDefault()).format(t)
+        val now = System.currentTimeMillis()
+        if (abs(now - t.toEpochMilli()) < 60_000) {
+            // Seconds rather than "0 minutes ago"; Android words it in the app's language.
+            return android.text.format.DateUtils.getRelativeTimeSpanString(t.toEpochMilli(), now, android.text.format.DateUtils.SECOND_IN_MILLIS)
+                .toString().replaceFirstChar { it.lowercase(java.util.Locale.getDefault()) }
         }
-        return if (diff >= 0) "$txt ago" else "in $txt"
+        if (abs(now - t.toEpochMilli()) >= 14 * 86_400_000L) {
+            return DateTimeFormatter.ofPattern("d MMM yyyy").withZone(ZoneId.systemDefault()).format(t)
+        }
+        // Lower-case first letter: it's mostly used mid-sentence ("Session ends in 7 days", German "endet in 7 Tagen").
+        return android.text.format.DateUtils.getRelativeTimeSpanString(
+            t.toEpochMilli(), now, android.text.format.DateUtils.MINUTE_IN_MILLIS, android.text.format.DateUtils.FORMAT_ABBREV_RELATIVE,
+        ).toString().replaceFirstChar { it.lowercase(java.util.Locale.getDefault()) }
     }
 
     fun fmtNum(v: Double): String {

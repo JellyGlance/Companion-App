@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vietnamese -->
+<resources>
+    <string name="servers_row">Máy chủ</string>
+    <string name="servers_row_summary_one">Chỉ có máy chủ này. Thêm máy chủ khác để chuyển qua lại</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">%d máy chủ đã lưu</item>
+    </plurals>
+    <string name="servers_title">Máy chủ</string>
+    <string name="servers_current">Đang dùng</string>
+    <string name="servers_signed_in_as">Đã đăng nhập là %1$s</string>
+    <string name="servers_api_key">Kết nối bằng khóa API</string>
+    <string name="servers_add">Thêm máy chủ khác</string>
+    <string name="servers_close">Đóng</string>
+    <string name="servers_cancel">Hủy</string>
+    <string name="servers_switch">Chuyển</string>
+    <string name="servers_switch_title">Chuyển sang %1$s?</string>
+    <string name="servers_switch_text">Bảng điều khiển, tiện ích và thông báo sẽ hiển thị máy chủ này. Phiên đăng nhập riêng của nó đi kèm; nếu đã hết hạn, bạn sẽ được yêu cầu đăng nhập lại.</string>
+    <string name="servers_remove">Xóa</string>
+    <string name="servers_remove_named">Xóa %1$s</string>
+    <string name="servers_remove_title">Xóa %1$s?</string>
+    <string name="servers_remove_text">Thông tin đăng nhập đã lưu sẽ bị xóa khỏi điện thoại này. Bạn có thể thêm lại bất cứ lúc nào.</string>
+</resources>

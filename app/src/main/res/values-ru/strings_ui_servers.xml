@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian -->
+<resources>
+    <string name="servers_row">Серверы</string>
+    <string name="servers_row_summary_one">Только этот сервер. Добавьте ещё один, чтобы переключаться между ними</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d сохранённый сервер</item>
+        <item quantity="few">%d сохранённых сервера</item>
+        <item quantity="many">%d сохранённых серверов</item>
+        <item quantity="other">%d сохранённого сервера</item>
+    </plurals>
+    <string name="servers_title">Серверы</string>
+    <string name="servers_current">Используется</string>
+    <string name="servers_signed_in_as">Вход выполнен: %1$s</string>
+    <string name="servers_api_key">Подключено по API-ключу</string>
+    <string name="servers_add">Добавить сервер</string>
+    <string name="servers_close">Закрыть</string>
+    <string name="servers_cancel">Отмена</string>
+    <string name="servers_switch">Переключить</string>
+    <string name="servers_switch_title">Переключиться на %1$s?</string>
+    <string name="servers_switch_text">Панель, виджеты и оповещения будут показывать этот сервер. Его вход переносится вместе с ним; если сеанс истёк, нужно будет войти снова.</string>
+    <string name="servers_remove">Удалить</string>
+    <string name="servers_remove_named">Удалить %1$s</string>
+    <string name="servers_remove_title">Удалить %1$s?</string>
+    <string name="servers_remove_text">Сохранённый вход будет удалён с этого телефона. Сервер можно добавить снова в любое время.</string>
+</resources>

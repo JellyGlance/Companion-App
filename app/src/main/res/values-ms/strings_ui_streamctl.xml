@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malay -->
+<resources>
+    <string name="streamctl_pause">Jeda</string>
+    <string name="streamctl_resume">Sambung</string>
+    <string name="streamctl_back_30">Undur 30 saat</string>
+    <string name="streamctl_forward_30">Maju 30 saat</string>
+    <string name="streamctl_seek">Kedudukan main balik</string>
+    <string name="streamctl_command_failed">Pemain tidak menerima arahan itu</string>
+    <string name="streamctl_more">Lagi pilihan</string>
+    <string name="streamctl_message_all">Mesej semua orang</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d strim</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} dan {time} diisi untuk setiap strim.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">%1$d pemain tidak dapat memaparkan mesej dan akan dilangkau.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">Dihantar ke %1$d strim</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">Dihantar ke %1$d · %2$d strim tidak menerimanya</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Tidak dapat menghantar mesej: %1$s</string>
+    <string name="streamctl_stop_all">Hentikan semua strim</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">Ini akan menghentikan semua %1$d strim untuk semua penonton.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">Hentikan %1$d strim</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Sahkan ini anda</string>
+    <string name="streamctl_unlock_subtitle">Buka kunci untuk menghentikan semua strim</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">%1$d strim dihentikan</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">%1$d dihentikan · %2$d strim tidak dapat dihentikan</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Tidak dapat menghentikan strim: %1$s</string>
+</resources>

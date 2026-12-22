@@ -1,0 +1,1 @@
+Din Jellyfin-server i lommen: streams, anmodninger, statistik, advarsler.

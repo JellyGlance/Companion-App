@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech -->
+<resources>
+    <string name="history_back">Zpět</string>
+    <string name="history_cancel">Zrušit</string>
+    <string name="history_today">Dnes</string>
+    <string name="history_yesterday">Včera</string>
+    <string name="history_alerts_title">Historie upozornění</string>
+    <string name="history_alerts_about">Všechna oznámení, která aplikace odeslala</string>
+    <string name="history_clear">Vymazat</string>
+    <string name="history_clear_title">Vymazat historii upozornění?</string>
+    <string name="history_clear_text">Tím se ze seznamu odstraní všechny záznamy. Oznámení, která jsou stále v liště, zůstanou.</string>
+    <string name="history_alerts_empty_title">Zatím žádná upozornění</string>
+    <string name="history_alerts_empty_text">Oznámení z aplikace se zobrazí zde, od nejnovějších, abyste se mohli vrátit ke všemu, co jste odsunuli.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d upozornění</item>
+        <item quantity="few">%d upozornění</item>
+        <item quantity="many">%d upozornění</item>
+        <item quantity="other">%d upozornění</item>
+    </plurals>
+    <string name="history_kind_stream">Stream spuštěn</string>
+    <string name="history_kind_stream_ended">Stream ukončen</string>
+    <string name="history_kind_transcode">Překódování</string>
+    <string name="history_kind_request">Nový požadavek</string>
+    <string name="history_kind_ready">Připraveno ke sledování</string>
+    <string name="history_kind_episode">Nový díl</string>
+    <string name="history_kind_server">Problém se serverem</string>
+    <string name="history_kind_signin">Přihlášení</string>
+    <string name="history_kind_update">Aktualizace aplikace</string>
+    <string name="history_kind_digest">Denní přehled</string>
+    <string name="history_kind_weekly">Týdenní souhrn</string>
+    <string name="history_kind_other">Upozornění</string>
+    <string name="history_health_title">Historie stavu</string>
+    <string name="history_health_about">Dostupnost a incidenty za posledních 7 dní</string>
+    <string name="history_health_week">Posledních 7 dní</string>
+    <string name="history_health_today_strip">Dnes, po hodinách</string>
+    <string name="history_health_incidents">Incidenty</string>
+    <string name="history_health_no_incidents">Za posledních 7 dní žádné problémy.</string>
+    <string name="history_health_uptime">Dostupnost %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Z %d kontroly</item>
+        <item quantity="few">Ze %d kontrol</item>
+        <item quantity="many">Z %d kontroly</item>
+        <item quantity="other">Z %d kontrol</item>
+    </plurals>
+    <string name="history_health_empty_title">Zatím není moc co ukázat</string>
+    <string name="history_health_empty_text">Stav serveru se zaznamenává při každé kontrole na pozadí. Vraťte se za pár hodin pro obrázek dne a za týden pro celý graf.</string>
+    <string name="history_health_ongoing">probíhá</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server nedostupný</string>
+    <string name="history_health_failed">Kontroly stavu selhaly</string>
+    <string name="history_health_lasted">Trvalo %1$s</string>
+    <string name="history_health_for">Zatím %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">V pořádku</string>
+    <string name="history_legend_warn">Nějaké problémy</string>
+    <string name="history_legend_bad">Převážně mimo provoz</string>
+    <string name="history_legend_none">Žádná data</string>
+    <string name="history_day_chart">Dostupnost po dnech: %1$s</string>
+</resources>

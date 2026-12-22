@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Italian -->
+<resources>
+    <string name="history_back">Indietro</string>
+    <string name="history_cancel">Annulla</string>
+    <string name="history_today">Oggi</string>
+    <string name="history_yesterday">Ieri</string>
+    <string name="history_alerts_title">Cronologia avvisi</string>
+    <string name="history_alerts_about">Tutte le notifiche inviate dall\'app</string>
+    <string name="history_clear">Cancella</string>
+    <string name="history_clear_title">Cancellare la cronologia avvisi?</string>
+    <string name="history_clear_text">Rimuove tutte le voci dall\'elenco. Le notifiche ancora nella tendina non vengono toccate.</string>
+    <string name="history_alerts_empty_title">Ancora nessun avviso</string>
+    <string name="history_alerts_empty_text">Le notifiche inviate dall\'app appariranno qui, dalla più recente, così puoi rivedere tutto ciò che hai scartato.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d avviso</item>
+        <item quantity="many">%d avvisi</item>
+        <item quantity="other">%d avvisi</item>
+    </plurals>
+    <string name="history_kind_stream">Stream avviato</string>
+    <string name="history_kind_stream_ended">Stream terminato</string>
+    <string name="history_kind_transcode">Transcodifica</string>
+    <string name="history_kind_request">Nuova richiesta</string>
+    <string name="history_kind_ready">Pronto da guardare</string>
+    <string name="history_kind_episode">Nuovo episodio</string>
+    <string name="history_kind_server">Problema del server</string>
+    <string name="history_kind_signin">Accesso</string>
+    <string name="history_kind_update">Aggiornamento app</string>
+    <string name="history_kind_digest">Riepilogo giornaliero</string>
+    <string name="history_kind_weekly">Riepilogo settimanale</string>
+    <string name="history_kind_other">Avviso</string>
+    <string name="history_health_title">Cronologia stato</string>
+    <string name="history_health_about">Uptime e incidenti negli ultimi 7 giorni</string>
+    <string name="history_health_week">Ultimi 7 giorni</string>
+    <string name="history_health_today_strip">Oggi, ora per ora</string>
+    <string name="history_health_incidents">Incidenti</string>
+    <string name="history_health_no_incidents">Nessun problema negli ultimi 7 giorni.</string>
+    <string name="history_health_uptime">Uptime %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Da %d controllo</item>
+        <item quantity="many">Da %d controlli</item>
+        <item quantity="other">Da %d controlli</item>
+    </plurals>
+    <string name="history_health_empty_title">Ancora poco da mostrare</string>
+    <string name="history_health_empty_text">Lo stato del server viene registrato a ogni controllo in background. Torna tra qualche ora per un quadro della giornata e tra una settimana per il grafico completo.</string>
+    <string name="history_health_ongoing">in corso</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server non raggiungibile</string>
+    <string name="history_health_failed">Controlli di stato non riusciti</string>
+    <string name="history_health_lasted">Durata: %1$s</string>
+    <string name="history_health_for">Da %1$s finora</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d g %2$d h</string>
+    <string name="history_legend_good">Funzionante</string>
+    <string name="history_legend_warn">Alcuni problemi</string>
+    <string name="history_legend_bad">Quasi sempre offline</string>
+    <string name="history_legend_none">Nessun dato</string>
+    <string name="history_day_chart">Uptime giornaliero: %1$s</string>
+</resources>

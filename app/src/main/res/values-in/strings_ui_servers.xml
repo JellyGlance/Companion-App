@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indonesian -->
+<resources>
+    <string name="servers_row">Server</string>
+    <string name="servers_row_summary_one">Hanya server ini. Tambahkan server lain untuk beralih di antaranya</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">%d server tersimpan</item>
+    </plurals>
+    <string name="servers_title">Server</string>
+    <string name="servers_current">Sedang digunakan</string>
+    <string name="servers_signed_in_as">Masuk sebagai %1$s</string>
+    <string name="servers_api_key">Terhubung dengan kunci API</string>
+    <string name="servers_add">Tambah server lain</string>
+    <string name="servers_close">Tutup</string>
+    <string name="servers_cancel">Batal</string>
+    <string name="servers_switch">Beralih</string>
+    <string name="servers_switch_title">Beralih ke %1$s?</string>
+    <string name="servers_switch_text">Dasbor, widget, dan notifikasi Anda akan menampilkan server ini. Login-nya ikut serta; jika sudah berakhir, Anda akan diminta masuk lagi.</string>
+    <string name="servers_remove">Hapus</string>
+    <string name="servers_remove_named">Hapus %1$s</string>
+    <string name="servers_remove_title">Hapus %1$s?</string>
+    <string name="servers_remove_text">Login tersimpannya dihapus dari ponsel ini. Anda bisa menambahkannya lagi kapan saja.</string>
+</resources>

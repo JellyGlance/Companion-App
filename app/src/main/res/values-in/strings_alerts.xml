@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indonesian -->
+<resources>
+    <string name="channel_alerts_name">Peringatan server</string>
+    <string name="channel_alerts_description">Pemeriksaan kesehatan gagal, unduhan macet, dan masalah terbuka</string>
+    <string name="channel_streams_name">Streaming baru</string>
+    <string name="channel_streams_description">Seseorang mulai memutar di Jellyfin</string>
+    <string name="channel_requests_name">Permintaan baru</string>
+    <string name="channel_requests_description">Seseorang meminta film atau serial (Setujui / Tolak dari notifikasi)</string>
+    <string name="channel_updates_name">Pembaruan aplikasi</string>
+    <string name="channel_updates_description">Versi baru JellyGlance Companion sudah tersedia</string>
+    <string name="channel_transcodes_name">Transcode</string>
+    <string name="channel_transcodes_description">Sebuah streaming mulai mengonversi video, yang membebani server</string>
+    <string name="channel_episodes_name">Episode baru</string>
+    <string name="channel_episodes_description">Episode baru dari acara yang kamu ikuti siap ditonton</string>
+    <string name="channel_digest_name">Ringkasan harian</string>
+    <string name="channel_digest_description">Ringkasan malam tentang pemutaran dan judul baru hari ini</string>
+    <string name="channel_instant_name">Peringatan instan</string>
+    <string name="channel_instant_description">Ditampilkan saat JellyGlance menjaga koneksi aktif untuk peringatan instan</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="other">+%d lainnya</item>
+    </plurals>
+    <string name="notif_error_fallback">kesalahan</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="other">%d streaming sedang diputar</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s berhenti menonton</string>
+    <string name="notif_stream_paused">Dijeda</string>
+    <string name="notif_stream_on_device">di %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s di %2$s</string>
+    <string name="notif_stream_follow_live">Ikuti langsung</string>
+    <string name="notif_stream_message">Pesan</string>
+    <string name="notif_stream_message_to">Pesan untuk %1$s</string>
+    <string name="notif_stream_stop">Hentikan</string>
+    <string name="notif_stream_stop_failed">Tidak dapat menghentikan %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Tidak dapat mengirim pesan ke %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Menghentikan %1$s untuk %2$s</string>
+    <string name="notif_stream_message_sent">Pesan terkirim ke %1$s</string>
+
+    <string name="notif_follow_live">Mengikuti langsung</string>
+    <string name="notif_follow_stop">Berhenti mengikuti</string>
+
+    <string name="notif_request_series">Serial</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="other">%d permintaan baru</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="other">Setujui semua %d</item>
+    </plurals>
+    <string name="notif_request_by">Diminta oleh %1$s</string>
+    <string name="notif_request_someone">seseorang</string>
+    <string name="notif_request_approve">Setujui</string>
+    <string name="notif_request_decline">Tolak</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="other">%d permintaan disetujui</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d disetujui, %2$d gagal</string>
+    <string name="notif_request_approve_failed">Tidak dapat menyetujui: %1$s</string>
+    <string name="notif_request_approved">%1$s disetujui</string>
+    <string name="notif_request_declined">%1$s ditolak</string>
+    <string name="notif_request_approve_title_failed">Tidak dapat menyetujui %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Tidak dapat menolak %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="other">%d permintaan siap ditonton</item>
+    </plurals>
+    <string name="notif_ready_status">Siap ditonton</string>
+
+    <string name="notif_transcode_original">Asli</string>
+    <string name="notif_transcode_lower">kualitas lebih rendah</string>
+    <string name="notif_transcode_why">Alasan: %1$s</string>
+    <string name="notif_transcode_hardware">Perangkat keras: %1$s</string>
+    <string name="notif_transcode_software">Transcode perangkat lunak (CPU)</string>
+    <string name="notif_transcode_4k">Transcode 4K</string>
+    <string name="notif_transcode_headline">Sedang transcode</string>
+    <string name="notif_transcode_title_4k">Transcode 4K: %1$s</string>
+    <string name="notif_transcode_title">Sedang transcode: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$dj %2$dm</string>
+    <string name="notif_digest_minutes">%1$dm</string>
+    <string name="notif_digest_watched_by">Ditonton oleh %1$s</string>
+    <string name="notif_digest_watched">%1$s ditonton</string>
+    <string name="notif_digest_most_watched">Paling banyak ditonton: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="other">Paling banyak ditonton: %1$s (%2$d pemutaran)</item>
+    </plurals>
+    <string name="notif_digest_new">Baru: %1$s</string>
+    <string name="notif_digest_this_week">Minggu ini: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Minggu ini: %1$s · penonton teratas %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="other">%d pemutaran</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="other">%d judul baru</item>
+    </plurals>
+    <string name="notif_digest_title">Hari ini: %1$s</string>
+    <string name="notif_digest_quiet">Hari yang tenang</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="other">%d pemutaran hari ini</item>
+    </plurals>
+    <string name="notif_digest_caption">Harimu di JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Total %1$s ditonton</string>
+    <string name="notif_week_top">Teratas: %1$s</string>
+    <string name="notif_week_added">Ditambahkan: %1$s</string>
+    <string name="notif_week_busiest">Hari tersibuk: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="other">%d pemutaran</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="other">%d baru</item>
+    </plurals>
+    <string name="notif_week_title">Minggumu: %1$s</string>
+    <string name="notif_week_quiet">Minggu yang tenang</string>
+    <plurals name="notif_week_headline">
+        <item quantity="other">%d pemutaran minggu ini</item>
+    </plurals>
+    <string name="notif_week_caption">Minggumu di JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="other">%d episode baru</item>
+    </plurals>
+    <string name="notif_episode_new">Episode baru · %1$s</string>
+
+    <string name="notif_session_sign_in">Masuk</string>
+    <string name="notif_session_soon_title">Sesi masukmu segera berakhir</string>
+    <string name="notif_session_soon_text">Masuk lagi agar peringatan, widget, dan tombol Setujui tetap berfungsi.</string>
+    <string name="notif_session_soon_headline">Sesi masuk segera berakhir</string>
+    <string name="notif_session_ends_at">berakhir pukul %1$s</string>
+    <string name="notif_session_soon_row_stop">Peringatan, widget, dan tombol Setujui berhenti saat sesi berakhir</string>
+    <string name="notif_session_soon_row_renew">Masuk lagi sekarang agar semuanya tetap berjalan</string>
+    <string name="notif_session_out_title">Kamu telah keluar</string>
+    <string name="notif_session_out_text">Peringatan, widget, dan tombol Setujui dijeda sampai kamu masuk lagi.</string>
+    <string name="notif_session_out_headline">Telah keluar</string>
+    <string name="notif_session_ended">sesimu telah berakhir</string>
+    <string name="notif_session_out_row_paused">Peringatan, widget, dan tombol Setujui dijeda</string>
+    <string name="notif_session_out_row_tap">Ketuk Masuk untuk melanjutkan dari terakhir kali</string>
+
+    <string name="notif_update_action">Perbarui</string>
+    <string name="notif_update_skip">Lewati versi ini</string>
+    <string name="notif_update_title">Pembaruan tersedia</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · versimu %2$s</string>
+    <string name="notif_update_caption">Pembaruan JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: pemeriksaan kesehatan gagal</string>
+    <string name="notif_problems_offline">JellyGlance tidak dapat dijangkau</string>
+    <string name="notif_problems_open">Buka dasbor</string>
+    <plurals name="notif_problems_count">
+        <item quantity="other">%d hal perlu perhatian</item>
+    </plurals>
+    <string name="notif_problems_tap">Ketuk untuk membuka dasbor</string>
+    <string name="notif_problems_headline">Perlu perhatian</string>
+    <string name="notif_problems_caption">Di server JellyGlance-mu</string>
+
+    <string name="notif_instant_title">Peringatan instan aktif</string>
+    <string name="notif_instant_text">Memantau streaming dan permintaan baru</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="other">Setujui semua %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="other">Setujui semua %d permintaan tertunda</item>
+    </plurals>
+
+    <string name="widget_refresh">Segarkan</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">Sehat</string>
+    <string name="widget_problem">Masalah</string>
+    <string name="widget_streams">Streaming</string>
+    <string name="widget_downloads">Unduhan</string>
+    <string name="widget_requests">Permintaan</string>
+    <string name="widget_series">Serial</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Tidak dapat menyegarkan: %1$s</string>
+    <string name="widget_nothing_playing">Tidak ada yang diputar</string>
+
+    <string name="widget_now_playing">Sedang diputar</string>
+    <plurals name="widget_live_count">
+        <item quantity="other">%d langsung</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Tidak ada yang sedang diputar</string>
+    <string name="widget_nothing_is_playing_sub">Streaming muncul di sini saat dimulai</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="other">%d tertunda</item>
+    </plurals>
+    <string name="widget_admins_only">Khusus admin</string>
+    <string name="widget_admins_only_sub">Masuk sebagai admin JellyGlance untuk menyetujui di sini</string>
+    <string name="widget_caught_up">Semua beres</string>
+    <string name="widget_caught_up_sub">Tidak ada permintaan yang menunggu</string>
+    <string name="widget_someone">Seseorang</string>
+    <string name="widget_approve">Setujui</string>
+    <string name="widget_decline">Tolak</string>
+    <string name="widget_the_request">permintaan tersebut</string>
+
+    <string name="widget_load_title">Beban server</string>
+    <string name="widget_load_idle">Diam</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="other">%d transcode</item>
+    </plurals>
+    <string name="widget_load_all_direct">Semua langsung</string>
+    <string name="widget_load_mbps_out">Mbps keluar</string>
+    <string name="widget_load_chart">Bandwidth selama enam jam terakhir</string>
+    <string name="widget_load_transcode">Transcode</string>
+    <string name="widget_load_transcode_hw">Transcode · %1$d HW</string>
+    <string name="widget_load_direct">Langsung</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Baru ditambahkan</string>
+    <plurals name="widget_recent_today">
+        <item quantity="other">%d hari ini</item>
+    </plurals>
+    <string name="widget_recent_empty">Belum ada yang baru</string>
+    <string name="widget_recent_empty_sub">Judul baru muncul di sini</string>
+
+    <string name="widget_upcoming_title">Mendatang</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="other">%d minggu ini</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Tidak ada jadwal</string>
+    <string name="widget_upcoming_empty_sub">Rilis dari Sonarr dan Radarr muncul di sini</string>
+    <string name="widget_upcoming_downloaded">Terunduh</string>
+    <string name="widget_today">Hari ini</string>
+    <string name="widget_today_at">Hari ini %1$s</string>
+    <string name="widget_tomorrow">Besok</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="other">%d macet</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="other">%d aktif</item>
+    </plurals>
+    <string name="widget_downloads_empty">Tidak ada unduhan</string>
+    <string name="widget_downloads_empty_sub">Unduhan aktif muncul di sini</string>
+    <string name="widget_downloads_stalled_label">Macet</string>
+
+    <string name="widget_preview_live">2 langsung</string>
+    <string name="widget_preview_transcoding">1 transcode</string>
+    <string name="widget_preview_today">3 hari ini</string>
+    <string name="widget_preview_this_week">4 minggu ini</string>
+    <string name="widget_preview_pending">2 tertunda</string>
+    <string name="widget_preview_active">2 aktif</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serial · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serial · 2022</string>
+    <string name="widget_preview_today_time">Hari ini 21.00</string>
+    <string name="widget_preview_friday">Jum</string>
+    <string name="widget_preview_movie_release">Rilis film</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vietnamese -->
+<resources>
+    <string name="setupshare_row">Thiết lập điện thoại khác</string>
+    <string name="setupshare_row_desc">Hiện mã QR chứa máy chủ này và tùy chọn của bạn</string>
+    <string name="setupshare_title">Thiết lập điện thoại khác</string>
+    <string name="setupshare_scan">Quét mã này bằng camera của điện thoại kia. JellyGlance sẽ mở với máy chủ này và tùy chọn của bạn; bạn vẫn cần đăng nhập trên máy đó.</string>
+    <string name="setupshare_no_secrets">Khóa API và thông tin đăng nhập không bao giờ nằm trong mã.</string>
+    <string name="setupshare_qr_desc">Mã QR để thiết lập điện thoại khác</string>
+    <string name="setupshare_prefilled">Máy chủ và tùy chọn từ điện thoại kia của bạn. Chúng sẽ được áp dụng khi bạn tiếp tục.</string>
+    <string name="setupshare_apply_title">Dùng cài đặt từ điện thoại khác?</string>
+    <string name="setupshare_apply_text">Thao tác này chỉ thay đổi tùy chọn. Máy chủ và phiên đăng nhập vẫn giữ nguyên.</string>
+    <string name="setupshare_nothing">Tùy chọn của bạn đã giống với điện thoại kia.</string>
+    <string name="setupshare_apply">Dùng</string>
+    <string name="backup_header">Sao lưu cài đặt</string>
+    <string name="backup_save">Sao lưu cài đặt</string>
+    <string name="backup_save_desc">Lưu tùy chọn và địa chỉ máy chủ vào tệp. Không gồm khóa hay thông tin đăng nhập.</string>
+    <string name="backup_restore">Khôi phục cài đặt</string>
+    <string name="backup_restore_desc">Tải tùy chọn từ tệp sao lưu</string>
+    <string name="backup_saved">Đã lưu cài đặt</string>
+    <string name="backup_save_failed">Không lưu được bản sao lưu</string>
+    <string name="backup_bad_file">Đây không phải bản sao lưu cài đặt JellyGlance, hoặc thuộc phiên bản mới hơn.</string>
+    <string name="backup_restore_title">Khôi phục cài đặt?</string>
+    <string name="backup_will_change">Sẽ thay đổi:</string>
+    <string name="backup_restored">Đã khôi phục cài đặt</string>
+    <string name="backup_restore_action">Khôi phục</string>
+    <string name="backup_switch_title">Đổi cả máy chủ?</string>
+    <string name="backup_switch_text">Bản sao lưu dành cho %1$s, nhưng điện thoại này dùng %2$s. Đổi máy chủ nghĩa là phải đăng nhập lại.</string>
+    <string name="backup_switch_yes">Đổi máy chủ</string>
+    <string name="backup_switch_no">Giữ máy chủ này</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Giao diện và màu sắc</string>
+    <string name="backup_item_widgets">Kiểu tiện ích</string>
+    <string name="backup_item_dashboard">Thẻ bảng điều khiển</string>
+    <string name="backup_item_home">Bố cục trang chủ</string>
+    <string name="backup_item_alerts">Thông báo</string>
+    <string name="backup_item_quiet">Giờ yên lặng</string>
+    <string name="backup_item_digest">Tóm tắt và tổng kết tuần</string>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latvian -->
+<resources>
+    <string name="streamctl_pause">Pauze</string>
+    <string name="streamctl_resume">Turpināt</string>
+    <string name="streamctl_back_30">Atpakaļ 30 sekundes</string>
+    <string name="streamctl_forward_30">Uz priekšu 30 sekundes</string>
+    <string name="streamctl_seek">Atskaņošanas pozīcija</string>
+    <string name="streamctl_command_failed">Atskaņotājs nepieņēma šo komandu</string>
+    <string name="streamctl_more">Citas opcijas</string>
+    <string name="streamctl_message_all">Ziņa visiem</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="zero">%1$d straumes</item>
+        <item quantity="one">%1$d straume</item>
+        <item quantity="other">%1$d straumes</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} un {time} tiek aizpildīti katrai straumei.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="zero">%1$d atskaņotāji nevar rādīt ziņas un tiks izlaisti.</item>
+        <item quantity="one">%1$d atskaņotājs nevar rādīt ziņas un tiks izlaists.</item>
+        <item quantity="other">%1$d atskaņotāji nevar rādīt ziņas un tiks izlaisti.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="zero">Nosūtīts uz %1$d straumēm</item>
+        <item quantity="one">Nosūtīts uz %1$d straumi</item>
+        <item quantity="other">Nosūtīts uz %1$d straumēm</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="zero">Nosūtīts: %1$d · %2$d straumes to nesaņēma</item>
+        <item quantity="one">Nosūtīts: %1$d · %2$d straume to nesaņēma</item>
+        <item quantity="other">Nosūtīts: %1$d · %2$d straumes to nesaņēma</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Neizdevās nosūtīt ziņu: %1$s</string>
+    <string name="streamctl_stop_all">Apturēt visas straumes</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="zero">Tiks apturētas visas %1$d straumes visiem skatītājiem.</item>
+        <item quantity="one">Tiks apturēta %1$d straume tās skatītājam.</item>
+        <item quantity="other">Tiks apturētas visas %1$d straumes visiem skatītājiem.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="zero">Apturēt %1$d straumes</item>
+        <item quantity="one">Apturēt %1$d straumi</item>
+        <item quantity="other">Apturēt %1$d straumes</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Apstipriniet, ka tas esat jūs</string>
+    <string name="streamctl_unlock_subtitle">Atbloķējiet, lai apturētu visas straumes</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="zero">Apturētas %1$d straumes</item>
+        <item quantity="one">Apturēta %1$d straume</item>
+        <item quantity="other">Apturētas %1$d straumes</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="zero">Apturētas: %1$d · %2$d straumes neizdevās apturēt</item>
+        <item quantity="one">Apturētas: %1$d · %2$d straumi neizdevās apturēt</item>
+        <item quantity="other">Apturētas: %1$d · %2$d straumes neizdevās apturēt</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Neizdevās apturēt straumes: %1$s</string>
+</resources>

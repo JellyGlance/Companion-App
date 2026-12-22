@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Tänä iltana</string>
+    <string name="widget_tonight_description">Mitä tänään tulee ja mitä on lisätty keskiyön jälkeen</string>
+    <string name="widget_tonight_title">Tänä iltana</string>
+    <string name="widget_tonight_airing">Ilmestyy tänään</string>
+    <string name="widget_tonight_added">Lisätty tänään</string>
+    <string name="widget_tonight_waiting">Ei vielä ladattu</string>
+    <string name="widget_tonight_empty">Ei mitään uutta tänä iltana</string>
+    <string name="widget_tonight_empty_sub">Tänään ei tule mitään eikä mitään ole vielä lisätty</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d valmis</item>
+        <item quantity="other">%d valmiina</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 valmiina</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Ei yhteyttä palvelimeen %1$s lähtien</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalenteri</string>
+    <string name="stats_tab_compare">Tämä viikko</string>
+    <string name="stats_tab_gaps">Puuttuvat jaksot</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Edellinen kuukausi</string>
+    <string name="calendar_next_month">Seuraava kuukausi</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d päivä toistoja</item>
+        <item quantity="other">%d päivää toistoja</item>
+    </plurals>
+    <string name="calendar_no_plays">Tänä päivänä ei toistettu mitään.</string>
+    <string name="calendar_too_far">Päivä on liian kaukana, jotta jokainen toisto voitaisiin listata. Yllä olevat summat ovat silti mukana.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Viimeiset seitsemän päivää tänään mukaan lukien verrattuna sitä edeltäviin seitsemään.</string>
+    <string name="compare_last_week">Viime viikko: %1$s</string>
+    <string name="compare_new">Uusi</string>
+    <string name="compare_this_week">Tämä viikko</string>
+    <string name="compare_top_viewers">Eniten katsoneet</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Tarkistetaan jokaista tuotantokautta…</string>
+    <string name="gaps_none">Ei puuttuvia jaksoja. Jokainen kausi on täydellinen.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d sarjasta puuttuu %2$d jaksoa</item>
+        <item quantity="other">%1$d sarjasta puuttuu %2$d jaksoa</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Verrattu kohteeseen %1$s. Haku pyytää sitä etsimään puuttuvat jaksot.</string>
+    <string name="gaps_sonarr_off">Sonarr ei ole yhdistetty, joten aukot päätellään jaksojen numeroinnista.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d jakso puuttuu</item>
+        <item quantity="other">%d jaksoa puuttuu</item>
+    </plurals>
+    <string name="gaps_season">Kausi %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">Etsi puuttuvat</string>
+    <string name="gaps_searching">Kysytään Sonarrilta…</string>
+    <string name="gaps_search_started">Sonarr hakee</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Muokkaa pikatoimintoja</string>
+    <string name="quick_edit_title">Pikatoiminnot</string>
+    <string name="quick_empty">Ei valittuja toimintoja. Lisää niitä kynästä.</string>
+    <string name="quick_scan_libraries">Skannaa kirjastot</string>
+    <string name="quick_scan_started">Kirjaston skannaus aloitettu</string>
+    <string name="quick_open_streams">Avaa toistot</string>
+    <string name="quick_pinned_jobs">Kiinnitetyt Jellyfin-tehtävät</string>
+    <string name="quick_pin_hint">Kiinnitä mikä tahansa tehtävä kohdasta Ylläpitäjä &gt; Jellyfinin ajastetut tehtävät, niin se näkyy täällä.</string>
+    <string name="quick_save">Tallenna</string>
+    <string name="quick_pin_job">Kiinnitä %1$s pikatoimintoihin</string>
+    <string name="quick_unpin_job">Irrota %1$s pikatoiminnoista</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Tallennetut haut</string>
+    <string name="search_recent">Viimeisimmät</string>
+    <string name="search_clear_recent">Tyhjennä</string>
+    <string name="search_forget">Poista %1$s viimeisimmistä hauista</string>
+    <string name="search_unsave">Poista %1$s tallennetuista hauista</string>
+    <string name="search_save_this">Tallenna tämä haku</string>
+    <string name="search_unsave_this">Poista tallennetuista hauista</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Vain luku -tila</string>
+    <string name="readonly_title">Vain luku -tila</string>
+    <string name="readonly_desc">Katso, älä koske: piilottaa hyväksyntä-, pysäytys-, viesti- ja ylläpitotoiminnot ja estää ne, jos niitä yritetään. Poistaminen käytöstä vaatii näytön lukituksen, jos puhelimessa on sellainen.</string>
+    <string name="readonly_on">Vain luku</string>
+    <string name="readonly_unlock_title">Poista vain luku -tila käytöstä</string>
+    <string name="readonly_unlock_sub">Vahvista henkilöllisyytesi</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Jaa diagnostiikka</string>
+    <string name="diagnostics_building">Testataan yhteyttä…</string>
+</resources>

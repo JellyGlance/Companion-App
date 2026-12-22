@@ -53,6 +53,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.ApiException
 import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.Models
@@ -83,16 +86,27 @@ fun StatisticsScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
             .onFailure { error = (it as? ApiException)?.let { e -> e.detail.ifBlank { e.kind.message } } ?: it.message }
     }
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    // The gaps report needs the settings permission, so only admins get that tab.
+    val tabs = STAT_TABS.filter { it != "Gaps" || (settings.signedIn && settings.access.adminTools) }
+    if (tab >= tabs.size) tab = 0
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     Scaffold(topBar = {
         Column {
-            TopAppBar(title = { Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.statistics)) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } })
+            TopAppBar(title = { Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.statistics)) }, navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.common_back)) } })
             androidx.compose.material3.PrimaryScrollableTabRow(selectedTabIndex = tab, edgePadding = 12.dp) {
-                STAT_TABS.forEachIndexed { i, t -> androidx.compose.material3.Tab(selected = tab == i, onClick = { tab = i }, text = { Text(t) }) }
+                tabs.forEachIndexed { i, t -> androidx.compose.material3.Tab(selected = tab == i, onClick = { tab = i }, text = { Text(statTabLabel(t)) }) }
             }
         }
     }) { pad ->
         if (tab != 0) {
-            Box(Modifier.fillMaxSize().padding(top = pad.calculateTopPadding())) { StatisticsTab(vm, STAT_TABS[tab], openItem) }
+            Box(Modifier.fillMaxSize().padding(top = pad.calculateTopPadding())) {
+                when (val key = tabs[tab]) {
+                    "Calendar" -> ActivityCalendarTab(vm)
+                    "Compare" -> WeekCompareTab(vm)
+                    "Gaps" -> LibraryGapsTab(vm)
+                    else -> StatisticsTab(vm, key, openItem)
+                }
+            }
             return@Scaffold
         }
         LazyColumn(
@@ -104,11 +118,11 @@ fun StatisticsScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
                 Row(col, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     SingleChoiceSegmentedButtonRow(Modifier.weight(1f)) {
                         listOf(7, 30, 90).forEachIndexed { i, d ->
-                            SegmentedButton(selected = days == d, onClick = { days = d }, shape = SegmentedButtonDefaults.itemShape(i, 3)) { Text("${d}d") }
+                            SegmentedButton(selected = days == d, onClick = { days = d }, shape = SegmentedButtonDefaults.itemShape(i, 3)) { Text(stringResource(R.string.stats_days_short, d)) }
                         }
                     }
                     SingleChoiceSegmentedButtonRow(Modifier.weight(1f)) {
-                        listOf("Plays", "Time").forEachIndexed { i, l ->
+                        listOf(stringResource(R.string.home_plays), stringResource(R.string.stats_time)).forEachIndexed { i, l ->
                             SegmentedButton(selected = byTime == (i == 1), onClick = { byTime = i == 1 }, shape = SegmentedButtonDefaults.itemShape(i, 2)) { Text(l) }
                         }
                     }
@@ -123,28 +137,28 @@ fun StatisticsScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBac
                     val total = (direct + trans).coerceAtLeast(1)
                     Column(col, verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Kpi("Total plays", Fields.fmtNum(s.totalPlays.toDouble()), Modifier.weight(1f))
-                            Kpi("Direct play", "${direct * 100 / total}%", Modifier.weight(1f))
-                            Kpi("Transcode", "${trans * 100 / total}%", Modifier.weight(1f))
+                            Kpi(stringResource(R.string.stats_total_plays), Fields.fmtNum(s.totalPlays.toDouble()), Modifier.weight(1f))
+                            Kpi(stringResource(R.string.stats_direct_play), "${direct * 100 / total}%", Modifier.weight(1f))
+                            Kpi(stringResource(R.string.stats_transcode), "${trans * 100 / total}%", Modifier.weight(1f))
                         }
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Kpi("Top library", s.libraries.firstOrNull()?.name ?: "–", Modifier.weight(1f), s.libraries.firstOrNull()?.let { "${it.value} plays" })
-                            Kpi("Most active", s.users.firstOrNull()?.name ?: "–", Modifier.weight(1f), s.users.firstOrNull()?.let { "${it.value} plays" })
-                            Kpi("Top client", s.clients.firstOrNull()?.name ?: "–", Modifier.weight(1f), s.clients.firstOrNull()?.let { "${it.value} plays" })
+                            Kpi(stringResource(R.string.stats_top_library), s.libraries.firstOrNull()?.name ?: "–", Modifier.weight(1f), s.libraries.firstOrNull()?.let { pluralStringResource(R.plurals.stats_plays_count, it.value, it.value) })
+                            Kpi(stringResource(R.string.stats_most_active), s.users.firstOrNull()?.name ?: "–", Modifier.weight(1f), s.users.firstOrNull()?.let { pluralStringResource(R.plurals.stats_plays_count, it.value, it.value) })
+                            Kpi(stringResource(R.string.stats_top_client), s.clients.firstOrNull()?.name ?: "–", Modifier.weight(1f), s.clients.firstOrNull()?.let { pluralStringResource(R.plurals.stats_plays_count, it.value, it.value) })
                         }
                     }
                 }
-                item { ChartCard("Daily ${if (byTime) "watch time" else "plays"}", s.daily, byTime, col) { "" } }
-                item { ChartCard("By weekday", s.weekdays, byTime, col) { it.take(3) } }
-                item { ChartCard("By hour", s.hours, byTime, col) { h -> h.toIntOrNull()?.let { if (it % 6 == 0) "${it}h" else "" } ?: h } }
-                item { PosterRank("Most viewed movies", s.viewedMovies, "plays", settings.baseUrl, col, openItem) }
-                item { PosterRank("Most viewed series", s.viewedSeries, "plays", settings.baseUrl, col, openItem) }
-                item { PosterRank("Most popular movies", s.popularMovies, "viewers", settings.baseUrl, col, openItem) }
-                item { PosterRank("Most popular series", s.popularSeries, "viewers", settings.baseUrl, col, openItem) }
-                item { BarList("Libraries", s.libraries, col) }
-                item { BarList("Users", s.users, col) }
-                item { BarList("Clients", s.clients, col) }
-                if (s.byType.isNotEmpty()) item { BarList("By media type", s.byType.entries.sortedByDescending { it.value }.map { Ranked(it.key, it.key, it.value) }, col) }
+                item { ChartCard(stringResource(if (byTime) R.string.stats_daily_watch_time else R.string.stats_daily_plays), s.daily, byTime, col) { "" } }
+                item { ChartCard(stringResource(R.string.stats_by_weekday), s.weekdays, byTime, col) { it.take(3) } }
+                item { ChartCard(stringResource(R.string.stats_by_hour), s.hours, byTime, col) { h -> h.toIntOrNull()?.let { if (it % 6 == 0) ctx.getString(R.string.stats_hour_short, it) else "" } ?: h } }
+                item { PosterRank(stringResource(R.string.stats_most_viewed_movies), s.viewedMovies, R.plurals.stats_plays_count, settings.baseUrl, col, openItem) }
+                item { PosterRank(stringResource(R.string.stats_most_viewed_series), s.viewedSeries, R.plurals.stats_plays_count, settings.baseUrl, col, openItem) }
+                item { PosterRank(stringResource(R.string.stats_most_popular_movies), s.popularMovies, R.plurals.stats_viewers_count, settings.baseUrl, col, openItem) }
+                item { PosterRank(stringResource(R.string.stats_most_popular_series), s.popularSeries, R.plurals.stats_viewers_count, settings.baseUrl, col, openItem) }
+                item { BarList(stringResource(R.string.libraries), s.libraries, col) }
+                item { BarList(stringResource(R.string.users), s.users, col) }
+                item { BarList(stringResource(R.string.stats_clients), s.clients, col) }
+                if (s.byType.isNotEmpty()) item { BarList(stringResource(R.string.stats_by_media_type), s.byType.entries.sortedByDescending { it.value }.map { Ranked(it.key, it.key, it.value) }, col) }
             }
         }
     }
@@ -182,7 +196,7 @@ private fun ChartCard(title: String, data: List<Series>, byTime: Boolean, modifi
     val total = values.sum()
     StatCard(title, modifier) {
         Text(
-            if (byTime) "${Fields.fmtDuration(total * 60.0)} in total" else "${Fields.fmtNum(total.toDouble())} plays in total",
+            if (byTime) stringResource(R.string.stats_time_in_total, Fields.fmtDuration(total * 60.0)) else pluralStringResource(R.plurals.stats_plays_in_total, total, Fields.fmtNum(total.toDouble())),
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(8.dp))
@@ -207,7 +221,7 @@ private fun ChartCard(title: String, data: List<Series>, byTime: Boolean, modifi
         }
         data.zip(values).maxByOrNull { it.second }?.takeIf { it.second > 0 }?.let { (d, v) ->
             Text(
-                "Peak: ${d.label} · ${if (byTime) Fields.fmtDuration(v * 60.0) else "$v plays"}",
+                stringResource(R.string.stats_peak, d.label, if (byTime) Fields.fmtDuration(v * 60.0) else pluralStringResource(R.plurals.stats_plays_count, v, v)),
                 style = MaterialTheme.typography.labelMedium, color = Warn, modifier = Modifier.padding(top = 6.dp),
             )
         }
@@ -215,7 +229,7 @@ private fun ChartCard(title: String, data: List<Series>, byTime: Boolean, modifi
 }
 
 @Composable
-private fun PosterRank(title: String, list: List<Ranked>, unit: String, baseUrl: String, modifier: Modifier, openItem: (String, String) -> Unit) {
+private fun PosterRank(title: String, list: List<Ranked>, @androidx.annotation.PluralsRes unit: Int, baseUrl: String, modifier: Modifier, openItem: (String, String) -> Unit) {
     if (list.isEmpty()) return
     StatCard(title, modifier) {
         LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -229,7 +243,7 @@ private fun PosterRank(title: String, list: List<Ranked>, unit: String, baseUrl:
                         )
                     }
                     Text(r.name, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
-                    Text("${r.value} ${if (r.value == 1) unit.removeSuffix("s") else unit}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(pluralStringResource(unit, r.value, r.value), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }

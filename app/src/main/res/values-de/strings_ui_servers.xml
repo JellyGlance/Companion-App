@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German -->
+<resources>
+    <string name="servers_row">Server</string>
+    <string name="servers_row_summary_one">Nur dieser Server. Füge einen weiteren hinzu, um zu wechseln</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d gespeicherter Server</item>
+        <item quantity="other">%d gespeicherte Server</item>
+    </plurals>
+    <string name="servers_title">Server</string>
+    <string name="servers_current">Aktuell verwendet</string>
+    <string name="servers_signed_in_as">Angemeldet als %1$s</string>
+    <string name="servers_api_key">Mit API-Schlüssel verbunden</string>
+    <string name="servers_add">Weiteren Server hinzufügen</string>
+    <string name="servers_close">Schließen</string>
+    <string name="servers_cancel">Abbrechen</string>
+    <string name="servers_switch">Wechseln</string>
+    <string name="servers_switch_title">Zu %1$s wechseln?</string>
+    <string name="servers_switch_text">Dashboard, Widgets und Warnungen zeigen dann diesen Server. Seine eigene Anmeldung wird mitgenommen; ist sie abgelaufen, wirst du erneut zur Anmeldung aufgefordert.</string>
+    <string name="servers_remove">Entfernen</string>
+    <string name="servers_remove_named">%1$s entfernen</string>
+    <string name="servers_remove_title">%1$s entfernen?</string>
+    <string name="servers_remove_text">Die gespeicherte Anmeldung wird von diesem Handy gelöscht. Du kannst den Server jederzeit wieder hinzufügen.</string>
+</resources>

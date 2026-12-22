@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Tallennustila</string>
+    <string name="widget_storage_description">Vapaa levytila ja arvio siitä, milloin se täyttyy</string>
+    <string name="widget_storage_title">Tallennustila</string>
+    <string name="widget_storage_free_pct">%1$d %% vapaana</string>
+    <string name="widget_storage_free_of">vapaana / %1$s</string>
+    <string name="widget_storage_empty">Ei vielä levytietoja</string>
+    <string name="widget_storage_empty_sub">Ne näkyvät seuraavan tarkistuksen jälkeen kirjautuneille tileille</string>
+    <string name="widget_preview_storage_pct" formatted="false">58 % vapaana</string>
+    <string name="widget_preview_storage_of">vapaana / 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Levytila vähissä</string>
+    <string name="settings_low_space_desc">Kun vapaata tilaa on alle %1$d %% tai levy täyttyy kuukauden sisällä</string>
+    <string name="storage_alert_title">Vain %1$s vapaana (%2$d %%)</string>
+    <string name="storage_alert_text">Kokonaistilasta %1$s. On aika vapauttaa tilaa.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Täynnä noin %d päivässä nykyisellä tahdilla</item>
+        <item quantity="other">Täynnä noin %d päivässä nykyisellä tahdilla</item>
+    </plurals>
+    <string name="storage_alert_headline">Levytila on vähissä</string>
+    <string name="storage_alert_caption">Tallennustila</string>
+    <string name="storage_free_of">%1$s vapaana / %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Avaa käyttäjän %1$s profiili</string>
+    <string name="profile_watching_now">Katsoo nyt</string>
+    <string name="profile_this_week">Tällä viikolla</string>
+    <string name="profile_devices">Laitteet</string>
+    <string name="profile_most_watched">Katsotuimmat</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Viimeisimmästä toistosta</item>
+        <item quantity="other">Viimeisimmistä %d toistosta</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Vie kaikki kalenteriin</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Toimenpide tehty</string>
+    <string name="history_kind_storage">Levytila vähissä</string>
+</resources>

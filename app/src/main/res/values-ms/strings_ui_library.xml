@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malay -->
+<resources>
+    <string name="item_in_your_library">Dalam pustaka anda</string>
+    <string name="item_plays">Main</string>
+    <string name="item_stat_watched">Ditonton</string>
+    <string name="item_on_disk">Pada cakera</string>
+    <string name="item_last_played">Terakhir dimainkan</string>
+    <string name="item_never">Tidak pernah</string>
+    <string name="item_runtime">Tempoh</string>
+    <string name="item_rating">Penilaian</string>
+    <string name="item_genres">Genre</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Audio</string>
+    <plurals name="item_episodes_count">
+        <item quantity="other">%d episod</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="other">%d tiada</item>
+    </plurals>
+    <string name="item_counting_episodes">Mengira episod…</string>
+    <string name="item_season_options">Pilihan musim</string>
+    <string name="item_play_history">Sejarah main</string>
+    <string name="item_no_plays">Belum ada sesiapa memainkan ini.</string>
+    <string name="item_no_plays_episode">Belum ada sesiapa memainkan episod ini.</string>
+    <string name="item_loading">Memuatkan…</string>
+    <string name="item_transcode">Transkod</string>
+    <string name="item_direct">Terus</string>
+    <string name="item_rating_open">Buka</string>
+    <string name="item_rt_audience">Penonton RT</string>
+    <string name="item_opening_in_jellyfin">Membuka %1$s dalam Jellyfin</string>
+    <string name="item_jump_title_failed">Tidak dapat melompat ke tajuk: %1$s</string>
+    <string name="item_jump_episode_failed">Tidak dapat melompat ke episod: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Buka dalam apl Jellyfin</string>
+    <string name="item_open_in_jellyfin">Buka dalam Jellyfin</string>
+    <string name="item_more_actions">Lagi tindakan</string>
+    <string name="item_jellyfin_web">Jellyfin web</string>
+    <string name="item_jellyfin_web_sub">Membuka tajuk ini dalam pelayar</string>
+    <string name="item_open_in_jellyglance">Buka dalam JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">Tajuk ini pada papan pemuka web</string>
+    <string name="item_play_on_another_device">Main pada peranti lain</string>
+    <string name="item_play_on_another_device_sub">Mulakan pada TV, pelayar atau telefon lain</string>
+    <string name="item_refresh_metadata">Segar semula metadata</string>
+    <string name="item_refresh_metadata_sub">Minta Jellyfin mengimbas semula tajuk ini</string>
+    <string name="item_unlink_jellyfin">Nyahpaut Jellyfin</string>
+    <string name="item_unlink_jellyfin_sub">Berhenti melompat terus ke tajuk dalam apl Jellyfin</string>
+    <string name="item_link_jellyfin">Paut Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Membolehkan butang membuka tajuk terus dalam apl Jellyfin</string>
+    <string name="item_code_expired">Kod telah tamat tempoh. Dapatkan kod baharu.</string>
+    <string name="item_link_jellyfin_explain">Apl Jellyfin tidak boleh dihantar pautan, tetapi Jellyfin boleh memberitahunya tajuk mana untuk dipaparkan. Paut sekali dengan Quick Connect.</string>
+    <string name="item_jellyfin_address">Alamat Jellyfin</string>
+    <string name="item_your_jellyfin_sign_in">log masuk Jellyfin anda</string>
+    <string name="item_get_quick_connect_code">Dapatkan kod Quick Connect</string>
+    <string name="item_quick_connect_steps">Dalam apl Jellyfin: menu → Tetapan → Quick Connect, masukkan kod ini dan benarkan.</string>
+    <string name="item_waiting_for_approval">Menunggu kelulusan…</string>
+    <string name="item_jellyfin_address_unknown">Alamat Jellyfin belum diketahui</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Tidak dapat melakukannya</string>
+    <string name="item_marked_watched">Ditanda sudah ditonton</string>
+    <string name="item_marked_unwatched">Ditanda belum ditonton</string>
+    <string name="item_added_to_favourites">Ditambah ke kegemaran</string>
+    <string name="item_metadata_refresh_started">Segar semula metadata dimulakan</string>
+    <string name="item_unwatched">Belum ditonton</string>
+    <string name="item_favourite">Kegemaran</string>
+    <string name="item_cant_reach_jellyfin">Tidak dapat menghubungi Jellyfin</string>
+    <string name="item_play_on">Main pada…</string>
+    <string name="item_link_for_play_on">Paut Jellyfin sekali (Quick Connect) supaya apl boleh memulakan main balik pada peranti anda yang lain.</string>
+    <string name="item_no_devices">Tiada peranti yang sedia. Buka Jellyfin pada TV, pelayar atau telefon lain, kemudian cuba lagi. (Jellyfin Roku tidak boleh dikawal dari jauh.)</string>
+    <string name="item_playing_on">Dimainkan pada %1$s</string>
+    <string name="item_device_refused">%1$s tidak menerimanya: %2$s</string>
+    <string name="item_refresh_devices">Segar semula peranti</string>
+    <string name="item_mark_watched">Tanda sudah ditonton</string>
+    <string name="item_mark_unwatched">Tanda belum ditonton</string>
+    <string name="item_play_season_on_another_device">Main musim pada peranti lain</string>
+    <string name="item_missing_episodes">Episod yang tiada</string>
+    <string name="item_no_gaps_flagged">JellyGlance tidak menemui sebarang jurang dalam siri ini.</string>
+    <string name="item_nothing_missing_season">Tiada yang hilang dalam musim ini.</string>
+    <string name="item_gap_have_of">%1$d daripada %2$d episod · tiada %3$s</string>
+    <string name="item_gap_have">%1$d episod · tiada %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (daripada jurang penomboran; sambungkan Sonarr untuk kiraan yang telah disiarkan)</string>
+    <string name="item_asked_sonarr_search">Sonarr diminta mencari</string>
+    <string name="item_search_in_sonarr">Cari dalam Sonarr</string>
+    <string name="item_open_in_sonarr">Buka dalam Sonarr</string>
+    <string name="item_add_to_sonarr">Tambah ke Sonarr</string>
+    <string name="item_back">Kembali</string>
+    <string name="item_refreshing_metadata">Jellyfin sedang menyegar semula metadata</string>
+    <string name="item_refresh_failed">Segar semula gagal</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Permintaan</string>
+    <string name="item_not_requested">Tidak diminta melalui Seerr</string>
+    <string name="item_download">Muat turun</string>
+    <string name="item_not_in_queue">Tiada dalam baris gilir muat turun</string>
+    <string name="item_release">Keluaran</string>
+    <string name="item_no_upcoming_release">Tiada keluaran akan datang dalam kalendar Arr</string>
+    <string name="item_missing">Tiada</string>
+    <string name="item_also_connected">Turut disambungkan: %1$s</string>
+    <string name="item_status_approved">Diluluskan</string>
+    <string name="item_status_requested">Diminta</string>
+    <string name="item_requested_and_approved">Diminta dan diluluskan: %1$s</string>
+    <string name="item_requested_waiting">%1$s diminta. Menunggu kelulusan.</string>
+    <string name="item_request_failed">Permintaan gagal</string>
+    <string name="item_type_series">Siri</string>
+    <string name="item_type_movie">Filem</string>
+    <string name="item_runtime_minutes">%1$d min</string>
+    <string name="item_request_action">Minta</string>
+    <string name="item_trailer">Treler</string>
+    <plurals name="item_quota_tv">
+        <item quantity="other">Anda telah menggunakan %1$d daripada %2$d permintaan rancangan dalam %3$d hari lalu.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="other">Anda telah menggunakan %1$d daripada %2$d permintaan filem dalam %3$d hari lalu.</item>
+    </plurals>
+    <string name="item_cast">Pelakon</string>
+    <string name="item_request_title">Minta %1$s</string>
+    <string name="item_choose_seasons">Pilih musim untuk diminta.</string>
+    <string name="item_seasons_load_failed">Tidak dapat memuatkan senarai musim daripada Seerr.</string>
+    <string name="item_all_seasons">Semua musim</string>
+    <string name="item_cancel">Batal</string>
+    <plurals name="item_request_seasons">
+        <item quantity="other">Minta %d musim</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="other">%1$s rancangan</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="other">%1$s episod</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="other">%1$s item</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="other">%1$s tajuk</item>
+    </plurals>
+    <string name="library_time_watched">%1$s ditonton</string>
+    <string name="library_last_played">terakhir: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="other">Sembunyikan %d pustaka kosong</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="other">Tunjukkan %d pustaka tanpa kandungan disegerakkan</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance tidak menyimpan sebarang tajuk untuk ini. Ia mungkin telah dialih keluar daripada Jellyfin, atau tidak pernah disegerakkan.</string>
+    <string name="library_last_reported">Jellyfin terakhir melaporkan %1$s</string>
+    <string name="library_sort_title">Tajuk</string>
+    <string name="library_sort_most_played">Paling banyak dimainkan</string>
+    <string name="library_sort_watch_time">Masa tontonan</string>
+    <string name="library_sort_size">Saiz</string>
+    <string name="library_search_in">Cari %1$s</string>
+    <string name="library_clear">Kosongkan</string>
+    <plurals name="library_plays_count">
+        <item quantity="other">%d kali dimainkan</item>
+    </plurals>
+    <string name="library_is_empty">Pustaka ini kosong</string>
+    <string name="library_no_matches">Tiada yang sepadan dengan \"%1$s\"</string>
+    <string name="library_nothing_stored">Tiada apa-apa disimpan untuk pustaka ini</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="other">Jellyfin terakhir melaporkan %1$s item dalam %2$s, tetapi JellyGlance tidak menyimpan apa-apa di bawahnya. Jika pustaka masih wujud dalam Jellyfin, segerak penuh akan mengembalikannya; jika ia telah dialih keluar, tiada apa-apa untuk ditunjukkan.</item>
+    </plurals>
+    <string name="library_starting">Memulakan…</string>
+    <string name="library_sync_started">Segerak penuh dimulakan. Ia boleh mengambil beberapa minit; muat semula apabila selesai.</string>
+    <string name="library_sync_failed">Tidak dapat memulakan segerak: %1$s</string>
+    <string name="library_run_full_sync">Jalankan segerak penuh</string>
+    <string name="library_reload">Muat semula</string>
+
+    <string name="browse_widgets">Widget</string>
+    <string name="browse_all_widgets">Semua widget</string>
+    <string name="browse_pinned">Disematkan</string>
+    <string name="browse_search_widgets">Cari widget</string>
+    <string name="browse_remove_from_dashboard">Alih keluar dari papan pemuka</string>
+    <string name="browse_add_to_dashboard">Tambah ke papan pemuka</string>
+    <string name="browse_custom_route">Laluan tersuai</string>
+    <string name="browse_custom_route_hint">Buka sebarang laluan widget JellyGlance, contohnya /api/widgets/health.</string>
+    <string name="browse_open">Buka</string>
+    <string name="browse_pinned_hint">Widget yang disematkan muncul di bahagian bawah Utama. Susun semula di sini; sematkan lagi daripada Semua widget.</string>
+    <string name="browse_move_up">Alih ke atas</string>
+    <string name="browse_move_down">Alih ke bawah</string>
+
+    <string name="detail_show_fields">Tunjukkan medan</string>
+    <string name="detail_show_raw_json">Tunjukkan JSON mentah</string>
+    <string name="detail_refresh">Segar semula</string>
+    <string name="detail_loading">Memuatkan</string>
+    <string name="detail_updated">Dikemas kini %1$s</string>
+    <string name="detail_manage_streams">Urus strim</string>
+    <string name="detail_raw_json">JSON mentah</string>
+    <string name="detail_fields_header">Medan · ketik pin untuk menunjukkannya pada kad</string>
+    <string name="detail_unpin">Nyahsemat</string>
+    <string name="detail_pin">Semat</string>
+    <string name="detail_pin_count">Semat kiraan</string>
+    <string name="detail_empty">Kosong</string>
+
+    <string name="upcoming_title">Keluaran akan datang</string>
+    <string name="upcoming_tab_coming_up">Akan datang %1$d</string>
+    <string name="upcoming_tab_missing">Tiada %1$d</string>
+    <string name="upcoming_partial_note">Menunjukkan beberapa keluaran yang disertakan oleh widget kalendar. Kunci akses penuh menunjukkan seluruh kalendar.</string>
+    <string name="upcoming_nothing_scheduled">Tiada yang dijadualkan</string>
+    <string name="upcoming_nothing_missing">Tiada yang hilang</string>
+    <string name="upcoming_add_to_calendar">Tambah ke kalendar</string>
+    <string name="upcoming_event_source">Daripada %1$s melalui JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Tiada apl kalendar ditemui</string>
+
+    <string name="issues_title">Perlu perhatian</string>
+    <string name="issues_test_sent">Penghantaran ujian dihantar. Webhook berfungsi semula.</string>
+    <string name="issues_still_failing">Masih gagal. Semak ralat di bawah.</string>
+    <string name="issues_test_failed">Tidak dapat menghantar penghantaran ujian</string>
+    <string name="issues_dismissed_msg">Diketepikan. Ia akan kembali jika berlaku lagi.</string>
+    <string name="issues_undo">Buat asal</string>
+    <string name="issues_all_clear">Semuanya baik</string>
+    <string name="issues_nothing">Tiada yang perlu perhatian.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="other">%d diketepikan.</item>
+    </plurals>
+    <string name="issues_resumed">Disambung semula</string>
+    <string name="issues_paused">Dijeda</string>
+    <string name="issues_failed">Gagal</string>
+    <string name="issues_need_full_key">Butiran ralat dan penghantaran ujian memerlukan kunci API akses penuh.</string>
+    <string name="issues_hide_dismissed">Sembunyikan yang diketepikan</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="other">Tunjukkan %d yang diketepikan</item>
+    </plurals>
+    <string name="issues_restore">Pulihkan</string>
+    <string name="issues_last_seen">terakhir %1$s</string>
+    <string name="issues_recent_failures">Kegagalan terkini</string>
+    <string name="issues_send_test">Hantar ujian</string>
+    <string name="issues_resume">Sambung semula</string>
+    <string name="issues_pause">Jeda</string>
+    <string name="issues_dismiss">Ketepikan</string>
+
+    <string name="library_tdarr_title">Transkod aktif</string>
+    <string name="library_tdarr_online">Dalam talian</string>
+    <string name="library_tdarr_offline">Luar talian</string>
+    <string name="library_tdarr_active">Aktif</string>
+    <string name="library_tdarr_queue">Baris gilir</string>
+    <string name="library_tdarr_processed">Diproses</string>
+    <string name="library_tdarr_saved">Dijimatkan</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="other">%d ralat</item>
+    </plurals>
+    <string name="library_tdarr_node">Nod %1$s</string>
+    <string name="library_tdarr_node_resumed">Nod disambung semula</string>
+    <string name="library_tdarr_node_paused">Nod dijeda</string>
+    <string name="library_tdarr_tab_active">Aktif %1$d</string>
+    <string name="library_tdarr_tab_queued">Dalam gilir %1$d</string>
+    <string name="library_tdarr_tab_history">Sejarah</string>
+    <string name="library_tdarr_nothing">Tiada transkod buat masa ini</string>
+    <string name="library_tdarr_job_saved">Menjimatkan %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Langkau</string>
+    <string name="library_tdarr_skip_title">Langkau tugas ini?</string>
+    <string name="library_tdarr_will_cancel">Tdarr akan membatalkan \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr akan melangkau \"%1$s\".</string>
+    <string name="library_tdarr_skipped">Dilangkau</string>
+    <string name="library_nothing_watched">Belum ada yang ditonton</string>
+</resources>

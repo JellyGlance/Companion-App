@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Persian -->
+<resources>
+    <string name="servers_row">سرورها</string>
+    <string name="servers_row_summary_one">فقط این سرور. برای جابه‌جایی بین سرورها یکی دیگر اضافه کنید</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d سرور ذخیره‌شده</item>
+        <item quantity="other">%d سرور ذخیره‌شده</item>
+    </plurals>
+    <string name="servers_title">سرورها</string>
+    <string name="servers_current">در حال استفاده</string>
+    <string name="servers_signed_in_as">واردشده با %1$s</string>
+    <string name="servers_api_key">متصل با کلید API</string>
+    <string name="servers_add">افزودن سرور دیگر</string>
+    <string name="servers_close">بستن</string>
+    <string name="servers_cancel">لغو</string>
+    <string name="servers_switch">تعویض</string>
+    <string name="servers_switch_title">تعویض به %1$s؟</string>
+    <string name="servers_switch_text">داشبورد، ویجت‌ها و هشدارهای شما این سرور را نشان می‌دهند. ورود خودش همراهش می‌آید؛ اگر منقضی شده باشد، از شما خواسته می‌شود دوباره وارد شوید.</string>
+    <string name="servers_remove">حذف</string>
+    <string name="servers_remove_named">حذف %1$s</string>
+    <string name="servers_remove_title">%1$s حذف شود؟</string>
+    <string name="servers_remove_text">ورود ذخیره‌شدهٔ آن از این گوشی پاک می‌شود. هر زمان بخواهید می‌توانید دوباره اضافه‌اش کنید.</string>
+</resources>

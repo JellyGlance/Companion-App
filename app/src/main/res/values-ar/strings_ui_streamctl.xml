@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="streamctl_pause">إيقاف مؤقت</string>
+    <string name="streamctl_resume">استئناف</string>
+    <string name="streamctl_back_30">رجوع 30 ثانية</string>
+    <string name="streamctl_forward_30">تقديم 30 ثانية</string>
+    <string name="streamctl_seek">موضع التشغيل</string>
+    <string name="streamctl_command_failed">لم يقبل المشغّل هذا الأمر</string>
+    <string name="streamctl_more">خيارات أخرى</string>
+    <string name="streamctl_message_all">رسالة إلى الجميع</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="zero">%1$d بث</item>
+        <item quantity="one">%1$d بث</item>
+        <item quantity="two">%1$d بث</item>
+        <item quantity="few">%1$d عمليات بث</item>
+        <item quantity="many">%1$d بثًا</item>
+        <item quantity="other">%1$d بث</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">تُملأ {user} و{title} و{device} و{time} لكل بث.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="zero">%1$d مشغّل لا يمكنه عرض الرسائل وسيتم تخطيه.</item>
+        <item quantity="one">%1$d مشغّل لا يمكنه عرض الرسائل وسيتم تخطيه.</item>
+        <item quantity="two">%1$d مشغّلان لا يمكنهما عرض الرسائل وسيتم تخطيهما.</item>
+        <item quantity="few">%1$d مشغّلات لا يمكنها عرض الرسائل وسيتم تخطيها.</item>
+        <item quantity="many">%1$d مشغّلًا لا يمكنها عرض الرسائل وسيتم تخطيها.</item>
+        <item quantity="other">%1$d مشغّل لا يمكنها عرض الرسائل وسيتم تخطيها.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="zero">أُرسلت إلى %1$d بث</item>
+        <item quantity="one">أُرسلت إلى %1$d بث</item>
+        <item quantity="two">أُرسلت إلى %1$d بث</item>
+        <item quantity="few">أُرسلت إلى %1$d عمليات بث</item>
+        <item quantity="many">أُرسلت إلى %1$d بثًا</item>
+        <item quantity="other">أُرسلت إلى %1$d بث</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="zero">أُرسلت إلى %1$d · لم يستلمها %2$d بث</item>
+        <item quantity="one">أُرسلت إلى %1$d · لم يستلمها %2$d بث</item>
+        <item quantity="two">أُرسلت إلى %1$d · لم يستلمها %2$d بث</item>
+        <item quantity="few">أُرسلت إلى %1$d · لم تستلمها %2$d عمليات بث</item>
+        <item quantity="many">أُرسلت إلى %1$d · لم يستلمها %2$d بثًا</item>
+        <item quantity="other">أُرسلت إلى %1$d · لم يستلمها %2$d بث</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">تعذّر إرسال الرسالة: %1$s</string>
+    <string name="streamctl_stop_all">إيقاف كل عمليات البث</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="zero">سيؤدي هذا إلى إيقاف %1$d بث لجميع المشاهدين.</item>
+        <item quantity="one">سيؤدي هذا إلى إيقاف %1$d بث للشخص الذي يشاهده.</item>
+        <item quantity="two">سيؤدي هذا إلى إيقاف %1$d بث لجميع المشاهدين.</item>
+        <item quantity="few">سيؤدي هذا إلى إيقاف كل عمليات البث الـ %1$d لجميع المشاهدين.</item>
+        <item quantity="many">سيؤدي هذا إلى إيقاف كل البث البالغ %1$d لجميع المشاهدين.</item>
+        <item quantity="other">سيؤدي هذا إلى إيقاف كل البث البالغ %1$d لجميع المشاهدين.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="zero">إيقاف %1$d بث</item>
+        <item quantity="one">إيقاف %1$d بث</item>
+        <item quantity="two">إيقاف %1$d بث</item>
+        <item quantity="few">إيقاف %1$d عمليات بث</item>
+        <item quantity="many">إيقاف %1$d بثًا</item>
+        <item quantity="other">إيقاف %1$d بث</item>
+    </plurals>
+    <string name="streamctl_unlock_title">أكّد هويتك</string>
+    <string name="streamctl_unlock_subtitle">افتح القفل لإيقاف كل عمليات البث</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="zero">تم إيقاف %1$d بث</item>
+        <item quantity="one">تم إيقاف %1$d بث</item>
+        <item quantity="two">تم إيقاف %1$d بث</item>
+        <item quantity="few">تم إيقاف %1$d عمليات بث</item>
+        <item quantity="many">تم إيقاف %1$d بثًا</item>
+        <item quantity="other">تم إيقاف %1$d بث</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="zero">تم إيقاف %1$d · تعذّر إيقاف %2$d بث</item>
+        <item quantity="one">تم إيقاف %1$d · تعذّر إيقاف %2$d بث</item>
+        <item quantity="two">تم إيقاف %1$d · تعذّر إيقاف %2$d بث</item>
+        <item quantity="few">تم إيقاف %1$d · تعذّر إيقاف %2$d عمليات بث</item>
+        <item quantity="many">تم إيقاف %1$d · تعذّر إيقاف %2$d بثًا</item>
+        <item quantity="other">تم إيقاف %1$d · تعذّر إيقاف %2$d بث</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">تعذّر إيقاف عمليات البث: %1$s</string>
+</resources>

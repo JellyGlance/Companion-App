@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Turkish -->
+<resources>
+    <string name="setupshare_row">Başka bir telefonu kur</string>
+    <string name="setupshare_row_desc">Bu sunucu ve tercihlerinle bir QR kodu göster</string>
+    <string name="setupshare_title">Başka bir telefonu kur</string>
+    <string name="setupshare_scan">Bunu diğer telefonun kamerasıyla tara. JellyGlance bu sunucu ve tercihlerinle açılır; oturumu yine orada açman gerekir.</string>
+    <string name="setupshare_no_secrets">API anahtarın ve oturum bilgilerin asla koda eklenmez.</string>
+    <string name="setupshare_qr_desc">Başka bir telefonu kurmak için QR kodu</string>
+    <string name="setupshare_prefilled">Sunucu ve tercihler diğer telefonundan geldi. Devam ettiğinde uygulanır.</string>
+    <string name="setupshare_apply_title">Başka bir telefonun ayarları kullanılsın mı?</string>
+    <string name="setupshare_apply_text">Bu yalnızca tercihlerini değiştirir. Sunucu ve oturumun olduğu gibi kalır.</string>
+    <string name="setupshare_nothing">Tercihlerin zaten diğer telefonla aynı.</string>
+    <string name="setupshare_apply">Kullan</string>
+    <string name="backup_header">Ayar yedeği</string>
+    <string name="backup_save">Ayarları yedekle</string>
+    <string name="backup_save_desc">Tercihlerini ve sunucu adresini bir dosyaya kaydet. Anahtar veya oturum bilgisi yok.</string>
+    <string name="backup_restore">Ayarları geri yükle</string>
+    <string name="backup_restore_desc">Tercihleri bir yedek dosyasından yükle</string>
+    <string name="backup_saved">Ayarlar kaydedildi</string>
+    <string name="backup_save_failed">Yedek kaydedilemedi</string>
+    <string name="backup_bad_file">Bu bir JellyGlance ayar yedeği değil ya da daha yeni bir sürümden.</string>
+    <string name="backup_restore_title">Ayarlar geri yüklensin mi?</string>
+    <string name="backup_will_change">Değişecekler:</string>
+    <string name="backup_restored">Ayarlar geri yüklendi</string>
+    <string name="backup_restore_action">Geri yükle</string>
+    <string name="backup_switch_title">Sunucu da değiştirilsin mi?</string>
+    <string name="backup_switch_text">Yedek %1$s için, ama bu telefon %2$s kullanıyor. Değiştirirsen yeniden oturum açman gerekir.</string>
+    <string name="backup_switch_yes">Sunucuyu değiştir</string>
+    <string name="backup_switch_no">Bu sunucuda kal</string>
+    <string name="backup_ok">Tamam</string>
+    <string name="backup_item_appearance">Tema ve renkler</string>
+    <string name="backup_item_widgets">Widget görünümü</string>
+    <string name="backup_item_dashboard">Pano kartları</string>
+    <string name="backup_item_home">Ana sayfa düzeni</string>
+    <string name="backup_item_alerts">Bildirimler</string>
+    <string name="backup_item_quiet">Sessiz saatler</string>
+    <string name="backup_item_digest">Günlük ve haftalık özet</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch -->
+<resources>
+    <string name="setupshare_row">Andere telefoon instellen</string>
+    <string name="setupshare_row_desc">Toon een QR-code met deze server en je voorkeuren</string>
+    <string name="setupshare_title">Andere telefoon instellen</string>
+    <string name="setupshare_scan">Scan dit met de camera van de andere telefoon. JellyGlance opent dan met deze server en je voorkeuren; inloggen doe je daar zelf.</string>
+    <string name="setupshare_no_secrets">Je API-sleutel en inloggegevens zitten nooit in de code.</string>
+    <string name="setupshare_qr_desc">QR-code om een andere telefoon in te stellen</string>
+    <string name="setupshare_prefilled">Server en voorkeuren van je andere telefoon. Ze worden toegepast als je doorgaat.</string>
+    <string name="setupshare_apply_title">Instellingen van andere telefoon gebruiken?</string>
+    <string name="setupshare_apply_text">Dit wijzigt alleen je voorkeuren. De server en je inloggegevens blijven zoals ze zijn.</string>
+    <string name="setupshare_nothing">Je voorkeuren komen al overeen met de andere telefoon.</string>
+    <string name="setupshare_apply">Gebruiken</string>
+    <string name="backup_header">Back-up van instellingen</string>
+    <string name="backup_save">Instellingen back-uppen</string>
+    <string name="backup_save_desc">Sla je voorkeuren en serveradres op in een bestand. Zonder sleutels of inloggegevens.</string>
+    <string name="backup_restore">Instellingen herstellen</string>
+    <string name="backup_restore_desc">Voorkeuren laden uit een back-upbestand</string>
+    <string name="backup_saved">Instellingen opgeslagen</string>
+    <string name="backup_save_failed">Kan de back-up niet opslaan</string>
+    <string name="backup_bad_file">Dit is geen back-up van JellyGlance-instellingen, of hij komt uit een nieuwere versie.</string>
+    <string name="backup_restore_title">Instellingen herstellen?</string>
+    <string name="backup_will_change">Dit wordt gewijzigd:</string>
+    <string name="backup_restored">Instellingen hersteld</string>
+    <string name="backup_restore_action">Herstellen</string>
+    <string name="backup_switch_title">Ook van server wisselen?</string>
+    <string name="backup_switch_text">De back-up is voor %1$s, maar deze telefoon gebruikt %2$s. Wisselen betekent opnieuw inloggen.</string>
+    <string name="backup_switch_yes">Server wisselen</string>
+    <string name="backup_switch_no">Deze server houden</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Thema en kleuren</string>
+    <string name="backup_item_widgets">Uiterlijk van widgets</string>
+    <string name="backup_item_dashboard">Dashboardkaarten</string>
+    <string name="backup_item_home">Indeling startscherm</string>
+    <string name="backup_item_alerts">Meldingen</string>
+    <string name="backup_item_quiet">Stille uren</string>
+    <string name="backup_item_digest">Overzicht en weekoverzicht</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Krātuve</string>
+    <string name="widget_storage_description">Brīvā diska vieta un cik ilgi līdz tā būs pilna</string>
+    <string name="widget_storage_title">Krātuve</string>
+    <string name="widget_storage_free_pct">%1$d%% brīvs</string>
+    <string name="widget_storage_free_of">brīvs no %1$s</string>
+    <string name="widget_storage_empty">Diska datu vēl nav</string>
+    <string name="widget_storage_empty_sub">Tie parādīsies pēc nākamās pārbaudes pierakstītiem kontiem</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% brīvs</string>
+    <string name="widget_preview_storage_of">brīvs no 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Maz vietas diskā</string>
+    <string name="settings_low_space_desc">Kad brīvā vieta nokrītas zem %1$d%% vai disks būs pilns mēneša laikā</string>
+    <string name="storage_alert_title">Brīvs tikai %1$s (%2$d%%)</string>
+    <string name="storage_alert_text">No kopā %1$s. Laiks atbrīvot vietu.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="zero">Pilns aptuveni pēc %d dienām pašreizējā tempā</item>
+        <item quantity="one">Pilns aptuveni pēc %d dienas pašreizējā tempā</item>
+        <item quantity="other">Pilns aptuveni pēc %d dienām pašreizējā tempā</item>
+    </plurals>
+    <string name="storage_alert_headline">Diskā beidzas vieta</string>
+    <string name="storage_alert_caption">Krātuve</string>
+    <string name="storage_free_of">%1$s brīvs no %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Atvērt %1$s profilu</string>
+    <string name="profile_watching_now">Pašlaik skatās</string>
+    <string name="profile_this_week">Šonedēļ</string>
+    <string name="profile_devices">Ierīces</string>
+    <string name="profile_most_watched">Visvairāk skatītais</string>
+    <plurals name="profile_based_on">
+        <item quantity="zero">Pēc pēdējām %d atskaņošanām</item>
+        <item quantity="one">Pēc pēdējās %d atskaņošanas</item>
+        <item quantity="other">Pēc pēdējām %d atskaņošanām</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Eksportēt visu uz kalendāru</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Darbība veikta</string>
+    <string name="history_kind_storage">Maz vietas diskā</string>
+</resources>

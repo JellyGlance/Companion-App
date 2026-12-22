@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simplified Chinese -->
+<resources>
+    <string name="channel_alerts_name">服务器警报</string>
+    <string name="channel_alerts_description">健康检查失败、下载停滞和未解决的问题</string>
+    <string name="channel_streams_name">新播放</string>
+    <string name="channel_streams_description">有人开始在 Jellyfin 上播放</string>
+    <string name="channel_requests_name">新请求</string>
+    <string name="channel_requests_description">有人请求了电影或剧集（可在通知中批准 / 拒绝）</string>
+    <string name="channel_updates_name">应用更新</string>
+    <string name="channel_updates_description">JellyGlance Companion 有新版本</string>
+    <string name="channel_transcodes_name">转码</string>
+    <string name="channel_transcodes_description">某个播放开始转码视频，会增加服务器负载</string>
+    <string name="channel_episodes_name">新剧集</string>
+    <string name="channel_episodes_description">你关注的节目有新一集可以观看了</string>
+    <string name="channel_digest_name">每日摘要</string>
+    <string name="channel_digest_description">晚间汇总当天的播放和新内容</string>
+    <string name="channel_instant_name">即时提醒</string>
+    <string name="channel_instant_description">JellyGlance 为即时提醒保持实时连接时显示</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="other">还有 %d 项</item>
+    </plurals>
+    <string name="notif_error_fallback">错误</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="other">%d 个播放进行中</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s 停止了观看</string>
+    <string name="notif_stream_paused">已暂停</string>
+    <string name="notif_stream_on_device">在 %1$s 上</string>
+    <string name="notif_stream_viewer_on">%1$s 在 %2$s 上</string>
+    <string name="notif_stream_follow_live">实时跟踪</string>
+    <string name="notif_stream_message">发消息</string>
+    <string name="notif_stream_message_to">发给 %1$s 的消息</string>
+    <string name="notif_stream_stop">停止</string>
+    <string name="notif_stream_stop_failed">无法停止 %1$s：%2$s</string>
+    <string name="notif_stream_message_failed">无法给 %1$s 发消息：%2$s</string>
+    <string name="notif_stream_stopping">正在为 %2$s 停止 %1$s</string>
+    <string name="notif_stream_message_sent">消息已发送给 %1$s</string>
+
+    <string name="notif_follow_live">正在实时跟踪</string>
+    <string name="notif_follow_stop">停止跟踪</string>
+
+    <string name="notif_request_series">剧集</string>
+    <string name="notif_request_movie">电影</string>
+    <plurals name="notif_request_summary">
+        <item quantity="other">%d 个新请求</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="other">全部批准（%d）</item>
+    </plurals>
+    <string name="notif_request_by">请求者：%1$s</string>
+    <string name="notif_request_someone">某人</string>
+    <string name="notif_request_approve">批准</string>
+    <string name="notif_request_decline">拒绝</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="other">已批准 %d 个请求</item>
+    </plurals>
+    <string name="notif_request_approved_partial">已批准 %1$d 个，%2$d 个失败</string>
+    <string name="notif_request_approve_failed">无法批准：%1$s</string>
+    <string name="notif_request_approved">已批准 %1$s</string>
+    <string name="notif_request_declined">已拒绝 %1$s</string>
+    <string name="notif_request_approve_title_failed">无法批准 %1$s：%2$s</string>
+    <string name="notif_request_decline_title_failed">无法拒绝 %1$s：%2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="other">%d 个请求已可观看</item>
+    </plurals>
+    <string name="notif_ready_status">可以观看</string>
+
+    <string name="notif_transcode_original">原始</string>
+    <string name="notif_transcode_lower">较低画质</string>
+    <string name="notif_transcode_why">原因：%1$s</string>
+    <string name="notif_transcode_hardware">硬件：%1$s</string>
+    <string name="notif_transcode_software">软件转码（CPU）</string>
+    <string name="notif_transcode_4k">4K 转码</string>
+    <string name="notif_transcode_headline">转码中</string>
+    <string name="notif_transcode_title_4k">4K 转码：%1$s</string>
+    <string name="notif_transcode_title">转码中：%1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d 小时 %2$d 分钟</string>
+    <string name="notif_digest_minutes">%1$d 分钟</string>
+    <string name="notif_digest_watched_by">观看者：%1$s</string>
+    <string name="notif_digest_watched">已观看 %1$s</string>
+    <string name="notif_digest_most_watched">最多观看：%1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="other">最多观看：%1$s（%2$d 次播放）</item>
+    </plurals>
+    <string name="notif_digest_new">新增：%1$s</string>
+    <string name="notif_digest_this_week">本周：%1$s</string>
+    <string name="notif_digest_this_week_viewer">本周：%1$s · 观看最多的是 %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="other">%d 次播放</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="other">%d 部新内容</item>
+    </plurals>
+    <string name="notif_digest_title">今天：%1$s</string>
+    <string name="notif_digest_quiet">平静的一天</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="other">今天播放 %d 次</item>
+    </plurals>
+    <string name="notif_digest_caption">你在 JellyGlance 的一天 · %1$s</string>
+
+    <string name="notif_week_total">共观看 %1$s</string>
+    <string name="notif_week_top">最热：%1$s</string>
+    <string name="notif_week_added">新增：%1$s</string>
+    <string name="notif_week_busiest">最忙的一天：%1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="other">%d 次播放</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="other">%d 部新增</item>
+    </plurals>
+    <string name="notif_week_title">你的一周：%1$s</string>
+    <string name="notif_week_quiet">平静的一周</string>
+    <plurals name="notif_week_headline">
+        <item quantity="other">本周播放 %d 次</item>
+    </plurals>
+    <string name="notif_week_caption">你在 JellyGlance 的一周</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="other">%d 集新剧集</item>
+    </plurals>
+    <string name="notif_episode_new">新剧集 · %1$s</string>
+
+    <string name="notif_session_sign_in">登录</string>
+    <string name="notif_session_soon_title">你的登录即将过期</string>
+    <string name="notif_session_soon_text">重新登录，以保持提醒、小部件和批准按钮正常工作。</string>
+    <string name="notif_session_soon_headline">登录即将过期</string>
+    <string name="notif_session_ends_at">将于 %1$s 过期</string>
+    <string name="notif_session_soon_row_stop">过期后，提醒、小部件和批准按钮将停止工作</string>
+    <string name="notif_session_soon_row_renew">立即重新登录，让它们继续工作</string>
+    <string name="notif_session_out_title">你已退出登录</string>
+    <string name="notif_session_out_text">在你重新登录前，提醒、小部件和批准按钮已暂停。</string>
+    <string name="notif_session_out_headline">已退出登录</string>
+    <string name="notif_session_ended">你的会话已结束</string>
+    <string name="notif_session_out_row_paused">提醒、小部件和批准按钮已暂停</string>
+    <string name="notif_session_out_row_tap">点按“登录”即可从上次中断的地方继续</string>
+
+    <string name="notif_update_action">更新</string>
+    <string name="notif_update_skip">跳过此版本</string>
+    <string name="notif_update_title">有可用更新</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · 当前版本 %2$s</string>
+    <string name="notif_update_caption">JellyGlance Companion 更新</string>
+
+    <string name="notif_problems_health">%1$s：健康检查失败</string>
+    <string name="notif_problems_offline">无法连接 JellyGlance</string>
+    <string name="notif_problems_open">打开仪表板</string>
+    <plurals name="notif_problems_count">
+        <item quantity="other">%d 项需要处理</item>
+    </plurals>
+    <string name="notif_problems_tap">点按打开仪表板</string>
+    <string name="notif_problems_headline">需要处理</string>
+    <string name="notif_problems_caption">来自你的 JellyGlance 服务器</string>
+
+    <string name="notif_instant_title">即时提醒已开启</string>
+    <string name="notif_instant_text">正在监测新播放和新请求</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="other">全部批准（%d）</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="other">批准全部 %d 个待处理请求</item>
+    </plurals>
+
+    <string name="widget_refresh">刷新</string>
+    <string name="widget_offline">离线</string>
+    <string name="widget_healthy">正常</string>
+    <string name="widget_problem">有问题</string>
+    <string name="widget_streams">播放</string>
+    <string name="widget_downloads">下载</string>
+    <string name="widget_requests">请求</string>
+    <string name="widget_series">剧集</string>
+    <string name="widget_movie">电影</string>
+
+    <string name="widget_cant_refresh">无法刷新：%1$s</string>
+    <string name="widget_nothing_playing">无播放</string>
+
+    <string name="widget_now_playing">正在播放</string>
+    <plurals name="widget_live_count">
+        <item quantity="other">%d 个直播中</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">当前没有播放</string>
+    <string name="widget_nothing_is_playing_sub">开始播放后会显示在这里</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="other">%d 个待处理</item>
+    </plurals>
+    <string name="widget_admins_only">仅限管理员</string>
+    <string name="widget_admins_only_sub">以 JellyGlance 管理员身份登录即可在此批准</string>
+    <string name="widget_caught_up">全部处理完毕</string>
+    <string name="widget_caught_up_sub">没有待处理的请求</string>
+    <string name="widget_someone">某人</string>
+    <string name="widget_approve">批准</string>
+    <string name="widget_decline">拒绝</string>
+    <string name="widget_the_request">该请求</string>
+
+    <string name="widget_load_title">服务器负载</string>
+    <string name="widget_load_idle">空闲</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="other">%d 个转码中</item>
+    </plurals>
+    <string name="widget_load_all_direct">全部直接播放</string>
+    <string name="widget_load_mbps_out">Mbps 输出</string>
+    <string name="widget_load_chart">过去六小时的带宽</string>
+    <string name="widget_load_transcode">转码</string>
+    <string name="widget_load_transcode_hw">转码 · %1$d 个硬件</string>
+    <string name="widget_load_direct">直接播放</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">最近添加</string>
+    <plurals name="widget_recent_today">
+        <item quantity="other">今天 %d 个</item>
+    </plurals>
+    <string name="widget_recent_empty">暂无新内容</string>
+    <string name="widget_recent_empty_sub">新内容会显示在这里</string>
+
+    <string name="widget_upcoming_title">即将上线</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="other">本周 %d 个</item>
+    </plurals>
+    <string name="widget_upcoming_empty">暂无排期</string>
+    <string name="widget_upcoming_empty_sub">来自 Sonarr 和 Radarr 的发布会显示在这里</string>
+    <string name="widget_upcoming_downloaded">已下载</string>
+    <string name="widget_today">今天</string>
+    <string name="widget_today_at">今天 %1$s</string>
+    <string name="widget_tomorrow">明天</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="other">%d 个停滞</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="other">%d 个进行中</item>
+    </plurals>
+    <string name="widget_downloads_empty">没有下载任务</string>
+    <string name="widget_downloads_empty_sub">进行中的下载会显示在这里</string>
+    <string name="widget_downloads_stalled_label">已停滞</string>
+
+    <string name="widget_preview_live">2 个直播中</string>
+    <string name="widget_preview_transcoding">1 个转码中</string>
+    <string name="widget_preview_today">今天 3 个</string>
+    <string name="widget_preview_this_week">本周 4 个</string>
+    <string name="widget_preview_pending">2 个待处理</string>
+    <string name="widget_preview_active">2 个进行中</string>
+    <string name="widget_preview_movie_year">电影 · 2024</string>
+    <string name="widget_preview_series_year">剧集 · 2022</string>
+    <string name="widget_preview_request_movie">Sam · 电影 · 2024</string>
+    <string name="widget_preview_request_series">Kim · 剧集 · 2022</string>
+    <string name="widget_preview_today_time">今天 21:00</string>
+    <string name="widget_preview_friday">周五</string>
+    <string name="widget_preview_movie_release">电影上映</string>
+</resources>

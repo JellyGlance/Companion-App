@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Traditional, Taiwan) -->
+<resources>
+    <string name="servers_row">伺服器</string>
+    <string name="servers_row_summary_one">只有此伺服器。新增其他伺服器即可互相切換</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">%d 個已儲存的伺服器</item>
+    </plurals>
+    <string name="servers_title">伺服器</string>
+    <string name="servers_current">目前使用中</string>
+    <string name="servers_signed_in_as">已登入為 %1$s</string>
+    <string name="servers_api_key">已透過 API 金鑰連線</string>
+    <string name="servers_add">新增其他伺服器</string>
+    <string name="servers_close">關閉</string>
+    <string name="servers_cancel">取消</string>
+    <string name="servers_switch">切換</string>
+    <string name="servers_switch_title">要切換到 %1$s 嗎？</string>
+    <string name="servers_switch_text">你的儀表板、小工具和通知將顯示此伺服器。它自己的登入狀態會一併沿用；若已過期，系統會要求你重新登入。</string>
+    <string name="servers_remove">移除</string>
+    <string name="servers_remove_named">移除 %1$s</string>
+    <string name="servers_remove_title">要移除 %1$s 嗎？</string>
+    <string name="servers_remove_text">已儲存的登入資訊會從這支手機刪除。你隨時可以重新新增。</string>
+</resources>

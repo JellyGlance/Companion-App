@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Turkish -->
+<resources>
+    <string name="history_back">Geri</string>
+    <string name="history_cancel">İptal</string>
+    <string name="history_today">Bugün</string>
+    <string name="history_yesterday">Dün</string>
+    <string name="history_alerts_title">Bildirim geçmişi</string>
+    <string name="history_alerts_about">Uygulamanın gönderdiği tüm bildirimler</string>
+    <string name="history_clear">Temizle</string>
+    <string name="history_clear_title">Bildirim geçmişi temizlensin mi?</string>
+    <string name="history_clear_text">Listedeki tüm kayıtlar silinir. Bildirim panelindeki bildirimlere dokunulmaz.</string>
+    <string name="history_alerts_empty_title">Henüz bildirim yok</string>
+    <string name="history_alerts_empty_text">Uygulamanın gönderdiği bildirimler en yeniden başlayarak burada listelenir, böylece kaydırıp kapattıklarına geri dönüp bakabilirsin.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d bildirim</item>
+        <item quantity="other">%d bildirim</item>
+    </plurals>
+    <string name="history_kind_stream">Yayın başladı</string>
+    <string name="history_kind_stream_ended">Yayın bitti</string>
+    <string name="history_kind_transcode">Dönüştürme</string>
+    <string name="history_kind_request">Yeni istek</string>
+    <string name="history_kind_ready">İzlemeye hazır</string>
+    <string name="history_kind_episode">Yeni bölüm</string>
+    <string name="history_kind_server">Sunucu sorunu</string>
+    <string name="history_kind_signin">Oturum açma</string>
+    <string name="history_kind_update">Uygulama güncellemesi</string>
+    <string name="history_kind_digest">Günlük özet</string>
+    <string name="history_kind_weekly">Haftalık özet</string>
+    <string name="history_kind_other">Bildirim</string>
+    <string name="history_health_title">Sağlık geçmişi</string>
+    <string name="history_health_about">Son 7 gündeki çalışma süresi ve olaylar</string>
+    <string name="history_health_week">Son 7 gün</string>
+    <string name="history_health_today_strip">Bugün, saat saat</string>
+    <string name="history_health_incidents">Olaylar</string>
+    <string name="history_health_no_incidents">Son 7 günde sorun yok.</string>
+    <string name="history_health_uptime">%1$s çalışma süresi</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d kontrole göre</item>
+        <item quantity="other">%d kontrole göre</item>
+    </plurals>
+    <string name="history_health_empty_title">Henüz gösterecek pek bir şey yok</string>
+    <string name="history_health_empty_text">Sunucu sağlığı her arka plan kontrolünde kaydedilir. Günün tablosu için birkaç saat, tam grafik için bir hafta sonra tekrar bak.</string>
+    <string name="history_health_ongoing">devam ediyor</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Sunucuya ulaşılamıyor</string>
+    <string name="history_health_failed">Sağlık kontrolleri başarısız</string>
+    <string name="history_health_lasted">Süre: %1$s</string>
+    <string name="history_health_for">%1$s süredir devam ediyor</string>
+    <string name="history_duration_minutes">%1$d dk</string>
+    <string name="history_duration_hours">%1$d sa %2$d dk</string>
+    <string name="history_duration_days">%1$d g %2$d sa</string>
+    <string name="history_legend_good">Sağlıklı</string>
+    <string name="history_legend_warn">Bazı sorunlar</string>
+    <string name="history_legend_bad">Çoğunlukla kapalı</string>
+    <string name="history_legend_none">Veri yok</string>
+    <string name="history_day_chart">Günlük çalışma süresi: %1$s</string>
+</resources>

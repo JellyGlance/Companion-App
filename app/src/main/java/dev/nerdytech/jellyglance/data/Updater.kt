@@ -42,6 +42,11 @@ class Updater(private val context: Context) {
         connectTimeout = 10_000; readTimeout = 20_000
         setRequestProperty("Accept", "application/vnd.github+json")
         setRequestProperty("User-Agent", "JellyGlance-Companion/${BuildConfig.VERSION_NAME}")
+        // Debug builds only: a token handed over by adb for testing (see the debug SetGithubToken), only ever sent to GitHub's API.
+        if (BuildConfig.DEBUG && URL(url).host == "api.github.com") {
+            context.getSharedPreferences("debug-github", Context.MODE_PRIVATE).getString("token", null)
+                ?.let { setRequestProperty("Authorization", "Bearer $it") }
+        }
     }
 
     suspend fun check(): Check = withContext(Dispatchers.IO) {

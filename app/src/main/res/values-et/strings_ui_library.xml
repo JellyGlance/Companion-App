@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="item_in_your_library">Sinu meediakogus</string>
+    <string name="item_plays">Esitusi</string>
+    <string name="item_stat_watched">Vaadatud</string>
+    <string name="item_on_disk">Kettal</string>
+    <string name="item_last_played">Viimati esitatud</string>
+    <string name="item_never">Mitte kunagi</string>
+    <string name="item_runtime">Kestus</string>
+    <string name="item_rating">Hinnang</string>
+    <string name="item_genres">Žanrid</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Heli</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d osa</item>
+        <item quantity="other">%d osa</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d puudu</item>
+        <item quantity="other">%d puudu</item>
+    </plurals>
+    <string name="item_counting_episodes">Osade loendamine…</string>
+    <string name="item_season_options">Hooaja valikud</string>
+    <string name="item_play_history">Esitusajalugu</string>
+    <string name="item_no_plays">Keegi pole seda veel esitanud.</string>
+    <string name="item_no_plays_episode">Keegi pole seda osa veel esitanud.</string>
+    <string name="item_loading">Laadimine…</string>
+    <string name="item_transcode">Transkodeerimine</string>
+    <string name="item_direct">Otse</string>
+    <string name="item_rating_open">Ava</string>
+    <string name="item_rt_audience">RT publik</string>
+    <string name="item_opening_in_jellyfin">%1$s avatakse Jellyfinis</string>
+    <string name="item_jump_title_failed">Pealkirja juurde ei õnnestunud minna: %1$s</string>
+    <string name="item_jump_episode_failed">Osa juurde ei õnnestunud minna: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Ava Jellyfini rakenduses</string>
+    <string name="item_open_in_jellyfin">Ava Jellyfinis</string>
+    <string name="item_more_actions">Rohkem toiminguid</string>
+    <string name="item_jellyfin_web">Jellyfin veeb</string>
+    <string name="item_jellyfin_web_sub">Avab just selle pealkirja brauseris</string>
+    <string name="item_open_in_jellyglance">Ava JellyGlance\'is</string>
+    <string name="item_open_in_jellyglance_sub">See pealkiri veebi juhtpaneelil</string>
+    <string name="item_play_on_another_device">Esita teises seadmes</string>
+    <string name="item_play_on_another_device_sub">Käivita telekas, brauseris või teises telefonis</string>
+    <string name="item_refresh_metadata">Värskenda metaandmeid</string>
+    <string name="item_refresh_metadata_sub">Palu Jellyfinil see pealkiri uuesti skannida</string>
+    <string name="item_unlink_jellyfin">Eemalda Jellyfini sidumine</string>
+    <string name="item_unlink_jellyfin_sub">Lõpeta pealkirjade otse avamine Jellyfini rakenduses</string>
+    <string name="item_link_jellyfin">Seo Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Nupp avab pealkirjad otse Jellyfini rakenduses</string>
+    <string name="item_code_expired">Kood aegus. Hangi uus.</string>
+    <string name="item_link_jellyfin_explain">Jellyfini rakendusele ei saa linki saata, aga Jellyfin saab talle öelda, millist pealkirja näidata. Seo üks kord Quick Connectiga.</string>
+    <string name="item_jellyfin_address">Jellyfini aadress</string>
+    <string name="item_your_jellyfin_sign_in">sinu Jellyfini sisselogimine</string>
+    <string name="item_get_quick_connect_code">Hangi Quick Connecti kood</string>
+    <string name="item_quick_connect_steps">Jellyfini rakenduses: menüü → Seaded → Quick Connect, sisesta see kood ja kinnita.</string>
+    <string name="item_waiting_for_approval">Ootab kinnitamist…</string>
+    <string name="item_jellyfin_address_unknown">Jellyfini aadress pole veel teada</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">See ei õnnestunud</string>
+    <string name="item_marked_watched">Märgitud vaadatuks</string>
+    <string name="item_marked_unwatched">Märgitud vaatamata</string>
+    <string name="item_added_to_favourites">Lisatud lemmikutesse</string>
+    <string name="item_metadata_refresh_started">Metaandmete värskendamine alustatud</string>
+    <string name="item_unwatched">Vaatamata</string>
+    <string name="item_favourite">Lemmik</string>
+    <string name="item_cant_reach_jellyfin">Jellyfiniga ei saadud ühendust</string>
+    <string name="item_play_on">Esita seadmes…</string>
+    <string name="item_link_for_play_on">Seo Jellyfin üks kord (Quick Connect), et rakendus saaks esitust sinu teistes seadmetes käivitada.</string>
+    <string name="item_no_devices">Ükski seade pole valmis. Ava Jellyfin telekas, brauseris või teises telefonis ja proovi uuesti. (Jellyfin Rokule ei saa kaugjuhtida.)</string>
+    <string name="item_playing_on">Esitatakse seadmes %1$s</string>
+    <string name="item_device_refused">%1$s ei võtnud seda vastu: %2$s</string>
+    <string name="item_refresh_devices">Värskenda seadmeid</string>
+    <string name="item_mark_watched">Märgi vaadatuks</string>
+    <string name="item_mark_unwatched">Märgi vaatamata</string>
+    <string name="item_play_season_on_another_device">Esita hooaeg teises seadmes</string>
+    <string name="item_missing_episodes">Puuduvad osad</string>
+    <string name="item_no_gaps_flagged">JellyGlance pole selles sarjas lünki leidnud.</string>
+    <string name="item_nothing_missing_season">Selles hooajas pole midagi puudu.</string>
+    <string name="item_gap_have_of">%1$d / %2$d osa · puudu %3$s</string>
+    <string name="item_gap_have">%1$d osa · puudu %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (numeratsiooni lünkade põhjal; eetris olnud osade arvuks ühenda Sonarr)</string>
+    <string name="item_asked_sonarr_search">Sonarril paluti otsida</string>
+    <string name="item_search_in_sonarr">Otsi Sonarris</string>
+    <string name="item_open_in_sonarr">Ava Sonarris</string>
+    <string name="item_add_to_sonarr">Lisa Sonarri</string>
+    <string name="item_back">Tagasi</string>
+    <string name="item_refreshing_metadata">Jellyfin värskendab metaandmeid</string>
+    <string name="item_refresh_failed">Värskendamine ebaõnnestus</string>
+    <string name="item_web">Veeb</string>
+    <string name="item_request">Taotlus</string>
+    <string name="item_not_requested">Pole Seerri kaudu taotletud</string>
+    <string name="item_download">Allalaadimine</string>
+    <string name="item_not_in_queue">Pole allalaadimisjärjekorras</string>
+    <string name="item_release">Ilmumine</string>
+    <string name="item_no_upcoming_release">Arr-kalendris pole eelseisvaid ilmumisi</string>
+    <string name="item_missing">Puudu</string>
+    <string name="item_also_connected">Samuti ühendatud: %1$s</string>
+    <string name="item_status_approved">Kinnitatud</string>
+    <string name="item_status_requested">Taotletud</string>
+    <string name="item_requested_and_approved">Taotletud ja kinnitatud: %1$s</string>
+    <string name="item_requested_waiting">%1$s taotletud. Ootab kinnitamist.</string>
+    <string name="item_request_failed">Taotlus ebaõnnestus</string>
+    <string name="item_type_series">Sari</string>
+    <string name="item_type_movie">Film</string>
+    <string name="item_runtime_minutes">%1$d min</string>
+    <string name="item_request_action">Taotle</string>
+    <string name="item_trailer">Treiler</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Oled viimase %3$d päeva jooksul kasutanud %1$d / %2$d sarjataotlust.</item>
+        <item quantity="other">Oled viimase %3$d päeva jooksul kasutanud %1$d / %2$d sarjataotlust.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Oled viimase %3$d päeva jooksul kasutanud %1$d / %2$d filmitaotlust.</item>
+        <item quantity="other">Oled viimase %3$d päeva jooksul kasutanud %1$d / %2$d filmitaotlust.</item>
+    </plurals>
+    <string name="item_cast">Osatäitjad</string>
+    <string name="item_request_title">Taotle: %1$s</string>
+    <string name="item_choose_seasons">Vali taotletavad hooajad.</string>
+    <string name="item_seasons_load_failed">Hooaegade loendit ei õnnestunud Seerrist laadida.</string>
+    <string name="item_all_seasons">Kõik hooajad</string>
+    <string name="item_cancel">Tühista</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">Taotle %d hooaeg</item>
+        <item quantity="other">Taotle %d hooaega</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s sari</item>
+        <item quantity="other">%1$s sarja</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s osa</item>
+        <item quantity="other">%1$s osa</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s üksus</item>
+        <item quantity="other">%1$s üksust</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s pealkiri</item>
+        <item quantity="other">%1$s pealkirja</item>
+    </plurals>
+    <string name="library_time_watched">%1$s vaadatud</string>
+    <string name="library_last_played">viimati: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">Peida %d tühi meediakogu</item>
+        <item quantity="other">Peida %d tühja meediakogu</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Näita %d sünkroonimata meediakogu</item>
+        <item quantity="other">Näita %d sünkroonimata meediakogu</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance\'il pole nende jaoks pealkirju salvestatud. Need võidi Jellyfinist eemaldada või neid pole kunagi sünkroonitud.</string>
+    <string name="library_last_reported">Jellyfin teatas viimati: %1$s</string>
+    <string name="library_sort_title">Pealkiri</string>
+    <string name="library_sort_most_played">Enim esitatud</string>
+    <string name="library_sort_watch_time">Vaatamisaeg</string>
+    <string name="library_sort_size">Suurus</string>
+    <string name="library_search_in">Otsi: %1$s</string>
+    <string name="library_clear">Tühjenda</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d esitus</item>
+        <item quantity="other">%d esitust</item>
+    </plurals>
+    <string name="library_is_empty">See meediakogu on tühi</string>
+    <string name="library_no_matches">Päringule \"%1$s\" ei leitud vasteid</string>
+    <string name="library_nothing_stored">Selle meediakogu jaoks pole midagi salvestatud</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin teatas viimati %1$s üksusest kogus %2$s, aga JellyGlance\'il pole selle all midagi salvestatud. Kui meediakogu on Jellyfinis veel olemas, toob täielik sünkroonimine selle tagasi; kui see eemaldati, pole midagi näidata.</item>
+        <item quantity="other">Jellyfin teatas viimati %1$s üksusest kogus %2$s, aga JellyGlance\'il pole selle all midagi salvestatud. Kui meediakogu on Jellyfinis veel olemas, toob täielik sünkroonimine selle tagasi; kui see eemaldati, pole midagi näidata.</item>
+    </plurals>
+    <string name="library_starting">Käivitamine…</string>
+    <string name="library_sync_started">Täielik sünkroonimine alustatud. See võib võtta mitu minutit; laadi pärast lõppu uuesti.</string>
+    <string name="library_sync_failed">Sünkroonimist ei õnnestunud alustada: %1$s</string>
+    <string name="library_run_full_sync">Käivita täielik sünkroonimine</string>
+    <string name="library_reload">Laadi uuesti</string>
+
+    <string name="browse_widgets">Vidinad</string>
+    <string name="browse_all_widgets">Kõik vidinad</string>
+    <string name="browse_pinned">Kinnitatud</string>
+    <string name="browse_search_widgets">Otsi vidinaid</string>
+    <string name="browse_remove_from_dashboard">Eemalda juhtpaneelilt</string>
+    <string name="browse_add_to_dashboard">Lisa juhtpaneelile</string>
+    <string name="browse_custom_route">Kohandatud marsruut</string>
+    <string name="browse_custom_route_hint">Ava mis tahes JellyGlance\'i vidina marsruut, näiteks /api/widgets/health.</string>
+    <string name="browse_open">Ava</string>
+    <string name="browse_pinned_hint">Kinnitatud vidinad kuvatakse avalehe allosas. Muuda siin nende järjekorda; kinnita veel vaatest Kõik vidinad.</string>
+    <string name="browse_move_up">Liiguta üles</string>
+    <string name="browse_move_down">Liiguta alla</string>
+
+    <string name="detail_show_fields">Näita välju</string>
+    <string name="detail_show_raw_json">Näita toor-JSON-i</string>
+    <string name="detail_refresh">Värskenda</string>
+    <string name="detail_loading">Laadimine</string>
+    <string name="detail_updated">Uuendatud %1$s</string>
+    <string name="detail_manage_streams">Halda voogusid</string>
+    <string name="detail_raw_json">Toor-JSON</string>
+    <string name="detail_fields_header">Väljad · puuduta nõela, et üht kaardil näidata</string>
+    <string name="detail_unpin">Vabasta</string>
+    <string name="detail_pin">Kinnita</string>
+    <string name="detail_pin_count">Kinnita arv</string>
+    <string name="detail_empty">Tühi</string>
+
+    <string name="upcoming_title">Eelseisvad ilmumised</string>
+    <string name="upcoming_tab_coming_up">Tulekul %1$d</string>
+    <string name="upcoming_tab_missing">Puudu %1$d</string>
+    <string name="upcoming_partial_note">Näidatakse vaid neid üksikuid ilmumisi, mis kalendrividinas on. Täieliku juurdepääsuga võti näitab kogu kalendrit.</string>
+    <string name="upcoming_nothing_scheduled">Midagi pole plaanitud</string>
+    <string name="upcoming_nothing_missing">Midagi pole puudu</string>
+    <string name="upcoming_add_to_calendar">Lisa kalendrisse</string>
+    <string name="upcoming_event_source">Allikas %1$s JellyGlance\'i kaudu</string>
+    <string name="upcoming_no_calendar_app">Kalendrirakendust ei leitud</string>
+
+    <string name="issues_title">Vajab tähelepanu</string>
+    <string name="issues_test_sent">Testsaade saadetud. Veebikonks töötab jälle.</string>
+    <string name="issues_still_failing">Ebaõnnestub endiselt. Vaata allolevat viga.</string>
+    <string name="issues_test_failed">Testsaadet ei õnnestunud saata</string>
+    <string name="issues_dismissed_msg">Peidetud. Kui see kordub, ilmub see uuesti.</string>
+    <string name="issues_undo">Võta tagasi</string>
+    <string name="issues_all_clear">Kõik korras</string>
+    <string name="issues_nothing">Miski ei vaja tähelepanu.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d peidetud.</item>
+        <item quantity="other">%d peidetud.</item>
+    </plurals>
+    <string name="issues_resumed">Jätkatud</string>
+    <string name="issues_paused">Peatatud</string>
+    <string name="issues_failed">Ebaõnnestus</string>
+    <string name="issues_need_full_key">Vea üksikasjad ja testsaated vajavad täieliku juurdepääsuga API-võtit.</string>
+    <string name="issues_hide_dismissed">Peida peidetud</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">Näita %d peidetut</item>
+        <item quantity="other">Näita %d peidetut</item>
+    </plurals>
+    <string name="issues_restore">Taasta</string>
+    <string name="issues_last_seen">viimati %1$s</string>
+    <string name="issues_recent_failures">Hiljutised tõrked</string>
+    <string name="issues_send_test">Saada test</string>
+    <string name="issues_resume">Jätka</string>
+    <string name="issues_pause">Peata</string>
+    <string name="issues_dismiss">Peida</string>
+
+    <string name="library_tdarr_title">Aktiivsed transkodeerimised</string>
+    <string name="library_tdarr_online">Võrgus</string>
+    <string name="library_tdarr_offline">Võrguühenduseta</string>
+    <string name="library_tdarr_active">Aktiivsed</string>
+    <string name="library_tdarr_queue">Järjekord</string>
+    <string name="library_tdarr_processed">Töödeldud</string>
+    <string name="library_tdarr_saved">Säästetud</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d veaga</item>
+        <item quantity="other">%d veaga</item>
+    </plurals>
+    <string name="library_tdarr_node">Sõlm %1$s</string>
+    <string name="library_tdarr_node_resumed">Sõlm jätkab</string>
+    <string name="library_tdarr_node_paused">Sõlm peatatud</string>
+    <string name="library_tdarr_tab_active">Aktiivsed %1$d</string>
+    <string name="library_tdarr_tab_queued">Järjekorras %1$d</string>
+    <string name="library_tdarr_tab_history">Ajalugu</string>
+    <string name="library_tdarr_nothing">Praegu ei transkodeerita midagi</string>
+    <string name="library_tdarr_job_saved">Säästetud %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Jäta vahele</string>
+    <string name="library_tdarr_skip_title">Kas jätta see töö vahele?</string>
+    <string name="library_tdarr_will_cancel">Tdarr tühistab \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr jätab \"%1$s\" vahele.</string>
+    <string name="library_tdarr_skipped">Vahele jäetud</string>
+    <string name="library_nothing_watched">Veel pole midagi vaadatud</string>
+</resources>

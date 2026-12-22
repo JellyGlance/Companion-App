@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <string name="widget_storage_name">சேமிப்பகம்</string>
+    <string name="widget_storage_description">காலி வட்டு இடம், நிரம்ப எவ்வளவு காலம் ஆகும்</string>
+    <string name="widget_storage_title">சேமிப்பகம்</string>
+    <string name="widget_storage_free_pct">%1$d%% காலி</string>
+    <string name="widget_storage_free_of">%1$s இல் காலி</string>
+    <string name="widget_storage_empty">இன்னும் வட்டு விவரங்கள் இல்லை</string>
+    <string name="widget_storage_empty_sub">உள்நுழைந்த கணக்குகளுக்கு, அடுத்த சரிபார்ப்புக்குப் பின் தோன்றும்</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% காலி</string>
+    <string name="widget_preview_storage_of">43.6 TB இல் காலி</string>
+    <string name="settings_low_space">குறைந்த வட்டு இடம்</string>
+    <string name="settings_low_space_desc">காலி இடம் %1$d%% க்குக் கீழே குறையும்போது, அல்லது ஒரு மாதத்தில் நிரம்பும் நிலையில்</string>
+    <string name="storage_alert_title">%1$s மட்டுமே காலி (%2$d%%)</string>
+    <string name="storage_alert_text">மொத்தம் %1$s இல். கொஞ்சம் இடத்தைக் காலி செய்யும் நேரம்.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">தற்போதைய வேகத்தில் சுமார் %d நாளில் நிரம்பும்</item>
+        <item quantity="other">தற்போதைய வேகத்தில் சுமார் %d நாட்களில் நிரம்பும்</item>
+    </plurals>
+    <string name="storage_alert_headline">வட்டு இடம் குறைந்து வருகிறது</string>
+    <string name="storage_alert_caption">சேமிப்பகம்</string>
+    <string name="storage_free_of">%2$s இல் %1$s காலி</string>
+    <string name="profile_open">%1$s இன் சுயவிவரத்தைத் திற</string>
+    <string name="profile_watching_now">இப்போது பார்க்கிறார்</string>
+    <string name="profile_this_week">இந்த வாரம்</string>
+    <string name="profile_devices">சாதனங்கள்</string>
+    <string name="profile_most_watched">அதிகம் பார்த்தவை</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">அவரது கடைசி இயக்கத்திலிருந்து</item>
+        <item quantity="other">அவரது கடைசி %d இயக்கங்களிலிருந்து</item>
+    </plurals>
+    <string name="upcoming_export_all">அனைத்தையும் நாட்காட்டிக்கு ஏற்றுமதி செய்</string>
+    <string name="history_kind_action">நடவடிக்கை எடுக்கப்பட்டது</string>
+    <string name="history_kind_storage">குறைந்த வட்டு இடம்</string>
+</resources>

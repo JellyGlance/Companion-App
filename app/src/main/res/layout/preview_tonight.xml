@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget preview. Shown in the launcher's widget picker (Android 12+); sample data only. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" tools:ignore="UseAppTint"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/jelly_logo" android:contentDescription="@null" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/widget_tonight_title" android:textColor="#FFF4F1FC" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:background="@drawable/preview_pill" android:paddingHorizontal="7dp" android:paddingVertical="1dp" android:text="@string/widget_preview_tonight_ready" android:textColor="#FF2FBF71" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/widget_tonight_airing" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="30dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Andor" android:textColor="#FFF4F1FC" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/widget_preview_tonight_episode" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+        </LinearLayout>
+        <ImageView android:layout_width="14dp" android:layout_height="14dp" android:src="@drawable/ic_nt_check" android:tint="#FF2FBF71" android:contentDescription="@null" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="30dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Slow Horses" android:textColor="#FFF4F1FC" android:textSize="11sp" android:textStyle="bold" android:maxLines="1" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/widget_preview_tonight_episode2" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+        </LinearLayout>
+        <ImageView android:layout_width="13dp" android:layout_height="13dp" android:src="@drawable/ic_nt_timer" android:tint="#FF6E6889" android:contentDescription="@null" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/widget_tonight_added" android:textColor="#FFA9A3C2" android:textSize="9sp" android:maxLines="1" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal">
+        <ImageView android:layout_width="30dp" android:layout_height="45dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <ImageView android:layout_width="30dp" android:layout_height="45dp" android:layout_marginStart="6dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+        <ImageView android:layout_width="30dp" android:layout_height="45dp" android:layout_marginStart="6dp" android:background="@drawable/preview_poster" android:contentDescription="@null" />
+    </LinearLayout>
+</LinearLayout>

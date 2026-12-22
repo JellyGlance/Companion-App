@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Downloads widget preview. Shown in the launcher's widget picker (Android 12+); sample data only. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" tools:ignore="UseAppTint"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/jelly_logo" android:contentDescription="@null" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/widget_downloads" android:textColor="#FFF4F1FC" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:background="@drawable/preview_pill" android:paddingHorizontal="7dp" android:paddingVertical="1dp" android:text="@string/widget_preview_active" android:textColor="#FFB596FF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_nt_update" android:tint="#FFB596FF" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="Gladiator.II.2024.2160p.WEB-DL" android:textColor="#FFF4F1FC" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="62%" android:textColor="#FFA9A3C2" android:textSize="10sp" android:textStyle="bold" />
+        </LinearLayout>
+        <ProgressBar style="@android:style/Widget.Material.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="3dp" android:max="100" android:progress="62" android:progressDrawable="@drawable/preview_progress" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_nt_update" android:tint="#FFB596FF" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="Andor.S02E04.1080p.WEB" android:textColor="#FFF4F1FC" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="88%" android:textColor="#FFA9A3C2" android:textSize="10sp" android:textStyle="bold" />
+        </LinearLayout>
+        <ProgressBar style="@android:style/Widget.Material.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="3dp" android:max="100" android:progress="88" android:progressDrawable="@drawable/preview_progress" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_nt_warning" android:tint="#FFE5484D" android:contentDescription="@null" />
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:text="Nosferatu.2024.1080p.BluRay" android:textColor="#FFF4F1FC" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/widget_downloads_stalled_label" android:textColor="#FFE5484D" android:textSize="10sp" android:textStyle="bold" />
+        </LinearLayout>
+        <ProgressBar style="@android:style/Widget.Material.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="3dp" android:max="100" android:progress="14" android:progressDrawable="@drawable/preview_progress_bad" />
+    </LinearLayout>
+</LinearLayout>

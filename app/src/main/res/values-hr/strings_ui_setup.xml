@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Croatian -->
+<resources>
+    <string name="setupshare_row">Postavi drugi telefon</string>
+    <string name="setupshare_row_desc">Prikaži QR kôd s ovim poslužiteljem i vašim postavkama</string>
+    <string name="setupshare_title">Postavi drugi telefon</string>
+    <string name="setupshare_scan">Skenirajte ovo kamerom drugog telefona. Otvara JellyGlance s ovim poslužiteljem i vašim postavkama; tamo se i dalje morate prijaviti.</string>
+    <string name="setupshare_no_secrets">Vaš API ključ i prijava nikad nisu dio koda.</string>
+    <string name="setupshare_qr_desc">QR kôd za postavljanje drugog telefona</string>
+    <string name="setupshare_prefilled">Poslužitelj i postavke s vašeg drugog telefona. Primijenit će se kad nastavite.</string>
+    <string name="setupshare_apply_title">Koristiti postavke s drugog telefona?</string>
+    <string name="setupshare_apply_text">Mijenjaju se samo vaše postavke. Poslužitelj i prijava ostaju kakvi jesu.</string>
+    <string name="setupshare_nothing">Vaše postavke već odgovaraju drugom telefonu.</string>
+    <string name="setupshare_apply">Koristi ih</string>
+    <string name="backup_header">Sigurnosna kopija postavki</string>
+    <string name="backup_save">Spremi kopiju postavki</string>
+    <string name="backup_save_desc">Spremite postavke i adresu poslužitelja u datoteku. Bez ključeva i prijave.</string>
+    <string name="backup_restore">Vrati postavke</string>
+    <string name="backup_restore_desc">Učitaj postavke iz sigurnosne kopije</string>
+    <string name="backup_saved">Postavke spremljene</string>
+    <string name="backup_save_failed">Spremanje sigurnosne kopije nije uspjelo</string>
+    <string name="backup_bad_file">Ovo nije sigurnosna kopija postavki aplikacije JellyGlance ili je iz novije verzije.</string>
+    <string name="backup_restore_title">Vratiti postavke?</string>
+    <string name="backup_will_change">Promijenit će se:</string>
+    <string name="backup_restored">Postavke vraćene</string>
+    <string name="backup_restore_action">Vrati</string>
+    <string name="backup_switch_title">Promijeniti i poslužitelj?</string>
+    <string name="backup_switch_text">Kopija je za %1$s, ali ovaj telefon koristi %2$s. Promjena znači ponovnu prijavu.</string>
+    <string name="backup_switch_yes">Promijeni poslužitelj</string>
+    <string name="backup_switch_no">Zadrži ovaj poslužitelj</string>
+    <string name="backup_ok">U redu</string>
+    <string name="backup_item_appearance">Tema i boje</string>
+    <string name="backup_item_widgets">Izgled widgeta</string>
+    <string name="backup_item_dashboard">Kartice nadzorne ploče</string>
+    <string name="backup_item_home">Raspored početnog zaslona</string>
+    <string name="backup_item_alerts">Obavijesti</string>
+    <string name="backup_item_quiet">Tihi sati</string>
+    <string name="backup_item_digest">Sažetak i tjedni pregled</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam -->
+<resources>
+    <string name="servers_row">സെർവറുകൾ</string>
+    <string name="servers_row_summary_one">ഈ സെർവർ മാത്രം. മാറാൻ മറ്റൊന്ന് ചേർക്കുക</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d സംരക്ഷിച്ച സെർവർ</item>
+        <item quantity="other">%d സംരക്ഷിച്ച സെർവറുകൾ</item>
+    </plurals>
+    <string name="servers_title">സെർവറുകൾ</string>
+    <string name="servers_current">ഇപ്പോൾ ഉപയോഗത്തിൽ</string>
+    <string name="servers_signed_in_as">%1$s ആയി സൈൻ ഇൻ ചെയ്തു</string>
+    <string name="servers_api_key">API കീ ഉപയോഗിച്ച് കണക്റ്റ് ചെയ്തു</string>
+    <string name="servers_add">മറ്റൊരു സെർവർ ചേർക്കുക</string>
+    <string name="servers_close">അടയ്ക്കുക</string>
+    <string name="servers_cancel">റദ്ദാക്കുക</string>
+    <string name="servers_switch">മാറുക</string>
+    <string name="servers_switch_title">%1$s ലേക്ക് മാറണോ?</string>
+    <string name="servers_switch_text">നിങ്ങളുടെ ഡാഷ്ബോർഡ്, വിജറ്റുകൾ, അലേർട്ടുകൾ എന്നിവ ഈ സെർവർ കാണിക്കും. അതിന്റെ സ്വന്തം സൈൻ ഇന്നും ഒപ്പം വരും; അത് കാലഹരണപ്പെട്ടെങ്കിൽ വീണ്ടും സൈൻ ഇൻ ചെയ്യാൻ ആവശ്യപ്പെടും.</string>
+    <string name="servers_remove">നീക്കം ചെയ്യുക</string>
+    <string name="servers_remove_named">%1$s നീക്കം ചെയ്യുക</string>
+    <string name="servers_remove_title">%1$s നീക്കം ചെയ്യണോ?</string>
+    <string name="servers_remove_text">അതിന്റെ സംരക്ഷിച്ച സൈൻ ഇൻ ഈ ഫോണിൽ നിന്ന് ഇല്ലാതാക്കും. എപ്പോൾ വേണമെങ്കിലും വീണ്ടും ചേർക്കാം.</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">التخزين</string>
+    <string name="widget_storage_description">المساحة المتاحة على القرص والمدة المتبقية حتى يمتلئ</string>
+    <string name="widget_storage_title">التخزين</string>
+    <string name="widget_storage_free_pct">%1$d%% متاحة</string>
+    <string name="widget_storage_free_of">متاحة من %1$s</string>
+    <string name="widget_storage_empty">لا توجد أرقام للقرص بعد</string>
+    <string name="widget_storage_empty_sub">تظهر بعد الفحص التالي، للحسابات المسجَّل دخولها</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% متاحة</string>
+    <string name="widget_preview_storage_of">متاحة من 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">مساحة القرص منخفضة</string>
+    <string name="settings_low_space_desc">عندما تنخفض المساحة المتاحة عن %1$d%%، أو إذا كان القرص سيمتلئ خلال شهر</string>
+    <string name="storage_alert_title">المتاح %1$s فقط (%2$d%%)</string>
+    <string name="storage_alert_text">من إجمالي %1$s. حان وقت إفراغ بعض المساحة.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="zero">سيمتلئ خلال %d يوم تقريبًا بالمعدل الحالي</item>
+        <item quantity="one">سيمتلئ خلال يوم واحد تقريبًا بالمعدل الحالي</item>
+        <item quantity="two">سيمتلئ خلال يومين تقريبًا بالمعدل الحالي</item>
+        <item quantity="few">سيمتلئ خلال %d أيام تقريبًا بالمعدل الحالي</item>
+        <item quantity="many">سيمتلئ خلال %d يومًا تقريبًا بالمعدل الحالي</item>
+        <item quantity="other">سيمتلئ خلال %d يوم تقريبًا بالمعدل الحالي</item>
+    </plurals>
+    <string name="storage_alert_headline">مساحة القرص توشك على النفاد</string>
+    <string name="storage_alert_caption">التخزين</string>
+    <string name="storage_free_of">%1$s متاحة من %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">فتح الملف الشخصي لـ %1$s</string>
+    <string name="profile_watching_now">يشاهد الآن</string>
+    <string name="profile_this_week">هذا الأسبوع</string>
+    <string name="profile_devices">الأجهزة</string>
+    <string name="profile_most_watched">الأكثر مشاهدة</string>
+    <plurals name="profile_based_on">
+        <item quantity="zero">من آخر %d تشغيل</item>
+        <item quantity="one">من آخر تشغيل</item>
+        <item quantity="two">من آخر تشغيلين</item>
+        <item quantity="few">من آخر %d مرات تشغيل</item>
+        <item quantity="many">من آخر %d تشغيلًا</item>
+        <item quantity="other">من آخر %d تشغيل</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">تصدير الكل إلى التقويم</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">تم اتخاذ إجراء</string>
+    <string name="history_kind_storage">مساحة القرص منخفضة</string>
+</resources>

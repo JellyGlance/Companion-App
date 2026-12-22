@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch -->
+<resources>
+    <string name="channel_alerts_name">Servermeldingen</string>
+    <string name="channel_alerts_description">Mislukte statuscontroles, vastgelopen downloads en openstaande problemen</string>
+    <string name="channel_streams_name">Nieuwe streams</string>
+    <string name="channel_streams_description">Iemand is iets gaan afspelen op Jellyfin</string>
+    <string name="channel_requests_name">Nieuwe aanvragen</string>
+    <string name="channel_requests_description">Iemand heeft een film of serie aangevraagd (Goedkeuren / Weigeren vanuit de melding)</string>
+    <string name="channel_updates_name">App-updates</string>
+    <string name="channel_updates_description">Er is een nieuwe versie van JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Transcodes</string>
+    <string name="channel_transcodes_description">Een stream is video gaan omzetten, wat de server belast</string>
+    <string name="channel_episodes_name">Nieuwe afleveringen</string>
+    <string name="channel_episodes_description">Een nieuwe aflevering van een serie die je volgt staat klaar</string>
+    <string name="channel_digest_name">Dagoverzicht</string>
+    <string name="channel_digest_description">Een avondoverzicht van wat er vandaag is afgespeeld en toegevoegd</string>
+    <string name="channel_instant_name">Directe meldingen</string>
+    <string name="channel_instant_description">Zichtbaar zolang JellyGlance een live verbinding openhoudt voor directe meldingen</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d meer</item>
+        <item quantity="other">+%d meer</item>
+    </plurals>
+    <string name="notif_error_fallback">fout</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d stream speelt</item>
+        <item quantity="other">%d streams spelen</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s is gestopt met kijken</string>
+    <string name="notif_stream_paused">Gepauzeerd</string>
+    <string name="notif_stream_on_device">op %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s op %2$s</string>
+    <string name="notif_stream_follow_live">Live volgen</string>
+    <string name="notif_stream_message">Bericht</string>
+    <string name="notif_stream_message_to">Bericht aan %1$s</string>
+    <string name="notif_stream_stop">Stoppen</string>
+    <string name="notif_stream_stop_failed">Kan %1$s niet stoppen: %2$s</string>
+    <string name="notif_stream_message_failed">Kan %1$s geen bericht sturen: %2$s</string>
+    <string name="notif_stream_stopping">%1$s stoppen voor %2$s</string>
+    <string name="notif_stream_message_sent">Bericht verzonden naar %1$s</string>
+
+    <string name="notif_follow_live">Je volgt live</string>
+    <string name="notif_follow_stop">Stoppen met volgen</string>
+
+    <string name="notif_request_series">Serie</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d nieuwe aanvraag</item>
+        <item quantity="other">%d nieuwe aanvragen</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Alle %d goedkeuren</item>
+        <item quantity="other">Alle %d goedkeuren</item>
+    </plurals>
+    <string name="notif_request_by">Aangevraagd door %1$s</string>
+    <string name="notif_request_someone">iemand</string>
+    <string name="notif_request_approve">Goedkeuren</string>
+    <string name="notif_request_decline">Weigeren</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d aanvraag goedgekeurd</item>
+        <item quantity="other">%d aanvragen goedgekeurd</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d goedgekeurd, %2$d mislukt</string>
+    <string name="notif_request_approve_failed">Kan niet goedkeuren: %1$s</string>
+    <string name="notif_request_approved">%1$s goedgekeurd</string>
+    <string name="notif_request_declined">%1$s geweigerd</string>
+    <string name="notif_request_approve_title_failed">Kan %1$s niet goedkeuren: %2$s</string>
+    <string name="notif_request_decline_title_failed">Kan %1$s niet weigeren: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d aanvraag staat klaar om te kijken</item>
+        <item quantity="other">%d aanvragen staan klaar om te kijken</item>
+    </plurals>
+    <string name="notif_ready_status">Klaar om te kijken</string>
+
+    <string name="notif_transcode_original">Origineel</string>
+    <string name="notif_transcode_lower">lagere kwaliteit</string>
+    <string name="notif_transcode_why">Reden: %1$s</string>
+    <string name="notif_transcode_hardware">Hardware: %1$s</string>
+    <string name="notif_transcode_software">Softwaretranscode (CPU)</string>
+    <string name="notif_transcode_4k">4K-transcode</string>
+    <string name="notif_transcode_headline">Transcoderen</string>
+    <string name="notif_transcode_title_4k">4K-transcode: %1$s</string>
+    <string name="notif_transcode_title">Transcoderen: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$du %2$dm</string>
+    <string name="notif_digest_minutes">%1$dm</string>
+    <string name="notif_digest_watched_by">Bekeken door %1$s</string>
+    <string name="notif_digest_watched">%1$s gekeken</string>
+    <string name="notif_digest_most_watched">Meest bekeken: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Meest bekeken: %1$s (%2$d keer afgespeeld)</item>
+        <item quantity="other">Meest bekeken: %1$s (%2$d keer afgespeeld)</item>
+    </plurals>
+    <string name="notif_digest_new">Nieuw: %1$s</string>
+    <string name="notif_digest_this_week">Deze week: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Deze week: %1$s · topkijker %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d keer afgespeeld</item>
+        <item quantity="other">%d keer afgespeeld</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d nieuwe titel</item>
+        <item quantity="other">%d nieuwe titels</item>
+    </plurals>
+    <string name="notif_digest_title">Vandaag: %1$s</string>
+    <string name="notif_digest_quiet">Een rustige dag</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">Vandaag %d keer afgespeeld</item>
+        <item quantity="other">Vandaag %d keer afgespeeld</item>
+    </plurals>
+    <string name="notif_digest_caption">Jouw dag op JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s gekeken in totaal</string>
+    <string name="notif_week_top">Top: %1$s</string>
+    <string name="notif_week_added">Toegevoegd: %1$s</string>
+    <string name="notif_week_busiest">Drukste dag: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d keer afgespeeld</item>
+        <item quantity="other">%d keer afgespeeld</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d nieuw</item>
+        <item quantity="other">%d nieuw</item>
+    </plurals>
+    <string name="notif_week_title">Jouw week: %1$s</string>
+    <string name="notif_week_quiet">Een rustige week</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">Deze week %d keer afgespeeld</item>
+        <item quantity="other">Deze week %d keer afgespeeld</item>
+    </plurals>
+    <string name="notif_week_caption">Jouw week op JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d nieuwe aflevering</item>
+        <item quantity="other">%d nieuwe afleveringen</item>
+    </plurals>
+    <string name="notif_episode_new">Nieuwe aflevering · %1$s</string>
+
+    <string name="notif_session_sign_in">Inloggen</string>
+    <string name="notif_session_soon_title">Je login verloopt binnenkort</string>
+    <string name="notif_session_soon_text">Log opnieuw in zodat meldingen, widgets en Goedkeuren-knoppen blijven werken.</string>
+    <string name="notif_session_soon_headline">Login verloopt binnenkort</string>
+    <string name="notif_session_ends_at">verloopt om %1$s</string>
+    <string name="notif_session_soon_row_stop">Meldingen, widgets en Goedkeuren-knoppen stoppen als je login verloopt</string>
+    <string name="notif_session_soon_row_renew">Log nu opnieuw in om ze actief te houden</string>
+    <string name="notif_session_out_title">Je bent uitgelogd</string>
+    <string name="notif_session_out_text">Meldingen, widgets en Goedkeuren-knoppen zijn gepauzeerd tot je opnieuw inlogt.</string>
+    <string name="notif_session_out_headline">Uitgelogd</string>
+    <string name="notif_session_ended">je sessie is beëindigd</string>
+    <string name="notif_session_out_row_paused">Meldingen, widgets en Goedkeuren-knoppen zijn gepauzeerd</string>
+    <string name="notif_session_out_row_tap">Tik op Inloggen om verder te gaan waar je was gebleven</string>
+
+    <string name="notif_update_action">Bijwerken</string>
+    <string name="notif_update_skip">Deze versie overslaan</string>
+    <string name="notif_update_title">Update beschikbaar</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · je hebt %2$s</string>
+    <string name="notif_update_caption">Update voor JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: statuscontrole mislukt</string>
+    <string name="notif_problems_offline">JellyGlance is onbereikbaar</string>
+    <string name="notif_problems_open">Dashboard openen</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d punt vraagt aandacht</item>
+        <item quantity="other">%d punten vragen aandacht</item>
+    </plurals>
+    <string name="notif_problems_tap">Tik om het dashboard te openen</string>
+    <string name="notif_problems_headline">Vraagt aandacht</string>
+    <string name="notif_problems_caption">Op je JellyGlance-server</string>
+
+    <string name="notif_instant_title">Directe meldingen staan aan</string>
+    <string name="notif_instant_text">Let op nieuwe streams en aanvragen</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Alle %d goedkeuren</item>
+        <item quantity="other">Alle %d goedkeuren</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">%d openstaande aanvraag goedkeuren</item>
+        <item quantity="other">Alle %d openstaande aanvragen goedkeuren</item>
+    </plurals>
+
+    <string name="widget_refresh">Vernieuwen</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">In orde</string>
+    <string name="widget_problem">Probleem</string>
+    <string name="widget_streams">Streams</string>
+    <string name="widget_downloads">Downloads</string>
+    <string name="widget_requests">Aanvragen</string>
+    <string name="widget_series">Serie</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Kan niet vernieuwen: %1$s</string>
+    <string name="widget_nothing_playing">Er speelt niets</string>
+
+    <string name="widget_now_playing">Nu bezig</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d live</item>
+        <item quantity="other">%d live</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Er wordt niets afgespeeld</string>
+    <string name="widget_nothing_is_playing_sub">Streams verschijnen hier zodra ze starten</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d in afwachting</item>
+        <item quantity="other">%d in afwachting</item>
+    </plurals>
+    <string name="widget_admins_only">Alleen voor beheerders</string>
+    <string name="widget_admins_only_sub">Log in als JellyGlance-beheerder om hier goed te keuren</string>
+    <string name="widget_caught_up">Helemaal bij</string>
+    <string name="widget_caught_up_sub">Geen aanvragen in afwachting</string>
+    <string name="widget_someone">Iemand</string>
+    <string name="widget_approve">Goedkeuren</string>
+    <string name="widget_decline">Weigeren</string>
+    <string name="widget_the_request">de aanvraag</string>
+
+    <string name="widget_load_title">Serverbelasting</string>
+    <string name="widget_load_idle">Inactief</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d transcodeert</item>
+        <item quantity="other">%d transcoderen</item>
+    </plurals>
+    <string name="widget_load_all_direct">Alles direct</string>
+    <string name="widget_load_mbps_out">Mbps uit</string>
+    <string name="widget_load_chart">Bandbreedte van de afgelopen zes uur</string>
+    <string name="widget_load_transcode">Transcode</string>
+    <string name="widget_load_transcode_hw">Transcode · %1$d HW</string>
+    <string name="widget_load_direct">Direct</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Recent toegevoegd</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d vandaag</item>
+        <item quantity="other">%d vandaag</item>
+    </plurals>
+    <string name="widget_recent_empty">Nog niets nieuws</string>
+    <string name="widget_recent_empty_sub">Nieuwe titels verschijnen hier</string>
+
+    <string name="widget_upcoming_title">Binnenkort</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d deze week</item>
+        <item quantity="other">%d deze week</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Niets gepland</string>
+    <string name="widget_upcoming_empty_sub">Releases van Sonarr en Radarr verschijnen hier</string>
+    <string name="widget_upcoming_downloaded">Gedownload</string>
+    <string name="widget_today">Vandaag</string>
+    <string name="widget_today_at">Vandaag %1$s</string>
+    <string name="widget_tomorrow">Morgen</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d vastgelopen</item>
+        <item quantity="other">%d vastgelopen</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d actief</item>
+        <item quantity="other">%d actief</item>
+    </plurals>
+    <string name="widget_downloads_empty">Er wordt niets gedownload</string>
+    <string name="widget_downloads_empty_sub">Actieve downloads verschijnen hier</string>
+    <string name="widget_downloads_stalled_label">Vastgelopen</string>
+
+    <string name="widget_preview_live">2 live</string>
+    <string name="widget_preview_transcoding">1 transcodeert</string>
+    <string name="widget_preview_today">3 vandaag</string>
+    <string name="widget_preview_this_week">4 deze week</string>
+    <string name="widget_preview_pending">2 in afwachting</string>
+    <string name="widget_preview_active">2 actief</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serie · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serie · 2022</string>
+    <string name="widget_preview_today_time">Vandaag 21:00</string>
+    <string name="widget_preview_friday">vr</string>
+    <string name="widget_preview_movie_release">Filmrelease</string>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Azerbaijani -->
+<resources>
+    <string name="history_back">Geri</string>
+    <string name="history_cancel">Ləğv et</string>
+    <string name="history_today">Bu gün</string>
+    <string name="history_yesterday">Dünən</string>
+    <string name="history_alerts_title">Xəbərdarlıq tarixçəsi</string>
+    <string name="history_alerts_about">Tətbiqin göndərdiyi bütün bildirişlər</string>
+    <string name="history_clear">Təmizlə</string>
+    <string name="history_clear_title">Xəbərdarlıq tarixçəsi təmizlənsin?</string>
+    <string name="history_clear_text">Bu, siyahıdakı bütün qeydləri silir. Paneldə qalan bildirişlərə toxunulmur.</string>
+    <string name="history_alerts_empty_title">Hələ xəbərdarlıq yoxdur</string>
+    <string name="history_alerts_empty_text">Tətbiqin göndərdiyi bildirişlər burada ən yenidən başlayaraq göstəriləcək ki, sürüşdürüb sildiyin hər şeyə yenidən baxa biləsən.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d xəbərdarlıq</item>
+        <item quantity="other">%d xəbərdarlıq</item>
+    </plurals>
+    <string name="history_kind_stream">Yayım başladı</string>
+    <string name="history_kind_stream_ended">Yayım bitdi</string>
+    <string name="history_kind_transcode">Transkodlama</string>
+    <string name="history_kind_request">Yeni sorğu</string>
+    <string name="history_kind_ready">İzləməyə hazırdır</string>
+    <string name="history_kind_episode">Yeni bölüm</string>
+    <string name="history_kind_server">Server problemi</string>
+    <string name="history_kind_signin">Giriş</string>
+    <string name="history_kind_update">Tətbiq yeniləməsi</string>
+    <string name="history_kind_digest">Gündəlik xülasə</string>
+    <string name="history_kind_weekly">Həftəlik xülasə</string>
+    <string name="history_kind_other">Xəbərdarlıq</string>
+    <string name="history_health_title">Vəziyyət tarixçəsi</string>
+    <string name="history_health_about">Son 7 gündə işləmə vaxtı və insidentlər</string>
+    <string name="history_health_week">Son 7 gün</string>
+    <string name="history_health_today_strip">Bu gün, saatbasaat</string>
+    <string name="history_health_incidents">İnsidentlər</string>
+    <string name="history_health_no_incidents">Son 7 gündə problem olmayıb.</string>
+    <string name="history_health_uptime">%1$s işləmə vaxtı</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d yoxlamaya əsasən</item>
+        <item quantity="other">%d yoxlamaya əsasən</item>
+    </plurals>
+    <string name="history_health_empty_title">Hələ göstəriləcək çox şey yoxdur</string>
+    <string name="history_health_empty_text">Serverin vəziyyəti hər fon yoxlamasında qeydə alınır. Günün mənzərəsi üçün bir neçə saatdan, tam qrafik üçün bir həftədən sonra qayıt.</string>
+    <string name="history_health_ongoing">davam edir</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Serverə çatmaq olmur</string>
+    <string name="history_health_failed">Vəziyyət yoxlamaları uğursuz oldu</string>
+    <string name="history_health_lasted">Davam etdi: %1$s</string>
+    <string name="history_health_for">Hələlik %1$s</string>
+    <string name="history_duration_minutes">%1$d dəq</string>
+    <string name="history_duration_hours">%1$d s %2$d dəq</string>
+    <string name="history_duration_days">%1$d g %2$d s</string>
+    <string name="history_legend_good">Sağlam</string>
+    <string name="history_legend_warn">Bəzi problemlər</string>
+    <string name="history_legend_bad">Əsasən işləmir</string>
+    <string name="history_legend_none">Məlumat yoxdur</string>
+    <string name="history_day_chart">Günlük işləmə vaxtı: %1$s</string>
+</resources>

@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings, setup, sign-in and stream message/stop sheets. Keep {user} {title} {device} {time} tokens untranslated. -->
+<resources>
+    <!-- Shared -->
+    <string name="settings_back">Back</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_close">Close</string>
+
+    <!-- Settings: overview -->
+    <string name="settings_section_app">App</string>
+    <string name="settings_section_server">Server</string>
+    <string name="settings_server_admin">Server admin</string>
+    <string name="settings_server_admin_summary">Tasks, downloads, webhooks, backups, invites</string>
+    <string name="settings_open_web_dashboard">Open the web dashboard</string>
+
+    <!-- Settings: pages -->
+    <string name="settings_page_account">Account</string>
+    <string name="settings_page_connection">Connection</string>
+    <string name="settings_page_appearance">Appearance</string>
+    <string name="settings_page_home">Home layout</string>
+    <string name="settings_page_security">Privacy &amp; security</string>
+    <string name="settings_page_dashboard">Dashboard &amp; widget</string>
+    <string name="settings_page_about">About &amp; disconnect</string>
+    <string name="settings_summary_signed_in_as">Signed in as %1$s</string>
+    <string name="settings_not_signed_in">Not signed in</string>
+    <string name="settings_summary_not_encrypted">not encrypted</string>
+    <string name="settings_summary_refresh">refresh %1$ds</string>
+    <string name="settings_summary_api_key_set">API key set</string>
+    <string name="settings_summary_no_api_key">no API key</string>
+    <string name="settings_summary_web_theme">Web dashboard theme</string>
+    <string name="settings_summary_off">Off</string>
+    <string name="settings_summary_instant">%1$s · instant</string>
+    <string name="settings_summary_every">%1$s · every %2$d min</string>
+    <string name="settings_summary_default_order">Default order</string>
+    <string name="settings_summary_custom_order">Custom order</string>
+    <plurals name="settings_summary_custom_hidden">
+        <item quantity="one">Custom · %1$d hidden</item>
+        <item quantity="other">Custom · %1$d hidden</item>
+    </plurals>
+    <string name="settings_summary_lock_on">App lock on</string>
+    <string name="settings_summary_lock_off">App lock off</string>
+    <plurals name="settings_summary_pinned">
+        <item quantity="one">%1$d pinned widget</item>
+        <item quantity="other">%1$d pinned widgets</item>
+    </plurals>
+    <string name="settings_summary_version">Version %1$s</string>
+
+    <!-- Settings: account -->
+    <string name="settings_signed_in">Signed in</string>
+    <string name="settings_session_ends_lower">session ends %1$s</string>
+    <string name="settings_session_ends">Session ends %1$s</string>
+    <string name="settings_sign_out">Sign out</string>
+    <string name="settings_session_expired">Your JellyGlance session expired.</string>
+    <string name="settings_sign_in_prompt">Sign in with your JellyGlance account</string>
+    <string name="settings_sign_in_explainer">Signing in unlocks everything tied to your user, like request titles. The API key below keeps the home-screen widget and alerts working.</string>
+    <string name="settings_sign_in_again">Sign in again</string>
+    <string name="settings_profile_session_ended">Your session ended. Tap to sign in again.</string>
+    <string name="settings_profile_tap_sign_in">Tap to sign in with your JellyGlance account</string>
+
+    <!-- Settings: connection -->
+    <string name="settings_url_label">JellyGlance URL</string>
+    <string name="settings_api_key_label">API key (optional)</string>
+    <string name="settings_toggle_key">Toggle key</string>
+    <string name="settings_test_save">Test &amp; save</string>
+    <string name="settings_test_connection">Test connection</string>
+    <string name="settings_self_signed">Allow self-signed certificates</string>
+    <string name="settings_self_signed_desc">Trust this server\'s own certificate the first time, then refuse any other</string>
+    <string name="settings_refresh_every">Refresh every %1$d s</string>
+    <string name="settings_refresh_desc">How often open screens poll JellyGlance</string>
+
+    <!-- Settings: notifications -->
+    <string name="settings_alerts_server">Server alerts</string>
+    <string name="settings_alerts_server_desc">Failing health checks, stalled downloads and open issues</string>
+    <string name="settings_alerts_streams">New streams</string>
+    <string name="settings_alerts_streams_desc">Tell me when someone starts playing</string>
+    <string name="settings_alerts_requests">New requests</string>
+    <string name="settings_alerts_requests_desc">Approve or decline right from the notification</string>
+    <string name="settings_alerts_ready">Ready to watch</string>
+    <string name="settings_alerts_ready_desc">When something you requested is in Jellyfin</string>
+    <string name="settings_alerts_transcodes">Transcodes</string>
+    <string name="settings_alerts_transcodes_desc">When a stream starts converting video, which loads the server</string>
+    <string name="settings_digest">Daily digest</string>
+    <string name="settings_digest_desc">One evening summary: plays, who watched, the top title and what was added</string>
+    <string name="settings_weekly_recap">Weekly recap</string>
+    <string name="settings_weekly_recap_desc">Sundays at the digest hour: the week\'s top titles, watch time per person and what was added</string>
+    <string name="settings_new_episodes">New episodes</string>
+    <string name="settings_new_episodes_desc">Pick shows to hear about their new episodes</string>
+    <string name="settings_no_shows">No shows yet. Series from Sonarr appear here after the next refresh.</string>
+    <string name="settings_quiet_hours">Quiet hours</string>
+    <string name="settings_quiet_hours_desc">Alerts arrive silently overnight. Server problems and sign-in warnings still make a sound</string>
+    <string name="settings_quiet_range">From %1$d:00 to %2$d:00</string>
+    <string name="settings_instant_alerts">Instant alerts</string>
+    <string name="settings_instant_alerts_desc">Get alerts within seconds instead of every 15 minutes. Keeps a live connection open, uses more battery and shows a silent notification. For alerts while the phone sleeps, set JellyGlance\'s battery use to Unrestricted.</string>
+    <string name="settings_check_every">Check every</string>
+    <string name="settings_check_every_desc">Android runs background checks at most every 15 minutes</string>
+    <string name="settings_minutes_short">%1$dm</string>
+    <string name="settings_hours_short">%1$dh</string>
+
+    <!-- Settings: appearance -->
+    <string name="settings_language_follow_phone">Follow the phone</string>
+    <string name="settings_language_note">The app follows your phone\'s language unless you pick one here. Names of titles, people and devices stay as they are on your server.</string>
+    <string name="settings_mode">Mode</string>
+    <string name="settings_mode_system">System</string>
+    <string name="settings_mode_dark">Dark</string>
+    <string name="settings_mode_light">Light</string>
+    <string name="settings_material_you_colours">Material You colours</string>
+    <string name="settings_material_you_colours_desc">Use your wallpaper colours instead of a JellyGlance theme</string>
+    <string name="settings_theme_header">JellyGlance theme · %1$s</string>
+    <string name="settings_theme_from_web">from your web dashboard</string>
+    <string name="settings_match_web">Match my web dashboard</string>
+    <string name="settings_match_web_desc">Use the theme saved in your JellyGlance account</string>
+    <string name="settings_theme_picker_note">The same presets as the JellyGlance web dashboard. Pick the one you use there.</string>
+
+    <!-- Settings: home layout -->
+    <string name="settings_sections">Sections</string>
+    <string name="settings_sections_desc">Turn sections on or off and move them up or down. Some only show when signed in as an admin.</string>
+    <string name="settings_move_up">Move %1$s up</string>
+    <string name="settings_move_down">Move %1$s down</string>
+    <string name="settings_reset_default">Reset to default</string>
+
+    <!-- Settings: privacy and security -->
+    <string name="settings_app_lock">App lock</string>
+    <string name="settings_lock_app">Lock JellyGlance</string>
+    <string name="settings_lock_desc">Ask for your fingerprint, face or screen lock when opening the app, and after 5 minutes away</string>
+    <string name="settings_lock_unavailable">Set up a screen lock or fingerprint in Android\'s settings first</string>
+    <string name="settings_lock_note">The app can stop streams and approve requests, so a lock is worth it on a shared phone or tablet.</string>
+    <string name="settings_crash_reports">Crash reports</string>
+    <string name="settings_crash_offer">Offer to send crash reports</string>
+    <string name="settings_crash_offer_desc">If the app crashes, keep a report on this phone and ask next time whether to post it on GitHub. Nothing is sent automatically.</string>
+    <string name="settings_copy_diagnostics">Copy diagnostics</string>
+    <string name="settings_diagnostics_copied">Diagnostics copied</string>
+
+    <!-- Settings: dashboard and widget -->
+    <string name="settings_dashboard">Dashboard</string>
+    <string name="settings_all_widgets">All widgets and pinned cards</string>
+    <string name="settings_refresh_widget">Refresh the home-screen widget</string>
+    <string name="settings_widget_style">Widget style</string>
+    <string name="settings_widget_style_you_note">Material You follows your wallpaper colours and the phone\'s light or dark mode.</string>
+    <string name="settings_widget_style_note">Applies to every JellyGlance widget.</string>
+    <string name="settings_widget_add_note">Add the JellyGlance widget from your launcher\'s widget picker. It updates in the background with your alerts.</string>
+
+    <!-- Settings: about -->
+    <string name="settings_app_updates">App updates</string>
+    <string name="settings_your_server">Your server</string>
+    <string name="settings_open_dashboard">Open the JellyGlance dashboard</string>
+    <string name="settings_disconnect_server">Disconnect from this server</string>
+    <string name="settings_about_text">JellyGlance Companion %1$s\nUnofficial companion app for JellyGlance. MIT licensed.\nJellyGlance grew out of Jellystat. Brand logos from Simple Icons (CC0).</string>
+    <string name="settings_jellystat_github">Jellystat on GitHub</string>
+    <string name="settings_disconnect_title">Disconnect?</string>
+    <string name="settings_disconnect_text">This removes the server URL, API key and your dashboard layout from this device.</string>
+    <string name="settings_disconnect">Disconnect</string>
+
+    <!-- Setup -->
+    <string name="setup_not_jellyglance">That address doesn\'t look like a JellyGlance server.</string>
+    <string name="setup_session_ended">Your session ended. Sign in again to carry on.</string>
+    <string name="setup_tagline">Your Jellyfin server at a glance: streams, stats, downloads, requests and health.</string>
+    <string name="setup_address_label">JellyGlance address</string>
+    <string name="setup_address_hint">The address you open JellyGlance on in a browser.</string>
+    <string name="setup_self_signed_desc">Trusts your server\'s own certificate the first time, then refuses any other</string>
+    <string name="setup_continue">Continue</string>
+    <string name="setup_sign_in_next">You\'ll sign in with your JellyGlance account next.</string>
+
+    <!-- Sign in -->
+    <string name="signin_code_expired">The Quick Connect code expired. Get a new one.</string>
+    <string name="signin_wrong_password">Wrong username or password</string>
+    <string name="signin_title">Sign in to JellyGlance</string>
+    <string name="signin_sso_unsupported">This server signs in with single sign-on (%1$s), which the app can\'t do yet. Add an API key in the app\'s Settings instead.</string>
+    <string name="signin_qc_desc">No password needed: approve this device from Jellyfin.</string>
+    <string name="signin_get_code">Get a code</string>
+    <string name="signin_qc_instructions">In Jellyfin, open your profile, then Quick Connect, and enter this code. Or open the link below on a device signed in to Jellyfin.</string>
+    <string name="signin_approve_in_jellyfin">Approve in Jellyfin</string>
+    <string name="signin_waiting">Waiting for approval…</string>
+    <string name="signin_or_password">or with your Jellyfin password</string>
+    <string name="signin_jellyfin_username">Jellyfin username</string>
+    <string name="signin_username">Username</string>
+    <string name="signin_password">Password</string>
+    <string name="signin_show_password">Show password</string>
+    <string name="signin_sign_in">Sign in</string>
+    <string name="signin_password_note_jellyfin">Your password goes to Jellyfin through JellyGlance and is never stored on this phone.</string>
+    <string name="signin_password_note_local">Your password is sent to JellyGlance and never stored on this phone.</string>
+    <string name="signin_change_server">Change server address</string>
+
+    <!-- Stream messages: preset groups -->
+    <string name="message_group_custom">Write your own</string>
+    <string name="message_group_playback">Playback</string>
+    <string name="message_group_household">Household</string>
+    <string name="message_group_server">Server</string>
+    <string name="message_group_maintenance">Maintenance</string>
+
+    <!-- Stream messages: presets (label, then the text shown on the viewer's screen) -->
+    <string name="message_preset_custom">Custom</string>
+    <string name="message_preset_pause">Please pause</string>
+    <string name="message_preset_pause_text">{user}, please pause when you can.</string>
+    <string name="message_preset_enjoy">No rush</string>
+    <string name="message_preset_enjoy_text">No rush — enjoy {title}.</string>
+    <string name="message_preset_credits">Skip credits</string>
+    <string name="message_preset_credits_text">Skip the credits when you can so the next episode does not autoplay.</string>
+    <string name="message_preset_volume">Volume down</string>
+    <string name="message_preset_volume_text">Please turn the volume down a bit.</string>
+    <string name="message_preset_buffer">Buffering?</string>
+    <string name="message_preset_buffer_text">If {title} is buffering, try pausing for a few seconds or dropping quality.</string>
+    <string name="message_preset_stopping">Stopping soon</string>
+    <string name="message_preset_stopping_text">Playback may be stopped at {time}.</string>
+    <string name="message_preset_dinner">Dinner\'s ready</string>
+    <string name="message_preset_dinner_text">Dinner\'s ready — pause {title} when you get to a good spot.</string>
+    <string name="message_preset_bedtime">Bedtime</string>
+    <string name="message_preset_bedtime_text">Heading to bed around {time}. Please wrap up {title} soon.</string>
+    <string name="message_preset_downstairs">Come downstairs</string>
+    <string name="message_preset_downstairs_text">{user}, can you come downstairs when you hit a pause?</string>
+    <string name="message_preset_phone">Someone needs you</string>
+    <string name="message_preset_phone_text">{user}, someone needs you — pause when you can.</string>
+    <string name="message_preset_leaving">Leaving soon</string>
+    <string name="message_preset_leaving_text">We are heading out at {time}. Please pause {title} and wrap up.</string>
+    <string name="message_preset_checkin">Check in</string>
+    <string name="message_preset_checkin_text">Hi {user} on {device} — can you check in when you get a moment?</string>
+    <string name="message_preset_quality">Lower quality</string>
+    <string name="message_preset_quality_text">This stream is loading the server. Please drop quality or switch to direct play if you can.</string>
+    <string name="message_preset_busy">Server is busy</string>
+    <string name="message_preset_busy_text">The server is busy right now. Please pause or lower quality on {device}.</string>
+    <string name="message_preset_direct">Direct play please</string>
+    <string name="message_preset_direct_text">Please switch to Direct Play if your client allows it — transcoding is heavy right now.</string>
+    <string name="message_preset_wifi">Wi-Fi issue</string>
+    <string name="message_preset_wifi_text">Wi-Fi looks unhappy. Pause {title}, move closer to the access point, then resume.</string>
+    <string name="message_preset_maintenance">Maintenance soon</string>
+    <string name="message_preset_maintenance_text">Server maintenance starts at {time}. Please pause {title} and save your place.</string>
+    <string name="message_preset_restart">Restarting Jellyfin</string>
+    <string name="message_preset_restart_text">Jellyfin is restarting at {time}. Playback on {device} will drop — pause before then.</string>
+    <string name="message_preset_tonight">Restart tonight</string>
+    <string name="message_preset_tonight_text">The server restarts tonight at {time}. Finish {title} before then if you can.</string>
+    <string name="message_preset_update">Update in progress</string>
+    <string name="message_preset_update_text">The server is updating. {title} may stop. You can resume after maintenance.</string>
+    <string name="message_preset_scan">Library scan</string>
+    <string name="message_preset_scan_text">A library scan is running, so streams may hitch. Pause if it gets choppy.</string>
+
+    <!-- Stream messages: fallbacks filled into {user} {device} {title} -->
+    <string name="message_fill_user">there</string>
+    <string name="message_fill_device">your device</string>
+    <string name="message_fill_title">this</string>
+
+    <!-- Stop reasons (label, then the on-screen text) -->
+    <string name="message_stop_maintenance">Server maintenance</string>
+    <string name="message_stop_maintenance_text">The server is going down for maintenance. Playback will stop in a few seconds.</string>
+    <string name="message_stop_too_many">Too many streams</string>
+    <string name="message_stop_too_many_text">This account has too many streams running. Playback will stop in a few seconds.</string>
+    <string name="message_stop_direct">Please use direct play</string>
+    <string name="message_stop_direct_text">Please switch to direct play. This transcode will be stopped in a few seconds.</string>
+    <string name="message_stop_sharing">Account sharing</string>
+    <string name="message_stop_sharing_text">This session looks like account sharing. Playback will stop in a few seconds.</string>
+    <string name="message_stop_custom">Custom message</string>
+
+    <!-- Stream messages: sheets -->
+    <string name="message_this_app">This app</string>
+    <string name="message_send">Send message</string>
+    <string name="message_no_messages">%1$s doesn\'t accept messages. Jellyfin reports this session can\'t be remote-controlled, so nothing would appear on screen. Messages work on Jellyfin Web, Android, Android TV and most other clients.</string>
+    <string name="message_when">When: %1$s</string>
+    <string name="message_shift_plus">+%1$dm</string>
+    <string name="message_shift_minus">%1$dm</string>
+    <string name="message_placeholder">Keep it short — this pops up over playback.</string>
+    <string name="message_label">Message from JellyGlance</string>
+    <string name="message_the_viewer">the viewer</string>
+    <string name="message_send_failed">Unable to send message</string>
+    <string name="message_sending">Sending…</string>
+    <string name="message_stream_controls">Stream controls</string>
+    <string name="message_no_remote">%1$s doesn\'t accept remote playback commands, so Pause/Resume aren\'t available and a stop may not take effect on that screen.</string>
+    <string name="message_previous">Previous</string>
+    <string name="message_back_30">Back 30s</string>
+    <string name="message_forward_30">Forward 30s</string>
+    <string name="message_next">Next</string>
+    <string name="message_not_accepted">Jellyfin didn\'t accept that</string>
+    <string name="message_pause">Pause</string>
+    <string name="message_resume">Resume</string>
+    <string name="message_paused">Paused %1$s</string>
+    <string name="message_resumed">Resumed %1$s</string>
+    <string name="message_stop_now">Stop now</string>
+    <string name="message_stop_with_message">Stop with a message</string>
+    <string name="message_stop_explainer">Jellyfin shows this on screen, then stops the stream after 5 seconds.</string>
+    <string name="message_on_screen">On-screen message</string>
+    <string name="message_ends_playback">Ends playback of %1$s for %2$s right away.</string>
+    <string name="message_this_viewer">this viewer</string>
+    <string name="message_stopped">Stopped %1$s</string>
+    <string name="message_stop_failed">Unable to stop this session</string>
+    <string name="message_stopping">Stopping…</string>
+    <string name="message_confirm_stop">Confirm and stop</string>
+</resources>

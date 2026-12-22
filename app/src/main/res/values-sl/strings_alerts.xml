@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovenian -->
+<resources>
+    <string name="channel_alerts_name">Opozorila strežnika</string>
+    <string name="channel_alerts_description">Neuspešna preverjanja stanja, zastali prenosi in odprte težave</string>
+    <string name="channel_streams_name">Novi pretoki</string>
+    <string name="channel_streams_description">Nekdo je začel predvajanje v Jellyfin</string>
+    <string name="channel_requests_name">Nove zahteve</string>
+    <string name="channel_requests_description">Nekdo je zahteval film ali serijo (Odobri / Zavrni neposredno iz obvestila)</string>
+    <string name="channel_updates_name">Posodobitve aplikacije</string>
+    <string name="channel_updates_description">Na voljo je nova različica JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Prekodiranja</string>
+    <string name="channel_transcodes_description">Pretok je začel pretvarjati video, kar obremenjuje strežnik</string>
+    <string name="channel_episodes_name">Nove epizode</string>
+    <string name="channel_episodes_description">Nova epizoda serije, ki jo spremljaš, je pripravljena za ogled</string>
+    <string name="channel_digest_name">Dnevni povzetek</string>
+    <string name="channel_digest_description">Večerni povzetek predvajanj in novih naslovov dneva</string>
+    <string name="channel_instant_name">Takojšnja opozorila</string>
+    <string name="channel_instant_description">Prikazano, dokler JellyGlance ohranja živo povezavo za takojšnja opozorila</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+še %d</item>
+        <item quantity="two">+še %d</item>
+        <item quantity="few">+še %d</item>
+        <item quantity="other">+še %d</item>
+    </plurals>
+    <string name="notif_error_fallback">napaka</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d aktiven pretok</item>
+        <item quantity="two">%d aktivna pretoka</item>
+        <item quantity="few">%d aktivni pretoki</item>
+        <item quantity="other">%d aktivnih pretokov</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s je nehal(a) gledati</string>
+    <string name="notif_stream_paused">Začasno ustavljeno</string>
+    <string name="notif_stream_on_device">na %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s na %2$s</string>
+    <string name="notif_stream_follow_live">Spremljaj v živo</string>
+    <string name="notif_stream_message">Sporočilo</string>
+    <string name="notif_stream_message_to">Sporočilo za %1$s</string>
+    <string name="notif_stream_stop">Ustavi</string>
+    <string name="notif_stream_stop_failed">Ni bilo mogoče ustaviti %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Sporočila za %1$s ni bilo mogoče poslati: %2$s</string>
+    <string name="notif_stream_stopping">Ustavljanje %1$s za %2$s</string>
+    <string name="notif_stream_message_sent">Sporočilo poslano za %1$s</string>
+
+    <string name="notif_follow_live">Spremljanje v živo</string>
+    <string name="notif_follow_stop">Prenehaj spremljati</string>
+
+    <string name="notif_request_series">Serija</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d nova zahteva</item>
+        <item quantity="two">%d novi zahtevi</item>
+        <item quantity="few">%d nove zahteve</item>
+        <item quantity="other">%d novih zahtev</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Odobri %d</item>
+        <item quantity="two">Odobri obe (%d)</item>
+        <item quantity="few">Odobri vse (%d)</item>
+        <item quantity="other">Odobri vse (%d)</item>
+    </plurals>
+    <string name="notif_request_by">Zahteva: %1$s</string>
+    <string name="notif_request_someone">nekdo</string>
+    <string name="notif_request_approve">Odobri</string>
+    <string name="notif_request_decline">Zavrni</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Odobrena %d zahteva</item>
+        <item quantity="two">Odobreni %d zahtevi</item>
+        <item quantity="few">Odobrene %d zahteve</item>
+        <item quantity="other">Odobrenih %d zahtev</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Odobreno: %1$d, neuspešno: %2$d</string>
+    <string name="notif_request_approve_failed">Odobritev ni uspela: %1$s</string>
+    <string name="notif_request_approved">Odobreno: %1$s</string>
+    <string name="notif_request_declined">Zavrnjeno: %1$s</string>
+    <string name="notif_request_approve_title_failed">Ni bilo mogoče odobriti %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Ni bilo mogoče zavrniti %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d zahteva je pripravljena za ogled</item>
+        <item quantity="two">%d zahtevi sta pripravljeni za ogled</item>
+        <item quantity="few">%d zahteve so pripravljene za ogled</item>
+        <item quantity="other">%d zahtev je pripravljenih za ogled</item>
+    </plurals>
+    <string name="notif_ready_status">Pripravljeno za ogled</string>
+
+    <string name="notif_transcode_original">Izvirnik</string>
+    <string name="notif_transcode_lower">nižja kakovost</string>
+    <string name="notif_transcode_why">Razlog: %1$s</string>
+    <string name="notif_transcode_hardware">Strojno: %1$s</string>
+    <string name="notif_transcode_software">Programsko prekodiranje (CPU)</string>
+    <string name="notif_transcode_4k">Prekodiranje 4K</string>
+    <string name="notif_transcode_headline">Prekodiranje</string>
+    <string name="notif_transcode_title_4k">Prekodiranje 4K: %1$s</string>
+    <string name="notif_transcode_title">Prekodiranje: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d h %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Gledal(a): %1$s</string>
+    <string name="notif_digest_watched">Ogledano: %1$s</string>
+    <string name="notif_digest_most_watched">Najbolj gledano: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Najbolj gledano: %1$s (%2$d predvajanje)</item>
+        <item quantity="two">Najbolj gledano: %1$s (%2$d predvajanji)</item>
+        <item quantity="few">Najbolj gledano: %1$s (%2$d predvajanja)</item>
+        <item quantity="other">Najbolj gledano: %1$s (%2$d predvajanj)</item>
+    </plurals>
+    <string name="notif_digest_new">Novo: %1$s</string>
+    <string name="notif_digest_this_week">Ta teden: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Ta teden: %1$s · najbolj aktiven gledalec: %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d predvajanje</item>
+        <item quantity="two">%d predvajanji</item>
+        <item quantity="few">%d predvajanja</item>
+        <item quantity="other">%d predvajanj</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d nov naslov</item>
+        <item quantity="two">%d nova naslova</item>
+        <item quantity="few">%d novi naslovi</item>
+        <item quantity="other">%d novih naslovov</item>
+    </plurals>
+    <string name="notif_digest_title">Danes: %1$s</string>
+    <string name="notif_digest_quiet">Miren dan</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d predvajanje danes</item>
+        <item quantity="two">%d predvajanji danes</item>
+        <item quantity="few">%d predvajanja danes</item>
+        <item quantity="other">%d predvajanj danes</item>
+    </plurals>
+    <string name="notif_digest_caption">Tvoj dan v JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Skupaj ogledano: %1$s</string>
+    <string name="notif_week_top">Najbolj gledano: %1$s</string>
+    <string name="notif_week_added">Dodano: %1$s</string>
+    <string name="notif_week_busiest">Najbolj živahen dan: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d predvajanje</item>
+        <item quantity="two">%d predvajanji</item>
+        <item quantity="few">%d predvajanja</item>
+        <item quantity="other">%d predvajanj</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d nov</item>
+        <item quantity="two">%d nova</item>
+        <item quantity="few">%d novi</item>
+        <item quantity="other">%d novih</item>
+    </plurals>
+    <string name="notif_week_title">Tvoj teden: %1$s</string>
+    <string name="notif_week_quiet">Miren teden</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d predvajanje ta teden</item>
+        <item quantity="two">%d predvajanji ta teden</item>
+        <item quantity="few">%d predvajanja ta teden</item>
+        <item quantity="other">%d predvajanj ta teden</item>
+    </plurals>
+    <string name="notif_week_caption">Tvoj teden v JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d nova epizoda</item>
+        <item quantity="two">%d novi epizodi</item>
+        <item quantity="few">%d nove epizode</item>
+        <item quantity="other">%d novih epizod</item>
+    </plurals>
+    <string name="notif_episode_new">Nova epizoda · %1$s</string>
+
+    <string name="notif_session_sign_in">Prijava</string>
+    <string name="notif_session_soon_title">Tvoja prijava kmalu poteče</string>
+    <string name="notif_session_soon_text">Znova se prijavi, da bodo opozorila, pripomočki in gumbi Odobri še naprej delovali.</string>
+    <string name="notif_session_soon_headline">Prijava kmalu poteče</string>
+    <string name="notif_session_ends_at">poteče ob %1$s</string>
+    <string name="notif_session_soon_row_stop">Opozorila, pripomočki in gumbi Odobri prenehajo delovati, ko poteče</string>
+    <string name="notif_session_soon_row_renew">Znova se prijavi zdaj, da bo vse delovalo naprej</string>
+    <string name="notif_session_out_title">Odjavljen(a) si</string>
+    <string name="notif_session_out_text">Opozorila, pripomočki in gumbi Odobri so začasno ustavljeni, dokler se znova ne prijaviš.</string>
+    <string name="notif_session_out_headline">Odjavljeno</string>
+    <string name="notif_session_ended">tvoja seja je potekla</string>
+    <string name="notif_session_out_row_paused">Opozorila, pripomočki in gumbi Odobri so začasno ustavljeni</string>
+    <string name="notif_session_out_row_tap">Tapni Prijava in nadaljuj, kjer si končal(a)</string>
+
+    <string name="notif_update_action">Posodobi</string>
+    <string name="notif_update_skip">Preskoči to različico</string>
+    <string name="notif_update_title">Na voljo je posodobitev</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · imaš %2$s</string>
+    <string name="notif_update_caption">Posodobitev JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: preverjanje stanja ne uspeva</string>
+    <string name="notif_problems_offline">JellyGlance ni dosegljiv</string>
+    <string name="notif_problems_open">Odpri nadzorno ploščo</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d stvar zahteva pozornost</item>
+        <item quantity="two">%d stvari zahtevata pozornost</item>
+        <item quantity="few">%d stvari zahtevajo pozornost</item>
+        <item quantity="other">%d stvari zahteva pozornost</item>
+    </plurals>
+    <string name="notif_problems_tap">Tapni za odpiranje nadzorne plošče</string>
+    <string name="notif_problems_headline">Zahteva pozornost</string>
+    <string name="notif_problems_caption">Na tvojem strežniku JellyGlance</string>
+
+    <string name="notif_instant_title">Takojšnja opozorila so vklopljena</string>
+    <string name="notif_instant_text">Spremljanje novih pretokov in zahtev</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Odobri %d</item>
+        <item quantity="two">Odobri obe (%d)</item>
+        <item quantity="few">Odobri vse (%d)</item>
+        <item quantity="other">Odobri vse (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Odobri %d čakajočo zahtevo</item>
+        <item quantity="two">Odobri obe %d čakajoči zahtevi</item>
+        <item quantity="few">Odobri vse %d čakajoče zahteve</item>
+        <item quantity="other">Odobri vseh %d čakajočih zahtev</item>
+    </plurals>
+
+    <string name="widget_refresh">Osveži</string>
+    <string name="widget_offline">Brez povezave</string>
+    <string name="widget_healthy">V redu</string>
+    <string name="widget_problem">Težava</string>
+    <string name="widget_streams">Pretoki</string>
+    <string name="widget_downloads">Prenosi</string>
+    <string name="widget_requests">Zahteve</string>
+    <string name="widget_series">Serija</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Osvežitev ni mogoča: %1$s</string>
+    <string name="widget_nothing_playing">Nič se ne predvaja</string>
+
+    <string name="widget_now_playing">Zdaj se predvaja</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d v živo</item>
+        <item quantity="two">%d v živo</item>
+        <item quantity="few">%d v živo</item>
+        <item quantity="other">%d v živo</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Nič se ne predvaja</string>
+    <string name="widget_nothing_is_playing_sub">Pretoki se prikažejo tukaj, ko se začnejo</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d čaka</item>
+        <item quantity="two">%d čakata</item>
+        <item quantity="few">%d čakajo</item>
+        <item quantity="other">%d čaka</item>
+    </plurals>
+    <string name="widget_admins_only">Samo za skrbnike</string>
+    <string name="widget_admins_only_sub">Prijavi se kot skrbnik JellyGlance, da lahko odobravaš tukaj</string>
+    <string name="widget_caught_up">Vse urejeno</string>
+    <string name="widget_caught_up_sub">Ni čakajočih zahtev</string>
+    <string name="widget_someone">Nekdo</string>
+    <string name="widget_approve">Odobri</string>
+    <string name="widget_decline">Zavrni</string>
+    <string name="widget_the_request">zahteve</string>
+
+    <string name="widget_load_title">Obremenitev strežnika</string>
+    <string name="widget_load_idle">Nedejaven</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d se prekodira</item>
+        <item quantity="two">%d se prekodirata</item>
+        <item quantity="few">%d se prekodirajo</item>
+        <item quantity="other">%d se prekodira</item>
+    </plurals>
+    <string name="widget_load_all_direct">Vse neposredno</string>
+    <string name="widget_load_mbps_out">Mbps odhodno</string>
+    <string name="widget_load_chart">Pasovna širina v zadnjih šestih urah</string>
+    <string name="widget_load_transcode">Prekodiranje</string>
+    <string name="widget_load_transcode_hw">Prekodiranje · %1$d HW</string>
+    <string name="widget_load_direct">Neposredno</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Nedavno dodano</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d danes</item>
+        <item quantity="two">%d danes</item>
+        <item quantity="few">%d danes</item>
+        <item quantity="other">%d danes</item>
+    </plurals>
+    <string name="widget_recent_empty">Še nič novega</string>
+    <string name="widget_recent_empty_sub">Novi naslovi se prikažejo tukaj</string>
+
+    <string name="widget_upcoming_title">Prihaja</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d ta teden</item>
+        <item quantity="two">%d ta teden</item>
+        <item quantity="few">%d ta teden</item>
+        <item quantity="other">%d ta teden</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nič ni načrtovano</string>
+    <string name="widget_upcoming_empty_sub">Izidi iz Sonarr in Radarr se prikažejo tukaj</string>
+    <string name="widget_upcoming_downloaded">Preneseno</string>
+    <string name="widget_today">Danes</string>
+    <string name="widget_today_at">Danes %1$s</string>
+    <string name="widget_tomorrow">Jutri</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d zastal</item>
+        <item quantity="two">%d zastala</item>
+        <item quantity="few">%d zastali</item>
+        <item quantity="other">%d zastalih</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktiven</item>
+        <item quantity="two">%d aktivna</item>
+        <item quantity="few">%d aktivni</item>
+        <item quantity="other">%d aktivnih</item>
+    </plurals>
+    <string name="widget_downloads_empty">Nič se ne prenaša</string>
+    <string name="widget_downloads_empty_sub">Aktivni prenosi se prikažejo tukaj</string>
+    <string name="widget_downloads_stalled_label">Zastalo</string>
+
+    <string name="widget_preview_live">2 v živo</string>
+    <string name="widget_preview_transcoding">1 se prekodira</string>
+    <string name="widget_preview_today">3 danes</string>
+    <string name="widget_preview_this_week">4 ta teden</string>
+    <string name="widget_preview_pending">2 čakata</string>
+    <string name="widget_preview_active">2 aktivna</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serija · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serija · 2022</string>
+    <string name="widget_preview_today_time">Danes 21:00</string>
+    <string name="widget_preview_friday">Pet</string>
+    <string name="widget_preview_movie_release">Izid filma</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Traditional, Taiwan) -->
+<resources>
+    <string name="history_back">返回</string>
+    <string name="history_cancel">取消</string>
+    <string name="history_today">今天</string>
+    <string name="history_yesterday">昨天</string>
+    <string name="history_alerts_title">通知記錄</string>
+    <string name="history_alerts_about">應用程式傳送過的所有通知</string>
+    <string name="history_clear">清除</string>
+    <string name="history_clear_title">要清除通知記錄嗎？</string>
+    <string name="history_clear_text">這會刪除清單中的所有項目。通知欄中的通知不受影響。</string>
+    <string name="history_alerts_empty_title">尚無通知</string>
+    <string name="history_alerts_empty_text">應用程式傳送的通知會依新到舊列在這裡，方便你回頭查看已滑掉的內容。</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d 則通知</item>
+    </plurals>
+    <string name="history_kind_stream">串流開始</string>
+    <string name="history_kind_stream_ended">串流結束</string>
+    <string name="history_kind_transcode">轉碼</string>
+    <string name="history_kind_request">新請求</string>
+    <string name="history_kind_ready">可以觀看</string>
+    <string name="history_kind_episode">新集數</string>
+    <string name="history_kind_server">伺服器問題</string>
+    <string name="history_kind_signin">登入</string>
+    <string name="history_kind_update">應用程式更新</string>
+    <string name="history_kind_digest">每日摘要</string>
+    <string name="history_kind_weekly">每週回顧</string>
+    <string name="history_kind_other">通知</string>
+    <string name="history_health_title">健康記錄</string>
+    <string name="history_health_about">過去 7 天的運作時間與事件</string>
+    <string name="history_health_week">過去 7 天</string>
+    <string name="history_health_today_strip">今天，逐小時</string>
+    <string name="history_health_incidents">事件</string>
+    <string name="history_health_no_incidents">過去 7 天沒有問題。</string>
+    <string name="history_health_uptime">運作率 %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">根據 %d 次檢查</item>
+    </plurals>
+    <string name="history_health_empty_title">目前資料還不多</string>
+    <string name="history_health_empty_text">每次背景檢查都會記錄伺服器健康狀態。幾小時後再回來可看當天概況，一週後可看完整圖表。</string>
+    <string name="history_health_ongoing">持續中</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">無法連線到伺服器</string>
+    <string name="history_health_failed">健康檢查失敗</string>
+    <string name="history_health_lasted">持續 %1$s</string>
+    <string name="history_health_for">目前已持續 %1$s</string>
+    <string name="history_duration_minutes">%1$d 分鐘</string>
+    <string name="history_duration_hours">%1$d 小時 %2$d 分鐘</string>
+    <string name="history_duration_days">%1$d 天 %2$d 小時</string>
+    <string name="history_legend_good">正常</string>
+    <string name="history_legend_warn">部分問題</string>
+    <string name="history_legend_bad">大多離線</string>
+    <string name="history_legend_none">無資料</string>
+    <string name="history_day_chart">每日運作率：%1$s</string>
+</resources>

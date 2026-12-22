@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Saugykla</string>
+    <string name="widget_storage_description">Laisva disko vieta ir kada ji prisipildys</string>
+    <string name="widget_storage_title">Saugykla</string>
+    <string name="widget_storage_free_pct">%1$d%% laisva</string>
+    <string name="widget_storage_free_of">laisva iš %1$s</string>
+    <string name="widget_storage_empty">Disko duomenų dar nėra</string>
+    <string name="widget_storage_empty_sub">Jie atsiras po kito patikrinimo, prisijungusioms paskyroms</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% laisva</string>
+    <string name="widget_preview_storage_of">laisva iš 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Mažai vietos diske</string>
+    <string name="settings_low_space_desc">Kai laisvos vietos lieka mažiau nei %1$d%% arba diskas prisipildys per mėnesį</string>
+    <string name="storage_alert_title">Liko tik %1$s (%2$d%%)</string>
+    <string name="storage_alert_text">Iš viso %1$s. Laikas atlaisvinti vietos.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Prisipildys maždaug per %d dieną dabartiniu tempu</item>
+        <item quantity="few">Prisipildys maždaug per %d dienas dabartiniu tempu</item>
+        <item quantity="many">Prisipildys maždaug per %d dienos dabartiniu tempu</item>
+        <item quantity="other">Prisipildys maždaug per %d dienų dabartiniu tempu</item>
+    </plurals>
+    <string name="storage_alert_headline">Diske baigiasi vieta</string>
+    <string name="storage_alert_caption">Saugykla</string>
+    <string name="storage_free_of">%1$s laisva iš %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Atidaryti %1$s profilį</string>
+    <string name="profile_watching_now">Dabar žiūri</string>
+    <string name="profile_this_week">Šią savaitę</string>
+    <string name="profile_devices">Įrenginiai</string>
+    <string name="profile_most_watched">Daugiausia žiūrėta</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Iš paskutinio %d paleidimo</item>
+        <item quantity="few">Iš paskutinių %d paleidimų</item>
+        <item quantity="many">Iš paskutinių %d paleidimo</item>
+        <item quantity="other">Iš paskutinių %d paleidimų</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Eksportuoti viską į kalendorių</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Veiksmas atliktas</string>
+    <string name="history_kind_storage">Mažai vietos diske</string>
+</resources>

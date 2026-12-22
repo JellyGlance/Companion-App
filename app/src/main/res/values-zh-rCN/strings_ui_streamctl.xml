@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Simplified) -->
+<resources>
+    <string name="streamctl_pause">暂停</string>
+    <string name="streamctl_resume">继续</string>
+    <string name="streamctl_back_30">后退 30 秒</string>
+    <string name="streamctl_forward_30">前进 30 秒</string>
+    <string name="streamctl_seek">播放进度</string>
+    <string name="streamctl_command_failed">播放器未接受该命令</string>
+    <string name="streamctl_more">更多选项</string>
+    <string name="streamctl_message_all">发消息给所有人</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d 个播放</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}、{title}、{device} 和 {time} 会按每个播放自动填入。</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">%1$d 个播放器无法显示消息，将被跳过。</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">已发送到 %1$d 个播放</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">已发送到 %1$d 个 · %2$d 个播放未收到</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">无法发送消息：%1$s</string>
+    <string name="streamctl_stop_all">停止所有播放</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">这将为所有观看者停止全部 %1$d 个播放。</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">停止 %1$d 个播放</item>
+    </plurals>
+    <string name="streamctl_unlock_title">确认是你本人</string>
+    <string name="streamctl_unlock_subtitle">解锁以停止所有播放</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">已停止 %1$d 个播放</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">已停止 %1$d 个 · %2$d 个播放无法停止</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">无法停止播放：%1$s</string>
+</resources>

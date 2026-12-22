@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian Bokmål -->
+<resources>
+    <string name="setupshare_row">Konfigurer en annen telefon</string>
+    <string name="setupshare_row_desc">Vis en QR-kode med denne serveren og innstillingene dine</string>
+    <string name="setupshare_title">Konfigurer en annen telefon</string>
+    <string name="setupshare_scan">Skann denne med kameraet på den andre telefonen. Den åpner JellyGlance med denne serveren og innstillingene dine; du må fortsatt logge på der.</string>
+    <string name="setupshare_no_secrets">API-nøkkelen og påloggingen din er aldri en del av koden.</string>
+    <string name="setupshare_qr_desc">QR-kode for å konfigurere en annen telefon</string>
+    <string name="setupshare_prefilled">Server og innstillinger fra den andre telefonen din. De tas i bruk når du fortsetter.</string>
+    <string name="setupshare_apply_title">Bruke innstillinger fra en annen telefon?</string>
+    <string name="setupshare_apply_text">Dette endrer bare innstillingene dine. Serveren og påloggingen forblir som de er.</string>
+    <string name="setupshare_nothing">Innstillingene dine samsvarer allerede med den andre telefonen.</string>
+    <string name="setupshare_apply">Bruk dem</string>
+    <string name="backup_header">Sikkerhetskopi av innstillinger</string>
+    <string name="backup_save">Sikkerhetskopier innstillinger</string>
+    <string name="backup_save_desc">Lagre innstillingene og serveradressen i en fil. Ingen nøkler eller pålogging.</string>
+    <string name="backup_restore">Gjenopprett innstillinger</string>
+    <string name="backup_restore_desc">Last inn innstillinger fra en sikkerhetskopifil</string>
+    <string name="backup_saved">Innstillingene er lagret</string>
+    <string name="backup_save_failed">Kunne ikke lagre sikkerhetskopien</string>
+    <string name="backup_bad_file">Dette er ikke en sikkerhetskopi av JellyGlance-innstillinger, eller den er fra en nyere versjon.</string>
+    <string name="backup_restore_title">Gjenopprette innstillinger?</string>
+    <string name="backup_will_change">Dette endres:</string>
+    <string name="backup_restored">Innstillingene er gjenopprettet</string>
+    <string name="backup_restore_action">Gjenopprett</string>
+    <string name="backup_switch_title">Bytte server også?</string>
+    <string name="backup_switch_text">Sikkerhetskopien gjelder %1$s, men denne telefonen bruker %2$s. Bytter du, må du logge på igjen.</string>
+    <string name="backup_switch_yes">Bytt server</string>
+    <string name="backup_switch_no">Behold denne serveren</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema og farger</string>
+    <string name="backup_item_widgets">Modulutseende</string>
+    <string name="backup_item_dashboard">Oversiktskort</string>
+    <string name="backup_item_home">Startsideoppsett</string>
+    <string name="backup_item_alerts">Varsler</string>
+    <string name="backup_item_quiet">Stilletimer</string>
+    <string name="backup_item_digest">Sammendrag og ukesoppsummering</string>
+</resources>

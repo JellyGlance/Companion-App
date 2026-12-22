@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Shramba</string>
+    <string name="widget_storage_description">Prosti prostor na disku in čez koliko časa bo poln</string>
+    <string name="widget_storage_title">Shramba</string>
+    <string name="widget_storage_free_pct">%1$d %% prosto</string>
+    <string name="widget_storage_free_of">prosto od %1$s</string>
+    <string name="widget_storage_empty">Podatkov o diskih še ni</string>
+    <string name="widget_storage_empty_sub">Prikažejo se po naslednjem preverjanju, za prijavljene račune</string>
+    <string name="widget_preview_storage_pct" formatted="false">58 % prosto</string>
+    <string name="widget_preview_storage_of">prosto od 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Malo prostora na disku</string>
+    <string name="settings_low_space_desc">Ko prosti prostor pade pod %1$d %% ali se bo disk napolnil v enem mesecu</string>
+    <string name="storage_alert_title">Prosto le še %1$s (%2$d %%)</string>
+    <string name="storage_alert_text">Od skupno %1$s. Čas je, da naredite nekaj prostora.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Poln čez približno %d dan pri trenutnem tempu</item>
+        <item quantity="two">Poln čez približno %d dneva pri trenutnem tempu</item>
+        <item quantity="few">Poln čez približno %d dni pri trenutnem tempu</item>
+        <item quantity="other">Poln čez približno %d dni pri trenutnem tempu</item>
+    </plurals>
+    <string name="storage_alert_headline">Zmanjkuje prostora na disku</string>
+    <string name="storage_alert_caption">Shramba</string>
+    <string name="storage_free_of">%1$s prosto od %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Odpri profil: %1$s</string>
+    <string name="profile_watching_now">Zdaj gleda</string>
+    <string name="profile_this_week">Ta teden</string>
+    <string name="profile_devices">Naprave</string>
+    <string name="profile_most_watched">Največ gledano</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Na podlagi zadnjih predvajanj: %d</item>
+        <item quantity="two">Na podlagi zadnjih predvajanj: %d</item>
+        <item quantity="few">Na podlagi zadnjih predvajanj: %d</item>
+        <item quantity="other">Na podlagi zadnjih predvajanj: %d</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Izvozi vse v koledar</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Izvedeno dejanje</string>
+    <string name="history_kind_storage">Malo prostora na disku</string>
+</resources>

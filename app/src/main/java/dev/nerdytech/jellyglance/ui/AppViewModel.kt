@@ -59,6 +59,7 @@ class AppViewModel : ViewModel() {
     fun restore(key: String) = updateSettings { it.copy(dismissed = it.dismissed - key) }
 
     fun issues(routes: Map<String, RouteState>): List<dev.nerdytech.jellyglance.data.Issue> = dev.nerdytech.jellyglance.data.Issues.build(
+        app,
         routes[route("health")]?.data?.let(dev.nerdytech.jellyglance.data.Models::health),
         routes[Catalogue.WEBHOOK_HISTORY]?.data?.let(dev.nerdytech.jellyglance.data.Issues::deliveries),
         routes[route("downloads")]?.data?.let(dev.nerdytech.jellyglance.data.Models::downloads),
@@ -118,7 +119,7 @@ class AppViewModel : ViewModel() {
             val version = flat.leaves.firstOrNull { it.key.contains("version", true) }?.value?.toString()
             // The status route is open on some installs; a widget route proves the key works.
             app.api.get(Catalogue.NOW_PLAYING, probe)
-            Result.success(if (version != null) "Connected. Jellyfin $version" else "Connected")
+            Result.success(if (version != null) app.getString(dev.nerdytech.jellyglance.R.string.common_connected_version, version) else app.getString(dev.nerdytech.jellyglance.R.string.common_connected))
         } catch (e: ApiException) {
             Result.failure(e)
         }
@@ -199,6 +200,9 @@ class AppViewModel : ViewModel() {
     val update: kotlinx.coroutines.flow.StateFlow<dev.nerdytech.jellyglance.data.Updater.Release?> = _update
 
     /** Checks GitHub now; [quiet] skips the check when the user turned automatic checks off. */
+    /** The last tab request (from a notification, widget or shortcut) that was followed. */
+    var handledTab = 0L
+
     suspend fun checkForUpdate(quiet: Boolean = false): dev.nerdytech.jellyglance.data.Updater.Check? {
         if (quiet && !settings.value.updateChecks) return null
         val r = updater.check()
@@ -231,10 +235,73 @@ class AppViewModel : ViewModel() {
         }
     }
 
-    fun signOutAccount() = clearCache().also { app.live.stop() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionIssued = 0, sessionExpired = false, sessionPermissions = null) } }
+    /** Stream and transcode notifications describe the account that's going away. */
+    private fun clearStreamNotifications() = viewModelScope.launch {
+        dev.nerdytech.jellyglance.work.StreamNotifier.clearAll(app)
+        dev.nerdytech.jellyglance.work.TranscodeNotifier.clear(app)
+        dev.nerdytech.jellyglance.work.LiveFollow.stop(app)
+    }
+
+    /** Ends this account's session; its saved copy in the server list goes too, so switching back needs a fresh sign-in. */
+    fun signOutAccount() = servers.remove(servers.of(settings.value).key).let { clearCache() }.also { app.live.stop(); clearStreamNotifications() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionIssued = 0, sessionExpired = false, sessionPermissions = null) } }
+
+    /** Recent and saved searches: search everything, and the request search. */
+    val searchHistory = dev.nerdytech.jellyglance.data.SearchHistory(app, "search")
+    val requestHistory = dev.nerdytech.jellyglance.data.SearchHistory(app, "requests")
+
+    /** Saved servers for the switcher (Settings > Connection). */
+    val servers = dev.nerdytech.jellyglance.data.ServerProfiles(app).also { if (app.settings.value.configured) it.save(it.of(app.settings.value)) }
+
+    /** Keeps the current server in the saved list with its latest sign-in. */
+    fun saveCurrentServer() {
+        val s = settings.value
+        if (s.configured) servers.save(servers.of(s))
+    }
+
+    /**
+     * Notification and widget state belongs to one server: forget it on a switch, so the next
+     * check primes quietly instead of announcing the new server's whole backlog.
+     */
+    private fun forgetServerState() {
+        clearStreamNotifications()
+        listOf("alerts", "request-alerts", "ready-alerts", "transcode-alerts", "followed-shows", "widget-lists", "widget-extras")
+            .forEach { app.getSharedPreferences(it, android.content.Context.MODE_PRIVATE).edit().clear().apply() }
+        app.live.stop()
+        clearCache()
+        app.repository.clear()
+    }
+
+    fun switchServer(p: dev.nerdytech.jellyglance.data.ServerProfiles.Profile) {
+        saveCurrentServer()
+        forgetServerState()
+        // The saved server's remembered certificate comes with it.
+        app.settings.update(keepPin = true) { servers.apply(it, p) }
+        // Health history is kept per server: show the new one's.
+        dev.nerdytech.jellyglance.data.HealthLog.load(app)
+        app.live.start()
+        dev.nerdytech.jellyglance.work.SyncWorker.runNow(app)
+    }
+
+    /** Keeps the current server saved and opens setup for another; app-wide preferences stay. */
+    fun addServer() {
+        saveCurrentServer()
+        forgetServerState()
+        updateSettings {
+            it.copy(
+                baseUrl = "", insecure = false, certPin = "", apiKey = "", sessionToken = "", sessionUser = "", sessionRole = "",
+                sessionUserId = "", sessionExp = 0, sessionIssued = 0, sessionExpired = false, sessionPermissions = null,
+                jellyfinUrl = "", jellyfinToken = "", jellyfinUserId = "",
+                dashboard = dev.nerdytech.jellyglance.data.Catalogue.DEFAULT_DASHBOARD, pinned = emptyMap(), homeLayout = emptyList(), followedShows = emptySet(),
+            )
+        }
+    }
+
+    fun removeServer(key: String) = servers.remove(key)
 
     fun signOut() {
+        servers.remove(servers.of(settings.value).key)
         app.live.stop()
+        clearStreamNotifications()
         clearCache()
         app.settings.clearServer()
         app.repository.clear()

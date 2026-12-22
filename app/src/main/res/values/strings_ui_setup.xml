@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Setting up another phone by QR code, and backing up / restoring settings. -->
+<resources>
+    <!-- Set up another phone -->
+    <string name="setupshare_row">Set up another phone</string>
+    <string name="setupshare_row_desc">Show a QR code with this server and your preferences</string>
+    <string name="setupshare_title">Set up another phone</string>
+    <string name="setupshare_scan">Scan this with the other phone\'s camera. It opens JellyGlance with this server and your preferences; you still sign in there.</string>
+    <string name="setupshare_no_secrets">Your API key and sign-in are never part of the code.</string>
+    <string name="setupshare_qr_desc">QR code to set up another phone</string>
+    <string name="setupshare_prefilled">Server and preferences from your other phone. They\'re applied when you continue.</string>
+    <string name="setupshare_apply_title">Use settings from another phone?</string>
+    <string name="setupshare_apply_text">This changes your preferences only. The server and your sign-in stay as they are.</string>
+    <string name="setupshare_nothing">Your preferences already match the other phone.</string>
+    <string name="setupshare_apply">Use them</string>
+
+    <!-- Back up and restore -->
+    <string name="backup_header">Settings backup</string>
+    <string name="backup_save">Back up settings</string>
+    <string name="backup_save_desc">Save your preferences and server address to a file. No keys or sign-in.</string>
+    <string name="backup_restore">Restore settings</string>
+    <string name="backup_restore_desc">Load preferences from a backup file</string>
+    <string name="backup_saved">Settings saved</string>
+    <string name="backup_save_failed">Couldn\'t save the backup</string>
+    <string name="backup_bad_file">This isn\'t a JellyGlance settings backup, or it\'s from a newer version.</string>
+    <string name="backup_restore_title">Restore settings?</string>
+    <string name="backup_will_change">This will change:</string>
+    <string name="backup_restored">Settings restored</string>
+    <string name="backup_restore_action">Restore</string>
+    <string name="backup_switch_title">Switch server too?</string>
+    <string name="backup_switch_text">The backup is for %1$s, but this phone uses %2$s. Switching means signing in again.</string>
+    <string name="backup_switch_yes">Switch server</string>
+    <string name="backup_switch_no">Keep this server</string>
+    <string name="backup_ok">OK</string>
+
+    <!-- What a restore or set-up link changes -->
+    <string name="backup_item_appearance">Theme and colours</string>
+    <string name="backup_item_widgets">Widget look</string>
+    <string name="backup_item_dashboard">Dashboard cards</string>
+    <string name="backup_item_home">Home layout</string>
+    <string name="backup_item_alerts">Alerts</string>
+    <string name="backup_item_quiet">Quiet hours</string>
+    <string name="backup_item_digest">Digest and weekly recap</string>
+</resources>

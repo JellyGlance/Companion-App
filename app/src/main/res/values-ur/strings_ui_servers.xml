@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu -->
+<resources>
+    <string name="servers_row">سرورز</string>
+    <string name="servers_row_summary_one">صرف یہی سرور۔ ان کے درمیان سوئچ کرنے کے لیے ایک اور شامل کریں</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d محفوظ سرور</item>
+        <item quantity="other">%d محفوظ سرورز</item>
+    </plurals>
+    <string name="servers_title">سرورز</string>
+    <string name="servers_current">ابھی استعمال میں</string>
+    <string name="servers_signed_in_as">بطور %1$s سائن ان</string>
+    <string name="servers_api_key">API کلید سے منسلک</string>
+    <string name="servers_add">دوسرا سرور شامل کریں</string>
+    <string name="servers_close">بند کریں</string>
+    <string name="servers_cancel">منسوخ کریں</string>
+    <string name="servers_switch">سوئچ کریں</string>
+    <string name="servers_switch_title">%1$s پر سوئچ کریں؟</string>
+    <string name="servers_switch_text">آپ کا ڈیش بورڈ، ویجیٹس اور الرٹس یہ سرور دکھائیں گے۔ اس کا اپنا سائن ان ساتھ آتا ہے؛ اگر وہ ختم ہو چکا ہو تو آپ سے دوبارہ سائن ان کرنے کو کہا جائے گا۔</string>
+    <string name="servers_remove">ہٹائیں</string>
+    <string name="servers_remove_named">%1$s ہٹائیں</string>
+    <string name="servers_remove_title">%1$s ہٹائیں؟</string>
+    <string name="servers_remove_text">اس کا محفوظ سائن ان اس فون سے حذف ہو جائے گا۔ آپ اسے کبھی بھی دوبارہ شامل کر سکتے ہیں۔</string>
+</resources>

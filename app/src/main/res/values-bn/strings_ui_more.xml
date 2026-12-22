@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">আজ রাতে</string>
+    <string name="widget_tonight_description">আজ কী সম্প্রচার হবে এবং মধ্যরাত থেকে কী যোগ হয়েছে</string>
+    <string name="widget_tonight_title">আজ রাতে</string>
+    <string name="widget_tonight_airing">আজ সম্প্রচার</string>
+    <string name="widget_tonight_added">আজ যোগ হয়েছে</string>
+    <string name="widget_tonight_waiting">এখনও ডাউনলোড হয়নি</string>
+    <string name="widget_tonight_empty">আজ রাতে নতুন কিছু নেই</string>
+    <string name="widget_tonight_empty_sub">আজ কিছু সম্প্রচার হচ্ছে না এবং এখনও কিছু যোগ হয়নি</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%dটি প্রস্তুত</item>
+        <item quantity="other">%dটি প্রস্তুত</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">২টি প্রস্তুত</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">%1$s থেকে সার্ভারে পৌঁছানো যাচ্ছে না</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">ক্যালেন্ডার</string>
+    <string name="stats_tab_compare">এই সপ্তাহ</string>
+    <string name="stats_tab_gaps">অনুপস্থিত পর্ব</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">আগের মাস</string>
+    <string name="calendar_next_month">পরের মাস</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">প্লে সহ %d দিন</item>
+        <item quantity="other">প্লে সহ %d দিন</item>
+    </plurals>
+    <string name="calendar_no_plays">এই দিনে কিছু প্লে হয়নি।</string>
+    <string name="calendar_too_far">প্রতিটি প্লে দেখানোর জন্য দিনটি অনেক পুরোনো। উপরের মোট হিসাব তবুও গণনা হয়।</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">আজসহ শেষ সাত দিন, তার আগের সাত দিনের তুলনায়।</string>
+    <string name="compare_last_week">গত সপ্তাহ: %1$s</string>
+    <string name="compare_new">নতুন</string>
+    <string name="compare_this_week">এই সপ্তাহ</string>
+    <string name="compare_top_viewers">শীর্ষ দর্শক</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">প্রতিটি সিজন পরীক্ষা করা হচ্ছে…</string>
+    <string name="gaps_none">কোনো পর্ব অনুপস্থিত নেই। প্রতিটি সিজন সম্পূর্ণ।</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$dটি সিরিজে %2$dটি পর্ব নেই</item>
+        <item quantity="other">%1$dটি সিরিজে %2$dটি পর্ব নেই</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$s এর সাথে মেলানো হয়েছে। খোঁজ করলে এটি অনুপস্থিত পর্বগুলো খুঁজবে।</string>
+    <string name="gaps_sonarr_off">Sonarr সংযুক্ত নেই, তাই পর্বের নম্বর থেকে ফাঁক খোঁজা হয়।</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%dটি পর্ব নেই</item>
+        <item quantity="other">%dটি পর্ব নেই</item>
+    </plurals>
+    <string name="gaps_season">সিজন %1$d</string>
+    <string name="gaps_have_of">%2$d এর মধ্যে %1$d</string>
+    <string name="gaps_search">অনুপস্থিত খুঁজুন</string>
+    <string name="gaps_searching">Sonarr-কে জিজ্ঞাসা করা হচ্ছে…</string>
+    <string name="gaps_search_started">Sonarr খুঁজছে</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">দ্রুত কাজ সম্পাদনা</string>
+    <string name="quick_edit_title">দ্রুত কাজ</string>
+    <string name="quick_empty">কোনো কাজ বাছাই করা হয়নি। যোগ করতে পেন্সিলে ট্যাপ করুন।</string>
+    <string name="quick_scan_libraries">লাইব্রেরি স্ক্যান করুন</string>
+    <string name="quick_scan_started">লাইব্রেরি স্ক্যান শুরু হয়েছে</string>
+    <string name="quick_open_streams">স্ট্রিম খুলুন</string>
+    <string name="quick_pinned_jobs">পিন করা Jellyfin কাজ</string>
+    <string name="quick_pin_hint">এখানে যোগ করতে অ্যাডমিন &gt; Jellyfin নির্ধারিত কাজ থেকে যেকোনো কাজ পিন করুন।</string>
+    <string name="quick_save">সংরক্ষণ</string>
+    <string name="quick_pin_job">%1$s দ্রুত কাজে পিন করুন</string>
+    <string name="quick_unpin_job">%1$s দ্রুত কাজ থেকে আনপিন করুন</string>
+
+    <!-- Search history -->
+    <string name="search_saved">সংরক্ষিত খোঁজ</string>
+    <string name="search_recent">সাম্প্রতিক</string>
+    <string name="search_clear_recent">মুছুন</string>
+    <string name="search_forget">সাম্প্রতিক খোঁজ থেকে %1$s সরান</string>
+    <string name="search_unsave">সংরক্ষিত খোঁজ থেকে %1$s সরান</string>
+    <string name="search_save_this">এই খোঁজ সংরক্ষণ করুন</string>
+    <string name="search_unsave_this">সংরক্ষিত খোঁজ থেকে সরান</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">শুধু-পঠন মোড</string>
+    <string name="readonly_title">শুধু-পঠন মোড</string>
+    <string name="readonly_desc">দেখুন, কিন্তু ছোঁবেন না: অনুমোদন, থামানো, বার্তা ও অ্যাডমিন কাজ লুকায় এবং চেষ্টা করলে প্রত্যাখ্যান করে। বন্ধ করতে ফোনে স্ক্রিন লক থাকলে তা চাওয়া হয়।</string>
+    <string name="readonly_on">শুধু-পঠন</string>
+    <string name="readonly_unlock_title">শুধু-পঠন মোড বন্ধ করুন</string>
+    <string name="readonly_unlock_sub">এটি আপনি তা নিশ্চিত করুন</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">ডায়াগনস্টিক শেয়ার করুন</string>
+    <string name="diagnostics_building">সংযোগ পরীক্ষা করা হচ্ছে…</string>
+</resources>

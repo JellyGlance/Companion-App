@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hebrew -->
+<resources>
+    <string name="channel_alerts_name">התראות שרת</string>
+    <string name="channel_alerts_description">כשלים בבדיקות תקינות, הורדות תקועות ובעיות פתוחות</string>
+    <string name="channel_streams_name">הזרמות חדשות</string>
+    <string name="channel_streams_description">מישהו התחיל לנגן ב-Jellyfin</string>
+    <string name="channel_requests_name">בקשות חדשות</string>
+    <string name="channel_requests_description">מישהו ביקש סרט או סדרה (אישור / דחייה מתוך ההתראה)</string>
+    <string name="channel_updates_name">עדכוני אפליקציה</string>
+    <string name="channel_updates_description">יצאה גרסה חדשה של JellyGlance Companion</string>
+    <string name="channel_transcodes_name">המרות קידוד</string>
+    <string name="channel_transcodes_description">הזרמה התחילה להמיר וידאו, מה שמעמיס על השרת</string>
+    <string name="channel_episodes_name">פרקים חדשים</string>
+    <string name="channel_episodes_description">פרק חדש של סדרה שאתה עוקב אחריה מוכן לצפייה</string>
+    <string name="channel_digest_name">סיכום יומי</string>
+    <string name="channel_digest_description">סיכום ערב של הצפיות והכותרים החדשים של היום</string>
+    <string name="channel_instant_name">התראות מיידיות</string>
+    <string name="channel_instant_description">מוצג כל עוד JellyGlance שומר על חיבור פעיל להתראות מיידיות</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d נוסף</item>
+        <item quantity="two">+%d נוספים</item>
+        <item quantity="other">+%d נוספים</item>
+    </plurals>
+    <string name="notif_error_fallback">שגיאה</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">הזרמה %d פעילה</item>
+        <item quantity="two">%d הזרמות פעילות</item>
+        <item quantity="other">%d הזרמות פעילות</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s הפסיק לצפות</string>
+    <string name="notif_stream_paused">מושהה</string>
+    <string name="notif_stream_on_device">ב-%1$s</string>
+    <string name="notif_stream_viewer_on">%1$s ב-%2$s</string>
+    <string name="notif_stream_follow_live">מעקב בשידור חי</string>
+    <string name="notif_stream_message">הודעה</string>
+    <string name="notif_stream_message_to">הודעה אל %1$s</string>
+    <string name="notif_stream_stop">עצירה</string>
+    <string name="notif_stream_stop_failed">לא ניתן לעצור את %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">לא ניתן לשלוח הודעה אל %1$s: %2$s</string>
+    <string name="notif_stream_stopping">עוצר את %1$s עבור %2$s</string>
+    <string name="notif_stream_message_sent">ההודעה נשלחה אל %1$s</string>
+
+    <string name="notif_follow_live">מעקב בשידור חי</string>
+    <string name="notif_follow_stop">הפסקת מעקב</string>
+
+    <string name="notif_request_series">סדרה</string>
+    <string name="notif_request_movie">סרט</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">בקשה חדשה %d</item>
+        <item quantity="two">%d בקשות חדשות</item>
+        <item quantity="other">%d בקשות חדשות</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">אישור הכול (%d)</item>
+        <item quantity="two">אישור הכול (%d)</item>
+        <item quantity="other">אישור הכול (%d)</item>
+    </plurals>
+    <string name="notif_request_by">התבקש על ידי %1$s</string>
+    <string name="notif_request_someone">מישהו</string>
+    <string name="notif_request_approve">אישור</string>
+    <string name="notif_request_decline">דחייה</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">אושרה בקשה %d</item>
+        <item quantity="two">אושרו %d בקשות</item>
+        <item quantity="other">אושרו %d בקשות</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d אושרו, %2$d נכשלו</string>
+    <string name="notif_request_approve_failed">לא ניתן לאשר: %1$s</string>
+    <string name="notif_request_approved">%1$s אושר</string>
+    <string name="notif_request_declined">%1$s נדחה</string>
+    <string name="notif_request_approve_title_failed">לא ניתן לאשר את %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">לא ניתן לדחות את %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">בקשה %d מוכנה לצפייה</item>
+        <item quantity="two">%d בקשות מוכנות לצפייה</item>
+        <item quantity="other">%d בקשות מוכנות לצפייה</item>
+    </plurals>
+    <string name="notif_ready_status">מוכן לצפייה</string>
+
+    <string name="notif_transcode_original">מקור</string>
+    <string name="notif_transcode_lower">איכות נמוכה יותר</string>
+    <string name="notif_transcode_why">סיבה: %1$s</string>
+    <string name="notif_transcode_hardware">חומרה: %1$s</string>
+    <string name="notif_transcode_software">המרת קידוד בתוכנה (CPU)</string>
+    <string name="notif_transcode_4k">המרת קידוד 4K</string>
+    <string name="notif_transcode_headline">ממיר קידוד</string>
+    <string name="notif_transcode_title_4k">המרת קידוד 4K: %1$s</string>
+    <string name="notif_transcode_title">ממיר קידוד: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d שע׳ %2$d דק׳</string>
+    <string name="notif_digest_minutes">%1$d דק׳</string>
+    <string name="notif_digest_watched_by">נצפה על ידי %1$s</string>
+    <string name="notif_digest_watched">%1$s צפייה</string>
+    <string name="notif_digest_most_watched">הנצפה ביותר: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">הנצפה ביותר: %1$s (צפייה %2$d)</item>
+        <item quantity="two">הנצפה ביותר: %1$s (%2$d צפיות)</item>
+        <item quantity="other">הנצפה ביותר: %1$s (%2$d צפיות)</item>
+    </plurals>
+    <string name="notif_digest_new">חדש: %1$s</string>
+    <string name="notif_digest_this_week">השבוע: %1$s</string>
+    <string name="notif_digest_this_week_viewer">השבוע: %1$s · הצופה המוביל %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">צפייה %d</item>
+        <item quantity="two">%d צפיות</item>
+        <item quantity="other">%d צפיות</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">כותר חדש %d</item>
+        <item quantity="two">%d כותרים חדשים</item>
+        <item quantity="other">%d כותרים חדשים</item>
+    </plurals>
+    <string name="notif_digest_title">היום: %1$s</string>
+    <string name="notif_digest_quiet">יום שקט</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">צפייה %d היום</item>
+        <item quantity="two">%d צפיות היום</item>
+        <item quantity="other">%d צפיות היום</item>
+    </plurals>
+    <string name="notif_digest_caption">היום שלך ב-JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s צפייה בסך הכול</string>
+    <string name="notif_week_top">מוביל: %1$s</string>
+    <string name="notif_week_added">נוספו: %1$s</string>
+    <string name="notif_week_busiest">היום העמוס ביותר: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">צפייה %d</item>
+        <item quantity="two">%d צפיות</item>
+        <item quantity="other">%d צפיות</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d חדש</item>
+        <item quantity="two">%d חדשים</item>
+        <item quantity="other">%d חדשים</item>
+    </plurals>
+    <string name="notif_week_title">השבוע שלך: %1$s</string>
+    <string name="notif_week_quiet">שבוע שקט</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">צפייה %d השבוע</item>
+        <item quantity="two">%d צפיות השבוע</item>
+        <item quantity="other">%d צפיות השבוע</item>
+    </plurals>
+    <string name="notif_week_caption">השבוע שלך ב-JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">פרק חדש %d</item>
+        <item quantity="two">%d פרקים חדשים</item>
+        <item quantity="other">%d פרקים חדשים</item>
+    </plurals>
+    <string name="notif_episode_new">פרק חדש · %1$s</string>
+
+    <string name="notif_session_sign_in">כניסה</string>
+    <string name="notif_session_soon_title">החיבור שלך יפוג בקרוב</string>
+    <string name="notif_session_soon_text">יש להתחבר שוב כדי שההתראות, הווידג׳טים וכפתורי האישור ימשיכו לעבוד.</string>
+    <string name="notif_session_soon_headline">החיבור יפוג בקרוב</string>
+    <string name="notif_session_ends_at">יפוג ב-%1$s</string>
+    <string name="notif_session_soon_row_stop">ההתראות, הווידג׳טים וכפתורי האישור יפסיקו לפעול כשהחיבור יפוג</string>
+    <string name="notif_session_soon_row_renew">יש להתחבר שוב עכשיו כדי שהכול ימשיך לפעול</string>
+    <string name="notif_session_out_title">התנתקת</string>
+    <string name="notif_session_out_text">ההתראות, הווידג׳טים וכפתורי האישור מושהים עד שתתחבר שוב.</string>
+    <string name="notif_session_out_headline">מנותק</string>
+    <string name="notif_session_ended">ההפעלה שלך הסתיימה</string>
+    <string name="notif_session_out_row_paused">ההתראות, הווידג׳טים וכפתורי האישור מושהים</string>
+    <string name="notif_session_out_row_tap">יש להקיש על כניסה כדי להמשיך מאיפה שהפסקת</string>
+
+    <string name="notif_update_action">עדכון</string>
+    <string name="notif_update_skip">דילוג על גרסה זו</string>
+    <string name="notif_update_title">יש עדכון זמין</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · הגרסה שלך %2$s</string>
+    <string name="notif_update_caption">עדכון ל-JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: בדיקת התקינות נכשלת</string>
+    <string name="notif_problems_offline">אין גישה ל-JellyGlance</string>
+    <string name="notif_problems_open">פתיחת לוח הבקרה</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">פריט %d דורש תשומת לב</item>
+        <item quantity="two">%d פריטים דורשים תשומת לב</item>
+        <item quantity="other">%d פריטים דורשים תשומת לב</item>
+    </plurals>
+    <string name="notif_problems_tap">יש להקיש כדי לפתוח את לוח הבקרה</string>
+    <string name="notif_problems_headline">דורש תשומת לב</string>
+    <string name="notif_problems_caption">בשרת JellyGlance שלך</string>
+
+    <string name="notif_instant_title">התראות מיידיות מופעלות</string>
+    <string name="notif_instant_text">ממתין להזרמות ובקשות חדשות</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">אישור הכול (%d)</item>
+        <item quantity="two">אישור הכול (%d)</item>
+        <item quantity="other">אישור הכול (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">אישור בקשה ממתינה %d</item>
+        <item quantity="two">אישור כל %d הבקשות הממתינות</item>
+        <item quantity="other">אישור כל %d הבקשות הממתינות</item>
+    </plurals>
+
+    <string name="widget_refresh">רענון</string>
+    <string name="widget_offline">לא מקוון</string>
+    <string name="widget_healthy">תקין</string>
+    <string name="widget_problem">בעיה</string>
+    <string name="widget_streams">הזרמות</string>
+    <string name="widget_downloads">הורדות</string>
+    <string name="widget_requests">בקשות</string>
+    <string name="widget_series">סדרה</string>
+    <string name="widget_movie">סרט</string>
+
+    <string name="widget_cant_refresh">לא ניתן לרענן: %1$s</string>
+    <string name="widget_nothing_playing">שום דבר לא מתנגן</string>
+
+    <string name="widget_now_playing">מתנגן עכשיו</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d בשידור חי</item>
+        <item quantity="two">%d בשידור חי</item>
+        <item quantity="other">%d בשידור חי</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">שום דבר לא מתנגן</string>
+    <string name="widget_nothing_is_playing_sub">הזרמות יופיעו כאן כשהן מתחילות</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d ממתינה</item>
+        <item quantity="two">%d ממתינות</item>
+        <item quantity="other">%d ממתינות</item>
+    </plurals>
+    <string name="widget_admins_only">למנהלים בלבד</string>
+    <string name="widget_admins_only_sub">יש להתחבר כמנהל JellyGlance כדי לאשר מכאן</string>
+    <string name="widget_caught_up">הכול מטופל</string>
+    <string name="widget_caught_up_sub">אין בקשות ממתינות</string>
+    <string name="widget_someone">מישהו</string>
+    <string name="widget_approve">אישור</string>
+    <string name="widget_decline">דחייה</string>
+    <string name="widget_the_request">הבקשה</string>
+
+    <string name="widget_load_title">עומס השרת</string>
+    <string name="widget_load_idle">במנוחה</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d בהמרת קידוד</item>
+        <item quantity="two">%d בהמרת קידוד</item>
+        <item quantity="other">%d בהמרת קידוד</item>
+    </plurals>
+    <string name="widget_load_all_direct">הכול ישיר</string>
+    <string name="widget_load_mbps_out">Mbps יוצא</string>
+    <string name="widget_load_chart">רוחב פס בשש השעות האחרונות</string>
+    <string name="widget_load_transcode">המרת קידוד</string>
+    <string name="widget_load_transcode_hw">המרת קידוד · %1$d HW</string>
+    <string name="widget_load_direct">ישיר</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">נוספו לאחרונה</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d היום</item>
+        <item quantity="two">%d היום</item>
+        <item quantity="other">%d היום</item>
+    </plurals>
+    <string name="widget_recent_empty">עדיין אין חדש</string>
+    <string name="widget_recent_empty_sub">כותרים חדשים יופיעו כאן</string>
+
+    <string name="widget_upcoming_title">בקרוב</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d השבוע</item>
+        <item quantity="two">%d השבוע</item>
+        <item quantity="other">%d השבוע</item>
+    </plurals>
+    <string name="widget_upcoming_empty">שום דבר לא מתוזמן</string>
+    <string name="widget_upcoming_empty_sub">יציאות מ-Sonarr ומ-Radarr יופיעו כאן</string>
+    <string name="widget_upcoming_downloaded">הורד</string>
+    <string name="widget_today">היום</string>
+    <string name="widget_today_at">היום %1$s</string>
+    <string name="widget_tomorrow">מחר</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d תקועה</item>
+        <item quantity="two">%d תקועות</item>
+        <item quantity="other">%d תקועות</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d פעילה</item>
+        <item quantity="two">%d פעילות</item>
+        <item quantity="other">%d פעילות</item>
+    </plurals>
+    <string name="widget_downloads_empty">אין הורדות</string>
+    <string name="widget_downloads_empty_sub">הורדות פעילות יופיעו כאן</string>
+    <string name="widget_downloads_stalled_label">תקועה</string>
+
+    <string name="widget_preview_live">2 בשידור חי</string>
+    <string name="widget_preview_transcoding">1 בהמרת קידוד</string>
+    <string name="widget_preview_today">3 היום</string>
+    <string name="widget_preview_this_week">4 השבוע</string>
+    <string name="widget_preview_pending">2 ממתינות</string>
+    <string name="widget_preview_active">2 פעילות</string>
+    <string name="widget_preview_movie_year">סרט · 2024</string>
+    <string name="widget_preview_series_year">סדרה · 2022</string>
+    <string name="widget_preview_request_movie">Sam · סרט · 2024</string>
+    <string name="widget_preview_request_series">Kim · סדרה · 2022</string>
+    <string name="widget_preview_today_time">היום 21:00</string>
+    <string name="widget_preview_friday">ו׳</string>
+    <string name="widget_preview_movie_release">יציאת הסרט</string>
+</resources>

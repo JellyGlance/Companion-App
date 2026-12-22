@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ukrainian -->
+<resources>
+    <string name="channel_alerts_name">Сповіщення сервера</string>
+    <string name="channel_alerts_description">Збої перевірок стану, завислі завантаження та відкриті проблеми</string>
+    <string name="channel_streams_name">Нові трансляції</string>
+    <string name="channel_streams_description">Хтось почав відтворення в Jellyfin</string>
+    <string name="channel_requests_name">Нові запити</string>
+    <string name="channel_requests_description">Хтось запросив фільм або серіал (Схвалити / Відхилити прямо зі сповіщення)</string>
+    <string name="channel_updates_name">Оновлення застосунку</string>
+    <string name="channel_updates_description">Вийшла нова версія JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Перекодування</string>
+    <string name="channel_transcodes_description">Трансляція почала перекодовувати відео, що навантажує сервер</string>
+    <string name="channel_episodes_name">Нові епізоди</string>
+    <string name="channel_episodes_description">Новий епізод серіалу, який ти відстежуєш, готовий до перегляду</string>
+    <string name="channel_digest_name">Щоденний підсумок</string>
+    <string name="channel_digest_description">Вечірній підсумок переглядів і нових тайтлів за день</string>
+    <string name="channel_instant_name">Миттєві сповіщення</string>
+    <string name="channel_instant_description">Показується, поки JellyGlance тримає живе з\'єднання для миттєвих сповіщень</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+ще %d</item>
+        <item quantity="few">+ще %d</item>
+        <item quantity="many">+ще %d</item>
+        <item quantity="other">+ще %d</item>
+    </plurals>
+    <string name="notif_error_fallback">помилка</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d трансляція відтворюється</item>
+        <item quantity="few">%d трансляції відтворюються</item>
+        <item quantity="many">%d трансляцій відтворюються</item>
+        <item quantity="other">%d трансляції відтворюються</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s припиняє перегляд</string>
+    <string name="notif_stream_paused">На паузі</string>
+    <string name="notif_stream_on_device">на %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s на %2$s</string>
+    <string name="notif_stream_follow_live">Стежити наживо</string>
+    <string name="notif_stream_message">Повідомлення</string>
+    <string name="notif_stream_message_to">Повідомлення для %1$s</string>
+    <string name="notif_stream_stop">Зупинити</string>
+    <string name="notif_stream_stop_failed">Не вдалося зупинити %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Не вдалося надіслати повідомлення %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Зупинення %1$s для %2$s</string>
+    <string name="notif_stream_message_sent">Повідомлення надіслано: %1$s</string>
+
+    <string name="notif_follow_live">Стеження наживо</string>
+    <string name="notif_follow_stop">Припинити стеження</string>
+
+    <string name="notif_request_series">Серіал</string>
+    <string name="notif_request_movie">Фільм</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d новий запит</item>
+        <item quantity="few">%d нові запити</item>
+        <item quantity="many">%d нових запитів</item>
+        <item quantity="other">%d нового запиту</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Схвалити всі (%d)</item>
+        <item quantity="few">Схвалити всі (%d)</item>
+        <item quantity="many">Схвалити всі (%d)</item>
+        <item quantity="other">Схвалити всі (%d)</item>
+    </plurals>
+    <string name="notif_request_by">Запит від %1$s</string>
+    <string name="notif_request_someone">когось</string>
+    <string name="notif_request_approve">Схвалити</string>
+    <string name="notif_request_decline">Відхилити</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Схвалено %d запит</item>
+        <item quantity="few">Схвалено %d запити</item>
+        <item quantity="many">Схвалено %d запитів</item>
+        <item quantity="other">Схвалено %d запиту</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Схвалено: %1$d, з помилкою: %2$d</string>
+    <string name="notif_request_approve_failed">Не вдалося схвалити: %1$s</string>
+    <string name="notif_request_approved">Схвалено: %1$s</string>
+    <string name="notif_request_declined">Відхилено: %1$s</string>
+    <string name="notif_request_approve_title_failed">Не вдалося схвалити %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Не вдалося відхилити %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d запит готовий до перегляду</item>
+        <item quantity="few">%d запити готові до перегляду</item>
+        <item quantity="many">%d запитів готові до перегляду</item>
+        <item quantity="other">%d запиту готові до перегляду</item>
+    </plurals>
+    <string name="notif_ready_status">Готово до перегляду</string>
+
+    <string name="notif_transcode_original">Оригінал</string>
+    <string name="notif_transcode_lower">нижча якість</string>
+    <string name="notif_transcode_why">Причина: %1$s</string>
+    <string name="notif_transcode_hardware">Апаратно: %1$s</string>
+    <string name="notif_transcode_software">Програмне перекодування (CPU)</string>
+    <string name="notif_transcode_4k">Перекодування 4K</string>
+    <string name="notif_transcode_headline">Перекодування</string>
+    <string name="notif_transcode_title_4k">Перекодування 4K: %1$s</string>
+    <string name="notif_transcode_title">Перекодування: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d год %2$d хв</string>
+    <string name="notif_digest_minutes">%1$d хв</string>
+    <string name="notif_digest_watched_by">Дивилися: %1$s</string>
+    <string name="notif_digest_watched">Переглянуто: %1$s</string>
+    <string name="notif_digest_most_watched">Найпопулярніше: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Найпопулярніше: %1$s (%2$d перегляд)</item>
+        <item quantity="few">Найпопулярніше: %1$s (%2$d перегляди)</item>
+        <item quantity="many">Найпопулярніше: %1$s (%2$d переглядів)</item>
+        <item quantity="other">Найпопулярніше: %1$s (%2$d перегляду)</item>
+    </plurals>
+    <string name="notif_digest_new">Нове: %1$s</string>
+    <string name="notif_digest_this_week">Цього тижня: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Цього тижня: %1$s · найактивніший глядач %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d перегляд</item>
+        <item quantity="few">%d перегляди</item>
+        <item quantity="many">%d переглядів</item>
+        <item quantity="other">%d перегляду</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d новий тайтл</item>
+        <item quantity="few">%d нові тайтли</item>
+        <item quantity="many">%d нових тайтлів</item>
+        <item quantity="other">%d нового тайтлу</item>
+    </plurals>
+    <string name="notif_digest_title">Сьогодні: %1$s</string>
+    <string name="notif_digest_quiet">Спокійний день</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d перегляд сьогодні</item>
+        <item quantity="few">%d перегляди сьогодні</item>
+        <item quantity="many">%d переглядів сьогодні</item>
+        <item quantity="other">%d перегляду сьогодні</item>
+    </plurals>
+    <string name="notif_digest_caption">Твій день у JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Загалом переглянуто %1$s</string>
+    <string name="notif_week_top">Топ: %1$s</string>
+    <string name="notif_week_added">Додано: %1$s</string>
+    <string name="notif_week_busiest">Найактивніший день: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d перегляд</item>
+        <item quantity="few">%d перегляди</item>
+        <item quantity="many">%d переглядів</item>
+        <item quantity="other">%d перегляду</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d новий</item>
+        <item quantity="few">%d нові</item>
+        <item quantity="many">%d нових</item>
+        <item quantity="other">%d нового</item>
+    </plurals>
+    <string name="notif_week_title">Твій тиждень: %1$s</string>
+    <string name="notif_week_quiet">Спокійний тиждень</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d перегляд цього тижня</item>
+        <item quantity="few">%d перегляди цього тижня</item>
+        <item quantity="many">%d переглядів цього тижня</item>
+        <item quantity="other">%d перегляду цього тижня</item>
+    </plurals>
+    <string name="notif_week_caption">Твій тиждень у JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d новий епізод</item>
+        <item quantity="few">%d нові епізоди</item>
+        <item quantity="many">%d нових епізодів</item>
+        <item quantity="other">%d нового епізоду</item>
+    </plurals>
+    <string name="notif_episode_new">Новий епізод · %1$s</string>
+
+    <string name="notif_session_sign_in">Увійти</string>
+    <string name="notif_session_soon_title">Твій сеанс скоро завершиться</string>
+    <string name="notif_session_soon_text">Увійди знову, щоб сповіщення, віджети й кнопки Схвалити продовжували працювати.</string>
+    <string name="notif_session_soon_headline">Сеанс скоро завершиться</string>
+    <string name="notif_session_ends_at">завершиться о %1$s</string>
+    <string name="notif_session_soon_row_stop">Після завершення сповіщення, віджети й кнопки Схвалити перестануть працювати</string>
+    <string name="notif_session_soon_row_renew">Увійди знову зараз, щоб усе продовжувало працювати</string>
+    <string name="notif_session_out_title">Ти вийшов із системи</string>
+    <string name="notif_session_out_text">Сповіщення, віджети й кнопки Схвалити призупинено, доки ти знову не ввійдеш.</string>
+    <string name="notif_session_out_headline">Вихід виконано</string>
+    <string name="notif_session_ended">сеанс завершився</string>
+    <string name="notif_session_out_row_paused">Сповіщення, віджети й кнопки Схвалити призупинено</string>
+    <string name="notif_session_out_row_tap">Торкнися Увійти, щоб продовжити з того самого місця</string>
+
+    <string name="notif_update_action">Оновити</string>
+    <string name="notif_update_skip">Пропустити цю версію</string>
+    <string name="notif_update_title">Доступне оновлення</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · у тебе %2$s</string>
+    <string name="notif_update_caption">Оновлення JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: перевірка стану не проходить</string>
+    <string name="notif_problems_offline">JellyGlance недоступний</string>
+    <string name="notif_problems_open">Відкрити панель</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d проблема потребує уваги</item>
+        <item quantity="few">%d проблеми потребують уваги</item>
+        <item quantity="many">%d проблем потребують уваги</item>
+        <item quantity="other">%d проблеми потребують уваги</item>
+    </plurals>
+    <string name="notif_problems_tap">Торкнися, щоб відкрити панель</string>
+    <string name="notif_problems_headline">Потребує уваги</string>
+    <string name="notif_problems_caption">На твоєму сервері JellyGlance</string>
+
+    <string name="notif_instant_title">Миттєві сповіщення ввімкнено</string>
+    <string name="notif_instant_text">Відстеження нових трансляцій і запитів</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Схвалити всі (%d)</item>
+        <item quantity="few">Схвалити всі (%d)</item>
+        <item quantity="many">Схвалити всі (%d)</item>
+        <item quantity="other">Схвалити всі (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Схвалити %d запит в очікуванні</item>
+        <item quantity="few">Схвалити всі %d запити в очікуванні</item>
+        <item quantity="many">Схвалити всі %d запитів в очікуванні</item>
+        <item quantity="other">Схвалити всі %d запиту в очікуванні</item>
+    </plurals>
+
+    <string name="widget_refresh">Оновити</string>
+    <string name="widget_offline">Офлайн</string>
+    <string name="widget_healthy">Усе гаразд</string>
+    <string name="widget_problem">Проблема</string>
+    <string name="widget_streams">Трансляції</string>
+    <string name="widget_downloads">Завантаження</string>
+    <string name="widget_requests">Запити</string>
+    <string name="widget_series">Серіал</string>
+    <string name="widget_movie">Фільм</string>
+
+    <string name="widget_cant_refresh">Не вдається оновити: %1$s</string>
+    <string name="widget_nothing_playing">Нічого не грає</string>
+
+    <string name="widget_now_playing">Зараз грає</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d наживо</item>
+        <item quantity="few">%d наживо</item>
+        <item quantity="many">%d наживо</item>
+        <item quantity="other">%d наживо</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Нічого не відтворюється</string>
+    <string name="widget_nothing_is_playing_sub">Трансляції з\'являться тут, щойно почнуться</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d в очікуванні</item>
+        <item quantity="few">%d в очікуванні</item>
+        <item quantity="many">%d в очікуванні</item>
+        <item quantity="other">%d в очікуванні</item>
+    </plurals>
+    <string name="widget_admins_only">Лише для адмінів</string>
+    <string name="widget_admins_only_sub">Увійди як адмін JellyGlance, щоб схвалювати тут</string>
+    <string name="widget_caught_up">Усе опрацьовано</string>
+    <string name="widget_caught_up_sub">Немає запитів в очікуванні</string>
+    <string name="widget_someone">Хтось</string>
+    <string name="widget_approve">Схвалити</string>
+    <string name="widget_decline">Відхилити</string>
+    <string name="widget_the_request">запит</string>
+
+    <string name="widget_load_title">Навантаження сервера</string>
+    <string name="widget_load_idle">Простій</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d перекодовується</item>
+        <item quantity="few">%d перекодовуються</item>
+        <item quantity="many">%d перекодовуються</item>
+        <item quantity="other">%d перекодовується</item>
+    </plurals>
+    <string name="widget_load_all_direct">Усе напряму</string>
+    <string name="widget_load_mbps_out">Mbps вихід</string>
+    <string name="widget_load_chart">Пропускна здатність за останні шість годин</string>
+    <string name="widget_load_transcode">Перекодування</string>
+    <string name="widget_load_transcode_hw">Перекодування · %1$d HW</string>
+    <string name="widget_load_direct">Напряму</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Нещодавно додано</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d сьогодні</item>
+        <item quantity="few">%d сьогодні</item>
+        <item quantity="many">%d сьогодні</item>
+        <item quantity="other">%d сьогодні</item>
+    </plurals>
+    <string name="widget_recent_empty">Поки нічого нового</string>
+    <string name="widget_recent_empty_sub">Нові тайтли з\'являться тут</string>
+
+    <string name="widget_upcoming_title">Незабаром</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d цього тижня</item>
+        <item quantity="few">%d цього тижня</item>
+        <item quantity="many">%d цього тижня</item>
+        <item quantity="other">%d цього тижня</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Нічого не заплановано</string>
+    <string name="widget_upcoming_empty_sub">Релізи із Sonarr і Radarr з\'являться тут</string>
+    <string name="widget_upcoming_downloaded">Завантажено</string>
+    <string name="widget_today">Сьогодні</string>
+    <string name="widget_today_at">Сьогодні %1$s</string>
+    <string name="widget_tomorrow">Завтра</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d завис</item>
+        <item quantity="few">%d зависли</item>
+        <item quantity="many">%d зависли</item>
+        <item quantity="other">%d зависло</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d активне</item>
+        <item quantity="few">%d активні</item>
+        <item quantity="many">%d активних</item>
+        <item quantity="other">%d активного</item>
+    </plurals>
+    <string name="widget_downloads_empty">Нічого не завантажується</string>
+    <string name="widget_downloads_empty_sub">Активні завантаження з\'являться тут</string>
+    <string name="widget_downloads_stalled_label">Зависло</string>
+
+    <string name="widget_preview_live">2 наживо</string>
+    <string name="widget_preview_transcoding">1 перекодовується</string>
+    <string name="widget_preview_today">3 сьогодні</string>
+    <string name="widget_preview_this_week">4 цього тижня</string>
+    <string name="widget_preview_pending">2 в очікуванні</string>
+    <string name="widget_preview_active">2 активні</string>
+    <string name="widget_preview_movie_year">Фільм · 2024</string>
+    <string name="widget_preview_series_year">Серіал · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Фільм · 2024</string>
+    <string name="widget_preview_request_series">Kim · Серіал · 2022</string>
+    <string name="widget_preview_today_time">Сьогодні 21:00</string>
+    <string name="widget_preview_friday">Пт</string>
+    <string name="widget_preview_movie_release">Реліз фільму</string>
+</resources>

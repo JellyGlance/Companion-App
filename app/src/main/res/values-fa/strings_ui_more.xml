@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">امشب</string>
+    <string name="widget_tonight_description">آنچه امروز پخش می‌شود و آنچه از نیمه‌شب اضافه شده</string>
+    <string name="widget_tonight_title">امشب</string>
+    <string name="widget_tonight_airing">پخش امروز</string>
+    <string name="widget_tonight_added">افزوده‌شده امروز</string>
+    <string name="widget_tonight_waiting">هنوز دانلود نشده</string>
+    <string name="widget_tonight_empty">امشب چیز تازه‌ای نیست</string>
+    <string name="widget_tonight_empty_sub">امروز چیزی پخش نمی‌شود و هنوز چیزی اضافه نشده</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d آماده</item>
+        <item quantity="other">%d آماده</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 آماده</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">از %1$s دسترسی به سرور ممکن نیست</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">تقویم</string>
+    <string name="stats_tab_compare">این هفته</string>
+    <string name="stats_tab_gaps">قسمت‌های جاافتاده</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">ماه قبل</string>
+    <string name="calendar_next_month">ماه بعد</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d روز با پخش</item>
+        <item quantity="other">%d روز با پخش</item>
+    </plurals>
+    <string name="calendar_no_plays">در این روز چیزی پخش نشد.</string>
+    <string name="calendar_too_far">این روز برای فهرست کردن تک‌تک پخش‌ها بیش از حد قدیمی است. مجموع‌های بالا همچنان آن را می‌شمارند.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">هفت روز اخیر، با احتساب امروز، در برابر هفت روز پیش از آن.</string>
+    <string name="compare_last_week">هفتهٔ پیش: %1$s</string>
+    <string name="compare_new">جدید</string>
+    <string name="compare_this_week">این هفته</string>
+    <string name="compare_top_viewers">بیننده‌های برتر</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">در حال بررسی همهٔ فصل‌ها…</string>
+    <string name="gaps_none">قسمت جاافتاده‌ای نیست. همهٔ فصل‌ها کامل‌اند.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d سریال %2$d قسمت کم دارد</item>
+        <item quantity="other">%1$d سریال %2$d قسمت کم دارند</item>
+    </plurals>
+    <string name="gaps_sonarr_on">با %1$s مقایسه شد. جستجو از آن می‌خواهد قسمت‌های جاافتاده را پیدا کند.</string>
+    <string name="gaps_sonarr_off">Sonarr متصل نیست، پس کمبودها از شماره‌گذاری قسمت‌ها پیدا می‌شوند.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d قسمت جاافتاده</item>
+        <item quantity="other">%d قسمت جاافتاده</item>
+    </plurals>
+    <string name="gaps_season">فصل %1$d</string>
+    <string name="gaps_have_of">%1$d از %2$d</string>
+    <string name="gaps_search">جستجوی جاافتاده‌ها</string>
+    <string name="gaps_searching">در حال درخواست از Sonarr…</string>
+    <string name="gaps_search_started">Sonarr در حال جستجو است</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">ویرایش اقدامات سریع</string>
+    <string name="quick_edit_title">اقدامات سریع</string>
+    <string name="quick_empty">اقدامی انتخاب نشده. برای افزودن روی مداد بزنید.</string>
+    <string name="quick_scan_libraries">اسکن کتابخانه‌ها</string>
+    <string name="quick_scan_started">اسکن کتابخانه شروع شد</string>
+    <string name="quick_open_streams">باز کردن پخش‌ها</string>
+    <string name="quick_pinned_jobs">کارهای سنجاق‌شدهٔ Jellyfin</string>
+    <string name="quick_pin_hint">هر کاری را از مدیر &gt; کارهای زمان‌بندی‌شدهٔ Jellyfin سنجاق کنید تا اینجا اضافه شود.</string>
+    <string name="quick_save">ذخیره</string>
+    <string name="quick_pin_job">سنجاق کردن %1$s به اقدامات سریع</string>
+    <string name="quick_unpin_job">برداشتن سنجاق %1$s از اقدامات سریع</string>
+
+    <!-- Search history -->
+    <string name="search_saved">جستجوهای ذخیره‌شده</string>
+    <string name="search_recent">اخیر</string>
+    <string name="search_clear_recent">پاک کردن</string>
+    <string name="search_forget">حذف %1$s از جستجوهای اخیر</string>
+    <string name="search_unsave">حذف %1$s از جستجوهای ذخیره‌شده</string>
+    <string name="search_save_this">ذخیرهٔ این جستجو</string>
+    <string name="search_unsave_this">حذف از جستجوهای ذخیره‌شده</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">حالت فقط‌خواندنی</string>
+    <string name="readonly_title">حالت فقط‌خواندنی</string>
+    <string name="readonly_desc">فقط تماشا، بدون دست‌کاری: اقدامات تأیید، توقف، پیام و مدیریت را پنهان می‌کند و در صورت تلاش آن‌ها را رد می‌کند. خاموش کردن آن قفل صفحه را می‌خواهد، اگر گوشی قفل داشته باشد.</string>
+    <string name="readonly_on">فقط‌خواندنی</string>
+    <string name="readonly_unlock_title">خاموش کردن حالت فقط‌خواندنی</string>
+    <string name="readonly_unlock_sub">تأیید کنید که خودتان هستید</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">اشتراک‌گذاری عیب‌یابی</string>
+    <string name="diagnostics_building">در حال آزمایش اتصال…</string>
+</resources>

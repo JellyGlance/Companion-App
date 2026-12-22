@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI text for the Requests, Discover, Search, Share and Approve-all screens. -->
+<resources>
+    <!-- Shared -->
+    <string name="requests_back">Back</string>
+    <string name="requests_clear">Clear</string>
+    <string name="requests_cancel">Cancel</string>
+    <string name="requests_close">Close</string>
+    <string name="requests_done">Done</string>
+    <string name="requests_all">All</string>
+    <string name="requests_kind_series">Series</string>
+    <string name="requests_kind_movie">Movie</string>
+    <string name="requests_request">Request</string>
+    <string name="requests_someone">someone</string>
+    <string name="requests_error">error</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Requested by %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Open in library</string>
+    <string name="requests_request_number">Request #%1$s</string>
+    <string name="requests_request_number_lower">request #%1$s</string>
+    <string name="requests_something_wrong">Something went wrong</string>
+    <string name="requests_action_failed">Failed</string>
+
+    <!-- Statuses -->
+    <string name="requests_status_pending">Pending</string>
+    <string name="requests_status_approved">Approved</string>
+    <string name="requests_status_failed">Failed</string>
+    <string name="requests_status_declined">Declined</string>
+    <string name="requests_status_in_progress">In progress</string>
+    <string name="requests_status_processing">Processing</string>
+    <string name="requests_status_partial">Partial</string>
+    <string name="requests_status_requested">Requested</string>
+
+    <!-- Discover badges -->
+    <string name="discover_badge_in_library">In library</string>
+    <string name="discover_badge_partly_in_library">Partly in library</string>
+
+    <!-- Snackbars after an action -->
+    <string name="requests_approved_title">Approved %1$s</string>
+    <string name="requests_declined_title">Declined %1$s</string>
+    <string name="requests_retrying_title">Retrying %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d approved</item>
+        <item quantity="other">%d approved</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d declined</item>
+        <item quantity="other">%d declined</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d retried</item>
+        <item quantity="other">%d retried</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d approved, %2$d failed</string>
+    <string name="requests_bulk_declined_partial">%1$d declined, %2$d failed</string>
+    <string name="requests_bulk_retried_partial">%1$d retried, %2$d failed</string>
+
+    <!-- Requests screen (API key view) -->
+    <string name="requests_tab_discover">Discover</string>
+    <string name="requests_total">Total</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance doesn\'t send request titles to API keys, so below is the latest %d by number. Open the web page for the full list.</item>
+        <item quantity="other">JellyGlance doesn\'t send request titles to API keys, so below are the latest %d by number. Open the web page for the full list.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Open requests in JellyGlance</string>
+    <string name="requests_latest">LATEST REQUESTS</string>
+    <string name="requests_none">No requests</string>
+    <string name="requests_none_pending">No pending requests</string>
+    <string name="requests_none_approved">No approved requests</string>
+    <string name="requests_none_available">No available requests</string>
+    <string name="requests_none_failed">No failed requests</string>
+    <string name="requests_none_declined">No declined requests</string>
+
+    <!-- Manage requests -->
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <string name="requests_select_all_count">All %1$d</string>
+    <string name="requests_approve_count">Approve %1$d</string>
+    <string name="requests_retry_count">Retry %1$d</string>
+    <string name="requests_only_pending_hint">Only pending requests can be approved or declined, and only failed ones retried.</string>
+    <string name="requests_pending_approval">Pending approval</string>
+    <string name="requests_needs_attention">Needs attention</string>
+    <string name="requests_synced">Synced %1$s</string>
+    <string name="requests_read_only">read-only connection</string>
+    <string name="requests_approve_all_count">Approve all %1$d</string>
+    <string name="requests_cancel_select">Cancel select</string>
+    <string name="requests_select">Select</string>
+    <string name="requests_rules">Rules</string>
+    <string name="requests_issues">Issues</string>
+    <string name="requests_search_hint">Search titles or people</string>
+    <string name="requests_everyone">Everyone</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Newest</string>
+    <string name="requests_sort_oldest">Oldest</string>
+    <string name="requests_sort_title">Title</string>
+    <string name="requests_sort_requester">Requester</string>
+    <string name="requests_sort_status">Status</string>
+    <string name="requests_none_yet">No requests yet</string>
+    <string name="requests_no_matches">Nothing matches these filters</string>
+    <string name="requests_select_for_details">Select a request to see its details.</string>
+    <string name="requests_confirm_approve_one">Approve %1$s?</string>
+    <string name="requests_confirm_decline_one">Decline %1$s?</string>
+    <string name="requests_confirm_retry_one">Retry %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Approve %d request?</item>
+        <item quantity="other">Approve %d requests?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Decline %d request?</item>
+        <item quantity="other">Decline %d requests?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Retry %d request?</item>
+        <item quantity="other">Retry %d requests?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…and %d more</item>
+        <item quantity="other">…and %d more</item>
+    </plurals>
+    <string name="requests_decline_note">Declined requests are removed from the queue in Seerr.</string>
+    <string name="requests_progress">Progress</string>
+    <string name="requests_in_jellyfin">In Jellyfin: %1$s</string>
+    <string name="requests_edit">Edit</string>
+    <string name="requests_open_in">Open in %1$s</string>
+    <string name="requests_choose">Choose…</string>
+
+    <!-- Edit request -->
+    <string name="requests_edit_title">Edit request</string>
+    <string name="requests_service_server">%1$s server</string>
+    <string name="requests_server">Server</string>
+    <string name="requests_option_default">%1$s (default)</string>
+    <string name="requests_quality_profile">Quality profile</string>
+    <string name="requests_root_folder">Root folder</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s free</string>
+    <string name="requests_language_profile">Language profile</string>
+    <string name="requests_tags">Tags</string>
+    <string name="requests_updated_in">Request updated in %1$s</string>
+    <string name="requests_saving">Saving…</string>
+
+    <!-- Request rules -->
+    <string name="requests_rules_title">Request rules</string>
+    <string name="requests_saved">Saved</string>
+    <string name="requests_rule_limit">Limit requests</string>
+    <string name="requests_rule_limit_about">Cap how many movies and series each person can request.</string>
+    <string name="requests_rule_series">Series</string>
+    <string name="requests_rule_exempt">Admins are exempt</string>
+    <string name="requests_rule_exempt_about">Owners and admins can always request.</string>
+    <string name="requests_rule_auto_all">Auto-approve everything</string>
+    <string name="requests_rule_auto_all_about">New requests skip the approval queue.</string>
+    <string name="requests_rule_as_seerr">Request as the Seerr user</string>
+    <string name="requests_rule_as_seerr_about">Send requests under each person\'s own Seerr account when it exists.</string>
+    <string name="requests_usage_period">Usage this period</string>
+    <string name="requests_usage_line">%1$d/%2$d movies · %3$d/%4$d series</string>
+    <string name="requests_per_person">Per person</string>
+    <string name="requests_person_usage">%1$d movies, %2$d series this period</string>
+    <string name="requests_person_none">Nothing requested this period</string>
+    <string name="requests_limit_label">Limit: %1$s</string>
+    <string name="requests_auto_approve_label">Auto-approve: %1$s</string>
+    <string name="requests_mode_default">Default</string>
+    <string name="requests_mode_custom">Custom</string>
+    <string name="requests_mode_unlimited">No limit</string>
+    <string name="requests_mode_always">Always</string>
+    <string name="requests_mode_never">Never</string>
+    <string name="requests_suffix_movies">movies</string>
+    <string name="requests_suffix_series">series</string>
+    <string name="requests_suffix_per">per</string>
+    <string name="requests_suffix_days">days</string>
+    <string name="requests_smart_routing_note">Smart routing is kept as it is; change it in JellyGlance on the web.</string>
+
+    <!-- Approve all (launcher shortcut) -->
+    <string name="requests_load_failed">Couldn\'t load requests</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Approve all %d?</item>
+        <item quantity="other">Approve all %d?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Nothing is waiting.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Approved %d request.</item>
+        <item quantity="other">Approved %d requests.</item>
+    </plurals>
+    <string name="requests_approved_partial">Approved %1$d, %2$d failed.</string>
+    <string name="requests_approve_failed">Couldn\'t approve: %1$s</string>
+    <string name="requests_approve_all">Approve all</string>
+
+    <!-- Share -->
+    <string name="share_sign_in">Sign in to JellyGlance to request titles.</string>
+    <string name="share_shared_title">Shared title</string>
+    <string name="share_year">Year %1$s</string>
+    <string name="share_edit_hint">Edit and search if this isn\'t right</string>
+    <string name="share_looking_up">Looking it up…</string>
+    <string name="share_nothing_found">Nothing found. Try a shorter title.</string>
+
+    <!-- Discover -->
+    <string name="discover_search_hint">Search movies and shows</string>
+    <string name="discover_nothing_found">Nothing found for \"%1$s\"</string>
+    <string name="discover_see_all">See all</string>
+
+    <!-- Search -->
+    <string name="search_failed">Search failed</string>
+    <string name="search_hint">Search titles, people, settings</string>
+    <string name="search_intro">Find a movie or series (in your library or to request), a person, or any screen or setting in the app.</string>
+    <string name="search_in_app">In the app</string>
+    <string name="search_people">People</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d play</item>
+        <item quantity="other">%d plays</item>
+    </plurals>
+    <string name="search_searching">Searching…</string>
+    <string name="search_in_library">In your library</string>
+    <string name="search_titles_failed">Couldn\'t search titles: %1$s</string>
+    <string name="search_nothing_found">Nothing found for “%1$s”.</string>
+
+    <!-- Search: places in the app -->
+    <string name="search_place_statistics_about">Plays, recap, taste map, devices</string>
+    <string name="search_place_timeline_about">Everything that happened, by day</string>
+    <string name="search_place_transcodes">Transcodes</string>
+    <string name="search_place_transcodes_about">What\'s being transcoded and why</string>
+    <string name="search_place_recent_about">New in the library</string>
+    <string name="search_place_libraries_about">Every Jellyfin library</string>
+    <string name="search_place_users_about">People, plays and watch time</string>
+    <string name="search_place_upcoming">Upcoming releases</string>
+    <string name="search_place_upcoming_about">Sonarr / Radarr calendar and missing</string>
+    <string name="search_place_issues_about">Server problems that need attention</string>
+    <string name="search_place_rules_about">Limits and auto-approve</string>
+    <string name="search_place_repair">Repair hub</string>
+    <string name="search_place_repair_about">Missing artwork, empty series, failed tasks</string>
+    <string name="search_place_reported">Reported issues</string>
+    <string name="search_place_reported_about">Seerr issues to resolve</string>
+    <string name="search_place_tasks">Server tasks</string>
+    <string name="search_place_tasks_about">Syncs, backups and refreshes</string>
+    <string name="search_place_jobs">Jellyfin scheduled tasks</string>
+    <string name="search_place_jobs_about">Library scan, metadata, cleanup</string>
+    <string name="search_place_downloads_about">Download clients and queue</string>
+    <string name="search_place_backups_about">Back up and restore</string>
+    <string name="search_place_webhooks_about">Outgoing notifications</string>
+    <string name="search_place_keys">API keys</string>
+    <string name="search_place_keys_about">Create and revoke keys</string>
+    <string name="search_place_logs">Task logs</string>
+    <string name="search_place_logs_about">What syncs and tasks did</string>
+    <string name="search_place_appearance">Settings: Appearance</string>
+    <string name="search_place_appearance_about">Theme and colours</string>
+    <string name="search_place_notifications">Settings: Notifications</string>
+    <string name="search_place_notifications_about">Alerts, streams, requests</string>
+    <string name="search_place_home">Settings: Home layout</string>
+    <string name="search_place_home_about">Choose what Home shows</string>
+    <string name="search_place_security">Settings: Privacy &amp; security</string>
+    <string name="search_place_security_about">App lock, crash reports</string>
+    <string name="search_place_about">Settings: About</string>
+    <string name="search_place_about_about">Version, updates, links</string>
+</resources>

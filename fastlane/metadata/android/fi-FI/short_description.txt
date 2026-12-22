@@ -1,0 +1,1 @@
+Jellyfin-palvelimesi taskussa: toistot, pyynnöt, tilastot, hälytykset, widgetit.

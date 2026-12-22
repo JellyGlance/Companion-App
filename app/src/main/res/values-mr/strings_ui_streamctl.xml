@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marathi -->
+<resources>
+    <string name="streamctl_pause">थांबवा</string>
+    <string name="streamctl_resume">पुन्हा सुरू करा</string>
+    <string name="streamctl_back_30">30 सेकंद मागे</string>
+    <string name="streamctl_forward_30">30 सेकंद पुढे</string>
+    <string name="streamctl_seek">प्लेबॅक स्थान</string>
+    <string name="streamctl_command_failed">प्लेअरने ती आज्ञा स्वीकारली नाही</string>
+    <string name="streamctl_more">आणखी पर्याय</string>
+    <string name="streamctl_message_all">सर्वांना संदेश</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d स्ट्रीम</item>
+        <item quantity="other">%1$d स्ट्रीम</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">प्रत्येक स्ट्रीमसाठी {user}, {title}, {device} आणि {time} आपोआप भरले जातात.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d प्लेअर संदेश दाखवू शकत नाही आणि वगळला जाईल.</item>
+        <item quantity="other">%1$d प्लेअर संदेश दाखवू शकत नाहीत आणि वगळले जातील.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d स्ट्रीमला पाठवला</item>
+        <item quantity="other">%1$d स्ट्रीमना पाठवला</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d ला पाठवला · %2$d स्ट्रीमला मिळाला नाही</item>
+        <item quantity="other">%1$d ला पाठवला · %2$d स्ट्रीमना मिळाला नाही</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">संदेश पाठवता आला नाही: %1$s</string>
+    <string name="streamctl_stop_all">सर्व स्ट्रीम थांबवा</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">यामुळे पाहणाऱ्या व्यक्तीसाठी %1$d स्ट्रीम थांबेल.</item>
+        <item quantity="other">यामुळे पाहणाऱ्या सर्वांसाठी सर्व %1$d स्ट्रीम थांबतील.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d स्ट्रीम थांबवा</item>
+        <item quantity="other">%1$d स्ट्रीम थांबवा</item>
+    </plurals>
+    <string name="streamctl_unlock_title">हे तुम्हीच आहात याची पुष्टी करा</string>
+    <string name="streamctl_unlock_subtitle">सर्व स्ट्रीम थांबवण्यासाठी अनलॉक करा</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d स्ट्रीम थांबवला</item>
+        <item quantity="other">%1$d स्ट्रीम थांबवले</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d थांबवले · %2$d स्ट्रीम थांबवता आला नाही</item>
+        <item quantity="other">%1$d थांबवले · %2$d स्ट्रीम थांबवता आले नाहीत</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">स्ट्रीम थांबवता आले नाहीत: %1$s</string>
+</resources>

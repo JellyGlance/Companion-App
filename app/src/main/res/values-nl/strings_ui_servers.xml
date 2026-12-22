@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch -->
+<resources>
+    <string name="servers_row">Servers</string>
+    <string name="servers_row_summary_one">Alleen deze server. Voeg er nog een toe om te kunnen wisselen</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d opgeslagen server</item>
+        <item quantity="other">%d opgeslagen servers</item>
+    </plurals>
+    <string name="servers_title">Servers</string>
+    <string name="servers_current">Nu in gebruik</string>
+    <string name="servers_signed_in_as">Ingelogd als %1$s</string>
+    <string name="servers_api_key">Verbonden met een API-sleutel</string>
+    <string name="servers_add">Andere server toevoegen</string>
+    <string name="servers_close">Sluiten</string>
+    <string name="servers_cancel">Annuleren</string>
+    <string name="servers_switch">Wisselen</string>
+    <string name="servers_switch_title">Wisselen naar %1$s?</string>
+    <string name="servers_switch_text">Je dashboard, widgets en meldingen tonen dan deze server. De eigen inloggegevens gaan mee; als die zijn verlopen, word je gevraagd opnieuw in te loggen.</string>
+    <string name="servers_remove">Verwijderen</string>
+    <string name="servers_remove_named">%1$s verwijderen</string>
+    <string name="servers_remove_title">%1$s verwijderen?</string>
+    <string name="servers_remove_text">De opgeslagen inloggegevens worden van deze telefoon verwijderd. Je kunt de server altijd opnieuw toevoegen.</string>
+</resources>

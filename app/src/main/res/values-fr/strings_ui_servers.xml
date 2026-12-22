@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French -->
+<resources>
+    <string name="servers_row">Serveurs</string>
+    <string name="servers_row_summary_one">Seulement ce serveur. Ajoutez-en un autre pour passer de l\'un à l\'autre</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d serveur enregistré</item>
+        <item quantity="many">%d serveurs enregistrés</item>
+        <item quantity="other">%d serveurs enregistrés</item>
+    </plurals>
+    <string name="servers_title">Serveurs</string>
+    <string name="servers_current">Utilisé actuellement</string>
+    <string name="servers_signed_in_as">Connecté en tant que %1$s</string>
+    <string name="servers_api_key">Connecté avec une clé API</string>
+    <string name="servers_add">Ajouter un autre serveur</string>
+    <string name="servers_close">Fermer</string>
+    <string name="servers_cancel">Annuler</string>
+    <string name="servers_switch">Changer</string>
+    <string name="servers_switch_title">Passer à %1$s ?</string>
+    <string name="servers_switch_text">Votre tableau de bord, vos widgets et vos alertes afficheront ce serveur. Sa connexion le suit ; si elle a expiré, vous devrez vous reconnecter.</string>
+    <string name="servers_remove">Supprimer</string>
+    <string name="servers_remove_named">Supprimer %1$s</string>
+    <string name="servers_remove_title">Supprimer %1$s ?</string>
+    <string name="servers_remove_text">Sa connexion enregistrée est effacée de ce téléphone. Vous pouvez le rajouter à tout moment.</string>
+</resources>

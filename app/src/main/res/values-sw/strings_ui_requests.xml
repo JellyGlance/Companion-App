@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swahili -->
+<resources>
+    <string name="requests_back">Rudi</string>
+    <string name="requests_clear">Futa</string>
+    <string name="requests_cancel">Ghairi</string>
+    <string name="requests_close">Funga</string>
+    <string name="requests_done">Imekamilika</string>
+    <string name="requests_all">Zote</string>
+    <string name="requests_kind_series">Mfululizo</string>
+    <string name="requests_kind_movie">Filamu</string>
+    <string name="requests_request">Omba</string>
+    <string name="requests_someone">mtu fulani</string>
+    <string name="requests_error">hitilafu</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Imeombwa na %1$s</string>
+    <string name="requests_runtime_min">Dak %1$d</string>
+    <string name="requests_open_in_library">Fungua kwenye maktaba</string>
+    <string name="requests_request_number">Ombi #%1$s</string>
+    <string name="requests_request_number_lower">ombi #%1$s</string>
+    <string name="requests_something_wrong">Hitilafu fulani imetokea</string>
+    <string name="requests_action_failed">Imeshindwa</string>
+
+    <string name="requests_status_pending">Inasubiri</string>
+    <string name="requests_status_approved">Imeidhinishwa</string>
+    <string name="requests_status_failed">Imeshindwa</string>
+    <string name="requests_status_declined">Imekataliwa</string>
+    <string name="requests_status_in_progress">Inaendelea</string>
+    <string name="requests_status_processing">Inachakatwa</string>
+    <string name="requests_status_partial">Kiasi</string>
+    <string name="requests_status_requested">Imeombwa</string>
+
+    <string name="discover_badge_in_library">Kwenye maktaba</string>
+    <string name="discover_badge_partly_in_library">Sehemu iko kwenye maktaba</string>
+
+    <string name="requests_approved_title">Umeidhinisha %1$s</string>
+    <string name="requests_declined_title">Umekataa %1$s</string>
+    <string name="requests_retrying_title">Inajaribu tena %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d limeidhinishwa</item>
+        <item quantity="other">%d yameidhinishwa</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d limekataliwa</item>
+        <item quantity="other">%d yamekataliwa</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d limejaribiwa tena</item>
+        <item quantity="other">%d yamejaribiwa tena</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d yameidhinishwa, %2$d yameshindwa</string>
+    <string name="requests_bulk_declined_partial">%1$d yamekataliwa, %2$d yameshindwa</string>
+    <string name="requests_bulk_retried_partial">%1$d yamejaribiwa tena, %2$d yameshindwa</string>
+
+    <string name="requests_tab_discover">Gundua</string>
+    <string name="requests_total">Jumla</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance haitumi majina ya maombi kwa funguo za API, kwa hivyo hapa chini kuna ombi %d la hivi karibuni kwa nambari. Fungua ukurasa wa wavuti kwa orodha kamili.</item>
+        <item quantity="other">JellyGlance haitumi majina ya maombi kwa funguo za API, kwa hivyo hapa chini kuna maombi %d ya hivi karibuni kwa nambari. Fungua ukurasa wa wavuti kwa orodha kamili.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Fungua maombi kwenye JellyGlance</string>
+    <string name="requests_latest">MAOMBI YA HIVI KARIBUNI</string>
+    <string name="requests_none">Hakuna maombi</string>
+    <string name="requests_none_pending">Hakuna maombi yanayosubiri</string>
+    <string name="requests_none_approved">Hakuna maombi yaliyoidhinishwa</string>
+    <string name="requests_none_available">Hakuna maombi yanayopatikana</string>
+    <string name="requests_none_failed">Hakuna maombi yaliyoshindwa</string>
+    <string name="requests_none_declined">Hakuna maombi yaliyokataliwa</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d limechaguliwa</item>
+        <item quantity="other">%d yamechaguliwa</item>
+    </plurals>
+    <string name="requests_select_all_count">Zote %1$d</string>
+    <string name="requests_approve_count">Idhinisha %1$d</string>
+    <string name="requests_retry_count">Jaribu tena %1$d</string>
+    <string name="requests_only_pending_hint">Maombi yanayosubiri pekee ndiyo yanaweza kuidhinishwa au kukataliwa, na yaliyoshindwa pekee ndiyo yanaweza kujaribiwa tena.</string>
+    <string name="requests_pending_approval">Yanasubiri idhini</string>
+    <string name="requests_needs_attention">Yanahitaji umakini</string>
+    <string name="requests_synced">Imesawazishwa %1$s</string>
+    <string name="requests_read_only">muunganisho wa kusoma tu</string>
+    <string name="requests_approve_all_count">Idhinisha zote %1$d</string>
+    <string name="requests_cancel_select">Ghairi uchaguzi</string>
+    <string name="requests_select">Chagua</string>
+    <string name="requests_rules">Kanuni</string>
+    <string name="requests_issues">Matatizo</string>
+    <string name="requests_search_hint">Tafuta majina au watu</string>
+    <string name="requests_everyone">Kila mtu</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Mapya zaidi</string>
+    <string name="requests_sort_oldest">Ya zamani zaidi</string>
+    <string name="requests_sort_title">Jina</string>
+    <string name="requests_sort_requester">Mwombaji</string>
+    <string name="requests_sort_status">Hali</string>
+    <string name="requests_none_yet">Bado hakuna maombi</string>
+    <string name="requests_no_matches">Hakuna kinacholingana na vichujio hivi</string>
+    <string name="requests_select_for_details">Chagua ombi ili kuona maelezo yake.</string>
+    <string name="requests_confirm_approve_one">Idhinisha %1$s?</string>
+    <string name="requests_confirm_decline_one">Kataa %1$s?</string>
+    <string name="requests_confirm_retry_one">Jaribu tena %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Idhinisha ombi %d?</item>
+        <item quantity="other">Idhinisha maombi %d?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Kataa ombi %d?</item>
+        <item quantity="other">Kataa maombi %d?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Jaribu tena ombi %d?</item>
+        <item quantity="other">Jaribu tena maombi %d?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…na %d zaidi</item>
+        <item quantity="other">…na %d zaidi</item>
+    </plurals>
+    <string name="requests_decline_note">Maombi yaliyokataliwa huondolewa kwenye foleni ya Seerr.</string>
+    <string name="requests_progress">Maendeleo</string>
+    <string name="requests_in_jellyfin">Kwenye Jellyfin: %1$s</string>
+    <string name="requests_edit">Hariri</string>
+    <string name="requests_open_in">Fungua kwenye %1$s</string>
+    <string name="requests_choose">Chagua…</string>
+
+    <string name="requests_edit_title">Hariri ombi</string>
+    <string name="requests_service_server">Seva ya %1$s</string>
+    <string name="requests_server">Seva</string>
+    <string name="requests_option_default">%1$s (chaguomsingi)</string>
+    <string name="requests_quality_profile">Wasifu wa ubora</string>
+    <string name="requests_root_folder">Folda kuu</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s wazi</string>
+    <string name="requests_language_profile">Wasifu wa lugha</string>
+    <string name="requests_tags">Lebo</string>
+    <string name="requests_updated_in">Ombi limesasishwa kwenye %1$s</string>
+    <string name="requests_saving">Inahifadhi…</string>
+
+    <string name="requests_rules_title">Kanuni za maombi</string>
+    <string name="requests_saved">Imehifadhiwa</string>
+    <string name="requests_rule_limit">Weka kikomo cha maombi</string>
+    <string name="requests_rule_limit_about">Weka idadi ya filamu na mfululizo ambayo kila mtu anaweza kuomba.</string>
+    <string name="requests_rule_series">Mfululizo</string>
+    <string name="requests_rule_exempt">Wasimamizi hawana kikomo</string>
+    <string name="requests_rule_exempt_about">Wamiliki na wasimamizi wanaweza kuomba wakati wowote.</string>
+    <string name="requests_rule_auto_all">Idhinisha kila kitu kiotomatiki</string>
+    <string name="requests_rule_auto_all_about">Maombi mapya yanaruka foleni ya idhini.</string>
+    <string name="requests_rule_as_seerr">Omba kama mtumiaji wa Seerr</string>
+    <string name="requests_rule_as_seerr_about">Tuma maombi kupitia akaunti ya Seerr ya kila mtu inapokuwepo.</string>
+    <string name="requests_usage_period">Matumizi kipindi hiki</string>
+    <string name="requests_usage_line">Filamu %1$d/%2$d · mfululizo %3$d/%4$d</string>
+    <string name="requests_per_person">Kwa kila mtu</string>
+    <string name="requests_person_usage">Filamu %1$d, mfululizo %2$d kipindi hiki</string>
+    <string name="requests_person_none">Hakuna kilichoombwa kipindi hiki</string>
+    <string name="requests_limit_label">Kikomo: %1$s</string>
+    <string name="requests_auto_approve_label">Idhinisha kiotomatiki: %1$s</string>
+    <string name="requests_mode_default">Chaguomsingi</string>
+    <string name="requests_mode_custom">Maalum</string>
+    <string name="requests_mode_unlimited">Bila kikomo</string>
+    <string name="requests_mode_always">Kila mara</string>
+    <string name="requests_mode_never">Kamwe</string>
+    <string name="requests_suffix_movies">filamu</string>
+    <string name="requests_suffix_series">mfululizo</string>
+    <string name="requests_suffix_per">kwa</string>
+    <string name="requests_suffix_days">siku</string>
+    <string name="requests_smart_routing_note">Uelekezaji mahiri unabaki kama ulivyo; ubadilishe kwenye JellyGlance kwenye wavuti.</string>
+
+    <string name="requests_load_failed">Imeshindwa kupakia maombi</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Idhinisha zote %d?</item>
+        <item quantity="other">Idhinisha zote %d?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Hakuna kinachosubiri.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Ombi %d limeidhinishwa.</item>
+        <item quantity="other">Maombi %d yameidhinishwa.</item>
+    </plurals>
+    <string name="requests_approved_partial">%1$d yameidhinishwa, %2$d yameshindwa.</string>
+    <string name="requests_approve_failed">Imeshindwa kuidhinisha: %1$s</string>
+    <string name="requests_approve_all">Idhinisha zote</string>
+
+    <string name="share_sign_in">Ingia kwenye JellyGlance ili kuomba majina.</string>
+    <string name="share_shared_title">Jina lililoshirikiwa</string>
+    <string name="share_year">Mwaka %1$s</string>
+    <string name="share_edit_hint">Hariri na utafute ikiwa si sahihi</string>
+    <string name="share_looking_up">Inatafuta…</string>
+    <string name="share_nothing_found">Hakuna kilichopatikana. Jaribu jina fupi zaidi.</string>
+
+    <string name="discover_search_hint">Tafuta filamu na vipindi</string>
+    <string name="discover_nothing_found">Hakuna kilichopatikana kwa \"%1$s\"</string>
+    <string name="discover_see_all">Ona zote</string>
+
+    <string name="search_failed">Utafutaji umeshindwa</string>
+    <string name="search_hint">Tafuta majina, watu, mipangilio</string>
+    <string name="search_intro">Tafuta filamu au mfululizo (kwenye maktaba yako au wa kuomba), mtu, au skrini au mpangilio wowote kwenye programu.</string>
+    <string name="search_in_app">Kwenye programu</string>
+    <string name="search_people">Watu</string>
+    <plurals name="search_plays">
+        <item quantity="one">Uchezaji %d</item>
+        <item quantity="other">Uchezaji %d</item>
+    </plurals>
+    <string name="search_searching">Inatafuta…</string>
+    <string name="search_in_library">Kwenye maktaba yako</string>
+    <string name="search_titles_failed">Imeshindwa kutafuta majina: %1$s</string>
+    <string name="search_nothing_found">Hakuna kilichopatikana kwa “%1$s”.</string>
+
+    <string name="search_place_statistics_about">Uchezaji, muhtasari, ramani ya ladha, vifaa</string>
+    <string name="search_place_timeline_about">Kila kilichotokea, kwa siku</string>
+    <string name="search_place_transcodes">Ubadilishaji msimbo</string>
+    <string name="search_place_transcodes_about">Kinachobadilishwa msimbo na kwa nini</string>
+    <string name="search_place_recent_about">Mapya kwenye maktaba</string>
+    <string name="search_place_libraries_about">Kila maktaba ya Jellyfin</string>
+    <string name="search_place_users_about">Watu, uchezaji na muda wa kutazama</string>
+    <string name="search_place_upcoming">Matoleo yajayo</string>
+    <string name="search_place_upcoming_about">Kalenda ya Sonarr / Radarr na yanayokosekana</string>
+    <string name="search_place_issues_about">Matatizo ya seva yanayohitaji umakini</string>
+    <string name="search_place_rules_about">Vikomo na idhini ya kiotomatiki</string>
+    <string name="search_place_repair">Kituo cha marekebisho</string>
+    <string name="search_place_repair_about">Picha zinazokosekana, mfululizo mtupu, kazi zilizoshindwa</string>
+    <string name="search_place_reported">Matatizo yaliyoripotiwa</string>
+    <string name="search_place_reported_about">Matatizo ya Seerr ya kutatua</string>
+    <string name="search_place_tasks">Kazi za seva</string>
+    <string name="search_place_tasks_about">Usawazishaji, nakala rudufu na uonyeshaji upya</string>
+    <string name="search_place_jobs">Kazi zilizoratibiwa za Jellyfin</string>
+    <string name="search_place_jobs_about">Kuchanganua maktaba, metadata, usafishaji</string>
+    <string name="search_place_downloads_about">Programu za kupakua na foleni</string>
+    <string name="search_place_backups_about">Hifadhi nakala na urejeshe</string>
+    <string name="search_place_webhooks_about">Arifa zinazotumwa</string>
+    <string name="search_place_keys">Funguo za API</string>
+    <string name="search_place_keys_about">Unda na ubatilishe funguo</string>
+    <string name="search_place_logs">Kumbukumbu za kazi</string>
+    <string name="search_place_logs_about">Kile usawazishaji na kazi zilifanya</string>
+    <string name="search_place_appearance">Mipangilio: Mwonekano</string>
+    <string name="search_place_appearance_about">Mandhari na rangi</string>
+    <string name="search_place_notifications">Mipangilio: Arifa</string>
+    <string name="search_place_notifications_about">Tahadhari, mitiririko, maombi</string>
+    <string name="search_place_home">Mipangilio: Mpangilio wa Mwanzo</string>
+    <string name="search_place_home_about">Chagua kinachoonyeshwa kwenye Mwanzo</string>
+    <string name="search_place_security">Mipangilio: Faragha na usalama</string>
+    <string name="search_place_security_about">Kufunga programu, ripoti za hitilafu</string>
+    <string name="search_place_about">Mipangilio: Kuhusu</string>
+    <string name="search_place_about_about">Toleo, masasisho, viungo</string>
+</resources>

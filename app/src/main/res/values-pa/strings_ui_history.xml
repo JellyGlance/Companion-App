@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punjabi -->
+<resources>
+    <string name="history_back">ਪਿੱਛੇ</string>
+    <string name="history_cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="history_today">ਅੱਜ</string>
+    <string name="history_yesterday">ਕੱਲ੍ਹ</string>
+    <string name="history_alerts_title">ਅਲਰਟ ਇਤਿਹਾਸ</string>
+    <string name="history_alerts_about">ਐਪ ਵੱਲੋਂ ਭੇਜੀ ਹਰ ਸੂਚਨਾ</string>
+    <string name="history_clear">ਸਾਫ਼ ਕਰੋ</string>
+    <string name="history_clear_title">ਕੀ ਅਲਰਟ ਇਤਿਹਾਸ ਸਾਫ਼ ਕਰਨਾ ਹੈ?</string>
+    <string name="history_clear_text">ਇਹ ਸੂਚੀ ਵਿੱਚੋਂ ਹਰ ਐਂਟਰੀ ਹਟਾ ਦੇਵੇਗਾ। ਸੂਚਨਾ ਪੈਨਲ ਵਿੱਚ ਮੌਜੂਦ ਸੂਚਨਾਵਾਂ ਨੂੰ ਕੁਝ ਨਹੀਂ ਹੋਵੇਗਾ।</string>
+    <string name="history_alerts_empty_title">ਹਾਲੇ ਕੋਈ ਅਲਰਟ ਨਹੀਂ</string>
+    <string name="history_alerts_empty_text">ਐਪ ਵੱਲੋਂ ਭੇਜੀਆਂ ਸੂਚਨਾਵਾਂ ਇੱਥੇ ਨਵੀਆਂ ਪਹਿਲਾਂ ਦਿਖਾਈ ਦੇਣਗੀਆਂ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਸਵਾਈਪ ਕਰਕੇ ਹਟਾਈਆਂ ਚੀਜ਼ਾਂ ਵੀ ਮੁੜ ਦੇਖ ਸਕੋ।</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d ਅਲਰਟ</item>
+        <item quantity="other">%d ਅਲਰਟ</item>
+    </plurals>
+    <string name="history_kind_stream">ਸਟ੍ਰੀਮ ਸ਼ੁਰੂ ਹੋਈ</string>
+    <string name="history_kind_stream_ended">ਸਟ੍ਰੀਮ ਖਤਮ ਹੋਈ</string>
+    <string name="history_kind_transcode">ਟ੍ਰਾਂਸਕੋਡ</string>
+    <string name="history_kind_request">ਨਵੀਂ ਬੇਨਤੀ</string>
+    <string name="history_kind_ready">ਦੇਖਣ ਲਈ ਤਿਆਰ</string>
+    <string name="history_kind_episode">ਨਵਾਂ ਐਪੀਸੋਡ</string>
+    <string name="history_kind_server">ਸਰਵਰ ਸਮੱਸਿਆ</string>
+    <string name="history_kind_signin">ਸਾਈਨ ਇਨ</string>
+    <string name="history_kind_update">ਐਪ ਅੱਪਡੇਟ</string>
+    <string name="history_kind_digest">ਰੋਜ਼ਾਨਾ ਸਾਰ</string>
+    <string name="history_kind_weekly">ਹਫ਼ਤਾਵਾਰੀ ਸਾਰ</string>
+    <string name="history_kind_other">ਅਲਰਟ</string>
+    <string name="history_health_title">ਸਿਹਤ ਇਤਿਹਾਸ</string>
+    <string name="history_health_about">ਪਿਛਲੇ 7 ਦਿਨਾਂ ਦਾ ਅਪਟਾਈਮ ਅਤੇ ਘਟਨਾਵਾਂ</string>
+    <string name="history_health_week">ਪਿਛਲੇ 7 ਦਿਨ</string>
+    <string name="history_health_today_strip">ਅੱਜ, ਘੰਟੇ ਮੁਤਾਬਕ</string>
+    <string name="history_health_incidents">ਘਟਨਾਵਾਂ</string>
+    <string name="history_health_no_incidents">ਪਿਛਲੇ 7 ਦਿਨਾਂ ਵਿੱਚ ਕੋਈ ਸਮੱਸਿਆ ਨਹੀਂ।</string>
+    <string name="history_health_uptime">%1$s ਅਪਟਾਈਮ</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d ਜਾਂਚ ਤੋਂ</item>
+        <item quantity="other">%d ਜਾਂਚਾਂ ਤੋਂ</item>
+    </plurals>
+    <string name="history_health_empty_title">ਹਾਲੇ ਦਿਖਾਉਣ ਲਈ ਬਹੁਤਾ ਕੁਝ ਨਹੀਂ</string>
+    <string name="history_health_empty_text">ਹਰ ਬੈਕਗ੍ਰਾਊਂਡ ਜਾਂਚ ਨਾਲ ਸਰਵਰ ਦੀ ਸਿਹਤ ਦਰਜ ਹੁੰਦੀ ਹੈ। ਦਿਨ ਦੀ ਤਸਵੀਰ ਲਈ ਕੁਝ ਘੰਟਿਆਂ ਬਾਅਦ ਅਤੇ ਪੂਰੇ ਚਾਰਟ ਲਈ ਇੱਕ ਹਫ਼ਤੇ ਬਾਅਦ ਵਾਪਸ ਆਓ।</string>
+    <string name="history_health_ongoing">ਜਾਰੀ ਹੈ</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">ਸਰਵਰ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ</string>
+    <string name="history_health_failed">ਸਿਹਤ ਜਾਂਚਾਂ ਅਸਫਲ</string>
+    <string name="history_health_lasted">%1$s ਚੱਲਿਆ</string>
+    <string name="history_health_for">ਹੁਣ ਤੱਕ %1$s</string>
+    <string name="history_duration_minutes">%1$d ਮਿੰਟ</string>
+    <string name="history_duration_hours">%1$d ਘੰ %2$d ਮਿੰਟ</string>
+    <string name="history_duration_days">%1$d ਦਿਨ %2$d ਘੰ</string>
+    <string name="history_legend_good">ਸਿਹਤਮੰਦ</string>
+    <string name="history_legend_warn">ਕੁਝ ਸਮੱਸਿਆਵਾਂ</string>
+    <string name="history_legend_bad">ਜ਼ਿਆਦਾਤਰ ਬੰਦ</string>
+    <string name="history_legend_none">ਕੋਈ ਡਾਟਾ ਨਹੀਂ</string>
+    <string name="history_day_chart">ਰੋਜ਼ਾਨਾ ਅਪਟਾਈਮ: %1$s</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="setupshare_row">Seadista teine telefon</string>
+    <string name="setupshare_row_desc">Näita QR-koodi selle serveri ja sinu eelistustega</string>
+    <string name="setupshare_title">Seadista teine telefon</string>
+    <string name="setupshare_scan">Skanni see teise telefoni kaameraga. See avab JellyGlance’i selle serveri ja sinu eelistustega; sisse pead seal ikkagi ise logima.</string>
+    <string name="setupshare_no_secrets">Sinu API-võti ja sisselogimine ei ole kunagi koodi osa.</string>
+    <string name="setupshare_qr_desc">QR-kood teise telefoni seadistamiseks</string>
+    <string name="setupshare_prefilled">Server ja eelistused sinu teisest telefonist. Need rakendatakse, kui jätkad.</string>
+    <string name="setupshare_apply_title">Kas kasutada teise telefoni seadeid?</string>
+    <string name="setupshare_apply_text">See muudab ainult sinu eelistusi. Server ja sisselogimine jäävad samaks.</string>
+    <string name="setupshare_nothing">Sinu eelistused juba vastavad teisele telefonile.</string>
+    <string name="setupshare_apply">Kasuta neid</string>
+    <string name="backup_header">Seadete varukoopia</string>
+    <string name="backup_save">Varunda seaded</string>
+    <string name="backup_save_desc">Salvesta eelistused ja serveri aadress faili. Ilma võtmete ja sisselogimiseta.</string>
+    <string name="backup_restore">Taasta seaded</string>
+    <string name="backup_restore_desc">Laadi eelistused varukoopiafailist</string>
+    <string name="backup_saved">Seaded salvestatud</string>
+    <string name="backup_save_failed">Varukoopiat ei õnnestunud salvestada</string>
+    <string name="backup_bad_file">See pole JellyGlance’i seadete varukoopia või on see uuemast versioonist.</string>
+    <string name="backup_restore_title">Kas taastada seaded?</string>
+    <string name="backup_will_change">Muutub järgmine:</string>
+    <string name="backup_restored">Seaded taastatud</string>
+    <string name="backup_restore_action">Taasta</string>
+    <string name="backup_switch_title">Kas vahetada ka serverit?</string>
+    <string name="backup_switch_text">Varukoopia on serverile %1$s, aga see telefon kasutab serverit %2$s. Vahetamisel tuleb uuesti sisse logida.</string>
+    <string name="backup_switch_yes">Vaheta serverit</string>
+    <string name="backup_switch_no">Jäta see server</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Teema ja värvid</string>
+    <string name="backup_item_widgets">Vidinate välimus</string>
+    <string name="backup_item_dashboard">Juhtpaneeli kaardid</string>
+    <string name="backup_item_home">Avalehe paigutus</string>
+    <string name="backup_item_alerts">Hoiatused</string>
+    <string name="backup_item_quiet">Vaiksed tunnid</string>
+    <string name="backup_item_digest">Päeva ja nädala kokkuvõte</string>
+</resources>

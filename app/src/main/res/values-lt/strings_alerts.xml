@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lithuanian -->
+<resources>
+    <string name="channel_alerts_name">Serverio įspėjimai</string>
+    <string name="channel_alerts_description">Nepavykę būsenos patikrinimai, užstrigę atsisiuntimai ir neišspręstos problemos</string>
+    <string name="channel_streams_name">Nauji srautai</string>
+    <string name="channel_streams_description">Kažkas pradėjo leisti turinį Jellyfin</string>
+    <string name="channel_requests_name">Naujos užklausos</string>
+    <string name="channel_requests_description">Kažkas paprašė filmo ar serialo (Patvirtinti / Atmesti tiesiai iš pranešimo)</string>
+    <string name="channel_updates_name">Programėlės naujiniai</string>
+    <string name="channel_updates_description">Išleista nauja JellyGlance Companion versija</string>
+    <string name="channel_transcodes_name">Perkodavimas</string>
+    <string name="channel_transcodes_description">Srautas pradėjo konvertuoti vaizdo įrašą ir apkrauna serverį</string>
+    <string name="channel_episodes_name">Naujos serijos</string>
+    <string name="channel_episodes_description">Nauja sekamo serialo serija paruošta žiūrėti</string>
+    <string name="channel_digest_name">Dienos suvestinė</string>
+    <string name="channel_digest_description">Vakarinė dienos peržiūrų ir naujų pavadinimų suvestinė</string>
+    <string name="channel_instant_name">Akimirksniu gaunami įspėjimai</string>
+    <string name="channel_instant_description">Rodoma, kol JellyGlance palaiko tiesioginį ryšį akimirksniu gaunamiems įspėjimams</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">Dar +%d</item>
+        <item quantity="few">Dar +%d</item>
+        <item quantity="many">Dar +%d</item>
+        <item quantity="other">Dar +%d</item>
+    </plurals>
+    <string name="notif_error_fallback">klaida</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">Leidžiamas %d srautas</item>
+        <item quantity="few">Leidžiami %d srautai</item>
+        <item quantity="many">Leidžiama %d srauto</item>
+        <item quantity="other">Leidžiama %d srautų</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s baigė žiūrėti</string>
+    <string name="notif_stream_paused">Pristabdyta</string>
+    <string name="notif_stream_on_device">įrenginyje %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s įrenginyje %2$s</string>
+    <string name="notif_stream_follow_live">Sekti tiesiogiai</string>
+    <string name="notif_stream_message">Žinutė</string>
+    <string name="notif_stream_message_to">Žinutė gavėjui %1$s</string>
+    <string name="notif_stream_stop">Stabdyti</string>
+    <string name="notif_stream_stop_failed">Nepavyko sustabdyti %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Nepavyko išsiųsti žinutės %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Stabdoma %1$s naudotojui %2$s</string>
+    <string name="notif_stream_message_sent">Žinutė išsiųsta: %1$s</string>
+
+    <string name="notif_follow_live">Sekama tiesiogiai</string>
+    <string name="notif_follow_stop">Nebesekti</string>
+
+    <string name="notif_request_series">Serialas</string>
+    <string name="notif_request_movie">Filmas</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d nauja užklausa</item>
+        <item quantity="few">%d naujos užklausos</item>
+        <item quantity="many">%d naujos užklausos</item>
+        <item quantity="other">%d naujų užklausų</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Patvirtinti visas (%d)</item>
+        <item quantity="few">Patvirtinti visas (%d)</item>
+        <item quantity="many">Patvirtinti visas (%d)</item>
+        <item quantity="other">Patvirtinti visas (%d)</item>
+    </plurals>
+    <string name="notif_request_by">Paprašė %1$s</string>
+    <string name="notif_request_someone">kažkas</string>
+    <string name="notif_request_approve">Patvirtinti</string>
+    <string name="notif_request_decline">Atmesti</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">Patvirtinta %d užklausa</item>
+        <item quantity="few">Patvirtintos %d užklausos</item>
+        <item quantity="many">Patvirtinta %d užklausos</item>
+        <item quantity="other">Patvirtinta %d užklausų</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Patvirtinta: %1$d, nepavyko: %2$d</string>
+    <string name="notif_request_approve_failed">Nepavyko patvirtinti: %1$s</string>
+    <string name="notif_request_approved">Patvirtinta: %1$s</string>
+    <string name="notif_request_declined">Atmesta: %1$s</string>
+    <string name="notif_request_approve_title_failed">Nepavyko patvirtinti %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Nepavyko atmesti %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d užklausa paruošta žiūrėti</item>
+        <item quantity="few">%d užklausos paruoštos žiūrėti</item>
+        <item quantity="many">%d užklausos paruošta žiūrėti</item>
+        <item quantity="other">%d užklausų paruošta žiūrėti</item>
+    </plurals>
+    <string name="notif_ready_status">Paruošta žiūrėti</string>
+
+    <string name="notif_transcode_original">Originalas</string>
+    <string name="notif_transcode_lower">žemesnė kokybė</string>
+    <string name="notif_transcode_why">Priežastis: %1$s</string>
+    <string name="notif_transcode_hardware">Aparatinė įranga: %1$s</string>
+    <string name="notif_transcode_software">Programinis perkodavimas (CPU)</string>
+    <string name="notif_transcode_4k">4K perkodavimas</string>
+    <string name="notif_transcode_headline">Perkoduojama</string>
+    <string name="notif_transcode_title_4k">4K perkodavimas: %1$s</string>
+    <string name="notif_transcode_title">Perkoduojama: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d val. %2$d min.</string>
+    <string name="notif_digest_minutes">%1$d min.</string>
+    <string name="notif_digest_watched_by">Žiūrėjo %1$s</string>
+    <string name="notif_digest_watched">Peržiūrėta %1$s</string>
+    <string name="notif_digest_most_watched">Žiūrimiausias: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Žiūrimiausias: %1$s (%2$d peržiūra)</item>
+        <item quantity="few">Žiūrimiausias: %1$s (%2$d peržiūros)</item>
+        <item quantity="many">Žiūrimiausias: %1$s (%2$d peržiūros)</item>
+        <item quantity="other">Žiūrimiausias: %1$s (%2$d peržiūrų)</item>
+    </plurals>
+    <string name="notif_digest_new">Nauja: %1$s</string>
+    <string name="notif_digest_this_week">Šią savaitę: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Šią savaitę: %1$s · aktyviausias žiūrovas %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d peržiūra</item>
+        <item quantity="few">%d peržiūros</item>
+        <item quantity="many">%d peržiūros</item>
+        <item quantity="other">%d peržiūrų</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d naujas pavadinimas</item>
+        <item quantity="few">%d nauji pavadinimai</item>
+        <item quantity="many">%d naujo pavadinimo</item>
+        <item quantity="other">%d naujų pavadinimų</item>
+    </plurals>
+    <string name="notif_digest_title">Šiandien: %1$s</string>
+    <string name="notif_digest_quiet">Rami diena</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">Šiandien %d peržiūra</item>
+        <item quantity="few">Šiandien %d peržiūros</item>
+        <item quantity="many">Šiandien %d peržiūros</item>
+        <item quantity="other">Šiandien %d peržiūrų</item>
+    </plurals>
+    <string name="notif_digest_caption">Jūsų diena JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Iš viso peržiūrėta %1$s</string>
+    <string name="notif_week_top">Populiariausia: %1$s</string>
+    <string name="notif_week_added">Pridėta: %1$s</string>
+    <string name="notif_week_busiest">Aktyviausia diena: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d peržiūra</item>
+        <item quantity="few">%d peržiūros</item>
+        <item quantity="many">%d peržiūros</item>
+        <item quantity="other">%d peržiūrų</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d naujas</item>
+        <item quantity="few">%d nauji</item>
+        <item quantity="many">%d naujo</item>
+        <item quantity="other">%d naujų</item>
+    </plurals>
+    <string name="notif_week_title">Jūsų savaitė: %1$s</string>
+    <string name="notif_week_quiet">Rami savaitė</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">Šią savaitę %d peržiūra</item>
+        <item quantity="few">Šią savaitę %d peržiūros</item>
+        <item quantity="many">Šią savaitę %d peržiūros</item>
+        <item quantity="other">Šią savaitę %d peržiūrų</item>
+    </plurals>
+    <string name="notif_week_caption">Jūsų savaitė JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d nauja serija</item>
+        <item quantity="few">%d naujos serijos</item>
+        <item quantity="many">%d naujos serijos</item>
+        <item quantity="other">%d naujų serijų</item>
+    </plurals>
+    <string name="notif_episode_new">Nauja serija · %1$s</string>
+
+    <string name="notif_session_sign_in">Prisijungti</string>
+    <string name="notif_session_soon_title">Jūsų prisijungimas netrukus baigsis</string>
+    <string name="notif_session_soon_text">Prisijunkite iš naujo, kad įspėjimai, valdikliai ir mygtukai Patvirtinti toliau veiktų.</string>
+    <string name="notif_session_soon_headline">Prisijungimas netrukus baigsis</string>
+    <string name="notif_session_ends_at">baigiasi %1$s</string>
+    <string name="notif_session_soon_row_stop">Jam pasibaigus, įspėjimai, valdikliai ir mygtukai Patvirtinti nustos veikti</string>
+    <string name="notif_session_soon_row_renew">Prisijunkite iš naujo dabar, kad jie veiktų toliau</string>
+    <string name="notif_session_out_title">Jūs atsijungėte</string>
+    <string name="notif_session_out_text">Įspėjimai, valdikliai ir mygtukai Patvirtinti pristabdyti, kol vėl prisijungsite.</string>
+    <string name="notif_session_out_headline">Atsijungta</string>
+    <string name="notif_session_ended">jūsų seansas baigėsi</string>
+    <string name="notif_session_out_row_paused">Įspėjimai, valdikliai ir mygtukai Patvirtinti pristabdyti</string>
+    <string name="notif_session_out_row_tap">Palieskite Prisijungti, kad tęstumėte nuo ten, kur baigėte</string>
+
+    <string name="notif_update_action">Atnaujinti</string>
+    <string name="notif_update_skip">Praleisti šią versiją</string>
+    <string name="notif_update_title">Yra naujinys</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · jūsų versija %2$s</string>
+    <string name="notif_update_caption">JellyGlance Companion naujinys</string>
+
+    <string name="notif_problems_health">%1$s: būsenos patikrinimas nepavyksta</string>
+    <string name="notif_problems_offline">JellyGlance nepasiekiamas</string>
+    <string name="notif_problems_open">Atidaryti skydelį</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d dalykui reikia dėmesio</item>
+        <item quantity="few">%d dalykams reikia dėmesio</item>
+        <item quantity="many">%d dalyko reikia dėmesio</item>
+        <item quantity="other">%d dalykų reikia dėmesio</item>
+    </plurals>
+    <string name="notif_problems_tap">Palieskite, kad atidarytumėte skydelį</string>
+    <string name="notif_problems_headline">Reikia dėmesio</string>
+    <string name="notif_problems_caption">Jūsų JellyGlance serveryje</string>
+
+    <string name="notif_instant_title">Akimirksniu gaunami įspėjimai įjungti</string>
+    <string name="notif_instant_text">Stebimi nauji srautai ir užklausos</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Patvirtinti visas (%d)</item>
+        <item quantity="few">Patvirtinti visas (%d)</item>
+        <item quantity="many">Patvirtinti visas (%d)</item>
+        <item quantity="other">Patvirtinti visas (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Patvirtinti %d laukiančią užklausą</item>
+        <item quantity="few">Patvirtinti visas %d laukiančias užklausas</item>
+        <item quantity="many">Patvirtinti visas %d laukiančios užklausos</item>
+        <item quantity="other">Patvirtinti visas %d laukiančių užklausų</item>
+    </plurals>
+
+    <string name="widget_refresh">Atnaujinti</string>
+    <string name="widget_offline">Neprisijungta</string>
+    <string name="widget_healthy">Veikia gerai</string>
+    <string name="widget_problem">Problema</string>
+    <string name="widget_streams">Srautai</string>
+    <string name="widget_downloads">Atsisiuntimai</string>
+    <string name="widget_requests">Užklausos</string>
+    <string name="widget_series">Serialas</string>
+    <string name="widget_movie">Filmas</string>
+
+    <string name="widget_cant_refresh">Nepavyko atnaujinti: %1$s</string>
+    <string name="widget_nothing_playing">Niekas neleidžiama</string>
+
+    <string name="widget_now_playing">Dabar leidžiama</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d tiesiogiai</item>
+        <item quantity="few">%d tiesiogiai</item>
+        <item quantity="many">%d tiesiogiai</item>
+        <item quantity="other">%d tiesiogiai</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Niekas neleidžiama</string>
+    <string name="widget_nothing_is_playing_sub">Srautai čia atsiras, kai tik prasidės</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d laukia</item>
+        <item quantity="few">%d laukia</item>
+        <item quantity="many">%d laukia</item>
+        <item quantity="other">%d laukia</item>
+    </plurals>
+    <string name="widget_admins_only">Tik administratoriams</string>
+    <string name="widget_admins_only_sub">Prisijunkite kaip JellyGlance administratorius, kad galėtumėte patvirtinti čia</string>
+    <string name="widget_caught_up">Viskas atlikta</string>
+    <string name="widget_caught_up_sub">Laukiančių užklausų nėra</string>
+    <string name="widget_someone">Kažkas</string>
+    <string name="widget_approve">Patvirtinti</string>
+    <string name="widget_decline">Atmesti</string>
+    <string name="widget_the_request">užklausą</string>
+
+    <string name="widget_load_title">Serverio apkrova</string>
+    <string name="widget_load_idle">Neapkrautas</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d perkoduoja</item>
+        <item quantity="few">%d perkoduoja</item>
+        <item quantity="many">%d perkoduoja</item>
+        <item quantity="other">%d perkoduoja</item>
+    </plurals>
+    <string name="widget_load_all_direct">Visi tiesiogiai</string>
+    <string name="widget_load_mbps_out">Mbps išeina</string>
+    <string name="widget_load_chart">Pralaidumas per pastarąsias šešias valandas</string>
+    <string name="widget_load_transcode">Perkodavimas</string>
+    <string name="widget_load_transcode_hw">Perkodavimas · %1$d HW</string>
+    <string name="widget_load_direct">Tiesiogiai</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Neseniai pridėta</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d šiandien</item>
+        <item quantity="few">%d šiandien</item>
+        <item quantity="many">%d šiandien</item>
+        <item quantity="other">%d šiandien</item>
+    </plurals>
+    <string name="widget_recent_empty">Kol kas nieko naujo</string>
+    <string name="widget_recent_empty_sub">Nauji pavadinimai atsiras čia</string>
+
+    <string name="widget_upcoming_title">Netrukus</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d šią savaitę</item>
+        <item quantity="few">%d šią savaitę</item>
+        <item quantity="many">%d šią savaitę</item>
+        <item quantity="other">%d šią savaitę</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nieko nesuplanuota</string>
+    <string name="widget_upcoming_empty_sub">Sonarr ir Radarr leidimai atsiras čia</string>
+    <string name="widget_upcoming_downloaded">Atsisiųsta</string>
+    <string name="widget_today">Šiandien</string>
+    <string name="widget_today_at">Šiandien %1$s</string>
+    <string name="widget_tomorrow">Rytoj</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d užstrigo</item>
+        <item quantity="few">%d užstrigo</item>
+        <item quantity="many">%d užstrigo</item>
+        <item quantity="other">%d užstrigo</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktyvus</item>
+        <item quantity="few">%d aktyvūs</item>
+        <item quantity="many">%d aktyvaus</item>
+        <item quantity="other">%d aktyvių</item>
+    </plurals>
+    <string name="widget_downloads_empty">Niekas nesiunčiama</string>
+    <string name="widget_downloads_empty_sub">Aktyvūs atsisiuntimai atsiras čia</string>
+    <string name="widget_downloads_stalled_label">Užstrigo</string>
+
+    <string name="widget_preview_live">2 tiesiogiai</string>
+    <string name="widget_preview_transcoding">1 perkoduoja</string>
+    <string name="widget_preview_today">3 šiandien</string>
+    <string name="widget_preview_this_week">4 šią savaitę</string>
+    <string name="widget_preview_pending">2 laukia</string>
+    <string name="widget_preview_active">2 aktyvūs</string>
+    <string name="widget_preview_movie_year">Filmas · 2024</string>
+    <string name="widget_preview_series_year">Serialas · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Filmas · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serialas · 2022</string>
+    <string name="widget_preview_today_time">Šiandien 21:00</string>
+    <string name="widget_preview_friday">Pn</string>
+    <string name="widget_preview_movie_release">Filmo premjera</string>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">ఈ రాత్రి</string>
+    <string name="widget_tonight_description">ఈరోజు ప్రసారమయ్యేవి, అర్ధరాత్రి నుండి జోడించినవి</string>
+    <string name="widget_tonight_title">ఈ రాత్రి</string>
+    <string name="widget_tonight_airing">ఈరోజు ప్రసారం</string>
+    <string name="widget_tonight_added">ఈరోజు జోడించినవి</string>
+    <string name="widget_tonight_waiting">ఇంకా డౌన్‌లోడ్ కాలేదు</string>
+    <string name="widget_tonight_empty">ఈ రాత్రి కొత్తదేమీ లేదు</string>
+    <string name="widget_tonight_empty_sub">ఈరోజు ఏమీ ప్రసారం కావడం లేదు, ఇంకా ఏమీ జోడించలేదు</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d సిద్ధం</item>
+        <item quantity="other">%d సిద్ధం</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 సిద్ధం</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">%1$s నుండి సర్వర్‌ను చేరుకోలేకపోతోంది</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">క్యాలెండర్</string>
+    <string name="stats_tab_compare">ఈ వారం</string>
+    <string name="stats_tab_gaps">తప్పిపోయిన ఎపిసోడ్‌లు</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">మునుపటి నెల</string>
+    <string name="calendar_next_month">తదుపరి నెల</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">ప్లేలు ఉన్న %d రోజు</item>
+        <item quantity="other">ప్లేలు ఉన్న %d రోజులు</item>
+    </plurals>
+    <string name="calendar_no_plays">ఈ రోజు ఏమీ ప్లే కాలేదు.</string>
+    <string name="calendar_too_far">ప్రతి ప్లేను జాబితా చేయడానికి ఆ రోజు చాలా పాతది. పైన ఉన్న మొత్తాలు ఇప్పటికీ లెక్కించబడతాయి.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">ఈరోజుతో సహా గత ఏడు రోజులు, వాటికి ముందు ఏడు రోజులతో పోలిక.</string>
+    <string name="compare_last_week">గత వారం: %1$s</string>
+    <string name="compare_new">కొత్తవి</string>
+    <string name="compare_this_week">ఈ వారం</string>
+    <string name="compare_top_viewers">ఎక్కువగా చూసినవారు</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">ప్రతి సీజన్‌ను తనిఖీ చేస్తోంది…</string>
+    <string name="gaps_none">తప్పిపోయిన ఎపిసోడ్‌లు లేవు. ప్రతి సీజన్ పూర్తిగా ఉంది.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d సిరీస్‌లో %2$d ఎపిసోడ్‌లు లేవు</item>
+        <item quantity="other">%1$d సిరీస్‌లలో %2$d ఎపిసోడ్‌లు లేవు</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$sతో పోల్చబడింది. శోధన తప్పిపోయిన ఎపిసోడ్‌ల కోసం వెతకమని దానిని అడుగుతుంది.</string>
+    <string name="gaps_sonarr_off">Sonarr కనెక్ట్ కాలేదు, కాబట్టి ఎపిసోడ్ నంబరింగ్ నుండి ఖాళీలు కనుగొనబడతాయి.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d ఎపిసోడ్ లేదు</item>
+        <item quantity="other">%d ఎపిసోడ్‌లు లేవు</item>
+    </plurals>
+    <string name="gaps_season">సీజన్ %1$d</string>
+    <string name="gaps_have_of">%2$dలో %1$d</string>
+    <string name="gaps_search">తప్పిపోయినవి శోధించు</string>
+    <string name="gaps_searching">Sonarrను అడుగుతోంది…</string>
+    <string name="gaps_search_started">Sonarr శోధిస్తోంది</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">త్వరిత చర్యలను సవరించు</string>
+    <string name="quick_edit_title">త్వరిత చర్యలు</string>
+    <string name="quick_empty">చర్యలు ఏవీ ఎంచుకోలేదు. జోడించడానికి పెన్సిల్‌ను నొక్కండి.</string>
+    <string name="quick_scan_libraries">లైబ్రరీలను స్కాన్ చేయి</string>
+    <string name="quick_scan_started">లైబ్రరీ స్కాన్ ప్రారంభమైంది</string>
+    <string name="quick_open_streams">స్ట్రీమ్‌లను తెరువు</string>
+    <string name="quick_pinned_jobs">పిన్ చేసిన Jellyfin టాస్క్‌లు</string>
+    <string name="quick_pin_hint">ఇక్కడ జోడించడానికి నిర్వాహకుడు &gt; Jellyfin షెడ్యూల్ చేసిన టాస్క్‌లు నుండి ఏదైనా టాస్క్‌ను పిన్ చేయండి.</string>
+    <string name="quick_save">సేవ్ చేయి</string>
+    <string name="quick_pin_job">%1$sను త్వరిత చర్యలకు పిన్ చేయి</string>
+    <string name="quick_unpin_job">%1$sను త్వరిత చర్యల నుండి అన్‌పిన్ చేయి</string>
+
+    <!-- Search history -->
+    <string name="search_saved">సేవ్ చేసిన శోధనలు</string>
+    <string name="search_recent">ఇటీవలివి</string>
+    <string name="search_clear_recent">క్లియర్</string>
+    <string name="search_forget">ఇటీవలి శోధనల నుండి %1$sను తీసివేయి</string>
+    <string name="search_unsave">సేవ్ చేసిన శోధనల నుండి %1$sను తీసివేయి</string>
+    <string name="search_save_this">ఈ శోధనను సేవ్ చేయి</string>
+    <string name="search_unsave_this">సేవ్ చేసిన శోధనల నుండి తీసివేయి</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">చదవడానికి మాత్రమే మోడ్</string>
+    <string name="readonly_title">చదవడానికి మాత్రమే మోడ్</string>
+    <string name="readonly_desc">చూడండి కానీ తాకవద్దు: ఆమోదం, ఆపడం, సందేశం, నిర్వాహక చర్యలను దాచిపెడుతుంది, ప్రయత్నిస్తే తిరస్కరిస్తుంది. దీన్ని ఆఫ్ చేయడానికి, ఫోన్‌లో స్క్రీన్ లాక్ ఉంటే అది అడుగుతుంది.</string>
+    <string name="readonly_on">చదవడానికి మాత్రమే</string>
+    <string name="readonly_unlock_title">చదవడానికి మాత్రమే మోడ్‌ను ఆఫ్ చేయి</string>
+    <string name="readonly_unlock_sub">ఇది మీరేనని నిర్ధారించండి</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">డయాగ్నస్టిక్స్‌ను షేర్ చేయి</string>
+    <string name="diagnostics_building">కనెక్షన్‌ను పరీక్షిస్తోంది…</string>
+</resources>

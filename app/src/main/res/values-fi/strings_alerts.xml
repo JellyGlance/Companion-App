@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Finnish -->
+<resources>
+    <string name="channel_alerts_name">Palvelimen hälytykset</string>
+    <string name="channel_alerts_description">Kuntotarkistusten virheet, jumiutuneet lataukset ja avoimet ongelmat</string>
+    <string name="channel_streams_name">Uudet toistot</string>
+    <string name="channel_streams_description">Joku aloitti toiston Jellyfinissä</string>
+    <string name="channel_requests_name">Uudet pyynnöt</string>
+    <string name="channel_requests_description">Joku pyysi elokuvaa tai sarjaa (Hyväksy / Hylkää ilmoituksesta)</string>
+    <string name="channel_updates_name">Sovelluspäivitykset</string>
+    <string name="channel_updates_description">JellyGlance Companionista on uusi versio</string>
+    <string name="channel_transcodes_name">Transkoodaukset</string>
+    <string name="channel_transcodes_description">Toisto alkoi muuntaa videota, mikä kuormittaa palvelinta</string>
+    <string name="channel_episodes_name">Uudet jaksot</string>
+    <string name="channel_episodes_description">Seuraamasi sarjan uusi jakso on valmis katsottavaksi</string>
+    <string name="channel_digest_name">Päivän kooste</string>
+    <string name="channel_digest_description">Iltainen yhteenveto päivän toistoista ja uusista nimikkeistä</string>
+    <string name="channel_instant_name">Pikahälytykset</string>
+    <string name="channel_instant_description">Näkyy, kun JellyGlance pitää yhteyden auki pikahälytyksiä varten</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+%d muu</item>
+        <item quantity="other">+%d muuta</item>
+    </plurals>
+    <string name="notif_error_fallback">virhe</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d toisto käynnissä</item>
+        <item quantity="other">%d toistoa käynnissä</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s lopetti katsomisen</string>
+    <string name="notif_stream_paused">Tauolla</string>
+    <string name="notif_stream_on_device">laitteella %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s laitteella %2$s</string>
+    <string name="notif_stream_follow_live">Seuraa livenä</string>
+    <string name="notif_stream_message">Viesti</string>
+    <string name="notif_stream_message_to">Viesti: %1$s</string>
+    <string name="notif_stream_stop">Pysäytä</string>
+    <string name="notif_stream_stop_failed">Toiston %1$s pysäyttäminen epäonnistui: %2$s</string>
+    <string name="notif_stream_message_failed">Viestin lähetys käyttäjälle %1$s epäonnistui: %2$s</string>
+    <string name="notif_stream_stopping">Pysäytetään %1$s käyttäjältä %2$s</string>
+    <string name="notif_stream_message_sent">Viesti lähetetty: %1$s</string>
+
+    <string name="notif_follow_live">Seurataan livenä</string>
+    <string name="notif_follow_stop">Lopeta seuraaminen</string>
+
+    <string name="notif_request_series">Sarja</string>
+    <string name="notif_request_movie">Elokuva</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d uusi pyyntö</item>
+        <item quantity="other">%d uutta pyyntöä</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Hyväksy %d</item>
+        <item quantity="other">Hyväksy kaikki %d</item>
+    </plurals>
+    <string name="notif_request_by">Pyytäjä: %1$s</string>
+    <string name="notif_request_someone">joku</string>
+    <string name="notif_request_approve">Hyväksy</string>
+    <string name="notif_request_decline">Hylkää</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d pyyntö hyväksytty</item>
+        <item quantity="other">%d pyyntöä hyväksytty</item>
+    </plurals>
+    <string name="notif_request_approved_partial">%1$d hyväksytty, %2$d epäonnistui</string>
+    <string name="notif_request_approve_failed">Hyväksyminen epäonnistui: %1$s</string>
+    <string name="notif_request_approved">Hyväksytty: %1$s</string>
+    <string name="notif_request_declined">Hylätty: %1$s</string>
+    <string name="notif_request_approve_title_failed">Kohteen %1$s hyväksyminen epäonnistui: %2$s</string>
+    <string name="notif_request_decline_title_failed">Kohteen %1$s hylkääminen epäonnistui: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d pyyntö on valmis katsottavaksi</item>
+        <item quantity="other">%d pyyntöä on valmiina katsottavaksi</item>
+    </plurals>
+    <string name="notif_ready_status">Valmis katsottavaksi</string>
+
+    <string name="notif_transcode_original">Alkuperäinen</string>
+    <string name="notif_transcode_lower">heikompi laatu</string>
+    <string name="notif_transcode_why">Syy: %1$s</string>
+    <string name="notif_transcode_hardware">Laitteisto: %1$s</string>
+    <string name="notif_transcode_software">Ohjelmistotranskoodaus (CPU)</string>
+    <string name="notif_transcode_4k">4K-transkoodaus</string>
+    <string name="notif_transcode_headline">Transkoodataan</string>
+    <string name="notif_transcode_title_4k">4K-transkoodaus: %1$s</string>
+    <string name="notif_transcode_title">Transkoodataan: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d h %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Katsoi: %1$s</string>
+    <string name="notif_digest_watched">%1$s katsottu</string>
+    <string name="notif_digest_most_watched">Katsotuin: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Katsotuin: %1$s (%2$d toisto)</item>
+        <item quantity="other">Katsotuin: %1$s (%2$d toistoa)</item>
+    </plurals>
+    <string name="notif_digest_new">Uutta: %1$s</string>
+    <string name="notif_digest_this_week">Tällä viikolla: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Tällä viikolla: %1$s · ahkerin katsoja %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d toisto</item>
+        <item quantity="other">%d toistoa</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d uusi nimike</item>
+        <item quantity="other">%d uutta nimikettä</item>
+    </plurals>
+    <string name="notif_digest_title">Tänään: %1$s</string>
+    <string name="notif_digest_quiet">Hiljainen päivä</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d toisto tänään</item>
+        <item quantity="other">%d toistoa tänään</item>
+    </plurals>
+    <string name="notif_digest_caption">Päiväsi JellyGlancessa · %1$s</string>
+
+    <string name="notif_week_total">%1$s katsottu yhteensä</string>
+    <string name="notif_week_top">Suosituin: %1$s</string>
+    <string name="notif_week_added">Lisätty: %1$s</string>
+    <string name="notif_week_busiest">Vilkkain päivä: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d toisto</item>
+        <item quantity="other">%d toistoa</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d uusi</item>
+        <item quantity="other">%d uutta</item>
+    </plurals>
+    <string name="notif_week_title">Viikkosi: %1$s</string>
+    <string name="notif_week_quiet">Hiljainen viikko</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d toisto tällä viikolla</item>
+        <item quantity="other">%d toistoa tällä viikolla</item>
+    </plurals>
+    <string name="notif_week_caption">Viikkosi JellyGlancessa</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d uusi jakso</item>
+        <item quantity="other">%d uutta jaksoa</item>
+    </plurals>
+    <string name="notif_episode_new">Uusi jakso · %1$s</string>
+
+    <string name="notif_session_sign_in">Kirjaudu</string>
+    <string name="notif_session_soon_title">Kirjautumisesi päättyy pian</string>
+    <string name="notif_session_soon_text">Kirjaudu uudelleen, jotta hälytykset, widgetit ja Hyväksy-painikkeet toimivat edelleen.</string>
+    <string name="notif_session_soon_headline">Kirjautuminen päättyy pian</string>
+    <string name="notif_session_ends_at">päättyy klo %1$s</string>
+    <string name="notif_session_soon_row_stop">Hälytykset, widgetit ja Hyväksy-painikkeet lakkaavat toimimasta, kun se päättyy</string>
+    <string name="notif_session_soon_row_renew">Kirjaudu uudelleen nyt, niin ne toimivat jatkossakin</string>
+    <string name="notif_session_out_title">Sinut on kirjattu ulos</string>
+    <string name="notif_session_out_text">Hälytykset, widgetit ja Hyväksy-painikkeet ovat tauolla, kunnes kirjaudut uudelleen.</string>
+    <string name="notif_session_out_headline">Kirjattu ulos</string>
+    <string name="notif_session_ended">istuntosi päättyi</string>
+    <string name="notif_session_out_row_paused">Hälytykset, widgetit ja Hyväksy-painikkeet ovat tauolla</string>
+    <string name="notif_session_out_row_tap">Napauta Kirjaudu jatkaaksesi siitä, mihin jäit</string>
+
+    <string name="notif_update_action">Päivitä</string>
+    <string name="notif_update_skip">Ohita tämä versio</string>
+    <string name="notif_update_title">Päivitys saatavilla</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · sinulla on %2$s</string>
+    <string name="notif_update_caption">JellyGlance Companion -päivitys</string>
+
+    <string name="notif_problems_health">%1$s: kuntotarkistus epäonnistuu</string>
+    <string name="notif_problems_offline">JellyGlance ei ole tavoitettavissa</string>
+    <string name="notif_problems_open">Avaa hallintapaneeli</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d asia vaatii huomiota</item>
+        <item quantity="other">%d asiaa vaatii huomiota</item>
+    </plurals>
+    <string name="notif_problems_tap">Avaa hallintapaneeli napauttamalla</string>
+    <string name="notif_problems_headline">Vaatii huomiota</string>
+    <string name="notif_problems_caption">JellyGlance-palvelimellasi</string>
+
+    <string name="notif_instant_title">Pikahälytykset ovat päällä</string>
+    <string name="notif_instant_text">Seurataan uusia toistoja ja pyyntöjä</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Hyväksy %d</item>
+        <item quantity="other">Hyväksy kaikki %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Hyväksy %d odottava pyyntö</item>
+        <item quantity="other">Hyväksy kaikki %d odottavaa pyyntöä</item>
+    </plurals>
+
+    <string name="widget_refresh">Päivitä</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">Kunnossa</string>
+    <string name="widget_problem">Ongelma</string>
+    <string name="widget_streams">Toistot</string>
+    <string name="widget_downloads">Lataukset</string>
+    <string name="widget_requests">Pyynnöt</string>
+    <string name="widget_series">Sarja</string>
+    <string name="widget_movie">Elokuva</string>
+
+    <string name="widget_cant_refresh">Päivitys ei onnistu: %1$s</string>
+    <string name="widget_nothing_playing">Ei toistoa</string>
+
+    <string name="widget_now_playing">Nyt toistossa</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d livenä</item>
+        <item quantity="other">%d livenä</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Mitään ei toisteta</string>
+    <string name="widget_nothing_is_playing_sub">Toistot näkyvät tässä, kun ne alkavat</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d odottaa</item>
+        <item quantity="other">%d odottaa</item>
+    </plurals>
+    <string name="widget_admins_only">Vain ylläpitäjät</string>
+    <string name="widget_admins_only_sub">Kirjaudu JellyGlance-ylläpitäjänä hyväksyäksesi täällä</string>
+    <string name="widget_caught_up">Kaikki käsitelty</string>
+    <string name="widget_caught_up_sub">Ei odottavia pyyntöjä</string>
+    <string name="widget_someone">Joku</string>
+    <string name="widget_approve">Hyväksy</string>
+    <string name="widget_decline">Hylkää</string>
+    <string name="widget_the_request">pyyntö</string>
+
+    <string name="widget_load_title">Palvelimen kuorma</string>
+    <string name="widget_load_idle">Joutilas</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d transkoodaa</item>
+        <item quantity="other">%d transkoodaa</item>
+    </plurals>
+    <string name="widget_load_all_direct">Kaikki suoraan</string>
+    <string name="widget_load_mbps_out">Mbps ulos</string>
+    <string name="widget_load_chart">Kaistanleveys viimeisen kuuden tunnin ajalta</string>
+    <string name="widget_load_transcode">Transkoodaus</string>
+    <string name="widget_load_transcode_hw">Transkoodaus · %1$d HW</string>
+    <string name="widget_load_direct">Suora</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Äskettäin lisätyt</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d tänään</item>
+        <item quantity="other">%d tänään</item>
+    </plurals>
+    <string name="widget_recent_empty">Ei vielä mitään uutta</string>
+    <string name="widget_recent_empty_sub">Uudet nimikkeet näkyvät tässä</string>
+
+    <string name="widget_upcoming_title">Tulossa</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d tällä viikolla</item>
+        <item quantity="other">%d tällä viikolla</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Ei mitään aikataulutettua</string>
+    <string name="widget_upcoming_empty_sub">Sonarrin ja Radarrin julkaisut näkyvät tässä</string>
+    <string name="widget_upcoming_downloaded">Ladattu</string>
+    <string name="widget_today">Tänään</string>
+    <string name="widget_today_at">Tänään %1$s</string>
+    <string name="widget_tomorrow">Huomenna</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d jumissa</item>
+        <item quantity="other">%d jumissa</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d aktiivinen</item>
+        <item quantity="other">%d aktiivista</item>
+    </plurals>
+    <string name="widget_downloads_empty">Ei latauksia</string>
+    <string name="widget_downloads_empty_sub">Aktiiviset lataukset näkyvät tässä</string>
+    <string name="widget_downloads_stalled_label">Jumissa</string>
+
+    <string name="widget_preview_live">2 livenä</string>
+    <string name="widget_preview_transcoding">1 transkoodaa</string>
+    <string name="widget_preview_today">3 tänään</string>
+    <string name="widget_preview_this_week">4 tällä viikolla</string>
+    <string name="widget_preview_pending">2 odottaa</string>
+    <string name="widget_preview_active">2 aktiivista</string>
+    <string name="widget_preview_movie_year">Elokuva · 2024</string>
+    <string name="widget_preview_series_year">Sarja · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Elokuva · 2024</string>
+    <string name="widget_preview_request_series">Kim · Sarja · 2022</string>
+    <string name="widget_preview_today_time">Tänään 21.00</string>
+    <string name="widget_preview_friday">pe</string>
+    <string name="widget_preview_movie_release">Elokuvan julkaisu</string>
+</resources>

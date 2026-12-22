@@ -1,0 +1,32 @@
+JellyGlance Companion ir oficiālā Android lietotne JellyGlance, Jellyfin multivides serveru informācijas panelim. Redziet, kurš ko skatās, apstrādājiet pieprasījumus, sekojiet servera stāvoklim un saņemiet brīdinājumus tālrunī vai sākuma ekrānā.
+
+<b>Straumes</b>
+• Katra straume ar plakātu, skatītāju, ierīci un progresu
+• Pauzējiet, pārtiniet, nosūtiet ekrāna ziņojumu vai apturiet straumi
+• Pieskarieties skatītājam, lai atvērtu viņa profilu: ko viņš skatās, viņa ierīces un izlase
+
+<b>Pieprasījumi</b>
+• Atklājiet un meklējiet, pieprasiet filmas un sezonas
+• Apstipriniet vai noraidiet lietotnē, paziņojumā vai sākuma ekrāna logrīkā, pa vienam vai visus uzreiz
+
+<b>Aktivitāte un statistika</b>
+• Atskaņošanas vēsture, kopsavilkums, gaumes karte, bibliotēkas stāvoklis un vēl
+• Aktivitātes kalendārs, šī nedēļa pret iepriekšējo un seriālos trūkstošās sērijas
+
+<b>Brīdinājumi</b>
+• Servera problēmas, jaunas straumes, jauni pieprasījumi, pārkodēšana, maz vietas diskā, jaunas sērijas seriāliem, kuriem sekojat
+• Dienas kopsavilkums un nedēļas apskats, klusuma stundas un tūlītēji brīdinājumi dažu sekunžu laikā
+• Visu saņemto brīdinājumu vēsture
+
+<b>Logrīki</b>
+• Pārskats, Pašlaik atskaņo, Gaidošie pieprasījumi, Servera stāvoklis, Servera noslodze, Nesen pievienots, Gaidāmais, Lejupielādes, Šovakar un Krātuve
+• Tumšs, gaišs vai Material You stils
+
+<b>Veidots administratoriem un ģimenēm</b>
+• Administratora rīki: uzdevumi, lejupielādes, tīmekļa āķi, integrācijas, dublējumi, ielūgumi, ieplānotie Jellyfin uzdevumi un vēl
+• Vairāki serveri ar ātru pārslēdzēju un QR kods cita tālruņa iestatīšanai
+• Tikai lasīšanas režīms, kad tālruni dodat kādam citam, un lietotnes bloķēšana
+• Rāda pēdējos datus, kad serveris nav sasniedzams
+• 54 valodās, ar visām 55 JellyGlance tēmām vai jūsu tīmekļa tēmu
+
+JellyGlance Companion nepieciešams JellyGlance serveris. Tā ir atvērtā pirmkoda lietotne ar MIT licenci.

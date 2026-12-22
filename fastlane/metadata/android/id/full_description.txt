@@ -1,0 +1,32 @@
+JellyGlance Companion adalah aplikasi Android resmi untuk JellyGlance, dasbor untuk server media Jellyfin. Lihat siapa menonton apa, tangani permintaan, pantau kesehatan server, dan dapatkan notifikasi, dari ponsel atau layar utama.
+
+<b>Streaming</b>
+• Setiap streaming dengan poster, penonton, perangkat, dan progres
+• Jeda, geser, kirim pesan di layar, atau hentikan streaming
+• Ketuk penonton untuk melihat profilnya: apa yang ditonton, perangkat, dan favoritnya
+
+<b>Permintaan</b>
+• Jelajahi dan cari, minta film dan musim
+• Setujui atau tolak dari aplikasi, notifikasi, atau widget, satu per satu atau sekaligus
+
+<b>Aktivitas dan statistik</b>
+• Riwayat putar, rekap, peta selera, kesehatan pustaka, dan lainnya
+• Kalender aktivitas, minggu ini dibanding minggu lalu, dan episode yang hilang dari serial Anda
+
+<b>Notifikasi</b>
+• Masalah server, streaming baru, permintaan baru, transcode, ruang disk menipis, episode baru dari acara yang Anda ikuti
+• Ringkasan harian dan rekap mingguan, jam tenang, dan notifikasi instan dalam hitungan detik
+• Riwayat semua notifikasi yang masuk
+
+<b>Widget</b>
+• Sekilas, Sedang diputar, Permintaan tertunda, Kesehatan server, Beban server, Baru ditambahkan, Akan datang, Unduhan, Malam ini, dan Penyimpanan
+• Gaya gelap, terang, atau Material You
+
+<b>Dibuat untuk admin dan keluarga</b>
+• Alat admin: tugas, unduhan, webhook, integrasi, cadangan, undangan, tugas terjadwal Jellyfin, dan lainnya
+• Beberapa server dengan pengalih cepat, dan kode QR untuk menyiapkan ponsel lain
+• Mode hanya baca saat meminjamkan ponsel, dan kunci aplikasi
+• Tetap menampilkan data terakhir saat server tidak dapat dijangkau
+• Dalam 54 bahasa, dengan semua 55 tema JellyGlance atau tema web Anda
+
+JellyGlance Companion memerlukan server JellyGlance. Aplikasi ini open source dengan lisensi MIT.

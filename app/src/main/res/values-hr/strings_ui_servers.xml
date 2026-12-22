@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Croatian -->
+<resources>
+    <string name="servers_row">Poslužitelji</string>
+    <string name="servers_row_summary_one">Samo ovaj poslužitelj. Dodajte još jedan za prebacivanje između njih</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d spremljen poslužitelj</item>
+        <item quantity="few">%d spremljena poslužitelja</item>
+        <item quantity="other">%d spremljenih poslužitelja</item>
+    </plurals>
+    <string name="servers_title">Poslužitelji</string>
+    <string name="servers_current">Trenutačno u upotrebi</string>
+    <string name="servers_signed_in_as">Prijavljeni kao %1$s</string>
+    <string name="servers_api_key">Povezano API ključem</string>
+    <string name="servers_add">Dodaj još jedan poslužitelj</string>
+    <string name="servers_close">Zatvori</string>
+    <string name="servers_cancel">Odustani</string>
+    <string name="servers_switch">Prebaci</string>
+    <string name="servers_switch_title">Prebaciti na %1$s?</string>
+    <string name="servers_switch_text">Nadzorna ploča, widgeti i obavijesti prikazivat će ovaj poslužitelj. Njegova prijava ide s njim; ako je istekla, morat ćete se ponovno prijaviti.</string>
+    <string name="servers_remove">Ukloni</string>
+    <string name="servers_remove_named">Ukloni %1$s</string>
+    <string name="servers_remove_title">Ukloniti %1$s?</string>
+    <string name="servers_remove_text">Njegova spremljena prijava briše se s ovog telefona. Možete ga ponovno dodati bilo kada.</string>
+</resources>

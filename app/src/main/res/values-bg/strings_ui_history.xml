@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bulgarian -->
+<resources>
+    <string name="history_back">Назад</string>
+    <string name="history_cancel">Отказ</string>
+    <string name="history_today">Днес</string>
+    <string name="history_yesterday">Вчера</string>
+    <string name="history_alerts_title">История на сигналите</string>
+    <string name="history_alerts_about">Всяко известие, изпратено от приложението</string>
+    <string name="history_clear">Изчисти</string>
+    <string name="history_clear_title">Изчистване на историята на сигналите?</string>
+    <string name="history_clear_text">Това премахва всички записи от списъка. Известията, които още са в панела, не се засягат.</string>
+    <string name="history_alerts_empty_title">Още няма сигнали</string>
+    <string name="history_alerts_empty_text">Известията от приложението ще се показват тук, най-новите първи, за да можете да видите всичко, което сте отхвърлили.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d сигнал</item>
+        <item quantity="other">%d сигнала</item>
+    </plurals>
+    <string name="history_kind_stream">Започнат поток</string>
+    <string name="history_kind_stream_ended">Приключил поток</string>
+    <string name="history_kind_transcode">Транскодиране</string>
+    <string name="history_kind_request">Нова заявка</string>
+    <string name="history_kind_ready">Готово за гледане</string>
+    <string name="history_kind_episode">Нов епизод</string>
+    <string name="history_kind_server">Проблем със сървъра</string>
+    <string name="history_kind_signin">Вход</string>
+    <string name="history_kind_update">Актуализация на приложението</string>
+    <string name="history_kind_digest">Дневен обзор</string>
+    <string name="history_kind_weekly">Седмичен обзор</string>
+    <string name="history_kind_other">Сигнал</string>
+    <string name="history_health_title">История на състоянието</string>
+    <string name="history_health_about">Достъпност и инциденти през последните 7 дни</string>
+    <string name="history_health_week">Последните 7 дни</string>
+    <string name="history_health_today_strip">Днес, час по час</string>
+    <string name="history_health_incidents">Инциденти</string>
+    <string name="history_health_no_incidents">Няма проблеми през последните 7 дни.</string>
+    <string name="history_health_uptime">%1$s достъпност</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">От %d проверка</item>
+        <item quantity="other">От %d проверки</item>
+    </plurals>
+    <string name="history_health_empty_title">Още няма много за показване</string>
+    <string name="history_health_empty_text">Състоянието на сървъра се записва при всяка фонова проверка. Върнете се след няколко часа за картина на деня и след седмица за пълната графика.</string>
+    <string name="history_health_ongoing">продължава</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Сървърът е недостъпен</string>
+    <string name="history_health_failed">Проверките на състоянието се провалиха</string>
+    <string name="history_health_lasted">Продължи %1$s</string>
+    <string name="history_health_for">Вече %1$s</string>
+    <string name="history_duration_minutes">%1$d мин</string>
+    <string name="history_duration_hours">%1$d ч %2$d мин</string>
+    <string name="history_duration_days">%1$d д %2$d ч</string>
+    <string name="history_legend_good">Изправен</string>
+    <string name="history_legend_warn">Някои проблеми</string>
+    <string name="history_legend_bad">Предимно недостъпен</string>
+    <string name="history_legend_none">Няма данни</string>
+    <string name="history_day_chart">Достъпност по дни: %1$s</string>
+</resources>

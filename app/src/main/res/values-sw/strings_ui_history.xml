@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swahili -->
+<resources>
+    <string name="history_back">Rudi</string>
+    <string name="history_cancel">Ghairi</string>
+    <string name="history_today">Leo</string>
+    <string name="history_yesterday">Jana</string>
+    <string name="history_alerts_title">Historia ya arifa</string>
+    <string name="history_alerts_about">Kila arifa ambayo programu imetuma</string>
+    <string name="history_clear">Futa</string>
+    <string name="history_clear_title">Ungependa kufuta historia ya arifa?</string>
+    <string name="history_clear_text">Hii inaondoa kila kipengee kwenye orodha. Arifa ambazo bado ziko kwenye kivuli cha arifa hazitaguswa.</string>
+    <string name="history_alerts_empty_title">Bado hakuna arifa</string>
+    <string name="history_alerts_empty_text">Arifa ambazo programu inatuma zitaorodheshwa hapa, mpya kwanza, ili uweze kuangalia tena chochote ulichoondoa.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">Arifa %d</item>
+        <item quantity="other">Arifa %d</item>
+    </plurals>
+    <string name="history_kind_stream">Mtiririko umeanza</string>
+    <string name="history_kind_stream_ended">Mtiririko umeisha</string>
+    <string name="history_kind_transcode">Ubadilishaji wa msimbo</string>
+    <string name="history_kind_request">Ombi jipya</string>
+    <string name="history_kind_ready">Tayari kutazamwa</string>
+    <string name="history_kind_episode">Kipindi kipya</string>
+    <string name="history_kind_server">Tatizo la seva</string>
+    <string name="history_kind_signin">Kuingia</string>
+    <string name="history_kind_update">Sasisho la programu</string>
+    <string name="history_kind_digest">Muhtasari wa kila siku</string>
+    <string name="history_kind_weekly">Muhtasari wa wiki</string>
+    <string name="history_kind_other">Arifa</string>
+    <string name="history_health_title">Historia ya hali</string>
+    <string name="history_health_about">Upatikanaji na matukio katika siku 7 zilizopita</string>
+    <string name="history_health_week">Siku 7 zilizopita</string>
+    <string name="history_health_today_strip">Leo, saa kwa saa</string>
+    <string name="history_health_incidents">Matukio</string>
+    <string name="history_health_no_incidents">Hakuna matatizo katika siku 7 zilizopita.</string>
+    <string name="history_health_uptime">Upatikanaji %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Kutoka ukaguzi %d</item>
+        <item quantity="other">Kutoka ukaguzi %d</item>
+    </plurals>
+    <string name="history_health_empty_title">Bado hakuna mengi ya kuonyesha</string>
+    <string name="history_health_empty_text">Hali ya seva hurekodiwa kwa kila ukaguzi wa chinichini. Rudi baada ya saa chache kuona picha ya siku, na baada ya wiki moja kwa chati kamili.</string>
+    <string name="history_health_ongoing">inaendelea</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Seva haifikiki</string>
+    <string name="history_health_failed">Ukaguzi wa hali umeshindwa</string>
+    <string name="history_health_lasted">Ilidumu %1$s</string>
+    <string name="history_health_for">Kwa %1$s hadi sasa</string>
+    <string name="history_duration_minutes">Dak %1$d</string>
+    <string name="history_duration_hours">Saa %1$d dak %2$d</string>
+    <string name="history_duration_days">Siku %1$d saa %2$d</string>
+    <string name="history_legend_good">Nzuri</string>
+    <string name="history_legend_warn">Matatizo kiasi</string>
+    <string name="history_legend_bad">Haipatikani mara nyingi</string>
+    <string name="history_legend_none">Hakuna data</string>
+    <string name="history_day_chart">Upatikanaji kwa siku: %1$s</string>
+</resources>

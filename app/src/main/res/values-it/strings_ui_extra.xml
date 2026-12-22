@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Spazio</string>
+    <string name="widget_storage_description">Spazio libero su disco e quanto manca prima che si riempia</string>
+    <string name="widget_storage_title">Spazio</string>
+    <string name="widget_storage_free_pct">%1$d%% libero</string>
+    <string name="widget_storage_free_of">liberi su %1$s</string>
+    <string name="widget_storage_empty">Ancora nessun dato sui dischi</string>
+    <string name="widget_storage_empty_sub">Compaiono dopo il prossimo controllo, per gli account con accesso</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% libero</string>
+    <string name="widget_preview_storage_of">liberi su 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Poco spazio su disco</string>
+    <string name="settings_low_space_desc">Quando lo spazio libero scende sotto il %1$d%% o si riempirà entro un mese</string>
+    <string name="storage_alert_title">Solo %1$s liberi (%2$d%%)</string>
+    <string name="storage_alert_text">Su %1$s in totale. È ora di fare un po\' di spazio.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Pieno tra circa %d giorno al ritmo attuale</item>
+        <item quantity="many">Pieno tra circa %d giorni al ritmo attuale</item>
+        <item quantity="other">Pieno tra circa %d giorni al ritmo attuale</item>
+    </plurals>
+    <string name="storage_alert_headline">Lo spazio su disco sta finendo</string>
+    <string name="storage_alert_caption">Spazio</string>
+    <string name="storage_free_of">%1$s liberi su %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Apri il profilo di %1$s</string>
+    <string name="profile_watching_now">Sta guardando</string>
+    <string name="profile_this_week">Questa settimana</string>
+    <string name="profile_devices">Dispositivi</string>
+    <string name="profile_most_watched">I più visti</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Dalla sua ultima riproduzione</item>
+        <item quantity="many">Dalle sue ultime %d riproduzioni</item>
+        <item quantity="other">Dalle sue ultime %d riproduzioni</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Esporta tutto nel calendario</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Azione eseguita</string>
+    <string name="history_kind_storage">Poco spazio su disco</string>
+</resources>

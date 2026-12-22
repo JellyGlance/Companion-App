@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slovenian -->
+<resources>
+    <string name="setupshare_row">Nastavi drug telefon</string>
+    <string name="setupshare_row_desc">Pokaži kodo QR s tem strežnikom in vašimi nastavitvami</string>
+    <string name="setupshare_title">Nastavi drug telefon</string>
+    <string name="setupshare_scan">Skenirajte jo s kamero drugega telefona. Odpre JellyGlance s tem strežnikom in vašimi nastavitvami; prijaviti se morate še tam.</string>
+    <string name="setupshare_no_secrets">Vaš ključ API in prijava nikoli nista del kode.</string>
+    <string name="setupshare_qr_desc">Koda QR za nastavitev drugega telefona</string>
+    <string name="setupshare_prefilled">Strežnik in nastavitve z vašega drugega telefona. Uveljavijo se, ko nadaljujete.</string>
+    <string name="setupshare_apply_title">Uporabim nastavitve z drugega telefona?</string>
+    <string name="setupshare_apply_text">Spremenijo se samo vaše nastavitve. Strežnik in prijava ostaneta nespremenjena.</string>
+    <string name="setupshare_nothing">Vaše nastavitve se že ujemajo z drugim telefonom.</string>
+    <string name="setupshare_apply">Uporabi</string>
+    <string name="backup_header">Varnostna kopija nastavitev</string>
+    <string name="backup_save">Varnostno kopiraj nastavitve</string>
+    <string name="backup_save_desc">Shranite nastavitve in naslov strežnika v datoteko. Brez ključev in prijave.</string>
+    <string name="backup_restore">Obnovi nastavitve</string>
+    <string name="backup_restore_desc">Naloži nastavitve iz varnostne kopije</string>
+    <string name="backup_saved">Nastavitve shranjene</string>
+    <string name="backup_save_failed">Varnostne kopije ni bilo mogoče shraniti</string>
+    <string name="backup_bad_file">To ni varnostna kopija nastavitev JellyGlance ali pa je iz novejše različice.</string>
+    <string name="backup_restore_title">Obnovim nastavitve?</string>
+    <string name="backup_will_change">Spremenilo se bo:</string>
+    <string name="backup_restored">Nastavitve obnovljene</string>
+    <string name="backup_restore_action">Obnovi</string>
+    <string name="backup_switch_title">Zamenjam tudi strežnik?</string>
+    <string name="backup_switch_text">Varnostna kopija je za %1$s, ta telefon pa uporablja %2$s. Zamenjava pomeni ponovno prijavo.</string>
+    <string name="backup_switch_yes">Zamenjaj strežnik</string>
+    <string name="backup_switch_no">Obdrži ta strežnik</string>
+    <string name="backup_ok">V redu</string>
+    <string name="backup_item_appearance">Tema in barve</string>
+    <string name="backup_item_widgets">Videz pripomočkov</string>
+    <string name="backup_item_dashboard">Kartice nadzorne plošče</string>
+    <string name="backup_item_home">Postavitev začetnega zaslona</string>
+    <string name="backup_item_alerts">Opozorila</string>
+    <string name="backup_item_quiet">Tihe ure</string>
+    <string name="backup_item_digest">Povzetek in tedenski pregled</string>
+</resources>

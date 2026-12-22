@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Вечерас</string>
+    <string name="widget_tonight_description">Шта се емитује данас и шта је додато од поноћи</string>
+    <string name="widget_tonight_title">Вечерас</string>
+    <string name="widget_tonight_airing">Емитује се данас</string>
+    <string name="widget_tonight_added">Додато данас</string>
+    <string name="widget_tonight_waiting">Још није преузето</string>
+    <string name="widget_tonight_empty">Ништа ново вечерас</string>
+    <string name="widget_tonight_empty_sub">Данас се ништа не емитује и још ништа није додато</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">Спремно: %d</item>
+        <item quantity="few">Спремно: %d</item>
+        <item quantity="other">Спремно: %d</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">Спремно: 2</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Сервер није доступан од %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Календар</string>
+    <string name="stats_tab_compare">Ове недеље</string>
+    <string name="stats_tab_gaps">Недостајуће епизоде</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Претходни месец</string>
+    <string name="calendar_next_month">Следећи месец</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d дан са пуштањима</item>
+        <item quantity="few">%d дана са пуштањима</item>
+        <item quantity="other">%d дана са пуштањима</item>
+    </plurals>
+    <string name="calendar_no_plays">Тог дана ништа није пуштано.</string>
+    <string name="calendar_too_far">Тај дан је предалеко у прошлости да би се приказало свако пуштање. Збирови изнад га и даље урачунавају.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Последњих седам дана, укључујући данас, у односу на седам пре тога.</string>
+    <string name="compare_last_week">Прошле недеље: %1$s</string>
+    <string name="compare_new">Ново</string>
+    <string name="compare_this_week">Ове недеље</string>
+    <string name="compare_top_viewers">Најактивнији гледаоци</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Провера сваке сезоне…</string>
+    <string name="gaps_none">Нема недостајућих епизода. Свака сезона је комплетна.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d серија, недостаје %2$d епизода</item>
+        <item quantity="few">%1$d серије, недостаје %2$d епизода</item>
+        <item quantity="other">%1$d серија, недостаје %2$d епизода</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Упоређено са %1$s. Претрага тражи од њега да пронађе недостајуће епизоде.</string>
+    <string name="gaps_sonarr_off">Sonarr није повезан, па се празнине траже по нумерацији епизода.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">Недостаје %d епизода</item>
+        <item quantity="few">Недостају %d епизоде</item>
+        <item quantity="other">Недостаје %d епизода</item>
+    </plurals>
+    <string name="gaps_season">Сезона %1$d</string>
+    <string name="gaps_have_of">%1$d од %2$d</string>
+    <string name="gaps_search">Тражи недостајуће</string>
+    <string name="gaps_searching">Питам Sonarr…</string>
+    <string name="gaps_search_started">Sonarr претражује</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Уреди Брзе радње</string>
+    <string name="quick_edit_title">Брзе радње</string>
+    <string name="quick_empty">Нема изабраних радњи. Додирните оловку да их додате.</string>
+    <string name="quick_scan_libraries">Скенирај библиотеке</string>
+    <string name="quick_scan_started">Скенирање библиотеке је покренуто</string>
+    <string name="quick_open_streams">Отвори стримове</string>
+    <string name="quick_pinned_jobs">Закачени Jellyfin задаци</string>
+    <string name="quick_pin_hint">Закачите било који задатак из Админ &gt; Jellyfin заказани задаци да бисте га додали овде.</string>
+    <string name="quick_save">Сачувај</string>
+    <string name="quick_pin_job">Закачи %1$s у Брзе радње</string>
+    <string name="quick_unpin_job">Откачи %1$s из Брзих радњи</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Сачуване претраге</string>
+    <string name="search_recent">Недавно</string>
+    <string name="search_clear_recent">Обриши</string>
+    <string name="search_forget">Уклони %1$s из недавних претрага</string>
+    <string name="search_unsave">Уклони %1$s из сачуваних претрага</string>
+    <string name="search_save_this">Сачувај ову претрагу</string>
+    <string name="search_unsave_this">Уклони из сачуваних претрага</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Режим само за читање</string>
+    <string name="readonly_title">Режим само за читање</string>
+    <string name="readonly_desc">Гледај, не дирај: скрива радње одобравања, заустављања, порука и администрације и одбија их ако се покушају. Искључивање тражи закључавање екрана, ако га телефон има.</string>
+    <string name="readonly_on">Само за читање</string>
+    <string name="readonly_unlock_title">Искључи режим само за читање</string>
+    <string name="readonly_unlock_sub">Потврдите да сте то ви</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Подели дијагностику</string>
+    <string name="diagnostics_building">Тестирање везе…</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Romanian -->
+<resources>
+    <string name="servers_row">Servere</string>
+    <string name="servers_row_summary_one">Doar acest server. Adaugă altul pentru a comuta între ele</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d server salvat</item>
+        <item quantity="few">%d servere salvate</item>
+        <item quantity="other">%d de servere salvate</item>
+    </plurals>
+    <string name="servers_title">Servere</string>
+    <string name="servers_current">În uz acum</string>
+    <string name="servers_signed_in_as">Conectat ca %1$s</string>
+    <string name="servers_api_key">Conectat cu o cheie API</string>
+    <string name="servers_add">Adaugă alt server</string>
+    <string name="servers_close">Închide</string>
+    <string name="servers_cancel">Anulează</string>
+    <string name="servers_switch">Comută</string>
+    <string name="servers_switch_title">Comuți la %1$s?</string>
+    <string name="servers_switch_text">Panoul, widgeturile și alertele vor afișa acest server. Autentificarea lui vine odată cu el; dacă a expirat, ți se va cere să te autentifici din nou.</string>
+    <string name="servers_remove">Elimină</string>
+    <string name="servers_remove_named">Elimină %1$s</string>
+    <string name="servers_remove_title">Elimini %1$s?</string>
+    <string name="servers_remove_text">Autentificarea salvată este ștearsă de pe acest telefon. Îl poți adăuga din nou oricând.</string>
+</resources>

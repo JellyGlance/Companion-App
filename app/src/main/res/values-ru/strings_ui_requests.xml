@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Russian -->
+<resources>
+    <string name="requests_back">Назад</string>
+    <string name="requests_clear">Очистить</string>
+    <string name="requests_cancel">Отмена</string>
+    <string name="requests_close">Закрыть</string>
+    <string name="requests_done">Готово</string>
+    <string name="requests_all">Все</string>
+    <string name="requests_kind_series">Сериал</string>
+    <string name="requests_kind_movie">Фильм</string>
+    <string name="requests_request">Запросить</string>
+    <string name="requests_someone">кто-то</string>
+    <string name="requests_error">ошибка</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Запросил(а) %1$s</string>
+    <string name="requests_runtime_min">%1$d мин</string>
+    <string name="requests_open_in_library">Открыть в медиатеке</string>
+    <string name="requests_request_number">Запрос №%1$s</string>
+    <string name="requests_request_number_lower">запрос №%1$s</string>
+    <string name="requests_something_wrong">Что-то пошло не так</string>
+    <string name="requests_action_failed">Ошибка</string>
+
+    <string name="requests_status_pending">Ожидает</string>
+    <string name="requests_status_approved">Одобрен</string>
+    <string name="requests_status_failed">Ошибка</string>
+    <string name="requests_status_declined">Отклонён</string>
+    <string name="requests_status_in_progress">В процессе</string>
+    <string name="requests_status_processing">Обработка</string>
+    <string name="requests_status_partial">Частично</string>
+    <string name="requests_status_requested">Запрошен</string>
+
+    <string name="discover_badge_in_library">В медиатеке</string>
+    <string name="discover_badge_partly_in_library">Частично в медиатеке</string>
+
+    <string name="requests_approved_title">Одобрено: %1$s</string>
+    <string name="requests_declined_title">Отклонено: %1$s</string>
+    <string name="requests_retrying_title">Повтор: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">Одобрен %d</item>
+        <item quantity="few">Одобрено %d</item>
+        <item quantity="many">Одобрено %d</item>
+        <item quantity="other">Одобрено %d</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">Отклонён %d</item>
+        <item quantity="few">Отклонено %d</item>
+        <item quantity="many">Отклонено %d</item>
+        <item quantity="other">Отклонено %d</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">Повторён %d</item>
+        <item quantity="few">Повторено %d</item>
+        <item quantity="many">Повторено %d</item>
+        <item quantity="other">Повторено %d</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">Одобрено: %1$d, с ошибкой: %2$d</string>
+    <string name="requests_bulk_declined_partial">Отклонено: %1$d, с ошибкой: %2$d</string>
+    <string name="requests_bulk_retried_partial">Повторено: %1$d, с ошибкой: %2$d</string>
+
+    <string name="requests_tab_discover">Обзор</string>
+    <string name="requests_total">Всего</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance не передаёт названия запросов по API-ключам, поэтому ниже показан последний %d запрос по номеру. Откройте веб-страницу, чтобы увидеть полный список.</item>
+        <item quantity="few">JellyGlance не передаёт названия запросов по API-ключам, поэтому ниже показаны последние %d запроса по номеру. Откройте веб-страницу, чтобы увидеть полный список.</item>
+        <item quantity="many">JellyGlance не передаёт названия запросов по API-ключам, поэтому ниже показаны последние %d запросов по номеру. Откройте веб-страницу, чтобы увидеть полный список.</item>
+        <item quantity="other">JellyGlance не передаёт названия запросов по API-ключам, поэтому ниже показаны последние запросы (%d) по номеру. Откройте веб-страницу, чтобы увидеть полный список.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Открыть запросы в JellyGlance</string>
+    <string name="requests_latest">ПОСЛЕДНИЕ ЗАПРОСЫ</string>
+    <string name="requests_none">Нет запросов</string>
+    <string name="requests_none_pending">Нет ожидающих запросов</string>
+    <string name="requests_none_approved">Нет одобренных запросов</string>
+    <string name="requests_none_available">Нет доступных запросов</string>
+    <string name="requests_none_failed">Нет запросов с ошибкой</string>
+    <string name="requests_none_declined">Нет отклонённых запросов</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">Выбран %d</item>
+        <item quantity="few">Выбрано %d</item>
+        <item quantity="many">Выбрано %d</item>
+        <item quantity="other">Выбрано %d</item>
+    </plurals>
+    <string name="requests_select_all_count">Все (%1$d)</string>
+    <string name="requests_approve_count">Одобрить (%1$d)</string>
+    <string name="requests_retry_count">Повторить (%1$d)</string>
+    <string name="requests_only_pending_hint">Одобрять и отклонять можно только ожидающие запросы, а повторять — только запросы с ошибкой.</string>
+    <string name="requests_pending_approval">Ждут одобрения</string>
+    <string name="requests_needs_attention">Требуют внимания</string>
+    <string name="requests_synced">Синхронизировано %1$s</string>
+    <string name="requests_read_only">подключение только для чтения</string>
+    <string name="requests_approve_all_count">Одобрить все (%1$d)</string>
+    <string name="requests_cancel_select">Отменить выбор</string>
+    <string name="requests_select">Выбрать</string>
+    <string name="requests_rules">Правила</string>
+    <string name="requests_issues">Проблемы</string>
+    <string name="requests_search_hint">Поиск по названиям или людям</string>
+    <string name="requests_everyone">Все</string>
+    <string name="requests_type_tv">ТВ</string>
+    <string name="requests_sort_newest">Сначала новые</string>
+    <string name="requests_sort_oldest">Сначала старые</string>
+    <string name="requests_sort_title">Название</string>
+    <string name="requests_sort_requester">Автор запроса</string>
+    <string name="requests_sort_status">Статус</string>
+    <string name="requests_none_yet">Запросов пока нет</string>
+    <string name="requests_no_matches">Ничего не подходит под эти фильтры</string>
+    <string name="requests_select_for_details">Выберите запрос, чтобы увидеть подробности.</string>
+    <string name="requests_confirm_approve_one">Одобрить %1$s?</string>
+    <string name="requests_confirm_decline_one">Отклонить %1$s?</string>
+    <string name="requests_confirm_retry_one">Повторить %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Одобрить %d запрос?</item>
+        <item quantity="few">Одобрить %d запроса?</item>
+        <item quantity="many">Одобрить %d запросов?</item>
+        <item quantity="other">Одобрить %d запроса?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Отклонить %d запрос?</item>
+        <item quantity="few">Отклонить %d запроса?</item>
+        <item quantity="many">Отклонить %d запросов?</item>
+        <item quantity="other">Отклонить %d запроса?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Повторить %d запрос?</item>
+        <item quantity="few">Повторить %d запроса?</item>
+        <item quantity="many">Повторить %d запросов?</item>
+        <item quantity="other">Повторить %d запроса?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…и ещё %d</item>
+        <item quantity="few">…и ещё %d</item>
+        <item quantity="many">…и ещё %d</item>
+        <item quantity="other">…и ещё %d</item>
+    </plurals>
+    <string name="requests_decline_note">Отклонённые запросы удаляются из очереди в Seerr.</string>
+    <string name="requests_progress">Прогресс</string>
+    <string name="requests_in_jellyfin">В Jellyfin: %1$s</string>
+    <string name="requests_edit">Изменить</string>
+    <string name="requests_open_in">Открыть в %1$s</string>
+    <string name="requests_choose">Выбрать…</string>
+
+    <string name="requests_edit_title">Изменить запрос</string>
+    <string name="requests_service_server">Сервер %1$s</string>
+    <string name="requests_server">Сервер</string>
+    <string name="requests_option_default">%1$s (по умолчанию)</string>
+    <string name="requests_quality_profile">Профиль качества</string>
+    <string name="requests_root_folder">Корневая папка</string>
+    <string name="requests_root_folder_free">%1$s  ·  свободно %2$s</string>
+    <string name="requests_language_profile">Языковой профиль</string>
+    <string name="requests_tags">Теги</string>
+    <string name="requests_updated_in">Запрос обновлён в %1$s</string>
+    <string name="requests_saving">Сохранение…</string>
+
+    <string name="requests_rules_title">Правила запросов</string>
+    <string name="requests_saved">Сохранено</string>
+    <string name="requests_rule_limit">Ограничить запросы</string>
+    <string name="requests_rule_limit_about">Задайте, сколько фильмов и сериалов может запросить каждый.</string>
+    <string name="requests_rule_series">Сериалы</string>
+    <string name="requests_rule_exempt">Без ограничений для админов</string>
+    <string name="requests_rule_exempt_about">Владельцы и админы могут запрашивать всегда.</string>
+    <string name="requests_rule_auto_all">Одобрять всё автоматически</string>
+    <string name="requests_rule_auto_all_about">Новые запросы минуют очередь одобрения.</string>
+    <string name="requests_rule_as_seerr">Запрашивать от имени пользователя Seerr</string>
+    <string name="requests_rule_as_seerr_about">Отправлять запросы с личного аккаунта Seerr каждого, если он есть.</string>
+    <string name="requests_usage_period">Использовано за период</string>
+    <string name="requests_usage_line">Фильмы %1$d/%2$d · сериалы %3$d/%4$d</string>
+    <string name="requests_per_person">По людям</string>
+    <string name="requests_person_usage">Фильмы: %1$d, сериалы: %2$d за этот период</string>
+    <string name="requests_person_none">За этот период ничего не запрошено</string>
+    <string name="requests_limit_label">Лимит: %1$s</string>
+    <string name="requests_auto_approve_label">Автоодобрение: %1$s</string>
+    <string name="requests_mode_default">По умолчанию</string>
+    <string name="requests_mode_custom">Своё</string>
+    <string name="requests_mode_unlimited">Без лимита</string>
+    <string name="requests_mode_always">Всегда</string>
+    <string name="requests_mode_never">Никогда</string>
+    <string name="requests_suffix_movies">фильмов</string>
+    <string name="requests_suffix_series">сериалов</string>
+    <string name="requests_suffix_per">за</string>
+    <string name="requests_suffix_days">дн.</string>
+    <string name="requests_smart_routing_note">Умная маршрутизация остаётся без изменений; её можно изменить в веб-версии JellyGlance.</string>
+
+    <string name="requests_load_failed">Не удалось загрузить запросы</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Одобрить все (%d)?</item>
+        <item quantity="few">Одобрить все (%d)?</item>
+        <item quantity="many">Одобрить все (%d)?</item>
+        <item quantity="other">Одобрить все (%d)?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Ничего не ожидает.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Одобрен %d запрос.</item>
+        <item quantity="few">Одобрено %d запроса.</item>
+        <item quantity="many">Одобрено %d запросов.</item>
+        <item quantity="other">Одобрено %d запроса.</item>
+    </plurals>
+    <string name="requests_approved_partial">Одобрено: %1$d, с ошибкой: %2$d.</string>
+    <string name="requests_approve_failed">Не удалось одобрить: %1$s</string>
+    <string name="requests_approve_all">Одобрить все</string>
+
+    <string name="share_sign_in">Войдите в JellyGlance, чтобы запрашивать фильмы и сериалы.</string>
+    <string name="share_shared_title">Отправленное название</string>
+    <string name="share_year">Год %1$s</string>
+    <string name="share_edit_hint">Если это не то, измените и найдите снова</string>
+    <string name="share_looking_up">Поиск…</string>
+    <string name="share_nothing_found">Ничего не найдено. Попробуйте название короче.</string>
+
+    <string name="discover_search_hint">Поиск фильмов и сериалов</string>
+    <string name="discover_nothing_found">По запросу «%1$s» ничего не найдено</string>
+    <string name="discover_see_all">Все</string>
+
+    <string name="search_failed">Ошибка поиска</string>
+    <string name="search_hint">Поиск названий, людей, настроек</string>
+    <string name="search_intro">Найдите фильм или сериал (в медиатеке или для запроса), человека или любой экран и настройку приложения.</string>
+    <string name="search_in_app">В приложении</string>
+    <string name="search_people">Люди</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d просмотр</item>
+        <item quantity="few">%d просмотра</item>
+        <item quantity="many">%d просмотров</item>
+        <item quantity="other">%d просмотра</item>
+    </plurals>
+    <string name="search_searching">Поиск…</string>
+    <string name="search_in_library">В вашей медиатеке</string>
+    <string name="search_titles_failed">Не удалось найти названия: %1$s</string>
+    <string name="search_nothing_found">По запросу «%1$s» ничего не найдено.</string>
+
+    <string name="search_place_statistics_about">Просмотры, итоги, карта вкусов, устройства</string>
+    <string name="search_place_timeline_about">Всё, что происходило, по дням</string>
+    <string name="search_place_transcodes">Перекодирование</string>
+    <string name="search_place_transcodes_about">Что перекодируется и почему</string>
+    <string name="search_place_recent_about">Новое в медиатеке</string>
+    <string name="search_place_libraries_about">Все медиатеки Jellyfin</string>
+    <string name="search_place_users_about">Люди, просмотры и время просмотра</string>
+    <string name="search_place_upcoming">Скоро выйдет</string>
+    <string name="search_place_upcoming_about">Календарь Sonarr / Radarr и недостающее</string>
+    <string name="search_place_issues_about">Проблемы сервера, требующие внимания</string>
+    <string name="search_place_rules_about">Лимиты и автоодобрение</string>
+    <string name="search_place_repair">Центр исправлений</string>
+    <string name="search_place_repair_about">Нет обложек, пустые сериалы, сбойные задачи</string>
+    <string name="search_place_reported">Сообщения о проблемах</string>
+    <string name="search_place_reported_about">Проблемы Seerr для решения</string>
+    <string name="search_place_tasks">Задачи сервера</string>
+    <string name="search_place_tasks_about">Синхронизации, резервные копии и обновления</string>
+    <string name="search_place_jobs">Запланированные задачи Jellyfin</string>
+    <string name="search_place_jobs_about">Сканирование медиатеки, метаданные, очистка</string>
+    <string name="search_place_downloads_about">Клиенты загрузки и очередь</string>
+    <string name="search_place_backups_about">Резервное копирование и восстановление</string>
+    <string name="search_place_webhooks_about">Исходящие уведомления</string>
+    <string name="search_place_keys">API-ключи</string>
+    <string name="search_place_keys_about">Создание и отзыв ключей</string>
+    <string name="search_place_logs">Журналы задач</string>
+    <string name="search_place_logs_about">Что сделали синхронизации и задачи</string>
+    <string name="search_place_appearance">Настройки: Оформление</string>
+    <string name="search_place_appearance_about">Тема и цвета</string>
+    <string name="search_place_notifications">Настройки: Уведомления</string>
+    <string name="search_place_notifications_about">Оповещения, потоки, запросы</string>
+    <string name="search_place_home">Настройки: Главный экран</string>
+    <string name="search_place_home_about">Выберите, что показывать на главном</string>
+    <string name="search_place_security">Настройки: Конфиденциальность и безопасность</string>
+    <string name="search_place_security_about">Блокировка приложения, отчёты о сбоях</string>
+    <string name="search_place_about">Настройки: О приложении</string>
+    <string name="search_place_about_about">Версия, обновления, ссылки</string>
+</resources>

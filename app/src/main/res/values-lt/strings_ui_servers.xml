@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lithuanian -->
+<resources>
+    <string name="servers_row">Serveriai</string>
+    <string name="servers_row_summary_one">Tik šis serveris. Pridėkite kitą, kad galėtumėte perjungti</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d išsaugotas serveris</item>
+        <item quantity="few">%d išsaugoti serveriai</item>
+        <item quantity="many">%d išsaugoto serverio</item>
+        <item quantity="other">%d išsaugotų serverių</item>
+    </plurals>
+    <string name="servers_title">Serveriai</string>
+    <string name="servers_current">Dabar naudojamas</string>
+    <string name="servers_signed_in_as">Prisijungta kaip %1$s</string>
+    <string name="servers_api_key">Prijungta API raktu</string>
+    <string name="servers_add">Pridėti kitą serverį</string>
+    <string name="servers_close">Uždaryti</string>
+    <string name="servers_cancel">Atšaukti</string>
+    <string name="servers_switch">Perjungti</string>
+    <string name="servers_switch_title">Perjungti į %1$s?</string>
+    <string name="servers_switch_text">Skydelis, valdikliai ir įspėjimai rodys šį serverį. Kartu perkeliamas ir jo prisijungimas; jei jis baigėsi, jūsų bus paprašyta prisijungti iš naujo.</string>
+    <string name="servers_remove">Pašalinti</string>
+    <string name="servers_remove_named">Pašalinti %1$s</string>
+    <string name="servers_remove_title">Pašalinti %1$s?</string>
+    <string name="servers_remove_text">Išsaugotas prisijungimas bus ištrintas iš šio telefono. Galite bet kada pridėti jį iš naujo.</string>
+</resources>

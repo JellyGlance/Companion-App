@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="streamctl_pause">Peata</string>
+    <string name="streamctl_resume">Jätka</string>
+    <string name="streamctl_back_30">30 sekundit tagasi</string>
+    <string name="streamctl_forward_30">30 sekundit edasi</string>
+    <string name="streamctl_seek">Esitusasukoht</string>
+    <string name="streamctl_command_failed">Mängija ei võtnud käsku vastu</string>
+    <string name="streamctl_more">Rohkem valikuid</string>
+    <string name="streamctl_message_all">Sõnum kõigile</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d voog</item>
+        <item quantity="other">%1$d voogu</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} ja {time} täidetakse iga voo jaoks.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d mängija ei saa sõnumeid näidata ja jäetakse vahele.</item>
+        <item quantity="other">%1$d mängijat ei saa sõnumeid näidata ja jäetakse vahele.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Saadetud %1$d voole</item>
+        <item quantity="other">Saadetud %1$d voole</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Saadetud %1$d voole · %2$d voog ei saanud seda kätte</item>
+        <item quantity="other">Saadetud %1$d voole · %2$d voogu ei saanud seda kätte</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Sõnumit ei õnnestunud saata: %1$s</string>
+    <string name="streamctl_stop_all">Peata kõik vood</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">See peatab %1$d voo seda vaatavale inimesele.</item>
+        <item quantity="other">See peatab kõik %1$d voogu kõigile vaatajatele.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Peata %1$d voog</item>
+        <item quantity="other">Peata %1$d voogu</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Kinnita, et see oled sina</string>
+    <string name="streamctl_unlock_subtitle">Ava lukk, et peatada kõik vood</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Peatatud %1$d voog</item>
+        <item quantity="other">Peatatud %1$d voogu</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Peatatud %1$d · %2$d voogu ei õnnestunud peatada</item>
+        <item quantity="other">Peatatud %1$d · %2$d voogu ei õnnestunud peatada</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Voogusid ei õnnestunud peatada: %1$s</string>
+</resources>

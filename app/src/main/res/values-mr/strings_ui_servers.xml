@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marathi -->
+<resources>
+    <string name="servers_row">सर्व्हर</string>
+    <string name="servers_row_summary_one">फक्त हा सर्व्हर. बदलण्यासाठी आणखी एक जोडा</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d जतन केलेला सर्व्हर</item>
+        <item quantity="other">%d जतन केलेले सर्व्हर</item>
+    </plurals>
+    <string name="servers_title">सर्व्हर</string>
+    <string name="servers_current">सध्या वापरात</string>
+    <string name="servers_signed_in_as">%1$s म्हणून साइन इन</string>
+    <string name="servers_api_key">API की द्वारे कनेक्ट केलेले</string>
+    <string name="servers_add">दुसरा सर्व्हर जोडा</string>
+    <string name="servers_close">बंद करा</string>
+    <string name="servers_cancel">रद्द करा</string>
+    <string name="servers_switch">बदला</string>
+    <string name="servers_switch_title">%1$s वर जायचे?</string>
+    <string name="servers_switch_text">तुमचा डॅशबोर्ड, विजेट आणि अलर्ट हा सर्व्हर दाखवतील. त्याचे स्वतःचे साइन इन सोबत येते; ते संपले असल्यास पुन्हा साइन इन करण्यास सांगितले जाईल.</string>
+    <string name="servers_remove">काढा</string>
+    <string name="servers_remove_named">%1$s काढा</string>
+    <string name="servers_remove_title">%1$s काढायचा?</string>
+    <string name="servers_remove_text">त्याचे जतन केलेले साइन इन या फोनवरून हटवले जाईल. तुम्ही तो कधीही पुन्हा जोडू शकता.</string>
+</resources>

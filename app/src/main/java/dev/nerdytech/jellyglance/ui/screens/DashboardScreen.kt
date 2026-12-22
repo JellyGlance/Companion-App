@@ -5,6 +5,8 @@ import androidx.compose.foundation.Image
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.res.painterResource
 import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import dev.nerdytech.jellyglance.ui.theme.LocalBrand
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -30,6 +32,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
@@ -155,7 +158,7 @@ fun DashboardScreen(
     fun run(label: String, block: suspend () -> Result<Unit>) {
         scope.launch {
             block().onSuccess { snackbar.showSnackbar(label) }
-                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: e.message ?: "Failed") }
+                .onFailure { e -> snackbar.showSnackbar(e.message ?: ctx.getString(R.string.common_failed)) }
         }
     }
 
@@ -178,7 +181,7 @@ fun DashboardScreen(
                 modifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
             ) {
                 val col = Modifier.widthIn(max = 640.dp).fillMaxWidth()
-                item { Header(health, attention.size, firstError != null, android.net.Uri.parse(base).host ?: base, col, onIssues, onSearch) }
+                item { Header(health, attention.size, firstError != null || healthState?.error?.kind in setOf(ApiException.Kind.OFFLINE, ApiException.Kind.TIMEOUT), android.net.Uri.parse(base).host ?: base, col, onIssues, onSearch, settings.readOnly) }
                 item { UpdateBanner(vm, col) }
                 // A Jellyfin-based session lasts 12 hours. The app renews it, but if that fails, say so before it ends.
                 val left = if (settings.sessionExp > 0 && settings.sessionToken.isNotBlank()) settings.sessionExp * 1000 - System.currentTimeMillis() else -1
@@ -190,32 +193,22 @@ fun DashboardScreen(
                         Icon(Icons.Rounded.CloudOff, null, tint = Warn, modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(10.dp))
                         Text(
-                            "Your sign-in ends in ${maxOf(1, left / 60_000)} min. Sign in again to keep notifications and widgets working.",
+                            maxOf(1, left / 60_000).toInt().let { m -> pluralStringResource(R.plurals.home_signin_ends_minutes, m, m) },
                             style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f),
                         )
-                        TextButton(onClick = onSignIn) { Text("Sign in") }
+                        TextButton(onClick = onSignIn) { Text(stringResource(R.string.common_sign_in)) }
                     }
                 }
                 firstError?.let { e -> item { ErrorBanner(e, col) } }
                 // Can't reach the server but have the last good copy: say how old it is.
                 if (firstError == null && healthState?.error != null && healthState.flat != null) item {
-                    Row(
-                        col.clip(RoundedCornerShape(14.dp)).background(MaterialTheme.colorScheme.surfaceContainerHigh).padding(horizontal = 14.dp, vertical = 10.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Icon(Icons.Rounded.CloudOff, null, tint = Warn, modifier = Modifier.size(18.dp))
-                        Spacer(Modifier.width(10.dp))
-                        Text(
-                            "Offline · showing what JellyGlance said " + Fields.relative(java.time.Instant.ofEpochMilli(healthState.updatedAt)),
-                            style = MaterialTheme.typography.bodySmall,
-                        )
-                    }
+                    dev.nerdytech.jellyglance.ui.components.StaleBanner(healthState.updatedAt, col)
                 }
                 if (settings.sessionExpired) item {
                     Card(onClick = onSignIn, modifier = col, shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.5f))) {
                         Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-                            Text("Your JellyGlance session expired. Using the API key for now.", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
-                            Text("Sign in", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                            Text(stringResource(R.string.home_session_expired_api_key), style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
+                            Text(stringResource(R.string.common_sign_in), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
                         }
                     }
                 }
@@ -231,19 +224,19 @@ fun DashboardScreen(
 
                 section("today") {
                 item {
-                    Section("Today", col) {
+                    Section(stringResource(R.string.common_today), col) {
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Stat(playback?.today, "Plays", Modifier.weight(1f)) { openWidget("sessions") }
-                            Stat(playback?.viewersToday, "Viewers", Modifier.weight(1f)) { openWidget("viewers") }
-                            StatText(watch?.let { Fields.fmtDuration(it.secondsToday) }, "Watched", Modifier.weight(1f)) { openWidget("watch") }
+                            Stat(playback?.today, stringResource(R.string.home_plays), Modifier.weight(1f)) { openWidget("sessions") }
+                            Stat(playback?.viewersToday, stringResource(R.string.home_viewers), Modifier.weight(1f)) { openWidget("viewers") }
+                            StatText(watch?.let { Fields.fmtDuration(it.secondsToday) }, stringResource(R.string.item_stat_watched), Modifier.weight(1f)) { openWidget("watch") }
                         }
                         if (playback != null || watch != null) {
                             Spacer(Modifier.height(10.dp))
                             Text(
                                 listOfNotNull(
-                                    playback?.let { "${Fields.fmtNum(it.last24h.toDouble())} plays in 24h" },
-                                    watch?.let { "${Fields.fmtDuration(it.secondsWeek)} this week" },
-                                    playback?.let { "${it.users} users" },
+                                    playback?.let { pluralStringResource(R.plurals.home_plays_24h, it.last24h, Fields.fmtNum(it.last24h.toDouble())) },
+                                    watch?.let { stringResource(R.string.home_duration_this_week, Fields.fmtDuration(it.secondsWeek)) },
+                                    playback?.let { pluralStringResource(R.plurals.home_users_count, it.users, it.users) },
                                 ).joinToString("  ·  "),
                                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
@@ -255,13 +248,7 @@ fun DashboardScreen(
                 if (signedIn) {
                     section("actions") {
                     if (isAdmin) item {
-                        QuickActionsCard(
-                            col,
-                            onSync = { run("Jellyfin sync started") { runCatching { vm.insights.syncJellyfin() } } },
-                            onTest = { run("Testing integrations") { runCatching { vm.admin.testAllIntegrations() } } },
-                            onBackup = { run("Backup started") { runCatching { vm.admin.backupNow() } } },
-                            onRequests = onRequests,
-                        )
+                        QuickActionsCard(vm, col, { label, block -> run(label, block) }, onRequests = onRequests, onStreams = onStreams)
                     }
                     }
                     section("peak") { peak?.let { p -> item { PeakHoursCard(p, col) } } }
@@ -274,7 +261,7 @@ fun DashboardScreen(
                         item {
                             val wins = routes[Catalogue.FULL_REQUESTS]?.data?.let(Models::fullRequests)?.count { it.statusLabel == "Approved" || it.statusLabel == "Available" }
                                 ?: (requests?.let { it.approved + it.available } ?: 0)
-                            MilestonesCard(dev.nerdytech.jellyglance.data.HomeInsights.milestones(d, wins, health?.jellyfinOk != false), col)
+                            MilestonesCard(dev.nerdytech.jellyglance.data.HomeInsights.milestones(androidx.compose.ui.platform.LocalContext.current, d, wins, health?.jellyfinOk != false), col)
                         }
                     }
                     }
@@ -283,25 +270,25 @@ fun DashboardScreen(
 
                 section("library") {
                 item {
-                    Section("Library", col, onMore = if (settings.signedIn) onLibraries else ({ openWidget("catalog") })) {
+                    Section(stringResource(R.string.home_library), col, onMore = if (settings.signedIn) onLibraries else ({ openWidget("catalog") })) {
                         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Stat(catalog?.movies, "Movies", Modifier.weight(1f)) { openWidget("catalog") }
-                            Stat(catalog?.shows, "Shows", Modifier.weight(1f)) { openWidget("catalog") }
-                            Stat(catalog?.episodes, "Episodes", Modifier.weight(1f)) { openWidget("catalog") }
+                            Stat(catalog?.movies, stringResource(R.string.movies), Modifier.weight(1f)) { openWidget("catalog") }
+                            Stat(catalog?.shows, stringResource(R.string.home_shows), Modifier.weight(1f)) { openWidget("catalog") }
+                            Stat(catalog?.episodes, stringResource(R.string.home_episodes), Modifier.weight(1f)) { openWidget("catalog") }
                         }
                         Spacer(Modifier.height(10.dp))
                         Text(
                             listOfNotNull(
-                                catalog?.let { "+${it.addedWeek} added this week" },
-                                storage?.label?.takeIf { it.isNotBlank() }?.let { "$it on disk" },
-                                storage?.upcomingEstimate?.takeIf { it.isNotBlank() }?.let { "~$it incoming" },
+                                catalog?.let { stringResource(R.string.home_added_this_week, it.addedWeek) },
+                                storage?.label?.takeIf { it.isNotBlank() }?.let { stringResource(R.string.home_on_disk, it) },
+                                storage?.upcomingEstimate?.takeIf { it.isNotBlank() }?.let { stringResource(R.string.home_incoming, it) },
                             ).joinToString("  ·  "),
                             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                         if (recent.isNotEmpty()) {
                             Spacer(Modifier.height(14.dp))
                             Text(
-                                if (signedIn) "Recently added ›" else "Recently added", style = MaterialTheme.typography.labelLarge,
+                                stringResource(R.string.recently_added) + if (signedIn) " ›" else "", style = MaterialTheme.typography.labelLarge,
                                 modifier = if (signedIn) Modifier.clickable(onClick = onRecent) else Modifier,
                             )
                             Spacer(Modifier.height(8.dp))
@@ -326,12 +313,12 @@ fun DashboardScreen(
                 section("downloads") {
                 if (downloads != null) item {
                     Section(
-                        "Downloads", col,
-                        badge = if (downloads.stalled > 0) "${downloads.stalled} stalled" to Warn else null,
+                        stringResource(R.string.downloads), col,
+                        badge = if (downloads.stalled > 0) pluralStringResource(R.plurals.home_stalled_count, downloads.stalled, downloads.stalled) to Warn else null,
                         onMore = { openWidget("downloads") },
                     ) {
                         if (downloads.items.isEmpty()) {
-                            Empty("Nothing downloading")
+                            Empty(stringResource(R.string.home_nothing_downloading))
                         } else downloads.items.forEachIndexed { i, d ->
                             if (i > 0) HorizontalDivider(Modifier.padding(vertical = 8.dp), color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f))
                             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -346,15 +333,15 @@ fun DashboardScreen(
                                     )
                                 }
                                 if (d.id.isNotBlank()) {
-                                    IconButton(onClick = { run(if (d.paused) "Resumed" else "Paused") { vm.pauseDownload(d.id, !d.paused) } }) {
-                                        Icon(if (d.paused) Icons.Rounded.PlayArrow else Icons.Rounded.Pause, if (d.paused) "Resume" else "Pause")
+                                    IconButton(onClick = { run(ctx.getString(if (d.paused) R.string.common_resumed else R.string.common_paused)) { vm.pauseDownload(d.id, !d.paused) } }) {
+                                        Icon(if (d.paused) Icons.Rounded.PlayArrow else Icons.Rounded.Pause, stringResource(if (d.paused) R.string.common_resume else R.string.common_pause))
                                     }
                                 }
                             }
                         }
                         if (downloads.total > downloads.items.size) {
                             Spacer(Modifier.height(8.dp))
-                            Text("${downloads.total} in queue", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Text(stringResource(R.string.home_in_queue, downloads.total), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
                 }
@@ -364,24 +351,24 @@ fun DashboardScreen(
                 if (requests != null) item {
                     val full = routes[Catalogue.FULL_REQUESTS]?.data?.let(Models::fullRequests)?.takeIf { it.isNotEmpty() }
                     val rows = (full ?: requests.items.filter { it.hasTitle || it.pending || it.failed }).take(5)
-                    Section("Requests", col, onMore = onRequests) {
+                    Section(stringResource(R.string.tab_requests), col, onMore = onRequests) {
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             // The widget misfiles Seerr statuses; count the full list when there is one.
                             fun n(label: String, widget: Int) = full?.count { it.statusLabel == label } ?: widget
-                            CountChip(n("Pending", requests.pending), "Pending", Color(Category.REQUESTS.color), Modifier.weight(1f))
-                            CountChip(n("Approved", requests.approved), "Approved", MaterialTheme.colorScheme.primary, Modifier.weight(1f))
-                            CountChip(n("Available", requests.available), "Available", Good, Modifier.weight(1f))
+                            CountChip(n("Pending", requests.pending), stringResource(R.string.common_pending), Color(Category.REQUESTS.color), Modifier.weight(1f))
+                            CountChip(n("Approved", requests.approved), stringResource(R.string.common_approved), MaterialTheme.colorScheme.primary, Modifier.weight(1f))
+                            CountChip(n("Available", requests.available), stringResource(R.string.available), Good, Modifier.weight(1f))
                         }
                         if (issues != null && issues.open > 0) {
                             Spacer(Modifier.height(10.dp))
                             Text(
-                                "${issues.open} open issue${if (issues.open == 1) "" else "s"}", color = Warn,
+                                pluralStringResource(R.plurals.home_open_issues, issues.open, issues.open), color = Warn,
                                 style = MaterialTheme.typography.labelLarge, modifier = Modifier.clickable { openWidget("issues") },
                             )
                         }
                         if (rows.isNotEmpty()) {
                             Spacer(Modifier.height(14.dp))
-                            Text(if (full != null) "Latest" else "Needs action", style = MaterialTheme.typography.labelLarge)
+                            Text(stringResource(if (full != null) R.string.home_latest else R.string.home_needs_action), style = MaterialTheme.typography.labelLarge)
                         }
                         rows.forEach { r ->
                             Row(Modifier.fillMaxWidth().padding(top = 10.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -391,7 +378,7 @@ fun DashboardScreen(
                                 }
                                 Column(Modifier.weight(1f)) {
                                     Text(
-                                        if (r.hasTitle) r.title else "Request #${r.id}",
+                                        if (r.hasTitle) r.title else stringResource(R.string.home_request_number, r.id),
                                         style = MaterialTheme.typography.bodyMedium, maxLines = 1, overflow = TextOverflow.Ellipsis,
                                     )
                                     Spacer(Modifier.height(2.dp))
@@ -405,16 +392,16 @@ fun DashboardScreen(
                                     }
                                 }
                                 if (r.pending) {
-                                    IconButton(onClick = { run("Approved") { vm.requestAction(r, "approve") } }) { Icon(Icons.Rounded.Check, "Approve", tint = Good) }
-                                    IconButton(onClick = { run("Declined") { vm.requestAction(r, "decline") } }) { Icon(Icons.Rounded.Close, "Decline", tint = Alert) }
+                                    IconButton(onClick = { run(ctx.getString(R.string.common_approved)) { vm.requestAction(r, "approve") } }) { Icon(Icons.Rounded.Check, stringResource(R.string.approve), tint = Good) }
+                                    IconButton(onClick = { run(ctx.getString(R.string.common_declined)) { vm.requestAction(r, "decline") } }) { Icon(Icons.Rounded.Close, stringResource(R.string.decline), tint = Alert) }
                                 } else if (r.failed) {
-                                    IconButton(onClick = { run("Retrying") { vm.requestAction(r, "retry") } }) { Icon(Icons.Rounded.Refresh, "Retry") }
+                                    IconButton(onClick = { run(ctx.getString(R.string.common_retrying)) { vm.requestAction(r, "retry") } }) { Icon(Icons.Rounded.Refresh, stringResource(R.string.retry)) }
                                 }
                             }
                         }
                         if (full == null && requests.items.none { it.hasTitle } && requests.total > 0) {
                             Spacer(Modifier.height(4.dp))
-                            TextButton(onClick = { openWeb("/requests") }, contentPadding = PaddingValues(0.dp)) { Text("Open requests in JellyGlance") }
+                            TextButton(onClick = { openWeb("/requests") }, contentPadding = PaddingValues(0.dp)) { Text(stringResource(R.string.home_open_requests_web)) }
                         }
                     }
                 }
@@ -424,16 +411,16 @@ fun DashboardScreen(
                 if (calendar != null) item {
                     val full = routes[Catalogue.FULL_CALENDAR]?.data?.let(Models::fullCalendar)
                     val (upcoming, missed) = Models.splitReleases(full ?: calendar.items)
-                    val today = upcoming.count { dayLabel(it.date) == "Today" }
+                    val today = upcoming.count { dayLabel(it.date, ctx) == ctx.getString(R.string.common_today) }
                     Section(
-                        "Coming up", col,
-                        badge = if (today > 0) "$today today" to Color(Category.CALENDAR.color) else null,
+                        stringResource(R.string.home_coming_up), col,
+                        badge = if (today > 0) stringResource(R.string.home_today_count, today) to Color(Category.CALENDAR.color) else null,
                         onMore = onUpcoming,
                     ) {
                         if (upcoming.isEmpty()) {
-                            Empty(if (full == null && missed.isNotEmpty()) "The calendar widget only lists older releases. Use a full-access key to see what's next." else "Nothing scheduled")
+                            Empty(stringResource(if (full == null && missed.isNotEmpty()) R.string.home_calendar_older_only else R.string.home_nothing_scheduled))
                         }
-                        upcoming.take(8).groupBy { dayLabel(it.date) }.forEach { (day, rows) ->
+                        upcoming.take(8).groupBy { dayLabel(it.date, ctx) }.forEach { (day, rows) ->
                             Text(
                                 day, style = MaterialTheme.typography.labelLarge, color = Color(Category.CALENDAR.color),
                                 modifier = Modifier.padding(top = 8.dp, bottom = 2.dp),
@@ -456,12 +443,12 @@ fun DashboardScreen(
                         }
                         if (upcoming.size > 8) {
                             Spacer(Modifier.height(6.dp))
-                            TextButton(onClick = onUpcoming, contentPadding = PaddingValues(0.dp)) { Text("See all ${upcoming.size} upcoming") }
+                            TextButton(onClick = onUpcoming, contentPadding = PaddingValues(0.dp)) { Text(pluralStringResource(R.plurals.home_see_all_upcoming, upcoming.size, upcoming.size)) }
                         }
                         if (missed.isNotEmpty()) {
                             Spacer(Modifier.height(10.dp))
                             Text(
-                                "${missed.size}${if (full == null) "+" else ""} released in the last 5 weeks without a file yet",
+                                pluralStringResource(R.plurals.home_missed_releases, missed.size, "${missed.size}${if (full == null) "+" else ""}"),
                                 style = MaterialTheme.typography.labelMedium, color = Warn, modifier = Modifier.clickable(onClick = onUpcoming),
                             )
                         }
@@ -473,7 +460,7 @@ fun DashboardScreen(
                 if (extras.isNotEmpty()) {
                     item {
                         Text(
-                            "PINNED WIDGETS", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            stringResource(R.string.home_pinned_widgets), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = col.padding(start = 4.dp, top = 4.dp),
                         )
                     }
@@ -492,7 +479,7 @@ fun DashboardScreen(
                     TextButton(onClick = onBrowse, modifier = col) {
                         Icon(Icons.Rounded.Widgets, null)
                         Spacer(Modifier.width(8.dp))
-                        Text("Pin more widgets")
+                        Text(stringResource(R.string.home_pin_more_widgets))
                     }
                 }
                 if (signedIn) item { BrandStrip(vm, col) }
@@ -503,22 +490,23 @@ fun DashboardScreen(
 }
 
 @Composable
-private fun Header(health: Models.Health?, issueCount: Int, offline: Boolean, host: String, modifier: Modifier, onHealth: () -> Unit, onSearch: () -> Unit = {}) {
+private fun Header(health: Models.Health?, issueCount: Int, offline: Boolean, host: String, modifier: Modifier, onHealth: () -> Unit, onSearch: () -> Unit = {}, readOnly: Boolean = false) {
     val brand = LocalBrand.current
-    val greeting = when (LocalTime.now().hour) { in 5..11 -> "Good morning"; in 12..17 -> "Good afternoon"; else -> "Good evening" }
+    val greeting = stringResource(when (LocalTime.now().hour) { in 5..11 -> R.string.home_good_morning; in 12..17 -> R.string.home_good_afternoon; else -> R.string.home_good_evening })
     Column(modifier.padding(top = 8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Image(painterResource(R.drawable.jelly_logo), contentDescription = null, modifier = Modifier.size(40.dp))
             Spacer(Modifier.width(8.dp))
             Box(Modifier.weight(1f)) { dev.nerdytech.jellyglance.ui.components.Wordmark(26.dp) }
-            androidx.compose.material3.IconButton(onClick = onSearch) { Icon(Icons.Rounded.Search, "Search everything") }
-            val (color, label) = when {
-                offline -> MaterialTheme.colorScheme.outline to "Offline"
-                health == null -> MaterialTheme.colorScheme.outline to "Checking"
-                !health.jellyfinOk -> Alert to "Jellyfin down"
-                issueCount > 0 -> Warn to "Attention"
-                else -> Good to "Healthy"
+            androidx.compose.material3.IconButton(onClick = onSearch) { Icon(Icons.Rounded.Search, stringResource(R.string.home_search_everything)) }
+            val (color, labelRes) = when {
+                offline -> MaterialTheme.colorScheme.outline to R.string.home_status_offline
+                health == null -> MaterialTheme.colorScheme.outline to R.string.home_status_checking
+                !health.jellyfinOk -> Alert to R.string.home_status_jellyfin_down
+                issueCount > 0 -> Warn to R.string.home_status_attention
+                else -> Good to R.string.home_status_healthy
             }
+            val label = stringResource(labelRes)
             Surface(onClick = onHealth, shape = RoundedCornerShape(50), color = color.copy(alpha = 0.15f)) {
                 Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                     StatusDot(color)
@@ -531,6 +519,16 @@ private fun Header(health: Models.Health?, issueCount: Int, offline: Boolean, ho
         Text(greeting, style = MaterialTheme.typography.headlineMedium)
         val server = health?.jellyfinName?.takeIf { it.isNotBlank() }?.let { n -> n + (health.jellyfinVersion.takeIf { it.isNotBlank() }?.let { " · Jellyfin $it" } ?: "") } ?: host
         Text(server, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (readOnly) {
+            Spacer(Modifier.height(8.dp))
+            Surface(shape = RoundedCornerShape(50), color = MaterialTheme.colorScheme.secondaryContainer) {
+                Row(Modifier.padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Icon(Icons.Rounded.Lock, null, Modifier.size(14.dp), tint = MaterialTheme.colorScheme.onSecondaryContainer)
+                    Spacer(Modifier.width(6.dp))
+                    Text(stringResource(R.string.readonly_on), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSecondaryContainer)
+                }
+            }
+        }
     }
 }
 
@@ -545,10 +543,10 @@ private fun Attention(issues: List<dev.nerdytech.jellyglance.data.Issue>, modifi
                 Icon(Icons.Rounded.WarningAmber, null, tint = Warn)
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    if (issues.size == 1) "1 issue needs attention" else "${issues.size} issues need attention",
+                    pluralStringResource(R.plurals.home_issues_need_attention, issues.size, issues.size),
                     style = MaterialTheme.typography.titleSmall, color = Warn, modifier = Modifier.weight(1f),
                 )
-                Text("Review", style = MaterialTheme.typography.labelLarge, color = Warn)
+                Text(stringResource(R.string.home_review), style = MaterialTheme.typography.labelLarge, color = Warn)
                 Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null, tint = Warn)
             }
             Spacer(Modifier.height(6.dp))
@@ -572,10 +570,10 @@ private fun NowPlayingCard(now: dev.nerdytech.jellyglance.data.NowPlaying?, base
         Column(Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    when { now == null -> "Now playing"; now.playing == 0 -> "Nothing playing"; else -> "${now.playing} playing now" },
+                    when { now == null -> stringResource(R.string.now_playing); now.playing == 0 -> stringResource(R.string.home_nothing_playing); else -> pluralStringResource(R.plurals.home_playing_now, now.playing, now.playing) },
                     style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f),
                 )
-                if (now != null && now.transcoding > 0) Pill("${now.transcoding} transcoding", Warn)
+                if (now != null && now.transcoding > 0) Pill(pluralStringResource(R.plurals.home_transcoding_count, now.transcoding, now.transcoding), Warn)
                 Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             if (now != null && now.streams.isNotEmpty()) {
@@ -585,11 +583,11 @@ private fun NowPlayingCard(now: dev.nerdytech.jellyglance.data.NowPlaying?, base
                 }
                 if (now.streams.size > 3) {
                     Spacer(Modifier.height(8.dp))
-                    Text("+${now.streams.size - 3} more", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(stringResource(R.string.common_more_count, now.streams.size - 3), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             } else if (now != null) {
                 if (last != null) LastPlaybackLine(last)
-                else Text("Streams show up here as soon as someone presses play.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                else Text(stringResource(R.string.home_streams_empty), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
     }
@@ -611,7 +609,7 @@ private fun Section(
             ) {
                 Text(title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                 badge?.let { (t, c) -> Pill(t, c) }
-                if (onMore != null) Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, "More", tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (onMore != null) Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, stringResource(R.string.common_more), tint = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             Spacer(Modifier.height(12.dp))
             content()
@@ -660,16 +658,16 @@ private fun statusColor(label: String): Color = when (label) {
     else -> MaterialTheme.colorScheme.onSurfaceVariant
 }
 
-internal fun dayLabel(iso: String?): String {
+internal fun dayLabel(iso: String?, ctx: android.content.Context = dev.nerdytech.jellyglance.JellyGlanceApp.instance): String {
     if (iso == null) return ""
     val t = runCatching { OffsetDateTime.parse(iso).atZoneSameInstant(ZoneId.systemDefault()) }
         .recoverCatching { LocalDate.parse(iso.take(10)).atStartOfDay(ZoneId.systemDefault()) }
         .getOrNull() ?: return iso.take(10)
     val days = ChronoUnit.DAYS.between(LocalDate.now(), t.toLocalDate())
     return when (days) {
-        0L -> "Today"
-        1L -> "Tomorrow"
-        -1L -> "Yesterday"
+        0L -> ctx.getString(R.string.common_today)
+        1L -> ctx.getString(R.string.common_tomorrow)
+        -1L -> ctx.getString(R.string.common_yesterday)
         in 2L..6L -> t.format(DateTimeFormatter.ofPattern("EEE"))
         else -> t.format(DateTimeFormatter.ofPattern("d MMM"))
     }

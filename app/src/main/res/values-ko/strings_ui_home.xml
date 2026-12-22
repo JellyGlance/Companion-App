@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Korean -->
+<resources>
+    <string name="common_failed">실패</string>
+    <string name="common_sign_in">로그인</string>
+    <string name="common_today">오늘</string>
+    <string name="common_tomorrow">내일</string>
+    <string name="common_yesterday">어제</string>
+    <string name="common_pending">대기 중</string>
+    <string name="common_approved">승인됨</string>
+    <string name="common_declined">거절됨</string>
+    <string name="common_retrying">재시도 중</string>
+    <string name="common_resumed">재개됨</string>
+    <string name="common_paused">일시정지됨</string>
+    <string name="common_resume">재개</string>
+    <string name="common_pause">일시정지</string>
+    <string name="common_more">더보기</string>
+    <string name="common_more_count">+%1$d개 더</string>
+    <plurals name="home_signin_ends_minutes">
+        <item quantity="other">로그인이 %d분 후에 만료됩니다. 알림과 위젯이 계속 작동하도록 다시 로그인하세요.</item>
+    </plurals>
+    <string name="home_offline_showing_since">오프라인 · %1$s 기준 JellyGlance 정보 표시 중</string>
+    <string name="home_session_expired_api_key">JellyGlance 세션이 만료되었습니다. 당분간 API 키를 사용합니다.</string>
+    <string name="home_plays">재생</string>
+    <string name="home_viewers">시청자</string>
+    <plurals name="home_plays_24h">
+        <item quantity="other">24시간 동안 %1$s회 재생</item>
+    </plurals>
+    <string name="home_duration_this_week">이번 주 %1$s</string>
+    <plurals name="home_users_count">
+        <item quantity="other">사용자 %d명</item>
+    </plurals>
+    <string name="home_snack_sync_started">Jellyfin 동기화 시작됨</string>
+    <string name="home_snack_testing_integrations">연동 테스트 중</string>
+    <string name="home_snack_backup_started">백업 시작됨</string>
+    <string name="home_library">라이브러리</string>
+    <string name="home_shows">시리즈</string>
+    <string name="home_episodes">에피소드</string>
+    <string name="home_added_this_week">이번 주 +%1$d개 추가</string>
+    <string name="home_on_disk">디스크 %1$s</string>
+    <string name="home_incoming">~%1$s 수신 예정</string>
+    <plurals name="home_stalled_count">
+        <item quantity="other">%d개 정체됨</item>
+    </plurals>
+    <string name="home_nothing_downloading">다운로드 중인 항목 없음</string>
+    <string name="home_in_queue">대기열 %1$d개</string>
+    <plurals name="home_open_issues">
+        <item quantity="other">미해결 문제 %d개</item>
+    </plurals>
+    <string name="home_latest">최신</string>
+    <string name="home_needs_action">조치 필요</string>
+    <string name="home_request_number">요청 #%1$s</string>
+    <string name="home_open_requests_web">JellyGlance에서 요청 열기</string>
+    <string name="home_coming_up">예정</string>
+    <string name="home_today_count">오늘 %1$d개</string>
+    <string name="home_calendar_older_only">캘린더 위젯 키는 지난 출시작만 표시합니다. 예정작을 보려면 전체 권한 키를 사용하세요.</string>
+    <string name="home_nothing_scheduled">예정된 항목 없음</string>
+    <plurals name="home_see_all_upcoming">
+        <item quantity="other">예정작 %d개 모두 보기</item>
+    </plurals>
+    <plurals name="home_missed_releases">
+        <item quantity="other">최근 5주 동안 출시되었지만 아직 파일이 없는 항목 %1$s개</item>
+    </plurals>
+    <string name="home_pinned_widgets">고정된 위젯</string>
+    <string name="home_pin_more_widgets">위젯 더 고정하기</string>
+    <string name="home_good_morning">좋은 아침이에요</string>
+    <string name="home_good_afternoon">좋은 오후예요</string>
+    <string name="home_good_evening">좋은 저녁이에요</string>
+    <string name="home_search_everything">전체 검색</string>
+    <string name="home_status_offline">오프라인</string>
+    <string name="home_status_checking">확인 중</string>
+    <string name="home_status_jellyfin_down">Jellyfin 다운</string>
+    <string name="home_status_attention">주의</string>
+    <string name="home_status_healthy">정상</string>
+    <plurals name="home_issues_need_attention">
+        <item quantity="other">확인이 필요한 문제 %d개</item>
+    </plurals>
+    <string name="home_review">검토</string>
+    <string name="home_nothing_playing">재생 중인 항목 없음</string>
+    <plurals name="home_playing_now">
+        <item quantity="other">%d개 재생 중</item>
+    </plurals>
+    <plurals name="home_transcoding_count">
+        <item quantity="other">%d개 트랜스코딩 중</item>
+    </plurals>
+    <string name="home_streams_empty">누군가 재생을 누르면 스트림이 여기에 표시됩니다.</string>
+    <string name="common_cancel">취소</string>
+    <string name="common_edit">편집</string>
+    <string name="myglance_account_not_found">JellyGlance에서 Jellyfin 계정을 찾을 수 없습니다.</string>
+    <string name="myglance_update_failed">Jellyfin을 업데이트할 수 없습니다</string>
+    <string name="myglance_mark_watched">시청함으로 표시</string>
+    <string name="myglance_mark_unwatched">안 봄으로 표시</string>
+    <string name="myglance_favourite">즐겨찾기</string>
+    <string name="myglance_remove_favourite">즐겨찾기에서 삭제</string>
+    <string name="myglance_add_watchlist">보고 싶은 목록에 추가</string>
+    <string name="myglance_remove_watchlist">보고 싶은 목록에서 삭제</string>
+    <string name="myglance_title">MY GLANCE</string>
+    <string name="myglance_you">나</string>
+    <string name="myglance_viewer">시청자</string>
+    <string name="myglance_nothing_playing">내 계정에서 재생 중인 항목이 없습니다.</string>
+    <string name="myglance_continue">계속</string>
+    <string name="myglance_achievements">업적</string>
+    <string name="myglance_earned_of_total">%2$d개 중 %1$d개</string>
+    <string name="myglance_totals_so_far">지금까지 영화 %1$s편, 에피소드 %2$s개, %3$s시간.</string>
+    <string name="myglance_year_goals">%1$d년 목표</string>
+    <string name="myglance_set_goals">목표 설정</string>
+    <string name="myglance_no_goals">아직 목표가 없습니다.</string>
+    <string name="myglance_goal_progress">%1$s: %3$s 중 %2$s · %4$s</string>
+    <string name="myglance_next_tier_at">다음 단계: %1$s</string>
+    <string name="myglance_locked">잠김</string>
+    <string name="myglance_show_fewer">간략히 보기</string>
+    <plurals name="myglance_show_all_badges">
+        <item quantity="other">배지 %d개 모두 보기</item>
+    </plurals>
+    <string name="myglance_your_taste">내 취향</string>
+    <string name="myglance_rail_continue">이어서 보기</string>
+    <string name="myglance_rail_continue_sub">보던 곳부터 계속하기</string>
+    <string name="myglance_rail_next_up">다음 볼 항목</string>
+    <string name="myglance_rail_next_up_sub">내 시리즈의 다음 안 본 에피소드</string>
+    <string name="myglance_rail_picks">추천 콘텐츠</string>
+    <string name="myglance_rail_picks_sub">가장 많이 보는 취향과 맞는 안 본 작품</string>
+    <string name="myglance_rail_because">%1$s 시청 기반 추천</string>
+    <string name="myglance_rail_because_sub">아직 재생하지 않은 비슷한 장르</string>
+    <string name="myglance_coming_up_sub">팔로우하는 작품의 새 출시작</string>
+    <string name="myglance_rail_watchlist_sub">Jellyfin에 저장됨</string>
+    <string name="myglance_rail_stale">보고 싶은 목록에 오래 있던 작품</string>
+    <string name="myglance_rail_stale_sub">30일 이상 전에 저장했지만 아직 안 봄</string>
+    <string name="myglance_rail_favourites_sub">내 Jellyfin 즐겨찾기</string>
+    <string name="myglance_rail_recent">최근 시청</string>
+    <string name="myglance_rail_recent_sub">최근에 다 본 작품</string>
+    <string name="myglance_my_requests">내 요청</string>
+    <string name="myglance_open_title">작품 열기</string>
+    <string name="myglance_hours">시간</string>
+    <string name="myglance_goals_saved">목표 저장됨</string>
+    <string name="myglance_goals_save_failed">목표를 저장할 수 없습니다</string>
+    <string name="common_back">뒤로</string>
+    <string name="stats_tab_overview">개요</string>
+    <string name="stats_tab_recap">요약</string>
+    <string name="stats_tab_taste_map">취향 지도</string>
+    <string name="stats_tab_up_next">다음 볼 항목</string>
+    <string name="stats_tab_library_health">라이브러리 상태</string>
+    <string name="stats_tab_devices">기기</string>
+    <plurals name="stats_days_count">
+        <item quantity="other">%d일</item>
+    </plurals>
+    <string name="stats_recap_title">Jellyfin에서 보낸 나의 %1$s</string>
+    <string name="stats_label_plays">재생</string>
+    <string name="stats_label_watched">시청</string>
+    <string name="stats_label_active_days">활동일</string>
+    <string name="stats_label_titles">작품</string>
+    <string name="stats_label_people">명</string>
+    <string name="stats_longest_binge">최장 몰아보기</string>
+    <plurals name="stats_binge_line">
+        <item quantity="other">%1$s: 에피소드 %2$d개, %4$s에 %3$s</item>
+    </plurals>
+    <string name="stats_top_shows">인기 시리즈</string>
+    <string name="stats_top_movies">인기 영화</string>
+    <plurals name="stats_plays_count">
+        <item quantity="other">%d회 재생</item>
+    </plurals>
+    <string name="stats_by_month">월별</string>
+    <string name="stats_time_of_day">시간대</string>
+    <string name="stats_genres">장르</string>
+    <string name="stats_who_watched_most">가장 많이 본 사람</string>
+    <string name="stats_apps">앱</string>
+    <plurals name="stats_plays_and_time">
+        <item quantity="other">%1$d회 재생 · %2$s</item>
+    </plurals>
+    <string name="stats_most_watched">가장 많이 봄: %1$s</string>
+    <string name="stats_who_watches_alike">취향이 비슷한 사람</string>
+    <string name="stats_both_like">둘 다 %1$s 좋아함</string>
+    <plurals name="stats_stalled_days">
+        <item quantity="other">중단됨 (%d일간 재생 없음)</item>
+    </plurals>
+    <string name="stats_next_episode">다음: S%1$dE%2$d %3$s · %4$d/%5$d · %6$s</string>
+    <string name="stats_label_files">파일</string>
+    <string name="stats_label_on_disk">디스크 사용</string>
+    <string name="stats_label_never_watched">한 번도 안 봄</string>
+    <plurals name="stats_unwatched_for_days">
+        <item quantity="other">%d일 이상 안 봄</item>
+    </plurals>
+    <string name="stats_always_transcoded">항상 트랜스코딩됨</string>
+    <string name="stats_duplicates">중복 항목</string>
+    <plurals name="stats_copies_line">
+        <item quantity="other">%1$s (%2$s) · 사본 %3$d개</item>
+    </plurals>
+    <string name="stats_largest_files">가장 큰 파일</string>
+    <string name="stats_label_transcodes">트랜스코딩</string>
+    <string name="stats_label_transcoded">트랜스코딩됨</string>
+    <string name="stats_peak_at_once">최고: 동시 %1$d개, %2$s</string>
+    <string name="stats_daily_plays">일별 재생</string>
+    <string name="stats_playback_method">재생 방식</string>
+    <string name="stats_why_transcoded">트랜스코딩 이유</string>
+    <string name="stats_codecs">코덱</string>
+    <string name="stats_n_transcoded">%1$d개 트랜스코딩됨</string>
+    <string name="stats_label_devices">기기</string>
+    <string name="stats_label_struggling">문제 있음</string>
+    <string name="stats_seen">%1$s 확인됨</string>
+    <string name="stats_pct_direct">%1$s 다이렉트</string>
+    <string name="stats_days_short">%1$d일</string>
+    <string name="stats_time">시간</string>
+    <string name="stats_total_plays">총 재생</string>
+    <string name="stats_direct_play">다이렉트 재생</string>
+    <string name="stats_transcode">트랜스코딩</string>
+    <string name="stats_top_library">인기 라이브러리</string>
+    <string name="stats_most_active">가장 활발한 사용자</string>
+    <string name="stats_top_client">인기 클라이언트</string>
+    <string name="stats_daily_watch_time">일별 시청 시간</string>
+    <string name="stats_by_weekday">요일별</string>
+    <string name="stats_by_hour">시간별</string>
+    <string name="stats_hour_short">%1$d시</string>
+    <string name="stats_most_viewed_movies">가장 많이 본 영화</string>
+    <string name="stats_most_viewed_series">가장 많이 본 시리즈</string>
+    <string name="stats_most_popular_movies">가장 인기 있는 영화</string>
+    <string name="stats_most_popular_series">가장 인기 있는 시리즈</string>
+    <plurals name="stats_viewers_count">
+        <item quantity="other">시청자 %d명</item>
+    </plurals>
+    <string name="stats_clients">클라이언트</string>
+    <string name="stats_by_media_type">미디어 유형별</string>
+    <string name="stats_time_in_total">총 %1$s</string>
+    <plurals name="stats_plays_in_total">
+        <item quantity="other">총 %1$s회 재생</item>
+    </plurals>
+    <string name="stats_peak">최고: %1$s · %2$s</string>
+    <string name="home_hour_am">오전 %1$d시</string>
+    <string name="home_hour_pm">오후 %1$d시</string>
+    <string name="home_last_stream">마지막 스트림 %1$s: %2$s 님이 %4$s에서 %3$s 시청.</string>
+    <string name="home_peak_hours">피크 시간</string>
+    <plurals name="home_peak_hours_range">
+        <item quantity="other">최근 %1$d일 · %2$s회 재생</item>
+    </plurals>
+    <plurals name="home_peak_busiest">
+        <item quantity="other">가장 바쁨 %1$s %2$s · %3$d회 재생</item>
+    </plurals>
+    <string name="home_peak_quietest">가장 한가함 %1$s %2$s · 유지보수에 적합</string>
+    <string name="home_runway_over_year">1년 이상 쓸 공간 남음</string>
+    <plurals name="home_runway_days_left">
+        <item quantity="other">약 %d일 쓸 공간 남음</item>
+    </plurals>
+    <string name="home_runway_no_history">아직 예측할 기록이 부족합니다</string>
+    <string name="home_disk_runway">디스크 잔여 기간</string>
+    <string name="home_runway_range">범위 %1$d–%2$d일</string>
+    <string name="home_runway_per_day">하루 %1$s</string>
+    <string name="home_runway_confidence">신뢰도 %1$s</string>
+    <string name="home_free_of_total">%2$s 중 %1$s 남음</string>
+    <string name="home_hall_of_fame">명예의 전당</string>
+    <plurals name="home_plays_and_hours">
+        <item quantity="other">%1$s회 재생 · %2$s시간</item>
+    </plurals>
+    <plurals name="home_plays_formatted">
+        <item quantity="other">%1$s회 재생</item>
+    </plurals>
+    <string name="home_this_week">이번 주</string>
+    <string name="home_top_title">인기 작품</string>
+    <string name="home_quiet_this_week">이번 주 조용함: %1$s</string>
+    <string name="home_plays_today">오늘 재생</string>
+    <string name="home_hours_today">오늘 시청 시간</string>
+    <string name="home_hours_unit">시간</string>
+    <string name="home_active_today">오늘 활동</string>
+    <string name="home_compared_last_week">지난주 같은 요일 대비</string>
+    <string name="home_milestones">마일스톤</string>
+    <string name="home_milestones_unlocked">%2$d개 중 %1$d개 달성</string>
+    <string name="home_watch_tonight">오늘 밤 볼거리</string>
+    <string name="home_watch_tonight_sub">집에서 보는 중인 작품</string>
+    <string name="home_quick_actions">빠른 작업</string>
+    <string name="home_sync_jellyfin">Jellyfin 동기화</string>
+    <string name="home_test_integrations">연동 테스트</string>
+    <string name="home_run_backup">백업 실행</string>
+    <string name="home_open_requests">요청 열기</string>
+    <string name="home_connected_apps">연결된 앱</string>
+    <plurals name="home_apps_all_healthy">
+        <item quantity="other">%d개 모두 정상</item>
+    </plurals>
+    <string name="home_apps_failing">%2$d개 중 %1$d개 실패</string>
+    <string name="common_clear">지우기</string>
+    <string name="common_never">없음</string>
+    <string name="activity_filter_all">전체</string>
+    <string name="activity_transcodes">트랜스코딩</string>
+    <string name="activity_watched_today">오늘 시청</string>
+    <string name="activity_plays_24h">24시간 재생</string>
+    <string name="activity_new">새 항목</string>
+    <string name="activity_live_now">지금 라이브 · %1$d</string>
+    <string name="activity_history">기록</string>
+    <string name="activity_search_hint">작품 또는 사용자 검색</string>
+    <string name="activity_thats_everything">모두 표시했습니다</string>
+    <string name="activity_no_plays_yet">아직 재생 기록이 없습니다</string>
+    <string name="activity_nothing_matches">\"%1$s\"와 일치하는 항목 없음</string>
+    <string name="activity_earlier">이전</string>
+    <string name="activity_direct">다이렉트</string>
+    <string name="activity_watched_this_week">이번 주 시청</string>
+    <string name="activity_hours_value">%1$s시간</string>
+    <string name="activity_watched_all_time">전체 시청</string>
+    <string name="activity_recent_plays">최근 재생</string>
+    <string name="activity_no_playback_yet">아직 재생 기록이 없습니다</string>
+    <string name="activity_top_titles_week">이번 주 인기 작품</string>
+    <string name="activity_not_enough_plays">아직 재생 기록이 부족합니다</string>
+    <string name="activity_top_viewers_week">이번 주 최다 시청자</string>
+    <string name="activity_users_trailing">오늘 활동 %1$d명 · 전체 %2$d명</string>
+    <plurals name="streams_streaming_count">
+        <item quantity="other">%d개 스트리밍 중</item>
+    </plurals>
+    <string name="streams_full_key_hint">포스터, 진행률, 일시정지 상태를 보려면 전체 권한 API 키가 필요합니다. 위젯 키는 작품, 시청자, 기기 정보만 가져옵니다.</string>
+    <string name="streams_stop_title">스트림을 중지할까요?</string>
+    <string name="streams_stop_message">%3$s에서 %2$s 님의 %1$s 재생이 종료됩니다.</string>
+    <string name="streams_no_session_id">이 스트림에는 세션 ID가 없어 여기서 중지할 수 없습니다.</string>
+    <string name="streams_stopped">%1$s 중지됨</string>
+    <string name="streams_stop_failed">스트림을 중지할 수 없습니다</string>
+    <string name="streams_empty_title">재생 중인 항목 없음</string>
+    <string name="streams_empty_body">JellyGlance가 새 스트림을 지켜보고 있습니다. 아래로 당겨 다시 확인하세요.</string>
+    <string name="streams_detail_client">클라이언트</string>
+    <string name="streams_detail_device">기기</string>
+    <string name="streams_detail_playback">재생</string>
+    <string name="streams_detail_quality">화질</string>
+    <string name="streams_detail_transcode_reason">트랜스코딩 이유</string>
+    <string name="streams_details">세부정보</string>
+    <string name="streams_open_title">이 작품 열기</string>
+    <string name="streams_message">메시지</string>
+    <plurals name="users_plays_watched">
+        <item quantity="other">%1$s회 재생 · %2$s 시청</item>
+    </plurals>
+    <string name="users_last_watched">최근: %1$s</string>
+    <string name="users_last_seen">마지막 접속</string>
+    <string name="users_watch_history">시청 기록</string>
+    <string name="common_load_more">더 불러오기</string>
+    <string name="users_no_plays">재생 기록이 없습니다.</string>
+    <string name="common_loading_short">로드 중</string>
+    <string name="common_loading">로드 중…</string>
+    <string name="common_unknown_title">알 수 없는 작품</string>
+    <string name="common_plain_http_what">로그인 정보와 API 키</string>
+    <string name="common_plain_http_warning">http://는 암호화되지 않습니다: 사용자와 서버 사이 네트워크에 있는 누구나 %1$s를 읽을 수 있습니다. 홈 네트워크나 VPN에서는 괜찮지만, 인터넷에서 접근 가능한 경우 https://를 사용하세요.</string>
+    <string name="common_connected">연결됨</string>
+    <string name="common_connected_version">연결됨. Jellyfin %1$s</string>
+</resources>

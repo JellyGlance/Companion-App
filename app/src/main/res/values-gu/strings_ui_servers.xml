@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gujarati -->
+<resources>
+    <string name="servers_row">સર્વર</string>
+    <string name="servers_row_summary_one">ફક્ત આ સર્વર. તેમની વચ્ચે બદલવા માટે બીજું ઉમેરો</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d સેવ કરેલું સર્વર</item>
+        <item quantity="other">%d સેવ કરેલા સર્વર</item>
+    </plurals>
+    <string name="servers_title">સર્વર</string>
+    <string name="servers_current">હાલ ઉપયોગમાં</string>
+    <string name="servers_signed_in_as">%1$s તરીકે સાઇન ઇન</string>
+    <string name="servers_api_key">API કી વડે કનેક્ટેડ</string>
+    <string name="servers_add">બીજું સર્વર ઉમેરો</string>
+    <string name="servers_close">બંધ કરો</string>
+    <string name="servers_cancel">રદ કરો</string>
+    <string name="servers_switch">બદલો</string>
+    <string name="servers_switch_title">%1$s પર બદલીએ?</string>
+    <string name="servers_switch_text">તમારું ડેશબોર્ડ, વિજેટ અને અલર્ટ આ સર્વર બતાવશે. તેનું પોતાનું સાઇન-ઇન સાથે આવે છે; જો તે પૂરું થઈ ગયું હોય, તો તમને ફરી સાઇન ઇન કરવા કહેવામાં આવશે.</string>
+    <string name="servers_remove">દૂર કરો</string>
+    <string name="servers_remove_named">%1$s દૂર કરો</string>
+    <string name="servers_remove_title">%1$s દૂર કરીએ?</string>
+    <string name="servers_remove_text">તેનું સેવ કરેલું સાઇન-ઇન આ ફોનમાંથી ડિલીટ થશે. તમે તેને ગમે ત્યારે ફરી ઉમેરી શકો છો.</string>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">ストレージ</string>
+    <string name="widget_storage_description">ディスクの空き容量と満杯になるまでの目安</string>
+    <string name="widget_storage_title">ストレージ</string>
+    <string name="widget_storage_free_pct">空き %1$d%%</string>
+    <string name="widget_storage_free_of">%1$s 中の空き</string>
+    <string name="widget_storage_empty">ディスク情報はまだありません</string>
+    <string name="widget_storage_empty_sub">サインイン済みのアカウントでは、次回のチェック後に表示されます</string>
+    <string name="widget_preview_storage_pct" formatted="false">空き 58%</string>
+    <string name="widget_preview_storage_of">43.6 TB 中の空き</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">ディスク容量不足</string>
+    <string name="settings_low_space_desc">空き容量が %1$d%% を下回るか、1 か月以内に満杯になりそうなとき</string>
+    <string name="storage_alert_title">空きは %1$s のみ (%2$d%%)</string>
+    <string name="storage_alert_text">合計 %1$s 中。空き容量を確保しましょう。</string>
+    <plurals name="storage_alert_days">
+        <item quantity="other">現在のペースだと約 %d 日で満杯</item>
+    </plurals>
+    <string name="storage_alert_headline">ディスク容量が不足しています</string>
+    <string name="storage_alert_caption">ストレージ</string>
+    <string name="storage_free_of">%2$s 中 %1$s 空き</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">%1$s のプロフィールを開く</string>
+    <string name="profile_watching_now">視聴中</string>
+    <string name="profile_this_week">今週</string>
+    <string name="profile_devices">デバイス</string>
+    <string name="profile_most_watched">よく視聴</string>
+    <plurals name="profile_based_on">
+        <item quantity="other">直近 %d 回の再生から</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">すべてカレンダーにエクスポート</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">対応済み</string>
+    <string name="history_kind_storage">ディスク容量不足</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Stocare</string>
+    <string name="widget_storage_description">Spațiul liber pe disc și cât mai durează până se umple</string>
+    <string name="widget_storage_title">Stocare</string>
+    <string name="widget_storage_free_pct">%1$d%% liber</string>
+    <string name="widget_storage_free_of">liber din %1$s</string>
+    <string name="widget_storage_empty">Încă nu există date despre discuri</string>
+    <string name="widget_storage_empty_sub">Apar după următoarea verificare, pentru conturile conectate</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% liber</string>
+    <string name="widget_preview_storage_of">liber din 43,6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Spațiu redus pe disc</string>
+    <string name="settings_low_space_desc">Când spațiul liber scade sub %1$d%% sau discul se umple într-o lună</string>
+    <string name="storage_alert_title">Doar %1$s liber (%2$d%%)</string>
+    <string name="storage_alert_text">Din %1$s în total. E timpul să faci loc.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Plin în aproximativ %d zi la ritmul actual</item>
+        <item quantity="few">Plin în aproximativ %d zile la ritmul actual</item>
+        <item quantity="other">Plin în aproximativ %d de zile la ritmul actual</item>
+    </plurals>
+    <string name="storage_alert_headline">Spațiul pe disc se termină</string>
+    <string name="storage_alert_caption">Stocare</string>
+    <string name="storage_free_of">%1$s liber din %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Deschide profilul lui %1$s</string>
+    <string name="profile_watching_now">Vizionează acum</string>
+    <string name="profile_this_week">Săptămâna aceasta</string>
+    <string name="profile_devices">Dispozitive</string>
+    <string name="profile_most_watched">Cele mai vizionate</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Din ultima redare</item>
+        <item quantity="few">Din ultimele %d redări</item>
+        <item quantity="other">Din ultimele %d de redări</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Exportă tot în calendar</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Acțiune efectuată</string>
+    <string name="history_kind_storage">Spațiu redus pe disc</string>
+</resources>

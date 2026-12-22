@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kannada -->
+<resources>
+    <string name="setupshare_row">ಇನ್ನೊಂದು ಫೋನ್ ಹೊಂದಿಸಿ</string>
+    <string name="setupshare_row_desc">ಈ ಸರ್ವರ್ ಮತ್ತು ನಿಮ್ಮ ಆದ್ಯತೆಗಳೊಂದಿಗೆ QR ಕೋಡ್ ತೋರಿಸಿ</string>
+    <string name="setupshare_title">ಇನ್ನೊಂದು ಫೋನ್ ಹೊಂದಿಸಿ</string>
+    <string name="setupshare_scan">ಇನ್ನೊಂದು ಫೋನ್‌ನ ಕ್ಯಾಮೆರಾದಿಂದ ಇದನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಇದು ಈ ಸರ್ವರ್ ಮತ್ತು ನಿಮ್ಮ ಆದ್ಯತೆಗಳೊಂದಿಗೆ JellyGlance ತೆರೆಯುತ್ತದೆ; ಸೈನ್ ಇನ್ ಅಲ್ಲಿಯೇ ಮಾಡಬೇಕು.</string>
+    <string name="setupshare_no_secrets">ನಿಮ್ಮ API ಕೀ ಮತ್ತು ಸೈನ್ ಇನ್ ಎಂದಿಗೂ ಕೋಡ್‌ನಲ್ಲಿ ಇರುವುದಿಲ್ಲ.</string>
+    <string name="setupshare_qr_desc">ಇನ್ನೊಂದು ಫೋನ್ ಹೊಂದಿಸಲು QR ಕೋಡ್</string>
+    <string name="setupshare_prefilled">ನಿಮ್ಮ ಇನ್ನೊಂದು ಫೋನ್‌ನಿಂದ ಸರ್ವರ್ ಮತ್ತು ಆದ್ಯತೆಗಳು. ಮುಂದುವರಿದಾಗ ಅವು ಅನ್ವಯವಾಗುತ್ತವೆ.</string>
+    <string name="setupshare_apply_title">ಇನ್ನೊಂದು ಫೋನ್‌ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬಳಸುವುದೇ?</string>
+    <string name="setupshare_apply_text">ಇದು ನಿಮ್ಮ ಆದ್ಯತೆಗಳನ್ನು ಮಾತ್ರ ಬದಲಾಯಿಸುತ್ತದೆ. ಸರ್ವರ್ ಮತ್ತು ಸೈನ್ ಇನ್ ಹಾಗೆಯೇ ಇರುತ್ತವೆ.</string>
+    <string name="setupshare_nothing">ನಿಮ್ಮ ಆದ್ಯತೆಗಳು ಈಗಾಗಲೇ ಇನ್ನೊಂದು ಫೋನ್‌ಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ.</string>
+    <string name="setupshare_apply">ಬಳಸಿ</string>
+    <string name="backup_header">ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಬ್ಯಾಕಪ್</string>
+    <string name="backup_save">ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಬ್ಯಾಕಪ್ ಮಾಡಿ</string>
+    <string name="backup_save_desc">ನಿಮ್ಮ ಆದ್ಯತೆಗಳು ಮತ್ತು ಸರ್ವರ್ ವಿಳಾಸವನ್ನು ಫೈಲ್‌ಗೆ ಉಳಿಸಿ. ಕೀಗಳು ಅಥವಾ ಸೈನ್ ಇನ್ ಇಲ್ಲ.</string>
+    <string name="backup_restore">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="backup_restore_desc">ಬ್ಯಾಕಪ್ ಫೈಲ್‌ನಿಂದ ಆದ್ಯತೆಗಳನ್ನು ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="backup_saved">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="backup_save_failed">ಬ್ಯಾಕಪ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ</string>
+    <string name="backup_bad_file">ಇದು JellyGlance ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಬ್ಯಾಕಪ್ ಅಲ್ಲ, ಅಥವಾ ಹೊಸ ಆವೃತ್ತಿಯದು.</string>
+    <string name="backup_restore_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸುವುದೇ?</string>
+    <string name="backup_will_change">ಇವು ಬದಲಾಗುತ್ತವೆ:</string>
+    <string name="backup_restored">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗಿದೆ</string>
+    <string name="backup_restore_action">ಮರುಸ್ಥಾಪಿಸಿ</string>
+    <string name="backup_switch_title">ಸರ್ವರ್ ಕೂಡ ಬದಲಾಯಿಸುವುದೇ?</string>
+    <string name="backup_switch_text">ಬ್ಯಾಕಪ್ %1$s ಗಾಗಿ ಇದೆ, ಆದರೆ ಈ ಫೋನ್ %2$s ಬಳಸುತ್ತಿದೆ. ಬದಲಾಯಿಸಿದರೆ ಮತ್ತೆ ಸೈನ್ ಇನ್ ಮಾಡಬೇಕು.</string>
+    <string name="backup_switch_yes">ಸರ್ವರ್ ಬದಲಾಯಿಸಿ</string>
+    <string name="backup_switch_no">ಈ ಸರ್ವರ್ ಇರಲಿ</string>
+    <string name="backup_ok">ಸರಿ</string>
+    <string name="backup_item_appearance">ಥೀಮ್ ಮತ್ತು ಬಣ್ಣಗಳು</string>
+    <string name="backup_item_widgets">ವಿಜೆಟ್ ನೋಟ</string>
+    <string name="backup_item_dashboard">ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಕಾರ್ಡ್‌ಗಳು</string>
+    <string name="backup_item_home">ಹೋಮ್ ವಿನ್ಯಾಸ</string>
+    <string name="backup_item_alerts">ಎಚ್ಚರಿಕೆಗಳು</string>
+    <string name="backup_item_quiet">ನಿಶ್ಯಬ್ದ ಸಮಯ</string>
+    <string name="backup_item_digest">ಸಾರಾಂಶ ಮತ್ತು ವಾರದ ಸಾರಾಂಶ</string>
+</resources>

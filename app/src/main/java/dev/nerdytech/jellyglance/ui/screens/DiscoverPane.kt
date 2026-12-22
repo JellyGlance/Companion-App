@@ -51,6 +51,8 @@ import dev.nerdytech.jellyglance.ui.components.Pill
 import dev.nerdytech.jellyglance.ui.components.Poster
 import dev.nerdytech.jellyglance.ui.theme.Good
 import kotlinx.coroutines.delay
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 
 /** Search Seerr and browse its discover rows; tapping a title opens the media page to request it. */
 @Composable
@@ -86,19 +88,27 @@ fun DiscoverPane(vm: AppViewModel, openMedia: (MediaItem) -> Unit, openList: (St
         item {
             OutlinedTextField(
                 value = query, onValueChange = { query = it }, singleLine = true,
-                placeholder = { Text("Search movies and shows") },
+                placeholder = { Text(stringResource(R.string.discover_search_hint)) },
                 leadingIcon = { Icon(Icons.Rounded.Search, null) },
-                trailingIcon = { if (query.isNotEmpty()) IconButton(onClick = { query = "" }) { Icon(Icons.Rounded.Clear, "Clear") } },
+                trailingIcon = {
+                    if (query.isNotEmpty()) Row {
+                        if (query.trim().length >= 2) SaveSearchButton(vm.requestHistory, query)
+                        IconButton(onClick = { query = "" }) { Icon(Icons.Rounded.Clear, stringResource(R.string.requests_clear)) }
+                    }
+                },
+                keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(imeAction = androidx.compose.ui.text.input.ImeAction.Search),
+                keyboardActions = androidx.compose.foundation.text.KeyboardActions(onSearch = { vm.requestHistory.record(query) }),
                 shape = RoundedCornerShape(16.dp), modifier = col.padding(horizontal = 16.dp, vertical = 8.dp),
             )
         }
+        if (query.trim().length < 2) item { SearchHistoryChips(vm.requestHistory, col.padding(horizontal = 16.dp)) { query = it } }
         error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall, modifier = col.padding(16.dp)) } }
 
         val found = results
         if (found != null || searching) {
             if (searching) item { dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(24.dp)) }
-            if (found != null && found.isEmpty() && !searching) item { Text("Nothing found for \"$query\"", modifier = col.padding(16.dp), color = MaterialTheme.colorScheme.onSurfaceVariant) }
-            items(found ?: emptyList()) { m -> ResultRow(m, col) { openMedia(m) } }
+            if (found != null && found.isEmpty() && !searching) item { Text(stringResource(R.string.discover_nothing_found, query), modifier = col.padding(16.dp), color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            items(found ?: emptyList()) { m -> ResultRow(m, col) { vm.requestHistory.record(query); openMedia(m) } }
         } else {
             rows.forEach { row ->
                 item(key = "row-${row.key}") {
@@ -110,7 +120,7 @@ fun DiscoverPane(vm: AppViewModel, openMedia: (MediaItem) -> Unit, openList: (St
                         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                             Text(row.title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                             if (row.kind == "items" && page?.hasMore == true) {
-                                Text("See all", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary,
+                                Text(stringResource(R.string.discover_see_all), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.clickable { openList(sourceId, row.key, null, row.title) }.padding(4.dp))
                             }
                         }
@@ -142,7 +152,8 @@ fun PosterCard(m: MediaItem, width: androidx.compose.ui.unit.Dp = 108.dp, onClic
             m.badge?.let { b ->
                 // Solid so it stays readable on any poster.
                 Text(
-                    b, style = MaterialTheme.typography.labelSmall, color = androidx.compose.ui.graphics.Color.White, maxLines = 1,
+                    discoverBadgeText(b), style = MaterialTheme.typography.labelSmall, color = androidx.compose.ui.graphics.Color.White, maxLines = 1,
+                    overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, softWrap = false,
                     modifier = Modifier.align(Alignment.TopStart).padding(6.dp)
                         .background(if (m.inLibrary) Good else MaterialTheme.colorScheme.primary, RoundedCornerShape(50))
                         .padding(horizontal = 8.dp, vertical = 3.dp),
@@ -152,7 +163,7 @@ fun PosterCard(m: MediaItem, width: androidx.compose.ui.unit.Dp = 108.dp, onClic
         Spacer(Modifier.height(4.dp))
         Text(m.title, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
         Text(
-            listOf(m.year, if (m.mediaType == "tv") "Series" else "Movie").filter { it.isNotBlank() }.joinToString(" · "),
+            listOf(m.year, requestsKindText(m.mediaType == "tv")).filter { it.isNotBlank() }.joinToString(" · "),
             style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
@@ -166,11 +177,25 @@ private fun ResultRow(m: MediaItem, modifier: Modifier, onClick: () -> Unit) {
         Column(Modifier.weight(1f)) {
             Text(m.title, style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
             Text(
-                listOf(m.year, if (m.mediaType == "tv") "Series" else "Movie").filter { it.isNotBlank() }.joinToString(" · "),
+                listOf(m.year, requestsKindText(m.mediaType == "tv")).filter { it.isNotBlank() }.joinToString(" · "),
                 style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             if (m.overview.isNotBlank()) Text(m.overview, style = MaterialTheme.typography.bodySmall, maxLines = 2, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        m.badge?.let { Spacer(Modifier.width(8.dp)); Pill(it, if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
+        m.badge?.let { Spacer(Modifier.width(8.dp)); Pill(discoverBadgeText(it), if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
     }
+}
+
+/** "Series" or "Movie" for a title's media type. */
+@Composable
+internal fun requestsKindText(tv: Boolean): String = stringResource(if (tv) R.string.requests_kind_series else R.string.requests_kind_movie)
+
+/** Translates the English availability badge that [MediaItem.badge] produces. */
+@Composable
+internal fun discoverBadgeText(badge: String): String = when (badge) {
+    "In library" -> stringResource(R.string.discover_badge_in_library)
+    "Partly in library" -> stringResource(R.string.discover_badge_partly_in_library)
+    "Requested" -> stringResource(R.string.requests_status_requested)
+    "Processing" -> stringResource(R.string.requests_status_processing)
+    else -> badge
 }

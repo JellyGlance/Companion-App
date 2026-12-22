@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ukrainian -->
+<resources>
+    <string name="servers_row">Сервери</string>
+    <string name="servers_row_summary_one">Лише цей сервер. Додайте ще один, щоб перемикатися між ними</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d збережений сервер</item>
+        <item quantity="few">%d збережені сервери</item>
+        <item quantity="many">%d збережених серверів</item>
+        <item quantity="other">%d збереженого сервера</item>
+    </plurals>
+    <string name="servers_title">Сервери</string>
+    <string name="servers_current">Використовується зараз</string>
+    <string name="servers_signed_in_as">Ви ввійшли як %1$s</string>
+    <string name="servers_api_key">Під\'єднано через API-ключ</string>
+    <string name="servers_add">Додати ще сервер</string>
+    <string name="servers_close">Закрити</string>
+    <string name="servers_cancel">Скасувати</string>
+    <string name="servers_switch">Перемкнути</string>
+    <string name="servers_switch_title">Перемкнутися на %1$s?</string>
+    <string name="servers_switch_text">Панель, віджети та сповіщення показуватимуть цей сервер. Його власний вхід зберігається; якщо термін дії минув, вас попросять увійти знову.</string>
+    <string name="servers_remove">Видалити</string>
+    <string name="servers_remove_named">Видалити %1$s</string>
+    <string name="servers_remove_title">Видалити %1$s?</string>
+    <string name="servers_remove_text">Збережений вхід буде видалено з цього телефона. Ви будь-коли можете додати сервер знову.</string>
+</resources>

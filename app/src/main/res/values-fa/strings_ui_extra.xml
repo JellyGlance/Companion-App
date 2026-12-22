@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">فضای ذخیره‌سازی</string>
+    <string name="widget_storage_description">فضای خالی دیسک و زمان باقی‌مانده تا پر شدن</string>
+    <string name="widget_storage_title">فضای ذخیره‌سازی</string>
+    <string name="widget_storage_free_pct">%1$d%% آزاد</string>
+    <string name="widget_storage_free_of">آزاد از %1$s</string>
+    <string name="widget_storage_empty">هنوز آماری از دیسک نیست</string>
+    <string name="widget_storage_empty_sub">پس از بررسی بعدی، برای حساب‌های واردشده نمایش داده می‌شوند</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% آزاد</string>
+    <string name="widget_preview_storage_of">آزاد از 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">فضای کم دیسک</string>
+    <string name="settings_low_space_desc">وقتی فضای آزاد به زیر %1$d%% برسد یا تا یک ماه دیگر پر شود</string>
+    <string name="storage_alert_title">فقط %1$s آزاد (%2$d%%)</string>
+    <string name="storage_alert_text">از %1$s در کل. وقت آن است که کمی جا باز کنید.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">با روند فعلی حدود %d روز دیگر پر می‌شود</item>
+        <item quantity="other">با روند فعلی حدود %d روز دیگر پر می‌شود</item>
+    </plurals>
+    <string name="storage_alert_headline">فضای دیسک رو به اتمام است</string>
+    <string name="storage_alert_caption">فضای ذخیره‌سازی</string>
+    <string name="storage_free_of">%1$s آزاد از %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">باز کردن نمایهٔ %1$s</string>
+    <string name="profile_watching_now">در حال تماشا</string>
+    <string name="profile_this_week">این هفته</string>
+    <string name="profile_devices">دستگاه‌ها</string>
+    <string name="profile_most_watched">پربازدیدترین‌ها</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">از %d پخش آخر</item>
+        <item quantity="other">از %d پخش آخر</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">افزودن همه به تقویم</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">اقدام انجام شد</string>
+    <string name="history_kind_storage">فضای کم دیسک</string>
+</resources>

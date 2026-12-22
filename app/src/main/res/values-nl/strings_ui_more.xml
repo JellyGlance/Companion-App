@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vanavond-widget, activiteitenkalender, weekvergelijking, ontbrekende afleveringen, Snelle acties, zoekgeschiedenis, alleen-lezenmodus, diagnose. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Vanavond</string>
+    <string name="widget_tonight_description">Wat vandaag uitkomt en wat sinds middernacht is toegevoegd</string>
+    <string name="widget_tonight_title">Vanavond</string>
+    <string name="widget_tonight_airing">Vandaag uitgezonden</string>
+    <string name="widget_tonight_added">Vandaag toegevoegd</string>
+    <string name="widget_tonight_waiting">Nog niet gedownload</string>
+    <string name="widget_tonight_empty">Niets nieuws vanavond</string>
+    <string name="widget_tonight_empty_sub">Vandaag komt niets uit en er is nog niets toegevoegd</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d klaar</item>
+        <item quantity="other">%d klaar</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 klaar</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Server onbereikbaar sinds %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalender</string>
+    <string name="stats_tab_compare">Deze week</string>
+    <string name="stats_tab_gaps">Ontbrekende afleveringen</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Vorige maand</string>
+    <string name="calendar_next_month">Volgende maand</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dag met afspeelbeurten</item>
+        <item quantity="other">%d dagen met afspeelbeurten</item>
+    </plurals>
+    <string name="calendar_no_plays">Op deze dag is niets afgespeeld.</string>
+    <string name="calendar_too_far">Die dag is te lang geleden om elke afspeelbeurt te tonen. De totalen hierboven tellen nog steeds mee.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">De laatste zeven dagen, vandaag inbegrepen, vergeleken met de zeven daarvoor.</string>
+    <string name="compare_last_week">Vorige week: %1$s</string>
+    <string name="compare_new">Nieuw</string>
+    <string name="compare_this_week">Deze week</string>
+    <string name="compare_top_viewers">Topkijkers</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Elk seizoen controleren…</string>
+    <string name="gaps_none">Geen ontbrekende afleveringen. Elk seizoen is compleet.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serie mist %2$d afleveringen</item>
+        <item quantity="other">%1$d series missen %2$d afleveringen</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Vergeleken met %1$s. Zoeken vraagt het om de ontbrekende afleveringen te zoeken.</string>
+    <string name="gaps_sonarr_off">Sonarr is niet verbonden, dus gaten worden gevonden via de afleveringsnummering.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d aflevering ontbreekt</item>
+        <item quantity="other">%d afleveringen ontbreken</item>
+    </plurals>
+    <string name="gaps_season">Seizoen %1$d</string>
+    <string name="gaps_have_of">%1$d van %2$d</string>
+    <string name="gaps_search">Ontbrekende zoeken</string>
+    <string name="gaps_searching">Sonarr vragen…</string>
+    <string name="gaps_search_started">Sonarr is aan het zoeken</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Snelle acties bewerken</string>
+    <string name="quick_edit_title">Snelle acties</string>
+    <string name="quick_empty">Geen acties gekozen. Tik op het potlood om er toe te voegen.</string>
+    <string name="quick_scan_libraries">Bibliotheken scannen</string>
+    <string name="quick_scan_started">Bibliotheekscan gestart</string>
+    <string name="quick_open_streams">Streams openen</string>
+    <string name="quick_pinned_jobs">Vastgezette Jellyfin-taken</string>
+    <string name="quick_pin_hint">Zet een taak vast via Beheerder &gt; Geplande Jellyfin-taken om die hier toe te voegen.</string>
+    <string name="quick_save">Opslaan</string>
+    <string name="quick_pin_job">%1$s vastzetten in Snelle acties</string>
+    <string name="quick_unpin_job">%1$s losmaken uit Snelle acties</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Opgeslagen zoekopdrachten</string>
+    <string name="search_recent">Recent</string>
+    <string name="search_clear_recent">Wissen</string>
+    <string name="search_forget">%1$s verwijderen uit recente zoekopdrachten</string>
+    <string name="search_unsave">%1$s verwijderen uit opgeslagen zoekopdrachten</string>
+    <string name="search_save_this">Deze zoekopdracht opslaan</string>
+    <string name="search_unsave_this">Verwijderen uit opgeslagen zoekopdrachten</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Alleen-lezenmodus</string>
+    <string name="readonly_title">Alleen-lezenmodus</string>
+    <string name="readonly_desc">Kijken, niet aankomen: verbergt goedkeuren, stoppen, berichten en beheeracties, en weigert ze als ze toch worden geprobeerd. Uitzetten vraagt om je schermvergrendeling, als de telefoon er een heeft.</string>
+    <string name="readonly_on">Alleen-lezen</string>
+    <string name="readonly_unlock_title">Alleen-lezenmodus uitzetten</string>
+    <string name="readonly_unlock_sub">Bevestig dat jij het bent</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Diagnose delen</string>
+    <string name="diagnostics_building">Verbinding testen…</string>
+</resources>

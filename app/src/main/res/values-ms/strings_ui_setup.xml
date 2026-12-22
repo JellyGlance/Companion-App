@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malay -->
+<resources>
+    <string name="setupshare_row">Sediakan telefon lain</string>
+    <string name="setupshare_row_desc">Tunjukkan kod QR dengan pelayan ini dan pilihan anda</string>
+    <string name="setupshare_title">Sediakan telefon lain</string>
+    <string name="setupshare_scan">Imbas ini dengan kamera telefon yang satu lagi. Ia membuka JellyGlance dengan pelayan ini dan pilihan anda; anda masih perlu log masuk di sana.</string>
+    <string name="setupshare_no_secrets">Kunci API dan log masuk anda tidak sekali-kali disertakan dalam kod.</string>
+    <string name="setupshare_qr_desc">Kod QR untuk menyediakan telefon lain</string>
+    <string name="setupshare_prefilled">Pelayan dan pilihan daripada telefon anda yang lain. Ia digunakan apabila anda teruskan.</string>
+    <string name="setupshare_apply_title">Guna tetapan daripada telefon lain?</string>
+    <string name="setupshare_apply_text">Ini hanya mengubah pilihan anda. Pelayan dan log masuk anda kekal seperti sedia ada.</string>
+    <string name="setupshare_nothing">Pilihan anda sudah sepadan dengan telefon yang satu lagi.</string>
+    <string name="setupshare_apply">Gunakan</string>
+    <string name="backup_header">Sandaran tetapan</string>
+    <string name="backup_save">Sandarkan tetapan</string>
+    <string name="backup_save_desc">Simpan pilihan dan alamat pelayan anda ke fail. Tanpa kunci atau log masuk.</string>
+    <string name="backup_restore">Pulihkan tetapan</string>
+    <string name="backup_restore_desc">Muatkan pilihan daripada fail sandaran</string>
+    <string name="backup_saved">Tetapan disimpan</string>
+    <string name="backup_save_failed">Tidak dapat menyimpan sandaran</string>
+    <string name="backup_bad_file">Ini bukan sandaran tetapan JellyGlance, atau ia daripada versi yang lebih baharu.</string>
+    <string name="backup_restore_title">Pulihkan tetapan?</string>
+    <string name="backup_will_change">Ini akan berubah:</string>
+    <string name="backup_restored">Tetapan dipulihkan</string>
+    <string name="backup_restore_action">Pulihkan</string>
+    <string name="backup_switch_title">Tukar pelayan juga?</string>
+    <string name="backup_switch_text">Sandaran ini untuk %1$s, tetapi telefon ini menggunakan %2$s. Menukar bermakna perlu log masuk semula.</string>
+    <string name="backup_switch_yes">Tukar pelayan</string>
+    <string name="backup_switch_no">Kekalkan pelayan ini</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Tema dan warna</string>
+    <string name="backup_item_widgets">Rupa widget</string>
+    <string name="backup_item_dashboard">Kad papan pemuka</string>
+    <string name="backup_item_home">Susun atur utama</string>
+    <string name="backup_item_alerts">Amaran</string>
+    <string name="backup_item_quiet">Waktu senyap</string>
+    <string name="backup_item_digest">Ringkasan dan imbasan mingguan</string>
+</resources>

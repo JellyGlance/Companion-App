@@ -50,6 +50,9 @@ object CrashReporter {
     @Synchronized
     fun recentErrors(): List<String> = recent.toList()
 
+    /** [text] with server addresses and anything credential-like taken out, as reports are. */
+    fun scrubbed(text: String): String = scrub(text, settings())
+
     private fun scrub(text: String, s: AppSettings): String {
         var t = text
         listOf(s.baseUrl, s.jellyfinUrl).filter { it.isNotBlank() }.forEach { url ->

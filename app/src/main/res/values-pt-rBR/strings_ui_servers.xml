@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Brazil) -->
+<resources>
+    <string name="servers_row">Servidores</string>
+    <string name="servers_row_summary_one">Só este servidor. Adicione outro para alternar entre eles</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d servidor salvo</item>
+        <item quantity="many">%d servidores salvos</item>
+        <item quantity="other">%d servidores salvos</item>
+    </plurals>
+    <string name="servers_title">Servidores</string>
+    <string name="servers_current">Em uso agora</string>
+    <string name="servers_signed_in_as">Conectado como %1$s</string>
+    <string name="servers_api_key">Conectado com uma chave de API</string>
+    <string name="servers_add">Adicionar outro servidor</string>
+    <string name="servers_close">Fechar</string>
+    <string name="servers_cancel">Cancelar</string>
+    <string name="servers_switch">Trocar</string>
+    <string name="servers_switch_title">Trocar para %1$s?</string>
+    <string name="servers_switch_text">Seu painel, widgets e alertas vão mostrar este servidor. O login dele vem junto; se tiver expirado, você precisará fazer login de novo.</string>
+    <string name="servers_remove">Remover</string>
+    <string name="servers_remove_named">Remover %1$s</string>
+    <string name="servers_remove_title">Remover %1$s?</string>
+    <string name="servers_remove_text">O login salvo dele é apagado deste celular. Você pode adicioná-lo de novo quando quiser.</string>
+</resources>

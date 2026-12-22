@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech -->
+<resources>
+    <string name="servers_row">Servery</string>
+    <string name="servers_row_summary_one">Jen tento server. Přidejte další a přepínejte mezi nimi</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d uložený server</item>
+        <item quantity="few">%d uložené servery</item>
+        <item quantity="many">%d uloženého serveru</item>
+        <item quantity="other">%d uložených serverů</item>
+    </plurals>
+    <string name="servers_title">Servery</string>
+    <string name="servers_current">Právě používaný</string>
+    <string name="servers_signed_in_as">Přihlášeno jako %1$s</string>
+    <string name="servers_api_key">Připojeno pomocí API klíče</string>
+    <string name="servers_add">Přidat další server</string>
+    <string name="servers_close">Zavřít</string>
+    <string name="servers_cancel">Zrušit</string>
+    <string name="servers_switch">Přepnout</string>
+    <string name="servers_switch_title">Přepnout na %1$s?</string>
+    <string name="servers_switch_text">Nástěnka, widgety a upozornění budou zobrazovat tento server. Jeho vlastní přihlášení se přenese; pokud vypršelo, budete vyzváni k novému přihlášení.</string>
+    <string name="servers_remove">Odebrat</string>
+    <string name="servers_remove_named">Odebrat %1$s</string>
+    <string name="servers_remove_title">Odebrat %1$s?</string>
+    <string name="servers_remove_text">Uložené přihlášení se z tohoto telefonu smaže. Server můžete kdykoli přidat znovu.</string>
+</resources>

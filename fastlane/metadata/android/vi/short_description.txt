@@ -1,0 +1,1 @@
+Máy chủ Jellyfin trong túi: luồng phát, yêu cầu, thống kê, thông báo, widget.

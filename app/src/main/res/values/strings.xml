@@ -13,4 +13,12 @@
     <string name="widget_requests_description">Approve requests from your home screen.</string>
     <string name="widget_health_name">Server health</string>
     <string name="widget_health_description">Health and stream count.</string>
+    <string name="widget_load_name">Server load</string>
+    <string name="widget_recent_name">Recently added</string>
+    <string name="widget_recent_description">The newest titles in your library.</string>
+    <string name="widget_upcoming_name">Upcoming</string>
+    <string name="widget_upcoming_description">What Sonarr and Radarr have coming up.</string>
+    <string name="widget_downloads_name">Downloads</string>
+    <string name="widget_downloads_description">Active downloads and anything stalled.</string>
+    <string name="widget_load_description">Bandwidth, transcodes and direct plays right now.</string>
 </resources>

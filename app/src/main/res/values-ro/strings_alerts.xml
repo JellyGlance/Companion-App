@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Romanian -->
+<resources>
+    <string name="channel_alerts_name">Alerte server</string>
+    <string name="channel_alerts_description">Verificări de stare eșuate, descărcări blocate și probleme deschise</string>
+    <string name="channel_streams_name">Streamuri noi</string>
+    <string name="channel_streams_description">Cineva a început redarea pe Jellyfin</string>
+    <string name="channel_requests_name">Cereri noi</string>
+    <string name="channel_requests_description">Cineva a cerut un film sau un serial (Aprobă / Respinge din notificare)</string>
+    <string name="channel_updates_name">Actualizări aplicație</string>
+    <string name="channel_updates_description">A apărut o versiune nouă de JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Transcodări</string>
+    <string name="channel_transcodes_description">Un stream a început să convertească video, ceea ce încarcă serverul</string>
+    <string name="channel_episodes_name">Episoade noi</string>
+    <string name="channel_episodes_description">Un episod nou dintr-un serial urmărit este gata de vizionat</string>
+    <string name="channel_digest_name">Rezumat zilnic</string>
+    <string name="channel_digest_description">Un rezumat de seară cu redările și titlurile noi ale zilei</string>
+    <string name="channel_instant_name">Alerte instant</string>
+    <string name="channel_instant_description">Afișată cât timp JellyGlance menține o conexiune live pentru alerte instant</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="one">+încă %d</item>
+        <item quantity="few">+încă %d</item>
+        <item quantity="other">+încă %d</item>
+    </plurals>
+    <string name="notif_error_fallback">eroare</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="one">%d stream activ</item>
+        <item quantity="few">%d streamuri active</item>
+        <item quantity="other">%d de streamuri active</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s a oprit vizionarea</string>
+    <string name="notif_stream_paused">Pauză</string>
+    <string name="notif_stream_on_device">pe %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s pe %2$s</string>
+    <string name="notif_stream_follow_live">Urmărește live</string>
+    <string name="notif_stream_message">Mesaj</string>
+    <string name="notif_stream_message_to">Mesaj către %1$s</string>
+    <string name="notif_stream_stop">Oprește</string>
+    <string name="notif_stream_stop_failed">Nu s-a putut opri %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Nu s-a putut trimite mesajul către %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Se oprește %1$s pentru %2$s</string>
+    <string name="notif_stream_message_sent">Mesaj trimis către %1$s</string>
+
+    <string name="notif_follow_live">Urmărire live</string>
+    <string name="notif_follow_stop">Nu mai urmări</string>
+
+    <string name="notif_request_series">Serial</string>
+    <string name="notif_request_movie">Film</string>
+    <plurals name="notif_request_summary">
+        <item quantity="one">%d cerere nouă</item>
+        <item quantity="few">%d cereri noi</item>
+        <item quantity="other">%d de cereri noi</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="one">Aprobă %d</item>
+        <item quantity="few">Aprobă toate cele %d</item>
+        <item quantity="other">Aprobă toate cele %d</item>
+    </plurals>
+    <string name="notif_request_by">Cerut de %1$s</string>
+    <string name="notif_request_someone">cineva</string>
+    <string name="notif_request_approve">Aprobă</string>
+    <string name="notif_request_decline">Respinge</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="one">%d cerere aprobată</item>
+        <item quantity="few">%d cereri aprobate</item>
+        <item quantity="other">%d de cereri aprobate</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Aprobate: %1$d, eșuate: %2$d</string>
+    <string name="notif_request_approve_failed">Nu s-a putut aproba: %1$s</string>
+    <string name="notif_request_approved">Aprobat: %1$s</string>
+    <string name="notif_request_declined">Respins: %1$s</string>
+    <string name="notif_request_approve_title_failed">Nu s-a putut aproba %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Nu s-a putut respinge %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="one">%d cerere este gata de vizionat</item>
+        <item quantity="few">%d cereri sunt gata de vizionat</item>
+        <item quantity="other">%d de cereri sunt gata de vizionat</item>
+    </plurals>
+    <string name="notif_ready_status">Gata de vizionat</string>
+
+    <string name="notif_transcode_original">Original</string>
+    <string name="notif_transcode_lower">calitate mai mică</string>
+    <string name="notif_transcode_why">Motiv: %1$s</string>
+    <string name="notif_transcode_hardware">Hardware: %1$s</string>
+    <string name="notif_transcode_software">Transcodare software (CPU)</string>
+    <string name="notif_transcode_4k">Transcodare 4K</string>
+    <string name="notif_transcode_headline">Se transcodează</string>
+    <string name="notif_transcode_title_4k">Transcodare 4K: %1$s</string>
+    <string name="notif_transcode_title">Se transcodează: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d h %2$d min</string>
+    <string name="notif_digest_minutes">%1$d min</string>
+    <string name="notif_digest_watched_by">Vizionat de %1$s</string>
+    <string name="notif_digest_watched">%1$s vizionate</string>
+    <string name="notif_digest_most_watched">Cel mai vizionat: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="one">Cel mai vizionat: %1$s (%2$d redare)</item>
+        <item quantity="few">Cel mai vizionat: %1$s (%2$d redări)</item>
+        <item quantity="other">Cel mai vizionat: %1$s (%2$d de redări)</item>
+    </plurals>
+    <string name="notif_digest_new">Nou: %1$s</string>
+    <string name="notif_digest_this_week">Săptămâna aceasta: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Săptămâna aceasta: %1$s · cel mai activ: %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="one">%d redare</item>
+        <item quantity="few">%d redări</item>
+        <item quantity="other">%d de redări</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="one">%d titlu nou</item>
+        <item quantity="few">%d titluri noi</item>
+        <item quantity="other">%d de titluri noi</item>
+    </plurals>
+    <string name="notif_digest_title">Azi: %1$s</string>
+    <string name="notif_digest_quiet">O zi liniștită</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="one">%d redare azi</item>
+        <item quantity="few">%d redări azi</item>
+        <item quantity="other">%d de redări azi</item>
+    </plurals>
+    <string name="notif_digest_caption">Ziua ta pe JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s vizionate în total</string>
+    <string name="notif_week_top">Top: %1$s</string>
+    <string name="notif_week_added">Adăugate: %1$s</string>
+    <string name="notif_week_busiest">Cea mai activă zi: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="one">%d redare</item>
+        <item quantity="few">%d redări</item>
+        <item quantity="other">%d de redări</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="one">%d nou</item>
+        <item quantity="few">%d noi</item>
+        <item quantity="other">%d noi</item>
+    </plurals>
+    <string name="notif_week_title">Săptămâna ta: %1$s</string>
+    <string name="notif_week_quiet">O săptămână liniștită</string>
+    <plurals name="notif_week_headline">
+        <item quantity="one">%d redare săptămâna aceasta</item>
+        <item quantity="few">%d redări săptămâna aceasta</item>
+        <item quantity="other">%d de redări săptămâna aceasta</item>
+    </plurals>
+    <string name="notif_week_caption">Săptămâna ta pe JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="one">%d episod nou</item>
+        <item quantity="few">%d episoade noi</item>
+        <item quantity="other">%d de episoade noi</item>
+    </plurals>
+    <string name="notif_episode_new">Episod nou · %1$s</string>
+
+    <string name="notif_session_sign_in">Conectează-te</string>
+    <string name="notif_session_soon_title">Conectarea ta expiră curând</string>
+    <string name="notif_session_soon_text">Conectează-te din nou ca alertele, widgeturile și butoanele Aprobă să funcționeze în continuare.</string>
+    <string name="notif_session_soon_headline">Conectarea expiră curând</string>
+    <string name="notif_session_ends_at">expiră la %1$s</string>
+    <string name="notif_session_soon_row_stop">Alertele, widgeturile și butoanele Aprobă se opresc când expiră</string>
+    <string name="notif_session_soon_row_renew">Conectează-te din nou acum ca să funcționeze în continuare</string>
+    <string name="notif_session_out_title">Ai fost deconectat</string>
+    <string name="notif_session_out_text">Alertele, widgeturile și butoanele Aprobă sunt în pauză până te conectezi din nou.</string>
+    <string name="notif_session_out_headline">Deconectat</string>
+    <string name="notif_session_ended">sesiunea ta a expirat</string>
+    <string name="notif_session_out_row_paused">Alertele, widgeturile și butoanele Aprobă sunt în pauză</string>
+    <string name="notif_session_out_row_tap">Atinge Conectează-te ca să continui de unde ai rămas</string>
+
+    <string name="notif_update_action">Actualizează</string>
+    <string name="notif_update_skip">Omite această versiune</string>
+    <string name="notif_update_title">Actualizare disponibilă</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · ai %2$s</string>
+    <string name="notif_update_caption">Actualizare JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: verificarea stării eșuează</string>
+    <string name="notif_problems_offline">JellyGlance nu poate fi accesat</string>
+    <string name="notif_problems_open">Deschide panoul</string>
+    <plurals name="notif_problems_count">
+        <item quantity="one">%d element necesită atenție</item>
+        <item quantity="few">%d elemente necesită atenție</item>
+        <item quantity="other">%d de elemente necesită atenție</item>
+    </plurals>
+    <string name="notif_problems_tap">Atinge pentru a deschide panoul</string>
+    <string name="notif_problems_headline">Necesită atenție</string>
+    <string name="notif_problems_caption">Pe serverul tău JellyGlance</string>
+
+    <string name="notif_instant_title">Alertele instant sunt active</string>
+    <string name="notif_instant_text">Se urmăresc streamuri și cereri noi</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="one">Aprobă %d</item>
+        <item quantity="few">Aprobă toate cele %d</item>
+        <item quantity="other">Aprobă toate cele %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="one">Aprobă %d cerere în așteptare</item>
+        <item quantity="few">Aprobă toate cele %d cereri în așteptare</item>
+        <item quantity="other">Aprobă toate cele %d de cereri în așteptare</item>
+    </plurals>
+
+    <string name="widget_refresh">Reîmprospătează</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_healthy">Funcțional</string>
+    <string name="widget_problem">Problemă</string>
+    <string name="widget_streams">Streamuri</string>
+    <string name="widget_downloads">Descărcări</string>
+    <string name="widget_requests">Cereri</string>
+    <string name="widget_series">Serial</string>
+    <string name="widget_movie">Film</string>
+
+    <string name="widget_cant_refresh">Nu se poate reîmprospăta: %1$s</string>
+    <string name="widget_nothing_playing">Nimic în redare</string>
+
+    <string name="widget_now_playing">În redare</string>
+    <plurals name="widget_live_count">
+        <item quantity="one">%d live</item>
+        <item quantity="few">%d live</item>
+        <item quantity="other">%d live</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Nu se redă nimic</string>
+    <string name="widget_nothing_is_playing_sub">Streamurile apar aici când încep</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="one">%d în așteptare</item>
+        <item quantity="few">%d în așteptare</item>
+        <item quantity="other">%d în așteptare</item>
+    </plurals>
+    <string name="widget_admins_only">Doar pentru administratori</string>
+    <string name="widget_admins_only_sub">Conectează-te ca administrator JellyGlance pentru a aproba aici</string>
+    <string name="widget_caught_up">Totul e la zi</string>
+    <string name="widget_caught_up_sub">Nicio cerere în așteptare</string>
+    <string name="widget_someone">Cineva</string>
+    <string name="widget_approve">Aprobă</string>
+    <string name="widget_decline">Respinge</string>
+    <string name="widget_the_request">cererea</string>
+
+    <string name="widget_load_title">Încărcare server</string>
+    <string name="widget_load_idle">Inactiv</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="one">%d în transcodare</item>
+        <item quantity="few">%d în transcodare</item>
+        <item quantity="other">%d în transcodare</item>
+    </plurals>
+    <string name="widget_load_all_direct">Totul direct</string>
+    <string name="widget_load_mbps_out">Mbps ieșire</string>
+    <string name="widget_load_chart">Lățime de bandă în ultimele șase ore</string>
+    <string name="widget_load_transcode">Transcodare</string>
+    <string name="widget_load_transcode_hw">Transcodare · %1$d HW</string>
+    <string name="widget_load_direct">Direct</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Adăugate recent</string>
+    <plurals name="widget_recent_today">
+        <item quantity="one">%d azi</item>
+        <item quantity="few">%d azi</item>
+        <item quantity="other">%d azi</item>
+    </plurals>
+    <string name="widget_recent_empty">Încă nimic nou</string>
+    <string name="widget_recent_empty_sub">Titlurile noi apar aici</string>
+
+    <string name="widget_upcoming_title">În curând</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="one">%d săptămâna aceasta</item>
+        <item quantity="few">%d săptămâna aceasta</item>
+        <item quantity="other">%d săptămâna aceasta</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Nimic programat</string>
+    <string name="widget_upcoming_empty_sub">Lansările din Sonarr și Radarr apar aici</string>
+    <string name="widget_upcoming_downloaded">Descărcat</string>
+    <string name="widget_today">Azi</string>
+    <string name="widget_today_at">Azi %1$s</string>
+    <string name="widget_tomorrow">Mâine</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="one">%d blocată</item>
+        <item quantity="few">%d blocate</item>
+        <item quantity="other">%d blocate</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="one">%d activă</item>
+        <item quantity="few">%d active</item>
+        <item quantity="other">%d active</item>
+    </plurals>
+    <string name="widget_downloads_empty">Nimic în descărcare</string>
+    <string name="widget_downloads_empty_sub">Descărcările active apar aici</string>
+    <string name="widget_downloads_stalled_label">Blocată</string>
+
+    <string name="widget_preview_live">2 live</string>
+    <string name="widget_preview_transcoding">1 în transcodare</string>
+    <string name="widget_preview_today">3 azi</string>
+    <string name="widget_preview_this_week">4 săptămâna aceasta</string>
+    <string name="widget_preview_pending">2 în așteptare</string>
+    <string name="widget_preview_active">2 active</string>
+    <string name="widget_preview_movie_year">Film · 2024</string>
+    <string name="widget_preview_series_year">Serial · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Film · 2024</string>
+    <string name="widget_preview_request_series">Kim · Serial · 2022</string>
+    <string name="widget_preview_today_time">Azi 21:00</string>
+    <string name="widget_preview_friday">Vin</string>
+    <string name="widget_preview_movie_release">Lansare film</string>
+</resources>

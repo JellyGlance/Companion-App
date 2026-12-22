@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Catalan -->
+<resources>
+    <string name="history_back">Enrere</string>
+    <string name="history_cancel">Cancel·la</string>
+    <string name="history_today">Avui</string>
+    <string name="history_yesterday">Ahir</string>
+    <string name="history_alerts_title">Historial d\'alertes</string>
+    <string name="history_alerts_about">Totes les notificacions que ha enviat l\'app</string>
+    <string name="history_clear">Esborra</string>
+    <string name="history_clear_title">Vols esborrar l\'historial d\'alertes?</string>
+    <string name="history_clear_text">S\'eliminaran totes les entrades de la llista. Les notificacions que encara són al plafó no es toquen.</string>
+    <string name="history_alerts_empty_title">Encara no hi ha alertes</string>
+    <string name="history_alerts_empty_text">Les notificacions que enviï l\'app apareixeran aquí, de la més nova a la més antiga, perquè puguis tornar a veure el que hagis descartat.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d alerta</item>
+        <item quantity="many">%d alertes</item>
+        <item quantity="other">%d alertes</item>
+    </plurals>
+    <string name="history_kind_stream">Reproducció iniciada</string>
+    <string name="history_kind_stream_ended">Reproducció acabada</string>
+    <string name="history_kind_transcode">Transcodificació</string>
+    <string name="history_kind_request">Sol·licitud nova</string>
+    <string name="history_kind_ready">A punt per mirar</string>
+    <string name="history_kind_episode">Episodi nou</string>
+    <string name="history_kind_server">Problema del servidor</string>
+    <string name="history_kind_signin">Inici de sessió</string>
+    <string name="history_kind_update">Actualització de l\'app</string>
+    <string name="history_kind_digest">Resum diari</string>
+    <string name="history_kind_weekly">Resum setmanal</string>
+    <string name="history_kind_other">Alerta</string>
+    <string name="history_health_title">Historial d\'estat</string>
+    <string name="history_health_about">Disponibilitat i incidències dels últims 7 dies</string>
+    <string name="history_health_week">Últims 7 dies</string>
+    <string name="history_health_today_strip">Avui, hora a hora</string>
+    <string name="history_health_incidents">Incidències</string>
+    <string name="history_health_no_incidents">Cap problema en els últims 7 dies.</string>
+    <string name="history_health_uptime">%1$s de disponibilitat</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">De %d comprovació</item>
+        <item quantity="many">De %d comprovacions</item>
+        <item quantity="other">De %d comprovacions</item>
+    </plurals>
+    <string name="history_health_empty_title">Encara hi ha poca cosa</string>
+    <string name="history_health_empty_text">L\'estat del servidor es registra a cada comprovació en segon pla. Torna d\'aquí a unes hores per veure el dia i d\'aquí a una setmana per al gràfic complet.</string>
+    <string name="history_health_ongoing">en curs</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Servidor inaccessible</string>
+    <string name="history_health_failed">Han fallat les comprovacions d\'estat</string>
+    <string name="history_health_lasted">Ha durat %1$s</string>
+    <string name="history_health_for">%1$s fins ara</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">Correcte</string>
+    <string name="history_legend_warn">Alguns problemes</string>
+    <string name="history_legend_bad">Gairebé sempre caigut</string>
+    <string name="history_legend_none">Sense dades</string>
+    <string name="history_day_chart">Disponibilitat per dia: %1$s</string>
+</resources>

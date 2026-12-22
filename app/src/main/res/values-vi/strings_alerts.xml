@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vietnamese -->
+<resources>
+    <string name="channel_alerts_name">Cảnh báo máy chủ</string>
+    <string name="channel_alerts_description">Lỗi kiểm tra tình trạng, tải xuống bị treo và sự cố chưa xử lý</string>
+    <string name="channel_streams_name">Luồng phát mới</string>
+    <string name="channel_streams_description">Có người vừa bắt đầu phát trên Jellyfin</string>
+    <string name="channel_requests_name">Yêu cầu mới</string>
+    <string name="channel_requests_description">Có người yêu cầu phim lẻ hoặc phim bộ (Duyệt / Từ chối ngay từ thông báo)</string>
+    <string name="channel_updates_name">Cập nhật ứng dụng</string>
+    <string name="channel_updates_description">Đã có phiên bản mới của JellyGlance Companion</string>
+    <string name="channel_transcodes_name">Chuyển mã</string>
+    <string name="channel_transcodes_description">Một luồng bắt đầu chuyển mã video, gây tải cho máy chủ</string>
+    <string name="channel_episodes_name">Tập mới</string>
+    <string name="channel_episodes_description">Tập mới của chương trình bạn theo dõi đã sẵn sàng để xem</string>
+    <string name="channel_digest_name">Tóm tắt hằng ngày</string>
+    <string name="channel_digest_description">Bản tóm tắt buổi tối về lượt phát và nội dung mới trong ngày</string>
+    <string name="channel_instant_name">Cảnh báo tức thì</string>
+    <string name="channel_instant_description">Hiển thị khi JellyGlance duy trì kết nối trực tiếp để gửi cảnh báo tức thì</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="other">+%d mục khác</item>
+    </plurals>
+    <string name="notif_error_fallback">lỗi</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="other">%d luồng đang phát</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s đã ngừng xem</string>
+    <string name="notif_stream_paused">Đã tạm dừng</string>
+    <string name="notif_stream_on_device">trên %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s trên %2$s</string>
+    <string name="notif_stream_follow_live">Theo dõi trực tiếp</string>
+    <string name="notif_stream_message">Nhắn tin</string>
+    <string name="notif_stream_message_to">Tin nhắn tới %1$s</string>
+    <string name="notif_stream_stop">Dừng</string>
+    <string name="notif_stream_stop_failed">Không thể dừng %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">Không thể nhắn tin cho %1$s: %2$s</string>
+    <string name="notif_stream_stopping">Đang dừng %1$s của %2$s</string>
+    <string name="notif_stream_message_sent">Đã gửi tin nhắn tới %1$s</string>
+
+    <string name="notif_follow_live">Đang theo dõi trực tiếp</string>
+    <string name="notif_follow_stop">Ngừng theo dõi</string>
+
+    <string name="notif_request_series">Phim bộ</string>
+    <string name="notif_request_movie">Phim lẻ</string>
+    <plurals name="notif_request_summary">
+        <item quantity="other">%d yêu cầu mới</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="other">Duyệt cả %d</item>
+    </plurals>
+    <string name="notif_request_by">Yêu cầu bởi %1$s</string>
+    <string name="notif_request_someone">ai đó</string>
+    <string name="notif_request_approve">Duyệt</string>
+    <string name="notif_request_decline">Từ chối</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="other">Đã duyệt %d yêu cầu</item>
+    </plurals>
+    <string name="notif_request_approved_partial">Đã duyệt %1$d, %2$d thất bại</string>
+    <string name="notif_request_approve_failed">Không thể duyệt: %1$s</string>
+    <string name="notif_request_approved">Đã duyệt %1$s</string>
+    <string name="notif_request_declined">Đã từ chối %1$s</string>
+    <string name="notif_request_approve_title_failed">Không thể duyệt %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">Không thể từ chối %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="other">%d yêu cầu đã sẵn sàng để xem</item>
+    </plurals>
+    <string name="notif_ready_status">Sẵn sàng để xem</string>
+
+    <string name="notif_transcode_original">Gốc</string>
+    <string name="notif_transcode_lower">chất lượng thấp hơn</string>
+    <string name="notif_transcode_why">Lý do: %1$s</string>
+    <string name="notif_transcode_hardware">Phần cứng: %1$s</string>
+    <string name="notif_transcode_software">Chuyển mã bằng phần mềm (CPU)</string>
+    <string name="notif_transcode_4k">Chuyển mã 4K</string>
+    <string name="notif_transcode_headline">Đang chuyển mã</string>
+    <string name="notif_transcode_title_4k">Chuyển mã 4K: %1$s</string>
+    <string name="notif_transcode_title">Đang chuyển mã: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d giờ %2$d phút</string>
+    <string name="notif_digest_minutes">%1$d phút</string>
+    <string name="notif_digest_watched_by">Người xem: %1$s</string>
+    <string name="notif_digest_watched">Đã xem %1$s</string>
+    <string name="notif_digest_most_watched">Xem nhiều nhất: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="other">Xem nhiều nhất: %1$s (%2$d lượt phát)</item>
+    </plurals>
+    <string name="notif_digest_new">Mới: %1$s</string>
+    <string name="notif_digest_this_week">Tuần này: %1$s</string>
+    <string name="notif_digest_this_week_viewer">Tuần này: %1$s · xem nhiều nhất là %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="other">%d lượt phát</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="other">%d nội dung mới</item>
+    </plurals>
+    <string name="notif_digest_title">Hôm nay: %1$s</string>
+    <string name="notif_digest_quiet">Một ngày yên ắng</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="other">%d lượt phát hôm nay</item>
+    </plurals>
+    <string name="notif_digest_caption">Ngày của bạn trên JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">Tổng cộng đã xem %1$s</string>
+    <string name="notif_week_top">Nổi bật: %1$s</string>
+    <string name="notif_week_added">Đã thêm: %1$s</string>
+    <string name="notif_week_busiest">Ngày bận rộn nhất: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="other">%d lượt phát</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="other">%d mới</item>
+    </plurals>
+    <string name="notif_week_title">Tuần của bạn: %1$s</string>
+    <string name="notif_week_quiet">Một tuần yên ắng</string>
+    <plurals name="notif_week_headline">
+        <item quantity="other">%d lượt phát tuần này</item>
+    </plurals>
+    <string name="notif_week_caption">Tuần của bạn trên JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="other">%d tập mới</item>
+    </plurals>
+    <string name="notif_episode_new">Tập mới · %1$s</string>
+
+    <string name="notif_session_sign_in">Đăng nhập</string>
+    <string name="notif_session_soon_title">Phiên đăng nhập sắp hết hạn</string>
+    <string name="notif_session_soon_text">Đăng nhập lại để cảnh báo, tiện ích và nút Duyệt tiếp tục hoạt động.</string>
+    <string name="notif_session_soon_headline">Phiên đăng nhập sắp hết hạn</string>
+    <string name="notif_session_ends_at">hết hạn lúc %1$s</string>
+    <string name="notif_session_soon_row_stop">Cảnh báo, tiện ích và nút Duyệt sẽ ngừng khi phiên hết hạn</string>
+    <string name="notif_session_soon_row_renew">Đăng nhập lại ngay để chúng tiếp tục hoạt động</string>
+    <string name="notif_session_out_title">Bạn đã bị đăng xuất</string>
+    <string name="notif_session_out_text">Cảnh báo, tiện ích và nút Duyệt tạm dừng cho đến khi bạn đăng nhập lại.</string>
+    <string name="notif_session_out_headline">Đã đăng xuất</string>
+    <string name="notif_session_ended">phiên của bạn đã kết thúc</string>
+    <string name="notif_session_out_row_paused">Cảnh báo, tiện ích và nút Duyệt đang tạm dừng</string>
+    <string name="notif_session_out_row_tap">Nhấn Đăng nhập để tiếp tục từ chỗ bạn dừng lại</string>
+
+    <string name="notif_update_action">Cập nhật</string>
+    <string name="notif_update_skip">Bỏ qua phiên bản này</string>
+    <string name="notif_update_title">Có bản cập nhật</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · bạn đang dùng %2$s</string>
+    <string name="notif_update_caption">Cập nhật JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: kiểm tra tình trạng thất bại</string>
+    <string name="notif_problems_offline">Không thể kết nối JellyGlance</string>
+    <string name="notif_problems_open">Mở bảng điều khiển</string>
+    <plurals name="notif_problems_count">
+        <item quantity="other">%d mục cần chú ý</item>
+    </plurals>
+    <string name="notif_problems_tap">Nhấn để mở bảng điều khiển</string>
+    <string name="notif_problems_headline">Cần chú ý</string>
+    <string name="notif_problems_caption">Trên máy chủ JellyGlance của bạn</string>
+
+    <string name="notif_instant_title">Cảnh báo tức thì đang bật</string>
+    <string name="notif_instant_text">Đang theo dõi luồng phát và yêu cầu mới</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="other">Duyệt cả %d</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="other">Duyệt cả %d yêu cầu đang chờ</item>
+    </plurals>
+
+    <string name="widget_refresh">Làm mới</string>
+    <string name="widget_offline">Ngoại tuyến</string>
+    <string name="widget_healthy">Ổn định</string>
+    <string name="widget_problem">Có sự cố</string>
+    <string name="widget_streams">Luồng phát</string>
+    <string name="widget_downloads">Tải xuống</string>
+    <string name="widget_requests">Yêu cầu</string>
+    <string name="widget_series">Phim bộ</string>
+    <string name="widget_movie">Phim lẻ</string>
+
+    <string name="widget_cant_refresh">Không thể làm mới: %1$s</string>
+    <string name="widget_nothing_playing">Không có gì đang phát</string>
+
+    <string name="widget_now_playing">Đang phát</string>
+    <plurals name="widget_live_count">
+        <item quantity="other">%d trực tiếp</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">Không có gì đang phát</string>
+    <string name="widget_nothing_is_playing_sub">Các luồng sẽ hiện ở đây khi bắt đầu</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="other">%d đang chờ</item>
+    </plurals>
+    <string name="widget_admins_only">Chỉ dành cho quản trị viên</string>
+    <string name="widget_admins_only_sub">Đăng nhập bằng tài khoản quản trị JellyGlance để duyệt tại đây</string>
+    <string name="widget_caught_up">Đã xử lý hết</string>
+    <string name="widget_caught_up_sub">Không có yêu cầu nào đang chờ</string>
+    <string name="widget_someone">Ai đó</string>
+    <string name="widget_approve">Duyệt</string>
+    <string name="widget_decline">Từ chối</string>
+    <string name="widget_the_request">yêu cầu này</string>
+
+    <string name="widget_load_title">Tải máy chủ</string>
+    <string name="widget_load_idle">Rảnh</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="other">%d đang chuyển mã</item>
+    </plurals>
+    <string name="widget_load_all_direct">Tất cả phát trực tiếp</string>
+    <string name="widget_load_mbps_out">Mbps ra</string>
+    <string name="widget_load_chart">Băng thông trong sáu giờ qua</string>
+    <string name="widget_load_transcode">Chuyển mã</string>
+    <string name="widget_load_transcode_hw">Chuyển mã · %1$d HW</string>
+    <string name="widget_load_direct">Trực tiếp</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">Mới thêm</string>
+    <plurals name="widget_recent_today">
+        <item quantity="other">%d hôm nay</item>
+    </plurals>
+    <string name="widget_recent_empty">Chưa có gì mới</string>
+    <string name="widget_recent_empty_sub">Nội dung mới sẽ hiện ở đây</string>
+
+    <string name="widget_upcoming_title">Sắp ra mắt</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="other">%d tuần này</item>
+    </plurals>
+    <string name="widget_upcoming_empty">Chưa có lịch</string>
+    <string name="widget_upcoming_empty_sub">Lịch phát hành từ Sonarr và Radarr sẽ hiện ở đây</string>
+    <string name="widget_upcoming_downloaded">Đã tải xuống</string>
+    <string name="widget_today">Hôm nay</string>
+    <string name="widget_today_at">Hôm nay %1$s</string>
+    <string name="widget_tomorrow">Ngày mai</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="other">%d bị treo</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="other">%d đang tải</item>
+    </plurals>
+    <string name="widget_downloads_empty">Không có gì đang tải</string>
+    <string name="widget_downloads_empty_sub">Các lượt tải đang chạy sẽ hiện ở đây</string>
+    <string name="widget_downloads_stalled_label">Bị treo</string>
+
+    <string name="widget_preview_live">2 trực tiếp</string>
+    <string name="widget_preview_transcoding">1 đang chuyển mã</string>
+    <string name="widget_preview_today">3 hôm nay</string>
+    <string name="widget_preview_this_week">4 tuần này</string>
+    <string name="widget_preview_pending">2 đang chờ</string>
+    <string name="widget_preview_active">2 đang tải</string>
+    <string name="widget_preview_movie_year">Phim lẻ · 2024</string>
+    <string name="widget_preview_series_year">Phim bộ · 2022</string>
+    <string name="widget_preview_request_movie">Sam · Phim lẻ · 2024</string>
+    <string name="widget_preview_request_series">Kim · Phim bộ · 2022</string>
+    <string name="widget_preview_today_time">Hôm nay 21:00</string>
+    <string name="widget_preview_friday">T6</string>
+    <string name="widget_preview_movie_release">Phim ra mắt</string>
+</resources>

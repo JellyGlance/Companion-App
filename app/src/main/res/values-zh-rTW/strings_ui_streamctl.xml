@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Traditional, Taiwan) -->
+<resources>
+    <string name="streamctl_pause">暫停</string>
+    <string name="streamctl_resume">繼續</string>
+    <string name="streamctl_back_30">倒轉 30 秒</string>
+    <string name="streamctl_forward_30">快轉 30 秒</string>
+    <string name="streamctl_seek">播放位置</string>
+    <string name="streamctl_command_failed">播放器未接受該指令</string>
+    <string name="streamctl_more">更多選項</string>
+    <string name="streamctl_message_all">傳訊息給所有人</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d 個串流</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}、{title}、{device} 和 {time} 會依每個串流自動填入。</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">%1$d 個播放器無法顯示訊息，將會略過。</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">已傳送到 %1$d 個串流</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">已傳送到 %1$d 個 · %2$d 個串流未收到</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">無法傳送訊息：%1$s</string>
+    <string name="streamctl_stop_all">停止所有串流</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">這會為所有觀看者停止全部 %1$d 個串流。</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">停止 %1$d 個串流</item>
+    </plurals>
+    <string name="streamctl_unlock_title">確認是你本人</string>
+    <string name="streamctl_unlock_subtitle">解鎖以停止所有串流</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">已停止 %1$d 個串流</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">已停止 %1$d 個 · %2$d 個串流無法停止</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">無法停止串流：%1$s</string>
+</resources>

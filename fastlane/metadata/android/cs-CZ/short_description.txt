@@ -1,0 +1,1 @@
+Váš server Jellyfin v kapse: streamy, požadavky, statistiky, upozornění.

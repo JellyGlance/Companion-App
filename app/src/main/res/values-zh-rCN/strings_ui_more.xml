@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">今晚</string>
+    <string name="widget_tonight_description">今天播出的内容和午夜以来新增的内容</string>
+    <string name="widget_tonight_title">今晚</string>
+    <string name="widget_tonight_airing">今日播出</string>
+    <string name="widget_tonight_added">今日新增</string>
+    <string name="widget_tonight_waiting">尚未下载</string>
+    <string name="widget_tonight_empty">今晚没有新内容</string>
+    <string name="widget_tonight_empty_sub">今天没有播出，也还没有新增内容</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="other">%d 个就绪</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 个就绪</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">自 %1$s 起无法连接服务器</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">日历</string>
+    <string name="stats_tab_compare">本周</string>
+    <string name="stats_tab_gaps">缺失单集</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">上个月</string>
+    <string name="calendar_next_month">下个月</string>
+    <plurals name="calendar_active_days">
+        <item quantity="other">%d 天有播放</item>
+    </plurals>
+    <string name="calendar_no_plays">这一天没有播放记录。</string>
+    <string name="calendar_too_far">这一天太久远，无法列出每次播放。上方的总数仍然计入。</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">最近七天（含今天）与之前七天对比。</string>
+    <string name="compare_last_week">上周：%1$s</string>
+    <string name="compare_new">新</string>
+    <string name="compare_this_week">本周</string>
+    <string name="compare_top_viewers">观看最多的用户</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">正在检查每一季…</string>
+    <string name="gaps_none">没有缺失单集。每一季都已完整。</string>
+    <plurals name="gaps_summary">
+        <item quantity="other">%1$d 部剧集缺少 %2$d 集</item>
+    </plurals>
+    <string name="gaps_sonarr_on">以 %1$s 为准。搜索会让它查找缺失的单集。</string>
+    <string name="gaps_sonarr_off">未连接 Sonarr，因此根据单集编号查找缺失。</string>
+    <plurals name="gaps_missing">
+        <item quantity="other">缺少 %d 集</item>
+    </plurals>
+    <string name="gaps_season">第 %1$d 季</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">搜索缺失</string>
+    <string name="gaps_searching">正在询问 Sonarr…</string>
+    <string name="gaps_search_started">Sonarr 正在搜索</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">编辑快捷操作</string>
+    <string name="quick_edit_title">快捷操作</string>
+    <string name="quick_empty">未选择任何操作。点按铅笔图标添加。</string>
+    <string name="quick_scan_libraries">扫描媒体库</string>
+    <string name="quick_scan_started">媒体库扫描已开始</string>
+    <string name="quick_open_streams">打开视频流</string>
+    <string name="quick_pinned_jobs">已固定的 Jellyfin 任务</string>
+    <string name="quick_pin_hint">在 Admin &gt; Jellyfin 计划任务 中固定任意任务，即可添加到这里。</string>
+    <string name="quick_save">保存</string>
+    <string name="quick_pin_job">将 %1$s 固定到快捷操作</string>
+    <string name="quick_unpin_job">从快捷操作取消固定 %1$s</string>
+
+    <!-- Search history -->
+    <string name="search_saved">已保存的搜索</string>
+    <string name="search_recent">最近</string>
+    <string name="search_clear_recent">清除</string>
+    <string name="search_forget">从最近搜索中移除 %1$s</string>
+    <string name="search_unsave">从已保存的搜索中移除 %1$s</string>
+    <string name="search_save_this">保存此搜索</string>
+    <string name="search_unsave_this">从已保存的搜索中移除</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">只读模式</string>
+    <string name="readonly_title">只读模式</string>
+    <string name="readonly_desc">只看不动：隐藏批准、停止、消息和管理操作，尝试时也会拒绝。关闭时会要求屏幕锁（如果手机已设置）。</string>
+    <string name="readonly_on">只读</string>
+    <string name="readonly_unlock_title">关闭只读模式</string>
+    <string name="readonly_unlock_sub">确认是你本人</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">分享诊断信息</string>
+    <string name="diagnostics_building">正在测试连接…</string>
+</resources>

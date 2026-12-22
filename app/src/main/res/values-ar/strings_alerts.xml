@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arabic -->
+<resources>
+    <string name="channel_alerts_name">تنبيهات الخادم</string>
+    <string name="channel_alerts_description">إخفاقات فحص الحالة والتنزيلات المتوقفة والمشكلات المفتوحة</string>
+    <string name="channel_streams_name">بث جديد</string>
+    <string name="channel_streams_description">بدأ أحدهم التشغيل على Jellyfin</string>
+    <string name="channel_requests_name">طلبات جديدة</string>
+    <string name="channel_requests_description">طلب أحدهم فيلمًا أو مسلسلًا (موافقة / رفض من الإشعار)</string>
+    <string name="channel_updates_name">تحديثات التطبيق</string>
+    <string name="channel_updates_description">صدر إصدار جديد من JellyGlance Companion</string>
+    <string name="channel_transcodes_name">تحويل الترميز</string>
+    <string name="channel_transcodes_description">بدأ بث في تحويل الفيديو، ما يزيد الحمل على الخادم</string>
+    <string name="channel_episodes_name">حلقات جديدة</string>
+    <string name="channel_episodes_description">حلقة جديدة من مسلسل تتابعه جاهزة للمشاهدة</string>
+    <string name="channel_digest_name">الملخص اليومي</string>
+    <string name="channel_digest_description">ملخص مسائي لمرات تشغيل اليوم والعناوين الجديدة</string>
+    <string name="channel_instant_name">التنبيهات الفورية</string>
+    <string name="channel_instant_description">يظهر بينما يبقي JellyGlance اتصالًا مباشرًا مفتوحًا للتنبيهات الفورية</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="zero">+%d أخرى</item>
+        <item quantity="one">+%d أخرى</item>
+        <item quantity="two">+%d أخريان</item>
+        <item quantity="few">+%d أخرى</item>
+        <item quantity="many">+%d أخرى</item>
+        <item quantity="other">+%d أخرى</item>
+    </plurals>
+    <string name="notif_error_fallback">خطأ</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="zero">لا يوجد بث قيد التشغيل (%d)</item>
+        <item quantity="one">بث واحد قيد التشغيل (%d)</item>
+        <item quantity="two">بثّان قيد التشغيل (%d)</item>
+        <item quantity="few">%d عمليات بث قيد التشغيل</item>
+        <item quantity="many">%d عملية بث قيد التشغيل</item>
+        <item quantity="other">%d عملية بث قيد التشغيل</item>
+    </plurals>
+    <string name="notif_stream_stopped">توقف %1$s عن المشاهدة</string>
+    <string name="notif_stream_paused">متوقف مؤقتًا</string>
+    <string name="notif_stream_on_device">على %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s على %2$s</string>
+    <string name="notif_stream_follow_live">متابعة مباشرة</string>
+    <string name="notif_stream_message">رسالة</string>
+    <string name="notif_stream_message_to">رسالة إلى %1$s</string>
+    <string name="notif_stream_stop">إيقاف</string>
+    <string name="notif_stream_stop_failed">تعذر إيقاف %1$s: %2$s</string>
+    <string name="notif_stream_message_failed">تعذر إرسال رسالة إلى %1$s: %2$s</string>
+    <string name="notif_stream_stopping">جارٍ إيقاف %1$s لـ %2$s</string>
+    <string name="notif_stream_message_sent">أُرسلت الرسالة إلى %1$s</string>
+
+    <string name="notif_follow_live">متابعة مباشرة</string>
+    <string name="notif_follow_stop">إيقاف المتابعة</string>
+
+    <string name="notif_request_series">مسلسل</string>
+    <string name="notif_request_movie">فيلم</string>
+    <plurals name="notif_request_summary">
+        <item quantity="zero">لا طلبات جديدة (%d)</item>
+        <item quantity="one">طلب جديد واحد (%d)</item>
+        <item quantity="two">طلبان جديدان (%d)</item>
+        <item quantity="few">%d طلبات جديدة</item>
+        <item quantity="many">%d طلبًا جديدًا</item>
+        <item quantity="other">%d طلب جديد</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="zero">الموافقة على الكل (%d)</item>
+        <item quantity="one">الموافقة على %d</item>
+        <item quantity="two">الموافقة على الاثنين (%d)</item>
+        <item quantity="few">الموافقة على الكل (%d)</item>
+        <item quantity="many">الموافقة على الكل (%d)</item>
+        <item quantity="other">الموافقة على الكل (%d)</item>
+    </plurals>
+    <string name="notif_request_by">طلبه %1$s</string>
+    <string name="notif_request_someone">أحدهم</string>
+    <string name="notif_request_approve">موافقة</string>
+    <string name="notif_request_decline">رفض</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="zero">لم تتم الموافقة على أي طلب (%d)</item>
+        <item quantity="one">تمت الموافقة على طلب واحد (%d)</item>
+        <item quantity="two">تمت الموافقة على طلبين (%d)</item>
+        <item quantity="few">تمت الموافقة على %d طلبات</item>
+        <item quantity="many">تمت الموافقة على %d طلبًا</item>
+        <item quantity="other">تمت الموافقة على %d طلب</item>
+    </plurals>
+    <string name="notif_request_approved_partial">تمت الموافقة على %1$d، وأخفق %2$d</string>
+    <string name="notif_request_approve_failed">تعذرت الموافقة: %1$s</string>
+    <string name="notif_request_approved">تمت الموافقة على %1$s</string>
+    <string name="notif_request_declined">تم رفض %1$s</string>
+    <string name="notif_request_approve_title_failed">تعذرت الموافقة على %1$s: %2$s</string>
+    <string name="notif_request_decline_title_failed">تعذر رفض %1$s: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="zero">لا طلبات جاهزة للمشاهدة (%d)</item>
+        <item quantity="one">طلب واحد جاهز للمشاهدة (%d)</item>
+        <item quantity="two">طلبان جاهزان للمشاهدة (%d)</item>
+        <item quantity="few">%d طلبات جاهزة للمشاهدة</item>
+        <item quantity="many">%d طلبًا جاهزًا للمشاهدة</item>
+        <item quantity="other">%d طلب جاهز للمشاهدة</item>
+    </plurals>
+    <string name="notif_ready_status">جاهز للمشاهدة</string>
+
+    <string name="notif_transcode_original">الأصلي</string>
+    <string name="notif_transcode_lower">جودة أقل</string>
+    <string name="notif_transcode_why">السبب: %1$s</string>
+    <string name="notif_transcode_hardware">العتاد: %1$s</string>
+    <string name="notif_transcode_software">تحويل ترميز برمجي (CPU)</string>
+    <string name="notif_transcode_4k">تحويل ترميز 4K</string>
+    <string name="notif_transcode_headline">جارٍ تحويل الترميز</string>
+    <string name="notif_transcode_title_4k">تحويل ترميز 4K: %1$s</string>
+    <string name="notif_transcode_title">جارٍ تحويل الترميز: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d س %2$d د</string>
+    <string name="notif_digest_minutes">%1$d د</string>
+    <string name="notif_digest_watched_by">شاهده %1$s</string>
+    <string name="notif_digest_watched">%1$s من المشاهدة</string>
+    <string name="notif_digest_most_watched">الأكثر مشاهدة: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="zero">الأكثر مشاهدة: %1$s (%2$d تشغيل)</item>
+        <item quantity="one">الأكثر مشاهدة: %1$s (%2$d تشغيل)</item>
+        <item quantity="two">الأكثر مشاهدة: %1$s (%2$d تشغيلان)</item>
+        <item quantity="few">الأكثر مشاهدة: %1$s (%2$d مرات تشغيل)</item>
+        <item quantity="many">الأكثر مشاهدة: %1$s (%2$d مرة تشغيل)</item>
+        <item quantity="other">الأكثر مشاهدة: %1$s (%2$d مرة تشغيل)</item>
+    </plurals>
+    <string name="notif_digest_new">جديد: %1$s</string>
+    <string name="notif_digest_this_week">هذا الأسبوع: %1$s</string>
+    <string name="notif_digest_this_week_viewer">هذا الأسبوع: %1$s · المشاهد الأبرز %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="zero">%d تشغيل</item>
+        <item quantity="one">%d تشغيل</item>
+        <item quantity="two">%d تشغيلان</item>
+        <item quantity="few">%d مرات تشغيل</item>
+        <item quantity="many">%d مرة تشغيل</item>
+        <item quantity="other">%d مرة تشغيل</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="zero">%d عنوان جديد</item>
+        <item quantity="one">%d عنوان جديد</item>
+        <item quantity="two">%d عنوانان جديدان</item>
+        <item quantity="few">%d عناوين جديدة</item>
+        <item quantity="many">%d عنوانًا جديدًا</item>
+        <item quantity="other">%d عنوان جديد</item>
+    </plurals>
+    <string name="notif_digest_title">اليوم: %1$s</string>
+    <string name="notif_digest_quiet">يوم هادئ</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="zero">%d تشغيل اليوم</item>
+        <item quantity="one">%d تشغيل اليوم</item>
+        <item quantity="two">%d تشغيلان اليوم</item>
+        <item quantity="few">%d مرات تشغيل اليوم</item>
+        <item quantity="many">%d مرة تشغيل اليوم</item>
+        <item quantity="other">%d مرة تشغيل اليوم</item>
+    </plurals>
+    <string name="notif_digest_caption">يومك على JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">%1$s من المشاهدة إجمالًا</string>
+    <string name="notif_week_top">الأبرز: %1$s</string>
+    <string name="notif_week_added">أُضيف: %1$s</string>
+    <string name="notif_week_busiest">اليوم الأكثر نشاطًا: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="zero">%d تشغيل</item>
+        <item quantity="one">%d تشغيل</item>
+        <item quantity="two">%d تشغيلان</item>
+        <item quantity="few">%d مرات تشغيل</item>
+        <item quantity="many">%d مرة تشغيل</item>
+        <item quantity="other">%d مرة تشغيل</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="zero">%d جديد</item>
+        <item quantity="one">%d جديد</item>
+        <item quantity="two">%d جديدان</item>
+        <item quantity="few">%d جديدة</item>
+        <item quantity="many">%d جديدًا</item>
+        <item quantity="other">%d جديد</item>
+    </plurals>
+    <string name="notif_week_title">أسبوعك: %1$s</string>
+    <string name="notif_week_quiet">أسبوع هادئ</string>
+    <plurals name="notif_week_headline">
+        <item quantity="zero">%d تشغيل هذا الأسبوع</item>
+        <item quantity="one">%d تشغيل هذا الأسبوع</item>
+        <item quantity="two">%d تشغيلان هذا الأسبوع</item>
+        <item quantity="few">%d مرات تشغيل هذا الأسبوع</item>
+        <item quantity="many">%d مرة تشغيل هذا الأسبوع</item>
+        <item quantity="other">%d مرة تشغيل هذا الأسبوع</item>
+    </plurals>
+    <string name="notif_week_caption">أسبوعك على JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="zero">%d حلقة جديدة</item>
+        <item quantity="one">%d حلقة جديدة</item>
+        <item quantity="two">%d حلقتان جديدتان</item>
+        <item quantity="few">%d حلقات جديدة</item>
+        <item quantity="many">%d حلقة جديدة</item>
+        <item quantity="other">%d حلقة جديدة</item>
+    </plurals>
+    <string name="notif_episode_new">حلقة جديدة · %1$s</string>
+
+    <string name="notif_session_sign_in">تسجيل الدخول</string>
+    <string name="notif_session_soon_title">سينتهي تسجيل دخولك قريبًا</string>
+    <string name="notif_session_soon_text">سجّل الدخول مجددًا لتبقى التنبيهات والأدوات وأزرار الموافقة تعمل.</string>
+    <string name="notif_session_soon_headline">ينتهي تسجيل الدخول قريبًا</string>
+    <string name="notif_session_ends_at">ينتهي في %1$s</string>
+    <string name="notif_session_soon_row_stop">تتوقف التنبيهات والأدوات وأزرار الموافقة عند انتهائه</string>
+    <string name="notif_session_soon_row_renew">سجّل الدخول مجددًا الآن لتستمر في العمل</string>
+    <string name="notif_session_out_title">تم تسجيل خروجك</string>
+    <string name="notif_session_out_text">التنبيهات والأدوات وأزرار الموافقة متوقفة مؤقتًا حتى تسجّل الدخول مجددًا.</string>
+    <string name="notif_session_out_headline">تم تسجيل الخروج</string>
+    <string name="notif_session_ended">انتهت جلستك</string>
+    <string name="notif_session_out_row_paused">التنبيهات والأدوات وأزرار الموافقة متوقفة مؤقتًا</string>
+    <string name="notif_session_out_row_tap">انقر على تسجيل الدخول لتكمل من حيث توقفت</string>
+
+    <string name="notif_update_action">تحديث</string>
+    <string name="notif_update_skip">تخطي هذا الإصدار</string>
+    <string name="notif_update_title">يتوفر تحديث</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · لديك %2$s</string>
+    <string name="notif_update_caption">تحديث JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: فحص الحالة يخفق</string>
+    <string name="notif_problems_offline">يتعذر الوصول إلى JellyGlance</string>
+    <string name="notif_problems_open">فتح لوحة التحكم</string>
+    <plurals name="notif_problems_count">
+        <item quantity="zero">%d أمر يحتاج إلى انتباه</item>
+        <item quantity="one">%d أمر يحتاج إلى انتباه</item>
+        <item quantity="two">%d أمران يحتاجان إلى انتباه</item>
+        <item quantity="few">%d أمور تحتاج إلى انتباه</item>
+        <item quantity="many">%d أمرًا يحتاج إلى انتباه</item>
+        <item quantity="other">%d أمر يحتاج إلى انتباه</item>
+    </plurals>
+    <string name="notif_problems_tap">انقر لفتح لوحة التحكم</string>
+    <string name="notif_problems_headline">يحتاج إلى انتباه</string>
+    <string name="notif_problems_caption">على خادم JellyGlance الخاص بك</string>
+
+    <string name="notif_instant_title">التنبيهات الفورية مفعّلة</string>
+    <string name="notif_instant_text">مراقبة البث والطلبات الجديدة</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="zero">الموافقة على الكل (%d)</item>
+        <item quantity="one">الموافقة على %d</item>
+        <item quantity="two">الموافقة على الاثنين (%d)</item>
+        <item quantity="few">الموافقة على الكل (%d)</item>
+        <item quantity="many">الموافقة على الكل (%d)</item>
+        <item quantity="other">الموافقة على الكل (%d)</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="zero">الموافقة على كل الطلبات المعلقة (%d)</item>
+        <item quantity="one">الموافقة على %d طلب معلق</item>
+        <item quantity="two">الموافقة على الطلبين المعلقين (%d)</item>
+        <item quantity="few">الموافقة على %d طلبات معلقة</item>
+        <item quantity="many">الموافقة على %d طلبًا معلقًا</item>
+        <item quantity="other">الموافقة على %d طلب معلق</item>
+    </plurals>
+
+    <string name="widget_refresh">تحديث</string>
+    <string name="widget_offline">غير متصل</string>
+    <string name="widget_healthy">سليم</string>
+    <string name="widget_problem">مشكلة</string>
+    <string name="widget_streams">البث</string>
+    <string name="widget_downloads">التنزيلات</string>
+    <string name="widget_requests">الطلبات</string>
+    <string name="widget_series">مسلسل</string>
+    <string name="widget_movie">فيلم</string>
+
+    <string name="widget_cant_refresh">تعذر التحديث: %1$s</string>
+    <string name="widget_nothing_playing">لا شيء قيد التشغيل</string>
+
+    <string name="widget_now_playing">قيد التشغيل الآن</string>
+    <plurals name="widget_live_count">
+        <item quantity="zero">%d مباشر</item>
+        <item quantity="one">%d مباشر</item>
+        <item quantity="two">%d مباشر</item>
+        <item quantity="few">%d مباشر</item>
+        <item quantity="many">%d مباشر</item>
+        <item quantity="other">%d مباشر</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">لا يتم تشغيل أي شيء</string>
+    <string name="widget_nothing_is_playing_sub">يظهر البث هنا فور بدئه</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="zero">%d معلق</item>
+        <item quantity="one">%d معلق</item>
+        <item quantity="two">%d معلقان</item>
+        <item quantity="few">%d معلقة</item>
+        <item quantity="many">%d معلقًا</item>
+        <item quantity="other">%d معلق</item>
+    </plurals>
+    <string name="widget_admins_only">للمشرفين فقط</string>
+    <string name="widget_admins_only_sub">سجّل الدخول كمشرف على JellyGlance للموافقة من هنا</string>
+    <string name="widget_caught_up">لا شيء متبقٍ</string>
+    <string name="widget_caught_up_sub">لا توجد طلبات في الانتظار</string>
+    <string name="widget_someone">أحدهم</string>
+    <string name="widget_approve">موافقة</string>
+    <string name="widget_decline">رفض</string>
+    <string name="widget_the_request">الطلب</string>
+
+    <string name="widget_load_title">حمل الخادم</string>
+    <string name="widget_load_idle">خامل</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="zero">%d قيد تحويل الترميز</item>
+        <item quantity="one">%d قيد تحويل الترميز</item>
+        <item quantity="two">%d قيد تحويل الترميز</item>
+        <item quantity="few">%d قيد تحويل الترميز</item>
+        <item quantity="many">%d قيد تحويل الترميز</item>
+        <item quantity="other">%d قيد تحويل الترميز</item>
+    </plurals>
+    <string name="widget_load_all_direct">الكل مباشر</string>
+    <string name="widget_load_mbps_out">Mbps صادر</string>
+    <string name="widget_load_chart">عرض النطاق خلال آخر ست ساعات</string>
+    <string name="widget_load_transcode">تحويل ترميز</string>
+    <string name="widget_load_transcode_hw">تحويل ترميز · %1$d HW</string>
+    <string name="widget_load_direct">مباشر</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">أُضيف مؤخرًا</string>
+    <plurals name="widget_recent_today">
+        <item quantity="zero">%d اليوم</item>
+        <item quantity="one">%d اليوم</item>
+        <item quantity="two">%d اليوم</item>
+        <item quantity="few">%d اليوم</item>
+        <item quantity="many">%d اليوم</item>
+        <item quantity="other">%d اليوم</item>
+    </plurals>
+    <string name="widget_recent_empty">لا جديد بعد</string>
+    <string name="widget_recent_empty_sub">تظهر العناوين الجديدة هنا</string>
+
+    <string name="widget_upcoming_title">القادم</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="zero">%d هذا الأسبوع</item>
+        <item quantity="one">%d هذا الأسبوع</item>
+        <item quantity="two">%d هذا الأسبوع</item>
+        <item quantity="few">%d هذا الأسبوع</item>
+        <item quantity="many">%d هذا الأسبوع</item>
+        <item quantity="other">%d هذا الأسبوع</item>
+    </plurals>
+    <string name="widget_upcoming_empty">لا شيء مجدول</string>
+    <string name="widget_upcoming_empty_sub">تظهر الإصدارات من Sonarr وRadarr هنا</string>
+    <string name="widget_upcoming_downloaded">تم التنزيل</string>
+    <string name="widget_today">اليوم</string>
+    <string name="widget_today_at">اليوم %1$s</string>
+    <string name="widget_tomorrow">غدًا</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="zero">%d متوقف</item>
+        <item quantity="one">%d متوقف</item>
+        <item quantity="two">%d متوقفان</item>
+        <item quantity="few">%d متوقفة</item>
+        <item quantity="many">%d متوقفًا</item>
+        <item quantity="other">%d متوقف</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="zero">%d نشط</item>
+        <item quantity="one">%d نشط</item>
+        <item quantity="two">%d نشطان</item>
+        <item quantity="few">%d نشطة</item>
+        <item quantity="many">%d نشطًا</item>
+        <item quantity="other">%d نشط</item>
+    </plurals>
+    <string name="widget_downloads_empty">لا توجد تنزيلات</string>
+    <string name="widget_downloads_empty_sub">تظهر التنزيلات النشطة هنا</string>
+    <string name="widget_downloads_stalled_label">متوقف</string>
+
+    <string name="widget_preview_live">2 مباشر</string>
+    <string name="widget_preview_transcoding">1 قيد تحويل الترميز</string>
+    <string name="widget_preview_today">3 اليوم</string>
+    <string name="widget_preview_this_week">4 هذا الأسبوع</string>
+    <string name="widget_preview_pending">2 معلقان</string>
+    <string name="widget_preview_active">2 نشطان</string>
+    <string name="widget_preview_movie_year">فيلم · 2024</string>
+    <string name="widget_preview_series_year">مسلسل · 2022</string>
+    <string name="widget_preview_request_movie">Sam · فيلم · 2024</string>
+    <string name="widget_preview_request_series">Kim · مسلسل · 2022</string>
+    <string name="widget_preview_today_time">اليوم 21:00</string>
+    <string name="widget_preview_friday">الجمعة</string>
+    <string name="widget_preview_movie_release">إصدار فيلم</string>
+</resources>

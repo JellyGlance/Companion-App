@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu -->
+<resources>
+    <string name="servers_row">సర్వర్‌లు</string>
+    <string name="servers_row_summary_one">ఈ సర్వర్ మాత్రమే. వాటి మధ్య మారడానికి మరొకటి జోడించండి</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d సేవ్ చేసిన సర్వర్</item>
+        <item quantity="other">%d సేవ్ చేసిన సర్వర్‌లు</item>
+    </plurals>
+    <string name="servers_title">సర్వర్‌లు</string>
+    <string name="servers_current">ప్రస్తుతం వాడుకలో</string>
+    <string name="servers_signed_in_as">%1$sగా సైన్ ఇన్ అయ్యారు</string>
+    <string name="servers_api_key">API కీతో కనెక్ట్ అయింది</string>
+    <string name="servers_add">మరో సర్వర్ జోడించు</string>
+    <string name="servers_close">మూసివేయి</string>
+    <string name="servers_cancel">రద్దు చేయి</string>
+    <string name="servers_switch">మారు</string>
+    <string name="servers_switch_title">%1$sకి మారాలా?</string>
+    <string name="servers_switch_text">మీ డ్యాష్‌బోర్డ్, విడ్జెట్‌లు, అలర్ట్‌లు ఈ సర్వర్‌ను చూపుతాయి. దాని స్వంత సైన్ ఇన్ కూడా వస్తుంది; అది ముగిసి ఉంటే, మళ్లీ సైన్ ఇన్ చేయమని అడుగుతాం.</string>
+    <string name="servers_remove">తీసివేయి</string>
+    <string name="servers_remove_named">%1$sను తీసివేయి</string>
+    <string name="servers_remove_title">%1$sను తీసివేయాలా?</string>
+    <string name="servers_remove_text">దాని సేవ్ చేసిన సైన్ ఇన్ ఈ ఫోన్ నుండి తొలగించబడుతుంది. ఎప్పుడైనా మళ్లీ జోడించవచ్చు.</string>
+</resources>

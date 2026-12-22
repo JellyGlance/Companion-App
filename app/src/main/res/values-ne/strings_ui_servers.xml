@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nepali -->
+<resources>
+    <string name="servers_row">सर्भरहरू</string>
+    <string name="servers_row_summary_one">यो सर्भर मात्र। बदल्न अर्को थप्नुहोस्</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d सुरक्षित सर्भर</item>
+        <item quantity="other">%d सुरक्षित सर्भरहरू</item>
+    </plurals>
+    <string name="servers_title">सर्भरहरू</string>
+    <string name="servers_current">अहिले प्रयोगमा</string>
+    <string name="servers_signed_in_as">%1$s को रूपमा साइन इन</string>
+    <string name="servers_api_key">API कुञ्जीमार्फत जोडिएको</string>
+    <string name="servers_add">अर्को सर्भर थप्नुहोस्</string>
+    <string name="servers_close">बन्द गर्नुहोस्</string>
+    <string name="servers_cancel">रद्द गर्नुहोस्</string>
+    <string name="servers_switch">बदल्नुहोस्</string>
+    <string name="servers_switch_title">%1$s मा बदल्ने?</string>
+    <string name="servers_switch_text">तपाईंको ड्यासबोर्ड, विजेट र अलर्टहरूले यो सर्भर देखाउनेछन्। यसको आफ्नै साइन इन पनि साथमा आउँछ; त्यो सकिएको भए फेरि साइन इन गर्न भनिनेछ।</string>
+    <string name="servers_remove">हटाउनुहोस्</string>
+    <string name="servers_remove_named">%1$s हटाउनुहोस्</string>
+    <string name="servers_remove_title">%1$s हटाउने?</string>
+    <string name="servers_remove_text">यसको सुरक्षित साइन इन यो फोनबाट मेटाइन्छ। तपाईं जुनसुकै बेला फेरि थप्न सक्नुहुन्छ।</string>
+</resources>

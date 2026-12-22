@@ -44,6 +44,9 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.AppHealth
 import dev.nerdytech.jellyglance.data.Dashboard
 import dev.nerdytech.jellyglance.data.Fields
@@ -60,8 +63,16 @@ import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.ui.theme.LocalBrand
 import dev.nerdytech.jellyglance.ui.theme.Warn
 
-private val DAYS = listOf("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
-private fun hourLabel(h: Int) = when (h) { 0 -> "12am"; 12 -> "12pm"; in 1..11 -> "${h}am"; else -> "${h - 12}pm" }
+/** Monday-first short weekday names in the current language. */
+private val DAYS get() = java.time.DayOfWeek.values().map { it.getDisplayName(java.time.format.TextStyle.SHORT, java.util.Locale.getDefault()) }
+
+@Composable
+private fun hourLabel(h: Int) = when (h) {
+    0 -> stringResource(R.string.home_hour_am, 12)
+    12 -> stringResource(R.string.home_hour_pm, 12)
+    in 1..11 -> stringResource(R.string.home_hour_am, h)
+    else -> stringResource(R.string.home_hour_pm, h - 12)
+}
 
 @Composable
 private fun InsightCard(title: String, modifier: Modifier, trailing: String? = null, content: @Composable () -> Unit) {
@@ -82,7 +93,7 @@ fun LastPlaybackLine(last: LastPlay?) {
     last ?: return
     val what = if (last.series.isNotBlank() && last.series != last.title) "${last.series} · ${last.title}" else last.title
     Text(
-        "Last stream ${last.endedAt?.let { Fields.formatString(it) } ?: ""}: ${last.user} watched $what on ${last.device.ifBlank { last.client }}.",
+        stringResource(R.string.home_last_stream, last.endedAt?.let { Fields.formatString(it) } ?: "", last.user, what, last.device.ifBlank { last.client }),
         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
     )
 }
@@ -92,7 +103,7 @@ fun LastPlaybackLine(last: LastPlay?) {
 fun PeakHoursCard(p: PeakHours, modifier: Modifier) {
     val brand = LocalBrand.current
     val empty = MaterialTheme.colorScheme.surfaceContainerHigh
-    InsightCard("Peak hours", modifier, "Last ${p.days} days · ${Fields.fmtNum(p.total.toDouble())} plays") {
+    InsightCard(stringResource(R.string.home_peak_hours), modifier, pluralStringResource(R.plurals.home_peak_hours_range, p.days, p.days, Fields.fmtNum(p.total.toDouble()))) {
         Row {
             Column(Modifier.width(30.dp).padding(top = 2.dp), verticalArrangement = Arrangement.SpaceBetween) {
                 DAYS.forEach { Text(it, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.height(16.dp)) }
@@ -118,8 +129,8 @@ fun PeakHoursCard(p: PeakHours, modifier: Modifier) {
             listOf(0, 6, 12, 18).forEach { h -> Text(hourLabel(h), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f)) }
         }
         Spacer(Modifier.height(8.dp))
-        p.busiest?.let { (d, h, n) -> Text("Busiest ${DAYS[d]} ${hourLabel(h)} · $n plays", style = MaterialTheme.typography.bodySmall) }
-        p.quietest?.let { (d, h, _) -> Text("Quietest ${DAYS[d]} ${hourLabel(h)} · good for maintenance", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        p.busiest?.let { (d, h, n) -> Text(pluralStringResource(R.plurals.home_peak_busiest, n, DAYS[d], hourLabel(h), n), style = MaterialTheme.typography.bodySmall) }
+        p.quietest?.let { (d, h, _) -> Text(stringResource(R.string.home_peak_quietest, DAYS[d], hourLabel(h)), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant) }
     }
 }
 
@@ -127,23 +138,23 @@ fun PeakHoursCard(p: PeakHours, modifier: Modifier) {
 fun RunwayCard(r: Runway, modifier: Modifier) {
     val used = if (r.totalBytes > 0) ((r.totalBytes - r.freeBytes) / r.totalBytes).toFloat() else 0f
     val headline = when {
-        r.beyondYear -> "Over a year of space left"
-        r.daysUntilFull != null -> "About ${r.daysUntilFull} days of space left"
-        else -> "Not enough history to forecast yet"
+        r.beyondYear -> stringResource(R.string.home_runway_over_year)
+        r.daysUntilFull != null -> pluralStringResource(R.plurals.home_runway_days_left, r.daysUntilFull, r.daysUntilFull)
+        else -> stringResource(R.string.home_runway_no_history)
     }
-    InsightCard("Disk runway", modifier) {
+    InsightCard(stringResource(R.string.home_disk_runway), modifier) {
         Text(headline, style = MaterialTheme.typography.titleSmall, color = if (r.daysUntilFull != null && r.daysUntilFull < 60 && !r.beyondYear) Warn else MaterialTheme.colorScheme.onSurface)
         Text(
             listOfNotNull(
-                r.range.takeIf { it.size == 2 }?.let { "Range ${it[0]}–${it[1]} days" },
-                r.bytesPerDay.takeIf { it > 0 }?.let { "${Fields.fmtBytes(it)} a day" },
-                r.confidence.takeIf { it.isNotBlank() }?.let { "$it confidence" },
+                r.range.takeIf { it.size == 2 }?.let { stringResource(R.string.home_runway_range, it[0], it[1]) },
+                r.bytesPerDay.takeIf { it > 0 }?.let { stringResource(R.string.home_runway_per_day, Fields.fmtBytes(it)) },
+                r.confidence.takeIf { it.isNotBlank() }?.let { stringResource(R.string.home_runway_confidence, it) },
             ).joinToString(" · "),
             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(10.dp))
         MiniProgress(used, if (used > 0.9f) Alert else if (used > 0.75f) Warn else LocalBrand.current.primary, Modifier.height(8.dp))
-        Text("${Fields.fmtBytes(r.freeBytes)} free of ${Fields.fmtBytes(r.totalBytes)}", style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(top = 4.dp))
+        Text(stringResource(R.string.home_free_of_total, Fields.fmtBytes(r.freeBytes), Fields.fmtBytes(r.totalBytes)), style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(top = 4.dp))
         if (r.libraries.isNotEmpty()) {
             Spacer(Modifier.height(10.dp))
             val max = r.libraries.maxOf { it.second }.coerceAtLeast(1.0)
@@ -164,7 +175,7 @@ fun RunwayCard(r: Runway, modifier: Modifier) {
 fun HallOfFameCard(vm: AppViewModel, d: Dashboard, modifier: Modifier) {
     if (d.hallOfFame.isEmpty()) return
     val medals = listOf(Color(0xFFF5C542), Color(0xFFC9D1DB), Color(0xFFD08B4A))
-    InsightCard("Hall of fame", modifier, "${Fields.fmtNum(d.totalPlays.toDouble())} plays · ${Fields.fmtNum(Math.floor(d.watchSeconds / 3600))} h") {
+    InsightCard(stringResource(R.string.home_hall_of_fame), modifier, pluralStringResource(R.plurals.home_plays_and_hours, d.totalPlays, Fields.fmtNum(d.totalPlays.toDouble()), Fields.fmtNum(Math.floor(d.watchSeconds / 3600)))) {
         d.hallOfFame.forEachIndexed { i, f ->
             Row(Modifier.fillMaxWidth().padding(vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("#${i + 1}", style = MaterialTheme.typography.labelLarge, color = medals.getOrNull(i) ?: MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(30.dp))
@@ -172,7 +183,7 @@ fun HallOfFameCard(vm: AppViewModel, d: Dashboard, modifier: Modifier) {
                 Spacer(Modifier.width(10.dp))
                 Text(f.name, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
                 Column(horizontalAlignment = Alignment.End) {
-                    Text("${Fields.fmtNum(f.plays.toDouble())} plays", style = MaterialTheme.typography.labelLarge)
+                    Text(pluralStringResource(R.plurals.home_plays_formatted, f.plays, Fields.fmtNum(f.plays.toDouble())), style = MaterialTheme.typography.labelLarge)
                     Text(Fields.fmtDuration(f.watchSeconds), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
@@ -183,24 +194,24 @@ fun HallOfFameCard(vm: AppViewModel, d: Dashboard, modifier: Modifier) {
 @Composable
 fun WeekCard(d: Dashboard, modifier: Modifier) {
     val p = d.pulse ?: return
-    InsightCard("This week", modifier) {
+    InsightCard(stringResource(R.string.home_this_week), modifier) {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            Fact("Top title", p.topItem.ifBlank { "–" }, "${p.topPlays} plays · ${Fields.fmtDuration(p.topSeconds)}", Modifier.weight(1f))
-            Fact("Most active", p.mostActive.ifBlank { "–" }, "${p.mostActivePlays} plays", Modifier.weight(1f))
+            Fact(stringResource(R.string.home_top_title), p.topItem.ifBlank { "–" }, pluralStringResource(R.plurals.stats_plays_and_time, p.topPlays, p.topPlays, Fields.fmtDuration(p.topSeconds)), Modifier.weight(1f))
+            Fact(stringResource(R.string.stats_most_active), p.mostActive.ifBlank { "–" }, pluralStringResource(R.plurals.stats_plays_count, p.mostActivePlays, p.mostActivePlays), Modifier.weight(1f))
         }
         if (p.quietUsers.isNotEmpty()) {
             Spacer(Modifier.height(8.dp))
-            Text("Quiet this week: ${p.quietUsers.joinToString(", ")}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(stringResource(R.string.home_quiet_this_week, p.quietUsers.joinToString(", ")), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         val t = d.today; val w = d.lastWeek
         if (t != null && w != null) {
             Spacer(Modifier.height(10.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Delta("Plays today", t.plays.toString(), t.plays - w.plays, Modifier.weight(1f))
-                Delta("Hours today", Fields.fmtDuration(t.seconds), ((t.seconds - w.seconds) / 3600).toInt(), Modifier.weight(1f), "h")
-                Delta("Active today", t.users.toString(), t.users - w.users, Modifier.weight(1f))
+                Delta(stringResource(R.string.home_plays_today), t.plays.toString(), t.plays - w.plays, Modifier.weight(1f))
+                Delta(stringResource(R.string.home_hours_today), Fields.fmtDuration(t.seconds), ((t.seconds - w.seconds) / 3600).toInt(), Modifier.weight(1f), stringResource(R.string.home_hours_unit))
+                Delta(stringResource(R.string.home_active_today), t.users.toString(), t.users - w.users, Modifier.weight(1f))
             }
-            Text("Compared with the same day last week", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
+            Text(stringResource(R.string.home_compared_last_week), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp))
         }
     }
 }
@@ -228,7 +239,7 @@ private fun Delta(label: String, value: String, delta: Int, modifier: Modifier, 
 
 @Composable
 fun MilestonesCard(list: List<Milestone>, modifier: Modifier) {
-    InsightCard("Milestones", modifier, "${list.count { it.unlocked }} of ${list.size} unlocked") {
+    InsightCard(stringResource(R.string.home_milestones), modifier, stringResource(R.string.home_milestones_unlocked, list.count { it.unlocked }, list.size)) {
         list.forEach { m ->
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                 Icon(if (m.unlocked) Icons.Rounded.EmojiEvents else Icons.Rounded.Lock, null, tint = if (m.unlocked) Warn else MaterialTheme.colorScheme.outline, modifier = Modifier.size(22.dp))
@@ -250,8 +261,8 @@ fun MilestonesCard(list: List<Milestone>, modifier: Modifier) {
 fun WatchTonightRail(d: Dashboard, baseUrl: String, openItem: (String, String) -> Unit, modifier: Modifier) {
     if (d.watchTonight.isEmpty()) return
     Column(modifier) {
-        Text("Watch tonight", style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 4.dp))
-        Text("In progress around the house", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(start = 4.dp))
+        Text(stringResource(R.string.home_watch_tonight), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(start = 4.dp))
+        Text(stringResource(R.string.home_watch_tonight_sub), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(start = 4.dp))
         LazyRow(contentPadding = PaddingValues(vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             items(d.watchTonight) { t ->
                 Column(Modifier.width(104.dp).clickable { openItem(t.itemId, t.name) }) {
@@ -266,32 +277,10 @@ fun WatchTonightRail(d: Dashboard, baseUrl: String, openItem: (String, String) -
 }
 
 @Composable
-fun QuickActionsCard(modifier: Modifier, onSync: () -> Unit, onTest: () -> Unit, onBackup: () -> Unit, onRequests: () -> Unit) {
-    InsightCard("Quick actions", modifier) {
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Quick(Icons.Rounded.Sync, "Sync Jellyfin", Modifier.weight(1f), onSync)
-            Quick(Icons.Rounded.Hub, "Test integrations", Modifier.weight(1f), onTest)
-        }
-        Spacer(Modifier.height(8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Quick(Icons.Rounded.Backup, "Run backup", Modifier.weight(1f), onBackup)
-            Quick(Icons.Rounded.Inbox, "Open requests", Modifier.weight(1f), onRequests)
-        }
-    }
-}
-
-@Composable
-private fun Quick(icon: ImageVector, label: String, modifier: Modifier, onClick: () -> Unit) {
-    FilledTonalButton(onClick = onClick, modifier = modifier, contentPadding = PaddingValues(horizontal = 10.dp, vertical = 12.dp)) {
-        Icon(icon, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp)); Text(label, maxLines = 1, overflow = TextOverflow.Ellipsis)
-    }
-}
-
-@Composable
 fun AppHealthCard(apps: List<AppHealth>, modifier: Modifier) {
     if (apps.isEmpty()) return
     val failing = apps.count { !it.ok }
-    InsightCard("Connected apps", modifier, if (failing == 0) "All ${apps.size} healthy" else "$failing of ${apps.size} failing") {
+    InsightCard(stringResource(R.string.home_connected_apps), modifier, if (failing == 0) pluralStringResource(R.plurals.home_apps_all_healthy, apps.size, apps.size) else stringResource(R.string.home_apps_failing, failing, apps.size)) {
         apps.sortedBy { it.ok }.forEach { a ->
             Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                 Icon(if (a.ok) Icons.Rounded.CheckCircle else Icons.Rounded.Error, null, tint = if (a.ok) Good else Alert, modifier = Modifier.size(18.dp))

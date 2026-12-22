@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Latvian -->
+<resources>
+    <string name="history_back">Atpakaļ</string>
+    <string name="history_cancel">Atcelt</string>
+    <string name="history_today">Šodien</string>
+    <string name="history_yesterday">Vakar</string>
+    <string name="history_alerts_title">Brīdinājumu vēsture</string>
+    <string name="history_alerts_about">Visi lietotnes nosūtītie paziņojumi</string>
+    <string name="history_clear">Notīrīt</string>
+    <string name="history_clear_title">Notīrīt brīdinājumu vēsturi?</string>
+    <string name="history_clear_text">Tiks noņemti visi saraksta ieraksti. Paziņojumi, kas vēl ir paziņojumu panelī, netiks skarti.</string>
+    <string name="history_alerts_empty_title">Vēl nav brīdinājumu</string>
+    <string name="history_alerts_empty_text">Lietotnes sūtītie paziņojumi tiks rādīti šeit, jaunākie augšā, lai varētu atkal apskatīt arī tos, kurus aizvilkāt prom.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="zero">%d brīdinājumi</item>
+        <item quantity="one">%d brīdinājums</item>
+        <item quantity="other">%d brīdinājumi</item>
+    </plurals>
+    <string name="history_kind_stream">Straume sākta</string>
+    <string name="history_kind_stream_ended">Straume beigusies</string>
+    <string name="history_kind_transcode">Pārkodēšana</string>
+    <string name="history_kind_request">Jauns pieprasījums</string>
+    <string name="history_kind_ready">Gatavs skatīšanai</string>
+    <string name="history_kind_episode">Jauna sērija</string>
+    <string name="history_kind_server">Servera problēma</string>
+    <string name="history_kind_signin">Pierakstīšanās</string>
+    <string name="history_kind_update">Lietotnes atjauninājums</string>
+    <string name="history_kind_digest">Dienas kopsavilkums</string>
+    <string name="history_kind_weekly">Nedēļas apskats</string>
+    <string name="history_kind_other">Brīdinājums</string>
+    <string name="history_health_title">Stāvokļa vēsture</string>
+    <string name="history_health_about">Darbības laiks un incidenti pēdējās 7 dienās</string>
+    <string name="history_health_week">Pēdējās 7 dienas</string>
+    <string name="history_health_today_strip">Šodien, pa stundām</string>
+    <string name="history_health_incidents">Incidenti</string>
+    <string name="history_health_no_incidents">Pēdējās 7 dienās problēmu nav bijis.</string>
+    <string name="history_health_uptime">Darbības laiks: %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="zero">No %d pārbaudēm</item>
+        <item quantity="one">No %d pārbaudes</item>
+        <item quantity="other">No %d pārbaudēm</item>
+    </plurals>
+    <string name="history_health_empty_title">Pagaidām maz datu</string>
+    <string name="history_health_empty_text">Servera stāvoklis tiek reģistrēts ar katru fona pārbaudi. Atgriezieties pēc dažām stundām, lai redzētu dienas ainu, un pēc nedēļas – pilnu diagrammu.</string>
+    <string name="history_health_ongoing">turpinās</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Serveris nav sasniedzams</string>
+    <string name="history_health_failed">Stāvokļa pārbaudes neizdevās</string>
+    <string name="history_health_lasted">Ilga %1$s</string>
+    <string name="history_health_for">Pagaidām %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d h</string>
+    <string name="history_legend_good">Darbojas labi</string>
+    <string name="history_legend_warn">Dažas problēmas</string>
+    <string name="history_legend_bad">Pārsvarā nedarbojas</string>
+    <string name="history_legend_none">Nav datu</string>
+    <string name="history_day_chart">Darbības laiks dienā: %1$s</string>
+</resources>

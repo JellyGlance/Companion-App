@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech -->
+<resources>
+    <string name="streamctl_pause">Pozastavit</string>
+    <string name="streamctl_resume">Pokračovat</string>
+    <string name="streamctl_back_30">Zpět o 30 sekund</string>
+    <string name="streamctl_forward_30">Vpřed o 30 sekund</string>
+    <string name="streamctl_seek">Pozice přehrávání</string>
+    <string name="streamctl_command_failed">Přehrávač příkaz nepřijal</string>
+    <string name="streamctl_more">Další možnosti</string>
+    <string name="streamctl_message_all">Zpráva všem</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="few">%1$d streamy</item>
+        <item quantity="many">%1$d streamu</item>
+        <item quantity="other">%1$d streamů</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} a {time} se doplní pro každý stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d přehrávač neumí zobrazit zprávy a bude přeskočen.</item>
+        <item quantity="few">%1$d přehrávače neumí zobrazit zprávy a budou přeskočeny.</item>
+        <item quantity="many">%1$d přehrávače neumí zobrazit zprávy a bude přeskočeno.</item>
+        <item quantity="other">%1$d přehrávačů neumí zobrazit zprávy a bude přeskočeno.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Odesláno do %1$d streamu</item>
+        <item quantity="few">Odesláno do %1$d streamů</item>
+        <item quantity="many">Odesláno do %1$d streamu</item>
+        <item quantity="other">Odesláno do %1$d streamů</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Odesláno do %1$d · %2$d stream zprávu nedostal</item>
+        <item quantity="few">Odesláno do %1$d · %2$d streamy zprávu nedostaly</item>
+        <item quantity="many">Odesláno do %1$d · %2$d streamu zprávu nedostalo</item>
+        <item quantity="other">Odesláno do %1$d · %2$d streamů zprávu nedostalo</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Zprávu se nepodařilo odeslat: %1$s</string>
+    <string name="streamctl_stop_all">Zastavit všechny streamy</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Tím se zastaví %1$d stream pro toho, kdo se dívá.</item>
+        <item quantity="few">Tím se zastaví všechny %1$d streamy pro všechny diváky.</item>
+        <item quantity="many">Tím se zastaví všech %1$d streamu pro všechny diváky.</item>
+        <item quantity="other">Tím se zastaví všech %1$d streamů pro všechny diváky.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Zastavit %1$d stream</item>
+        <item quantity="few">Zastavit %1$d streamy</item>
+        <item quantity="many">Zastavit %1$d streamu</item>
+        <item quantity="other">Zastavit %1$d streamů</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Potvrďte, že jste to vy</string>
+    <string name="streamctl_unlock_subtitle">Odemkněte pro zastavení všech streamů</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Zastaven %1$d stream</item>
+        <item quantity="few">Zastaveny %1$d streamy</item>
+        <item quantity="many">Zastaveno %1$d streamu</item>
+        <item quantity="other">Zastaveno %1$d streamů</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Zastaveno %1$d · %2$d stream nešel zastavit</item>
+        <item quantity="few">Zastaveno %1$d · %2$d streamy nešly zastavit</item>
+        <item quantity="many">Zastaveno %1$d · %2$d streamu nešlo zastavit</item>
+        <item quantity="other">Zastaveno %1$d · %2$d streamů nešlo zastavit</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Streamy se nepodařilo zastavit: %1$s</string>
+</resources>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bulgarian -->
+<resources>
+    <string name="item_in_your_library">В библиотеката ти</string>
+    <string name="item_plays">Пускания</string>
+    <string name="item_stat_watched">Гледано</string>
+    <string name="item_on_disk">На диска</string>
+    <string name="item_last_played">Последно пускане</string>
+    <string name="item_never">Никога</string>
+    <string name="item_runtime">Продължителност</string>
+    <string name="item_rating">Оценка</string>
+    <string name="item_genres">Жанрове</string>
+    <string name="item_video">Видео</string>
+    <string name="item_audio">Аудио</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d епизод</item>
+        <item quantity="other">%d епизода</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d липсва</item>
+        <item quantity="other">%d липсват</item>
+    </plurals>
+    <string name="item_counting_episodes">Преброяване на епизодите…</string>
+    <string name="item_season_options">Опции за сезона</string>
+    <string name="item_play_history">История на пусканията</string>
+    <string name="item_no_plays">Още никой не го е пускал.</string>
+    <string name="item_no_plays_episode">Още никой не е пускал този епизод.</string>
+    <string name="item_loading">Зареждане…</string>
+    <string name="item_transcode">Транскодиране</string>
+    <string name="item_direct">Директно</string>
+    <string name="item_rating_open">Отвори</string>
+    <string name="item_rt_audience">Публика на RT</string>
+    <string name="item_opening_in_jellyfin">Отваряне на %1$s в Jellyfin</string>
+    <string name="item_jump_title_failed">Не може да се отиде до заглавието: %1$s</string>
+    <string name="item_jump_episode_failed">Не може да се отиде до епизода: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Отвори в приложението Jellyfin</string>
+    <string name="item_open_in_jellyfin">Отвори в Jellyfin</string>
+    <string name="item_more_actions">Още действия</string>
+    <string name="item_jellyfin_web">Jellyfin уеб</string>
+    <string name="item_jellyfin_web_sub">Отваря точно това заглавие в браузъра</string>
+    <string name="item_open_in_jellyglance">Отвори в JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">Това заглавие в уеб таблото</string>
+    <string name="item_play_on_another_device">Пусни на друго устройство</string>
+    <string name="item_play_on_another_device_sub">Пусни го на телевизора, в браузър или на друг телефон</string>
+    <string name="item_refresh_metadata">Опресни метаданните</string>
+    <string name="item_refresh_metadata_sub">Поискай от Jellyfin да сканира отново това заглавие</string>
+    <string name="item_unlink_jellyfin">Прекрати връзката с Jellyfin</string>
+    <string name="item_unlink_jellyfin_sub">Спри директното отваряне на заглавия в приложението Jellyfin</string>
+    <string name="item_link_jellyfin">Свържи Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Бутонът ще отваря заглавия директно в приложението Jellyfin</string>
+    <string name="item_code_expired">Кодът изтече. Вземи нов.</string>
+    <string name="item_link_jellyfin_explain">На приложението Jellyfin не може да се изпрати връзка, но Jellyfin може да му каже кое заглавие да покаже. Свържи го веднъж с Quick Connect.</string>
+    <string name="item_jellyfin_address">Адрес на Jellyfin</string>
+    <string name="item_your_jellyfin_sign_in">твоят вход в Jellyfin</string>
+    <string name="item_get_quick_connect_code">Вземи код за Quick Connect</string>
+    <string name="item_quick_connect_steps">В приложението Jellyfin: меню → Настройки → Quick Connect, въведи този код и разреши.</string>
+    <string name="item_waiting_for_approval">Изчакване на одобрение…</string>
+    <string name="item_jellyfin_address_unknown">Адресът на Jellyfin все още не е известен</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Не се получи</string>
+    <string name="item_marked_watched">Маркирано като гледано</string>
+    <string name="item_marked_unwatched">Маркирано като негледано</string>
+    <string name="item_added_to_favourites">Добавено в любими</string>
+    <string name="item_metadata_refresh_started">Опресняването на метаданните започна</string>
+    <string name="item_unwatched">Негледано</string>
+    <string name="item_favourite">Любимо</string>
+    <string name="item_cant_reach_jellyfin">Няма връзка с Jellyfin</string>
+    <string name="item_play_on">Пусни на…</string>
+    <string name="item_link_for_play_on">Свържи Jellyfin веднъж (Quick Connect), за да може приложението да пуска възпроизвеждане на другите ти устройства.</string>
+    <string name="item_no_devices">Няма готови устройства. Отвори Jellyfin на телевизора, в браузър или на друг телефон и опитай отново. (Jellyfin за Roku не може да се управлява дистанционно.)</string>
+    <string name="item_playing_on">Възпроизвежда се на %1$s</string>
+    <string name="item_device_refused">%1$s не го прие: %2$s</string>
+    <string name="item_refresh_devices">Опресни устройствата</string>
+    <string name="item_mark_watched">Маркирай като гледано</string>
+    <string name="item_mark_unwatched">Маркирай като негледано</string>
+    <string name="item_play_season_on_another_device">Пусни сезона на друго устройство</string>
+    <string name="item_missing_episodes">Липсващи епизоди</string>
+    <string name="item_no_gaps_flagged">JellyGlance не е открил пропуски в този сериал.</string>
+    <string name="item_nothing_missing_season">В този сезон нищо не липсва.</string>
+    <string name="item_gap_have_of">%1$d от %2$d епизода · липсват %3$s</string>
+    <string name="item_gap_have">%1$d епизода · липсват %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (от пропуски в номерацията; свържи Sonarr за излъчените)</string>
+    <string name="item_asked_sonarr_search">Sonarr търси</string>
+    <string name="item_search_in_sonarr">Търси в Sonarr</string>
+    <string name="item_open_in_sonarr">Отвори в Sonarr</string>
+    <string name="item_add_to_sonarr">Добави в Sonarr</string>
+    <string name="item_back">Назад</string>
+    <string name="item_refreshing_metadata">Jellyfin опреснява метаданните</string>
+    <string name="item_refresh_failed">Опресняването не успя</string>
+    <string name="item_web">Уеб</string>
+    <string name="item_request">Заявка</string>
+    <string name="item_not_requested">Не е заявено чрез Seerr</string>
+    <string name="item_download">Изтегляне</string>
+    <string name="item_not_in_queue">Не е в опашката за изтегляне</string>
+    <string name="item_release">Издание</string>
+    <string name="item_no_upcoming_release">Няма предстоящо издание в календара на Arr</string>
+    <string name="item_missing">Липсва</string>
+    <string name="item_also_connected">Също свързани: %1$s</string>
+    <string name="item_status_approved">Одобрена</string>
+    <string name="item_status_requested">Заявена</string>
+    <string name="item_requested_and_approved">Заявено и одобрено: %1$s</string>
+    <string name="item_requested_waiting">%1$s е заявено. Изчаква одобрение.</string>
+    <string name="item_request_failed">Заявката не успя</string>
+    <string name="item_type_series">Сериал</string>
+    <string name="item_type_movie">Филм</string>
+    <string name="item_runtime_minutes">%1$d мин</string>
+    <string name="item_request_action">Заяви</string>
+    <string name="item_trailer">Трейлър</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Използвал си %1$d от %2$d заявка за сериали през последните %3$d дни.</item>
+        <item quantity="other">Използвал си %1$d от %2$d заявки за сериали през последните %3$d дни.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Използвал си %1$d от %2$d заявка за филми през последните %3$d дни.</item>
+        <item quantity="other">Използвал си %1$d от %2$d заявки за филми през последните %3$d дни.</item>
+    </plurals>
+    <string name="item_cast">Актьори</string>
+    <string name="item_request_title">Заяви %1$s</string>
+    <string name="item_choose_seasons">Избери сезоните за заявка.</string>
+    <string name="item_seasons_load_failed">Списъкът със сезони не можа да се зареди от Seerr.</string>
+    <string name="item_all_seasons">Всички сезони</string>
+    <string name="item_cancel">Отказ</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">Заяви %d сезон</item>
+        <item quantity="other">Заяви %d сезона</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s сериал</item>
+        <item quantity="other">%1$s сериала</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s епизод</item>
+        <item quantity="other">%1$s епизода</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s елемент</item>
+        <item quantity="other">%1$s елемента</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s заглавие</item>
+        <item quantity="other">%1$s заглавия</item>
+    </plurals>
+    <string name="library_time_watched">%1$s гледане</string>
+    <string name="library_last_played">последно: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">Скрий %d празна библиотека</item>
+        <item quantity="other">Скрий %d празни библиотеки</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Покажи %d библиотека без синхронизирано съдържание</item>
+        <item quantity="other">Покажи %d библиотеки без синхронизирано съдържание</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance няма запазени заглавия за тях. Може да са премахнати от Jellyfin или никога да не са синхронизирани.</string>
+    <string name="library_last_reported">Последно отчетено от Jellyfin: %1$s</string>
+    <string name="library_sort_title">Заглавие</string>
+    <string name="library_sort_most_played">Най-пускани</string>
+    <string name="library_sort_watch_time">Време за гледане</string>
+    <string name="library_sort_size">Размер</string>
+    <string name="library_search_in">Търси в %1$s</string>
+    <string name="library_clear">Изчисти</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d пускане</item>
+        <item quantity="other">%d пускания</item>
+    </plurals>
+    <string name="library_is_empty">Тази библиотека е празна</string>
+    <string name="library_no_matches">Няма съвпадения за \"%1$s\"</string>
+    <string name="library_nothing_stored">Няма нищо запазено за тази библиотека</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Последно Jellyfin отчете %1$s елемент в %2$s, но JellyGlance няма нищо запазено там. Ако библиотеката още съществува в Jellyfin, пълна синхронизация ще я върне; ако е премахната, няма какво да се покаже.</item>
+        <item quantity="other">Последно Jellyfin отчете %1$s елемента в %2$s, но JellyGlance няма нищо запазено там. Ако библиотеката още съществува в Jellyfin, пълна синхронизация ще я върне; ако е премахната, няма какво да се покаже.</item>
+    </plurals>
+    <string name="library_starting">Стартиране…</string>
+    <string name="library_sync_started">Пълната синхронизация започна. Може да отнеме няколко минути; презареди, когато приключи.</string>
+    <string name="library_sync_failed">Синхронизацията не можа да започне: %1$s</string>
+    <string name="library_run_full_sync">Пълна синхронизация</string>
+    <string name="library_reload">Презареди</string>
+
+    <string name="browse_widgets">Уиджети</string>
+    <string name="browse_all_widgets">Всички уиджети</string>
+    <string name="browse_pinned">Закачени</string>
+    <string name="browse_search_widgets">Търси уиджети</string>
+    <string name="browse_remove_from_dashboard">Премахни от таблото</string>
+    <string name="browse_add_to_dashboard">Добави към таблото</string>
+    <string name="browse_custom_route">Персонален маршрут</string>
+    <string name="browse_custom_route_hint">Отвори произволен маршрут на уиджет на JellyGlance, например /api/widgets/health.</string>
+    <string name="browse_open">Отвори</string>
+    <string name="browse_pinned_hint">Закачените уиджети се показват най-долу в Начало. Подреди ги тук; закачи още от Всички уиджети.</string>
+    <string name="browse_move_up">Премести нагоре</string>
+    <string name="browse_move_down">Премести надолу</string>
+
+    <string name="detail_show_fields">Покажи полетата</string>
+    <string name="detail_show_raw_json">Покажи суровия JSON</string>
+    <string name="detail_refresh">Опресни</string>
+    <string name="detail_loading">Зареждане</string>
+    <string name="detail_updated">Обновено %1$s</string>
+    <string name="detail_manage_streams">Управление на стриймове</string>
+    <string name="detail_raw_json">Суров JSON</string>
+    <string name="detail_fields_header">Полета · докосни кабърчето, за да покажеш едно на картата</string>
+    <string name="detail_unpin">Откачи</string>
+    <string name="detail_pin">Закачи</string>
+    <string name="detail_pin_count">Закачи броя</string>
+    <string name="detail_empty">Празно</string>
+
+    <string name="upcoming_title">Предстоящи издания</string>
+    <string name="upcoming_tab_coming_up">Предстоящи %1$d</string>
+    <string name="upcoming_tab_missing">Липсващи %1$d</string>
+    <string name="upcoming_partial_note">Показват се само няколкото издания от уиджета на календара. Ключ с пълен достъп показва целия календар.</string>
+    <string name="upcoming_nothing_scheduled">Нищо не е насрочено</string>
+    <string name="upcoming_nothing_missing">Нищо не липсва</string>
+    <string name="upcoming_add_to_calendar">Добави в календара</string>
+    <string name="upcoming_event_source">От %1$s чрез JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Няма намерено приложение за календар</string>
+
+    <string name="issues_title">Изисква внимание</string>
+    <string name="issues_test_sent">Тестовата доставка е изпратена. Webhook-ът отново работи.</string>
+    <string name="issues_still_failing">Все още не работи. Виж грешката по-долу.</string>
+    <string name="issues_test_failed">Тестовата доставка не можа да се изпрати</string>
+    <string name="issues_dismissed_msg">Скрито. Ще се появи отново, ако се повтори.</string>
+    <string name="issues_undo">Отмяна</string>
+    <string name="issues_all_clear">Всичко е наред</string>
+    <string name="issues_nothing">Нищо не изисква внимание.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d скрит.</item>
+        <item quantity="other">%d скрити.</item>
+    </plurals>
+    <string name="issues_resumed">Възобновено</string>
+    <string name="issues_paused">На пауза</string>
+    <string name="issues_failed">Неуспешно</string>
+    <string name="issues_need_full_key">Подробностите за грешки и тестовите доставки изискват API ключ с пълен достъп.</string>
+    <string name="issues_hide_dismissed">Скрий скритите</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">Покажи %d скрит</item>
+        <item quantity="other">Покажи %d скрити</item>
+    </plurals>
+    <string name="issues_restore">Възстанови</string>
+    <string name="issues_last_seen">последно %1$s</string>
+    <string name="issues_recent_failures">Скорошни грешки</string>
+    <string name="issues_send_test">Изпрати тест</string>
+    <string name="issues_resume">Възобнови</string>
+    <string name="issues_pause">Пауза</string>
+    <string name="issues_dismiss">Скрий</string>
+
+    <string name="library_tdarr_title">Активни транскодирания</string>
+    <string name="library_tdarr_online">Онлайн</string>
+    <string name="library_tdarr_offline">Офлайн</string>
+    <string name="library_tdarr_active">Активни</string>
+    <string name="library_tdarr_queue">Опашка</string>
+    <string name="library_tdarr_processed">Обработени</string>
+    <string name="library_tdarr_saved">Спестено</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d с грешка</item>
+        <item quantity="other">%d с грешка</item>
+    </plurals>
+    <string name="library_tdarr_node">Възел %1$s</string>
+    <string name="library_tdarr_node_resumed">Възелът е възобновен</string>
+    <string name="library_tdarr_node_paused">Възелът е на пауза</string>
+    <string name="library_tdarr_tab_active">Активни %1$d</string>
+    <string name="library_tdarr_tab_queued">На опашка %1$d</string>
+    <string name="library_tdarr_tab_history">История</string>
+    <string name="library_tdarr_nothing">В момента нищо не се транскодира</string>
+    <string name="library_tdarr_job_saved">Спестени %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Пропусни</string>
+    <string name="library_tdarr_skip_title">Да се пропусне ли тази задача?</string>
+    <string name="library_tdarr_will_cancel">Tdarr ще отмени \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr ще пропусне \"%1$s\".</string>
+    <string name="library_tdarr_skipped">Пропуснато</string>
+    <string name="library_nothing_watched">Още нищо не е гледано</string>
+</resources>

@@ -72,6 +72,9 @@ import dev.nerdytech.jellyglance.ui.components.Pill
 import dev.nerdytech.jellyglance.ui.theme.Alert
 import dev.nerdytech.jellyglance.ui.theme.Good
 import dev.nerdytech.jellyglance.ui.theme.Warn
+import dev.nerdytech.jellyglance.R
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 import java.time.Instant
 
@@ -103,8 +106,8 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
         busy = issue.key
         scope.launch {
             vm.retryWebhook(id)
-                .onSuccess { ok -> snackbar.showSnackbar(if (ok) "Test delivery sent. The webhook is working again." else "Still failing. Check the error below.") }
-                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: "Couldn't send a test delivery") }
+                .onSuccess { ok -> snackbar.showSnackbar(ctx.getString(if (ok) R.string.issues_test_sent else R.string.issues_still_failing)) }
+                .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: ctx.getString(R.string.issues_test_failed)) }
             busy = null
         }
     }
@@ -112,7 +115,7 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
     fun dismiss(issue: Issue) {
         vm.dismiss(issue)
         scope.launch {
-            val r = snackbar.showSnackbar("Dismissed. It comes back if it happens again.", actionLabel = "Undo", withDismissAction = true)
+            val r = snackbar.showSnackbar(ctx.getString(R.string.issues_dismissed_msg), actionLabel = ctx.getString(R.string.issues_undo), withDismissAction = true)
             if (r == androidx.compose.material3.SnackbarResult.ActionPerformed) vm.restore(issue.key)
         }
     }
@@ -120,9 +123,9 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text("Needs attention") },
-                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } },
-                actions = { IconButton(onClick = { openWeb("/settings/health") }) { Icon(Icons.AutoMirrored.Rounded.OpenInNew, "Open in JellyGlance") } },
+                title = { Text(stringResource(R.string.issues_title)) },
+                navigationIcon = { IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.item_back)) } },
+                actions = { IconButton(onClick = { openWeb("/settings/health") }) { Icon(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.item_open_in_jellyglance)) } },
             )
         },
         snackbarHost = { SnackbarHost(snackbar) },
@@ -144,9 +147,9 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
                     Column(col.padding(vertical = 48.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                         Icon(Icons.Rounded.CheckCircle, null, tint = Good, modifier = Modifier.size(56.dp))
                         Spacer(Modifier.height(12.dp))
-                        Text("All clear", style = MaterialTheme.typography.titleMedium)
+                        Text(stringResource(R.string.issues_all_clear), style = MaterialTheme.typography.titleMedium)
                         Text(
-                            if (hidden.isEmpty()) "Nothing needs attention." else "${hidden.size} dismissed.",
+                            if (hidden.isEmpty()) stringResource(R.string.issues_nothing) else pluralStringResource(R.plurals.issues_dismissed_count, hidden.size, hidden.size),
                             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
@@ -159,8 +162,8 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
                             {
                                 scope.launch {
                                     vm.pauseDownload(id, !issue.downloadPaused)
-                                        .onSuccess { snackbar.showSnackbar(if (issue.downloadPaused) "Resumed" else "Paused") }
-                                        .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: "Failed") }
+                                        .onSuccess { snackbar.showSnackbar(ctx.getString(if (issue.downloadPaused) R.string.issues_resumed else R.string.issues_paused)) }
+                                        .onFailure { e -> snackbar.showSnackbar((e as? ApiException)?.kind?.message ?: ctx.getString(R.string.issues_failed)) }
                                 }
                             }
                         },
@@ -172,14 +175,14 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
                 }
                 if (!fullLog && all.any { it.kind == Issue.Kind.WEBHOOK }) item {
                     Text(
-                        "Error details and test deliveries need a full-access API key.",
+                        stringResource(R.string.issues_need_full_key),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col,
                     )
                 }
                 if (hidden.isNotEmpty()) {
                     item {
                         TextButton(onClick = { showHidden = !showHidden }, modifier = col) {
-                            Text(if (showHidden) "Hide dismissed" else "Show ${hidden.size} dismissed")
+                            Text(if (showHidden) stringResource(R.string.issues_hide_dismissed) else pluralStringResource(R.plurals.issues_show_dismissed, hidden.size, hidden.size))
                         }
                     }
                     if (showHidden) items(hidden, key = { "h-" + it.key }) { issue ->
@@ -187,7 +190,7 @@ fun IssuesScreen(vm: AppViewModel, onBack: () -> Unit) {
                             Icon(Icons.Rounded.VisibilityOff, null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.size(18.dp))
                             Spacer(Modifier.width(10.dp))
                             Text(issue.title, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
-                            TextButton(onClick = { vm.restore(issue.key) }) { Text("Restore") }
+                            TextButton(onClick = { vm.restore(issue.key) }) { Text(stringResource(R.string.issues_restore)) }
                         }
                     }
                 }
@@ -219,9 +222,9 @@ private fun IssueCard(
                 Column(Modifier.weight(1f)) {
                     Text(issue.title, style = MaterialTheme.typography.titleSmall)
                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 4.dp)) {
-                        Pill(issue.kind.label, tone)
+                        Pill(stringResource(issue.kind.labelRes), tone)
                         if (issue.count > 1) Text("×${issue.count}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        if (issue.latestMs > 0) Text("last " + Fields.relative(Instant.ofEpochMilli(issue.latestMs)), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (issue.latestMs > 0) Text(stringResource(R.string.issues_last_seen, Fields.relative(Instant.ofEpochMilli(issue.latestMs))), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             }
@@ -243,11 +246,11 @@ private fun IssueCard(
                     }
                     if (issue.occurrences.isNotEmpty()) {
                         HorizontalDivider(Modifier.padding(vertical = 8.dp), color = MaterialTheme.colorScheme.outlineVariant)
-                        Text("Recent failures", style = MaterialTheme.typography.labelLarge)
+                        Text(stringResource(R.string.issues_recent_failures), style = MaterialTheme.typography.labelLarge)
                         issue.occurrences.forEach { o ->
                             Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
                                 Text(o.at?.let { Fields.formatString(it) } ?: "", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(96.dp))
-                                Text(o.text.ifBlank { "Failed" }, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
+                                Text(o.text.ifBlank { stringResource(R.string.issues_failed) }, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
                             }
                         }
                     }
@@ -259,19 +262,19 @@ private fun IssueCard(
                     FilledTonalButton(onClick = onRetry, enabled = !busy) {
                         if (busy) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp) else Icon(Icons.AutoMirrored.Rounded.Send, null, Modifier.size(16.dp))
                         Spacer(Modifier.width(6.dp))
-                        Text("Send test")
+                        Text(stringResource(R.string.issues_send_test))
                     }
                 }
                 if (onPause != null) {
                     FilledTonalButton(onClick = onPause) {
                         Icon(if (issue.downloadPaused) Icons.Rounded.PlayArrow else Icons.Rounded.Pause, null, Modifier.size(16.dp))
                         Spacer(Modifier.width(6.dp))
-                        Text(if (issue.downloadPaused) "Resume" else "Pause")
+                        Text(if (issue.downloadPaused) stringResource(R.string.issues_resume) else stringResource(R.string.issues_pause))
                     }
                 }
-                OutlinedButton(onClick = onDismiss) { Text("Dismiss") }
+                OutlinedButton(onClick = onDismiss) { Text(stringResource(R.string.issues_dismiss)) }
                 Spacer(Modifier.weight(1f))
-                IconButton(onClick = onOpen) { Icon(Icons.AutoMirrored.Rounded.OpenInNew, "Open in JellyGlance", tint = MaterialTheme.colorScheme.onSurfaceVariant) }
+                IconButton(onClick = onOpen) { Icon(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.item_open_in_jellyglance), tint = MaterialTheme.colorScheme.onSurfaceVariant) }
             }
         }
     }

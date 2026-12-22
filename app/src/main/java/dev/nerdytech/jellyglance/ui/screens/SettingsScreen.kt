@@ -40,6 +40,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Tv
+import androidx.compose.material.icons.rounded.Dns
 import androidx.compose.material.icons.automirrored.rounded.Logout
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.AdminPanelSettings
@@ -54,6 +56,7 @@ import androidx.compose.material.icons.rounded.ViewAgenda
 import androidx.compose.material.icons.rounded.KeyboardArrowUp
 import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Notifications
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Person
@@ -101,6 +104,10 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import dev.nerdytech.jellyglance.BuildConfig
+import dev.nerdytech.jellyglance.R
+import android.content.res.Resources
+import androidx.annotation.StringRes
+import androidx.compose.ui.res.stringResource
 import dev.nerdytech.jellyglance.data.ApiException
 import dev.nerdytech.jellyglance.data.ThemeMode
 import dev.nerdytech.jellyglance.ui.AppViewModel
@@ -130,6 +137,8 @@ fun SettingsScreen(
     var interval by remember(settings.refreshSeconds) { mutableFloatStateOf(settings.refreshSeconds.toFloat()) }
     var confirmSignOut by remember { mutableStateOf(false) }
     var pendingToggle by remember { mutableStateOf<String?>(null) }
+    var pickingShows by remember { mutableStateOf(false) }
+    var showServers by remember { mutableStateOf(false) }
 
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) when (pendingToggle) {
@@ -138,7 +147,10 @@ fun SettingsScreen(
             "requests" -> vm.updateSettings { it.copy(requestAlerts = true) }
             "ready" -> vm.updateSettings { it.copy(readyAlerts = true) }
             "instant" -> vm.updateSettings { it.copy(instantAlerts = true) }
+            "transcodes" -> vm.updateSettings { it.copy(transcodeAlerts = true) }
+            "digest" -> { vm.updateSettings { it.copy(digest = true) }; dev.nerdytech.jellyglance.work.DigestWorker.schedule(ctx, replace = true) }
         }
+        if (granted) SyncWorker.runNow(ctx)
         pendingToggle = null
     }
 
@@ -151,8 +163,15 @@ fun SettingsScreen(
             return
         }
         vm.updateSettings {
-            when (which) { "alerts" -> it.copy(alerts = on); "requests" -> it.copy(requestAlerts = on); "ready" -> it.copy(readyAlerts = on); "instant" -> it.copy(instantAlerts = on); else -> it.copy(streamAlerts = on) }
+            when (which) {
+                "alerts" -> it.copy(alerts = on); "requests" -> it.copy(requestAlerts = on); "ready" -> it.copy(readyAlerts = on)
+                "instant" -> it.copy(instantAlerts = on); "transcodes" -> it.copy(transcodeAlerts = on); "digest" -> it.copy(digest = on)
+                "storage" -> it.copy(lowSpaceAlert = on)
+                "episodes" -> it  // the followed shows are already saved; this only makes sure notifications are allowed
+                else -> it.copy(streamAlerts = on)
+            }
         }
+        if (which == "digest") dev.nerdytech.jellyglance.work.DigestWorker.schedule(ctx, replace = true)
         if (on) SyncWorker.runNow(ctx)
     }
 
@@ -160,8 +179,8 @@ fun SettingsScreen(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
             LargeTopAppBar(
-                title = { Text(PAGES.firstOrNull { it.key == page }?.title ?: "Settings") }, scrollBehavior = scroll,
-                navigationIcon = { onBack?.let { IconButton(onClick = it) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, "Back") } } },
+                title = { Text(PAGES.firstOrNull { it.key == page }?.let { stringResource(it.title) } ?: stringResource(R.string.tab_settings)) }, scrollBehavior = scroll,
+                navigationIcon = { onBack?.let { IconButton(onClick = it) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.settings_back)) } } },
             )
         },
     ) { pad ->
@@ -172,18 +191,19 @@ fun SettingsScreen(
             if (page == null) {
                 item { ProfileCard(vm, settings, onSignIn) { openPage("account") } }
                 val admin = settings.signedIn && settings.access.adminTools
-                item { SectionHeader("App", Modifier.padding(top = 16.dp)) }
+                item { SectionHeader(stringResource(R.string.settings_section_app), Modifier.padding(top = 16.dp)) }
                 item {
                     Group {
-                        PAGES.filter { it.key != "account" }.forEach { p -> PageRow(p.icon, p.title, p.summary(settings)) { openPage(p.key) } }
+                        val res = ctx.resources
+                        PAGES.filter { it.key != "account" }.forEach { p -> PageRow(p.icon, stringResource(p.title), p.summary(res, settings)) { openPage(p.key) } }
                     }
                 }
                 if (admin) {
-                    item { SectionHeader("Server", Modifier.padding(top = 12.dp)) }
+                    item { SectionHeader(stringResource(R.string.settings_section_server), Modifier.padding(top = 12.dp)) }
                     item {
                         Group {
-                            PageRow(Icons.Rounded.AdminPanelSettings, "Server admin", "Tasks, downloads, webhooks, backups, invites") { onAdmin() }
-                            PageRow(Icons.AutoMirrored.Rounded.OpenInNew, "Open the web dashboard", settings.baseUrl.removePrefix("https://").removePrefix("http://")) {
+                            PageRow(Icons.Rounded.AdminPanelSettings, stringResource(R.string.settings_server_admin), stringResource(R.string.settings_server_admin_summary)) { onAdmin() }
+                            PageRow(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.settings_open_web_dashboard), settings.baseUrl.removePrefix("https://").removePrefix("http://")) {
                                 runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(settings.baseUrl + "/"))) }
                             }
                         }
@@ -195,7 +215,7 @@ fun SettingsScreen(
             }
 
             if (page == "account") item {
-                SectionHeader("Account")
+                SectionHeader(stringResource(R.string.settings_page_account))
                 Group {
                     when {
                         settings.signedIn -> {
@@ -203,49 +223,58 @@ fun SettingsScreen(
                                 dev.nerdytech.jellyglance.ui.components.Avatar(settings.sessionUser, 40.dp, dev.nerdytech.jellyglance.data.Models.userImageUrl(settings.baseUrl, settings.sessionUserId))
                                 Spacer(Modifier.width(12.dp))
                                 Column(Modifier.weight(1f)) {
-                                    Text(settings.sessionUser.ifBlank { "Signed in" }, style = MaterialTheme.typography.titleMedium)
+                                    Text(settings.sessionUser.ifBlank { stringResource(R.string.settings_signed_in) }, style = MaterialTheme.typography.titleMedium)
                                     Text(
                                         listOfNotNull(
                                             settings.sessionRole.takeIf { it.isNotBlank() },
-                                            settings.sessionExp.takeIf { it > 0 }?.let { "session ends " + dev.nerdytech.jellyglance.data.Fields.relative(java.time.Instant.ofEpochSecond(it)) },
+                                            settings.sessionExp.takeIf { it > 0 }?.let { stringResource(R.string.settings_session_ends_lower, dev.nerdytech.jellyglance.data.Fields.relative(java.time.Instant.ofEpochSecond(it))) },
                                         ).joinToString(" · "),
                                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                                     )
                                 }
-                                TextButton(onClick = { vm.signOutAccount() }) { Text("Sign out") }
+                                TextButton(onClick = { vm.signOutAccount() }) { Text(stringResource(R.string.settings_sign_out)) }
                             }
                         }
                         else -> {
                             Text(
-                                if (settings.sessionExpired) "Your JellyGlance session expired." else "Sign in with your JellyGlance account",
+                                if (settings.sessionExpired) stringResource(R.string.settings_session_expired) else stringResource(R.string.settings_sign_in_prompt),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = if (settings.sessionExpired) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
                             )
                             Text(
-                                "Signing in unlocks everything tied to your user, like request titles. The API key below keeps the home-screen widget and alerts working.",
+                                stringResource(R.string.settings_sign_in_explainer),
                                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                             Spacer(Modifier.height(10.dp))
-                            Button(onClick = onSignIn) { Text(if (settings.sessionExpired) "Sign in again" else "Sign in") }
+                            Button(onClick = onSignIn) { Text(stringResource(if (settings.sessionExpired) R.string.settings_sign_in_again else R.string.signin_sign_in)) }
                         }
                     }
                 }
             }
 
             if (page == "connection") item {
-                SectionHeader("Server", Modifier.padding(top = 12.dp))
+                // Saved servers: switch between them, each with its own sign-in.
+                val saved = remember(settings.baseUrl, settings.sessionUserId) { vm.servers.all().size }
+                Group {
+                    PageRow(
+                        Icons.Rounded.Dns, stringResource(R.string.servers_row),
+                        if (saved <= 1) stringResource(R.string.servers_row_summary_one)
+                        else androidx.compose.ui.res.pluralStringResource(R.plurals.servers_row_summary, saved, saved),
+                    ) { showServers = true }
+                }
+                SectionHeader(stringResource(R.string.settings_section_server), Modifier.padding(top = 12.dp))
                 Group {
                     OutlinedTextField(
-                        value = url, onValueChange = { url = it }, label = { Text("JellyGlance URL") }, singleLine = true,
+                        value = url, onValueChange = { url = it }, label = { Text(stringResource(R.string.settings_url_label)) }, singleLine = true,
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri), modifier = Modifier.fillMaxWidth(),
                     )
                     PlainHttpWarning(url, Modifier.fillMaxWidth())
                     Spacer(Modifier.height(8.dp))
                     OutlinedTextField(
-                        value = key, onValueChange = { key = it }, label = { Text("API key (optional)") }, singleLine = true,
+                        value = key, onValueChange = { key = it }, label = { Text(stringResource(R.string.settings_api_key_label)) }, singleLine = true,
                         visualTransformation = if (showKey) VisualTransformation.None else PasswordVisualTransformation(),
                         trailingIcon = {
-                            IconButton(onClick = { showKey = !showKey }) { Icon(if (showKey) Icons.Rounded.VisibilityOff else Icons.Rounded.Visibility, "Toggle key") }
+                            IconButton(onClick = { showKey = !showKey }) { Icon(if (showKey) Icons.Rounded.VisibilityOff else Icons.Rounded.Visibility, stringResource(R.string.settings_toggle_key)) }
                         },
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password), modifier = Modifier.fillMaxWidth(),
                     )
@@ -265,7 +294,7 @@ fun SettingsScreen(
                                     busy = false
                                 }
                             },
-                        ) { Text(if (url != settings.baseUrl || key != settings.apiKey) "Test & save" else "Test connection") }
+                        ) { Text(stringResource(if (url != settings.baseUrl || key != settings.apiKey) R.string.settings_test_save else R.string.settings_test_connection)) }
                         Spacer(Modifier.width(12.dp))
                         if (busy) CircularProgressIndicator(Modifier.height(20.dp).width(20.dp), strokeWidth = 2.dp)
                     }
@@ -275,35 +304,96 @@ fun SettingsScreen(
                     }
                 }
                 Group {
-                    Toggle("Allow self-signed certificates", "Trust this server's own certificate the first time, then refuse any other", settings.insecure) { on -> vm.updateSettings { it.copy(insecure = on) } }
+                    Toggle(stringResource(R.string.settings_self_signed), stringResource(R.string.settings_self_signed_desc), settings.insecure) { on -> vm.updateSettings { it.copy(insecure = on) } }
                     Spacer(Modifier.height(8.dp))
-                    Text("Refresh every ${interval.toInt()} s", style = MaterialTheme.typography.bodyLarge)
-                    Text("How often open screens poll JellyGlance", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(stringResource(R.string.settings_refresh_every, interval.toInt()), style = MaterialTheme.typography.bodyLarge)
+                    Text(stringResource(R.string.settings_refresh_desc), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Slider(
                         value = interval, onValueChange = { interval = (Math.round(it / 5f) * 5).toFloat() },
                         onValueChangeFinished = { vm.updateSettings { it.copy(refreshSeconds = interval.toInt()) } },
                         valueRange = 5f..300f,
                     )
                 }
+                Group { SetupShareRow(settings) }
             }
 
             if (page == "notifications") item {
-                SectionHeader("Notifications", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.notifications), Modifier.padding(top = 12.dp))
                 Group {
-                    Toggle("Server alerts", "Failing health checks, stalled downloads and open issues", settings.alerts) { enableNotifications("alerts", it) }
-                    Toggle("New streams", "Tell me when someone starts playing", settings.streamAlerts) { enableNotifications("streams", it) }
+                    Toggle(stringResource(R.string.settings_alerts_server), stringResource(R.string.settings_alerts_server_desc), settings.alerts) { enableNotifications("alerts", it) }
+                    Toggle(stringResource(R.string.settings_alerts_streams), stringResource(R.string.settings_alerts_streams_desc), settings.streamAlerts) { enableNotifications("streams", it) }
                     if (settings.signedIn && settings.access.isAdmin) {
-                        Toggle("New requests", "Approve or decline right from the notification", settings.requestAlerts) { enableNotifications("requests", it) }
+                        Toggle(stringResource(R.string.settings_alerts_requests), stringResource(R.string.settings_alerts_requests_desc), settings.requestAlerts) { enableNotifications("requests", it) }
                     }
-                    if (settings.signedIn) Toggle("Ready to watch", "When something you requested is in Jellyfin", settings.readyAlerts) { enableNotifications("ready", it) }
+                    if (settings.signedIn) Toggle(stringResource(R.string.settings_alerts_ready), stringResource(R.string.settings_alerts_ready_desc), settings.readyAlerts) { enableNotifications("ready", it) }
+                    if (settings.signedIn && settings.access.isAdmin) {
+                        Toggle(stringResource(R.string.settings_alerts_transcodes), stringResource(R.string.settings_alerts_transcodes_desc), settings.transcodeAlerts) { enableNotifications("transcodes", it) }
+                    }
+                    if (settings.signedIn) {
+                        Toggle(stringResource(R.string.settings_low_space), stringResource(R.string.settings_low_space_desc, settings.lowSpacePercent), settings.lowSpaceAlert) { enableNotifications("storage", it) }
+                        if (settings.lowSpaceAlert) {
+                            val shares = listOf(5, 10, 15, 20)
+                            SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(bottom = 8.dp)) {
+                                shares.forEachIndexed { i, pct ->
+                                    SegmentedButton(selected = settings.lowSpacePercent == pct, onClick = { vm.updateSettings { it.copy(lowSpacePercent = pct) } }, shape = SegmentedButtonDefaults.itemShape(i, shares.size)) {
+                                        Text("$pct%")
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    Toggle(stringResource(R.string.settings_digest), stringResource(R.string.settings_digest_desc), settings.digest) { enableNotifications("digest", it) }
+                    if (settings.digest) {
+                        val hours = listOf(18, 20, 21, 22)
+                        SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth().padding(bottom = 8.dp)) {
+                            hours.forEachIndexed { i, h ->
+                                SegmentedButton(
+                                    selected = settings.digestHour == h,
+                                    onClick = {
+                                        vm.updateSettings { it.copy(digestHour = h) }
+                                        dev.nerdytech.jellyglance.work.DigestWorker.schedule(ctx, replace = true)
+                                    },
+                                    shape = SegmentedButtonDefaults.itemShape(i, hours.size),
+                                ) { Text("$h:00") }
+                            }
+                        }
+                    }
+                    Toggle(stringResource(R.string.settings_weekly_recap), stringResource(R.string.settings_weekly_recap_desc), settings.weeklyRecap) { on ->
+                        vm.updateSettings { it.copy(weeklyRecap = on) }
+                        dev.nerdytech.jellyglance.work.DigestWorker.schedule(ctx, replace = true)
+                    }
+                    PageRow(
+                        Icons.Rounded.Tv, stringResource(R.string.settings_new_episodes),
+                        if (settings.followedShows.isEmpty()) stringResource(R.string.settings_new_episodes_desc) else settings.followedShows.sorted().joinToString(", "),
+                    ) { pickingShows = true }
+                    Toggle(stringResource(R.string.settings_quiet_hours), stringResource(R.string.settings_quiet_hours_desc), settings.quietHours) { on ->
+                        vm.updateSettings { it.copy(quietHours = on) }
+                    }
+                    if (settings.quietHours) {
+                        Text(stringResource(R.string.settings_quiet_range, settings.quietStart, settings.quietEnd), style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(top = 4.dp))
+                        Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            val starts = listOf(21, 22, 23, 0)
+                            val ends = listOf(6, 7, 8, 9)
+                            SingleChoiceSegmentedButtonRow(Modifier.weight(1f)) {
+                                starts.forEachIndexed { i, h ->
+                                    SegmentedButton(settings.quietStart == h, { vm.updateSettings { it.copy(quietStart = h) } }, SegmentedButtonDefaults.itemShape(i, starts.size)) { Text("$h") }
+                                }
+                            }
+                            SingleChoiceSegmentedButtonRow(Modifier.weight(1f)) {
+                                ends.forEachIndexed { i, h ->
+                                    SegmentedButton(settings.quietEnd == h, { vm.updateSettings { it.copy(quietEnd = h) } }, SegmentedButtonDefaults.itemShape(i, ends.size)) { Text("$h") }
+                                }
+                            }
+                        }
+                    }
                     Toggle(
-                        "Instant alerts",
-                        "Get alerts within seconds instead of every 15 minutes. Keeps a live connection open, uses more battery and shows a silent notification. For alerts while the phone sleeps, set JellyGlance's battery use to Unrestricted.",
+                        stringResource(R.string.settings_instant_alerts),
+                        stringResource(R.string.settings_instant_alerts_desc),
                         settings.instantAlerts,
                     ) { enableNotifications("instant", it) }
                     Spacer(Modifier.height(8.dp))
-                    Text("Check every", style = MaterialTheme.typography.bodyLarge)
-                    Text("Android runs background checks at most every 15 minutes", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(stringResource(R.string.settings_check_every), style = MaterialTheme.typography.bodyLarge)
+                    Text(stringResource(R.string.settings_check_every_desc), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.height(8.dp))
                     val opts = listOf(15, 30, 60, 180)
                     SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
@@ -311,7 +401,7 @@ fun SettingsScreen(
                             SegmentedButton(
                                 selected = settings.alertMinutes == m, onClick = { vm.updateSettings { it.copy(alertMinutes = m) } },
                                 shape = SegmentedButtonDefaults.itemShape(i, opts.size),
-                            ) { Text(if (m < 60) "${m}m" else "${m / 60}h") }
+                            ) { Text(if (m < 60) stringResource(R.string.settings_minutes_short, m) else stringResource(R.string.settings_hours_short, m / 60)) }
                         }
                     }
                 }
@@ -319,23 +409,23 @@ fun SettingsScreen(
 
             if (page == "appearance") item {
                 // Languages the app has translations for (shared with the web dashboard).
-                val languages = listOf("" to "Follow the phone") + listOf(
+                val languages = listOf("" to stringResource(R.string.settings_language_follow_phone)) + listOf(
                     "ar", "az", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu",
                     "id", "it", "ja", "kn", "ko", "lt", "lv", "ml", "mr", "ms", "nb", "ne", "nl", "pa", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk",
                     "sl", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh-CN", "zh-TW",
                 ).map { tag -> tag to java.util.Locale.forLanguageTag(tag).let { it.getDisplayName(it).replaceFirstChar { c -> c.uppercase() } } }
                 var picking by remember { mutableStateOf(false) }
-                SectionHeader(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.language), Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.language), Modifier.padding(top = 12.dp))
                 Group {
-                    PageRow(Icons.Rounded.Translate, androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.language), languages.firstOrNull { it.first == settings.language }?.second ?: settings.language) { picking = true }
+                    PageRow(Icons.Rounded.Translate, stringResource(R.string.language), languages.firstOrNull { it.first == settings.language }?.second ?: settings.language) { picking = true }
                     Text(
-                        "Tabs, page titles and common buttons use the JellyGlance web translations; the rest of the app is English for now.",
+                        stringResource(R.string.settings_language_note),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp),
                     )
                 }
                 if (picking) AlertDialog(
                     onDismissRequest = { picking = false },
-                    title = { Text(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.language)) },
+                    title = { Text(stringResource(R.string.language)) },
                     text = {
                         Column(Modifier.heightIn(max = 420.dp).verticalScroll(rememberScrollState())) {
                             languages.forEach { (tag, name) ->
@@ -354,88 +444,109 @@ fun SettingsScreen(
                             }
                         }
                     },
-                    confirmButton = { TextButton(onClick = { picking = false }) { Text("Close") } },
+                    confirmButton = { TextButton(onClick = { picking = false }) { Text(stringResource(R.string.settings_close)) } },
                 )
             }
 
             if (page == "home") item {
                 val entries = dev.nerdytech.jellyglance.data.HomeLayout.entries(settings.homeLayout)
                 fun save(list: List<Pair<String, Boolean>>) = vm.updateSettings { it.copy(homeLayout = dev.nerdytech.jellyglance.data.HomeLayout.encode(list)) }
-                SectionHeader("Sections", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.settings_sections), Modifier.padding(top = 12.dp))
                 Text(
-                    "Turn sections on or off and move them up or down. Some only show when signed in as an admin.",
+                    stringResource(R.string.settings_sections_desc),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 4.dp, vertical = 4.dp),
                 )
                 Group {
                     entries.forEachIndexed { i, (id, on) ->
                         val info = dev.nerdytech.jellyglance.data.HomeLayout.title(id) ?: return@forEachIndexed
+                        val sectionTitle = stringResource(info.titleRes)
                         Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
                             Column(Modifier.weight(1f)) {
-                                Text(info.title, style = MaterialTheme.typography.bodyLarge, color = if (on) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
-                                Text(info.about, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text(sectionTitle, style = MaterialTheme.typography.bodyLarge, color = if (on) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurfaceVariant)
+                                Text(stringResource(info.aboutRes), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                             androidx.compose.material3.IconButton(onClick = { save(entries.toMutableList().apply { add(i - 1, removeAt(i)) }) }, enabled = i > 0) {
-                                Icon(Icons.Rounded.KeyboardArrowUp, "Move ${info.title} up")
+                                Icon(Icons.Rounded.KeyboardArrowUp, stringResource(R.string.settings_move_up, sectionTitle))
                             }
                             androidx.compose.material3.IconButton(onClick = { save(entries.toMutableList().apply { add(i + 1, removeAt(i)) }) }, enabled = i < entries.lastIndex) {
-                                Icon(Icons.Rounded.KeyboardArrowDown, "Move ${info.title} down")
+                                Icon(Icons.Rounded.KeyboardArrowDown, stringResource(R.string.settings_move_down, sectionTitle))
                             }
                             Switch(checked = on, onCheckedChange = { v -> save(entries.toMutableList().apply { this[i] = id to v }) })
                         }
                     }
                 }
-                TextButton(onClick = { vm.updateSettings { it.copy(homeLayout = emptyList()) } }, enabled = settings.homeLayout.isNotEmpty()) { Text("Reset to default") }
+                TextButton(onClick = { vm.updateSettings { it.copy(homeLayout = emptyList()) } }, enabled = settings.homeLayout.isNotEmpty()) { Text(stringResource(R.string.settings_reset_default)) }
             }
 
             if (page == "security") item {
-                SectionHeader("App lock", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.settings_app_lock), Modifier.padding(top = 12.dp))
                 val bm = androidx.biometric.BiometricManager.from(ctx)
                 val allowed = if (Build.VERSION.SDK_INT >= 30) androidx.biometric.BiometricManager.Authenticators.BIOMETRIC_STRONG or androidx.biometric.BiometricManager.Authenticators.DEVICE_CREDENTIAL
                 else androidx.biometric.BiometricManager.Authenticators.BIOMETRIC_WEAK or androidx.biometric.BiometricManager.Authenticators.DEVICE_CREDENTIAL
                 val canLock = bm.canAuthenticate(allowed) == androidx.biometric.BiometricManager.BIOMETRIC_SUCCESS
                 Group {
                     Toggle(
-                        "Lock JellyGlance",
-                        if (canLock) "Ask for your fingerprint, face or screen lock when opening the app, and after 5 minutes away"
-                        else "Set up a screen lock or fingerprint in Android's settings first",
+                        stringResource(R.string.settings_lock_app),
+                        if (canLock) stringResource(R.string.settings_lock_desc)
+                        else stringResource(R.string.settings_lock_unavailable),
                         settings.appLock && canLock,
                     ) { on -> if (canLock || !on) vm.updateSettings { it.copy(appLock = on) } }
                 }
                 Text(
-                    "The app can stop streams and approve requests, so a lock is worth it on a shared phone or tablet.",
+                    stringResource(R.string.settings_lock_note),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(horizontal = 4.dp, vertical = 8.dp),
                 )
-                SectionHeader("Crash reports", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.readonly_section), Modifier.padding(top = 12.dp))
+                Group {
+                    Toggle(stringResource(R.string.readonly_title), stringResource(R.string.readonly_desc), settings.readOnly) { on ->
+                        // Anyone holding the phone can turn it on; turning it off needs the phone's unlock.
+                        if (on) vm.updateSettings { it.copy(readOnly = true) }
+                        else requireUnlock(ctx, ctx.getString(R.string.readonly_unlock_title), ctx.getString(R.string.readonly_unlock_sub)) {
+                            vm.updateSettings { it.copy(readOnly = false) }
+                        }
+                    }
+                }
+                SectionHeader(stringResource(R.string.settings_crash_reports), Modifier.padding(top = 12.dp))
                 Group {
                     Toggle(
-                        "Offer to send crash reports",
-                        "If the app crashes, keep a report on this phone and ask next time whether to post it on GitHub. Nothing is sent automatically.",
+                        stringResource(R.string.settings_crash_offer),
+                        stringResource(R.string.settings_crash_offer_desc),
                         settings.crashReports,
                     ) { on -> vm.updateSettings { it.copy(crashReports = on) } }
+                    val diagScope = androidx.compose.runtime.rememberCoroutineScope()
+                    var building by remember { mutableStateOf(false) }
+                    Action(Icons.Rounded.Share, stringResource(if (building) R.string.diagnostics_building else R.string.diagnostics_share)) {
+                        if (!building) diagScope.launch {
+                            building = true
+                            val text = dev.nerdytech.jellyglance.data.Diagnostics.build(ctx)
+                            building = false
+                            runCatching { dev.nerdytech.jellyglance.data.Diagnostics.share(ctx, text) }
+                        }
+                    }
                     val clip = androidx.compose.ui.platform.LocalClipboardManager.current
-                    Action(Icons.Rounded.ContentCopy, "Copy diagnostics") {
+                    Action(Icons.Rounded.ContentCopy, stringResource(R.string.settings_copy_diagnostics)) {
                         val text = (listOf(dev.nerdytech.jellyglance.data.CrashReporter.deviceSummary(), "", "Recent errors:") +
                             dev.nerdytech.jellyglance.data.CrashReporter.recentErrors().ifEmpty { listOf("none") }).joinToString("\n")
                         clip.setText(androidx.compose.ui.text.AnnotatedString(text))
-                        android.widget.Toast.makeText(ctx, "Diagnostics copied", android.widget.Toast.LENGTH_SHORT).show()
+                        android.widget.Toast.makeText(ctx, ctx.getString(R.string.settings_diagnostics_copied), android.widget.Toast.LENGTH_SHORT).show()
                     }
                 }
             }
 
             if (page == "appearance") item {
-                SectionHeader("Mode", Modifier.padding(top = 4.dp))
+                SectionHeader(stringResource(R.string.settings_mode), Modifier.padding(top = 4.dp))
                 Group {
                     SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
                         ThemeMode.entries.forEachIndexed { i, m ->
                             SegmentedButton(
                                 selected = settings.theme == m, onClick = { vm.updateSettings { it.copy(theme = m) } },
                                 shape = SegmentedButtonDefaults.itemShape(i, ThemeMode.entries.size),
-                            ) { Text(m.name.lowercase().replaceFirstChar { it.uppercase() }) }
+                            ) { Text(stringResource(themeModeLabel(m))) }
                         }
                     }
                     if (Build.VERSION.SDK_INT >= 31) {
                         Spacer(Modifier.height(8.dp))
-                        Toggle("Material You colours", "Use your wallpaper colours instead of a JellyGlance theme", settings.dynamicColor) { on ->
+                        Toggle(stringResource(R.string.settings_material_you_colours), stringResource(R.string.settings_material_you_colours_desc), settings.dynamicColor) { on ->
                             vm.updateSettings { it.copy(dynamicColor = on) }
                         }
                     }
@@ -443,55 +554,112 @@ fun SettingsScreen(
             }
 
             if (page == "appearance" && !settings.dynamicColor) item {
-                SectionHeader("JellyGlance theme · ${if (settings.themeName == "Server") "from your web dashboard" else settings.themeName}", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.settings_theme_header, if (settings.themeName == "Server") stringResource(R.string.settings_theme_from_web) else settings.themeName), Modifier.padding(top = 12.dp))
                 if (settings.signedIn) Group {
-                    PageRow(Icons.Rounded.Sync, "Match my web dashboard", "Use the theme saved in your JellyGlance account") { vm.syncTheme() }
+                    PageRow(Icons.Rounded.Sync, stringResource(R.string.settings_match_web), stringResource(R.string.settings_match_web_desc)) { vm.syncTheme() }
                 }
                 Group { ThemePicker(settings.themeName) { name -> vm.updateSettings { it.copy(themeName = name) } } }
             }
 
             if (page == "dashboard") item {
-                SectionHeader("Dashboard", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.settings_dashboard), Modifier.padding(top = 12.dp))
                 Group {
-                    Action(Icons.Rounded.GridView, "All widgets and pinned cards") { onBrowse() }
-                    Action(Icons.Rounded.Widgets, "Refresh the home-screen widget") { SyncWorker.runNow(ctx) }
+                    Action(Icons.Rounded.GridView, stringResource(R.string.settings_all_widgets)) { onBrowse() }
+                    Action(Icons.Rounded.Widgets, stringResource(R.string.settings_refresh_widget)) { SyncWorker.runNow(ctx) }
+                }
+                SectionHeader(stringResource(R.string.settings_widget_style), Modifier.padding(top = 12.dp))
+                Group {
+                    val styles = listOf("dark" to stringResource(R.string.settings_mode_dark), "light" to stringResource(R.string.settings_mode_light)) + (if (Build.VERSION.SDK_INT >= 31) listOf("you" to "Material You") else emptyList())
+                    SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
+                        styles.forEachIndexed { i, (key, label) ->
+                            SegmentedButton(
+                                selected = settings.widgetTheme == key,
+                                onClick = {
+                                    vm.updateSettings { it.copy(widgetTheme = key) }
+                                    scope.launch { dev.nerdytech.jellyglance.widget.WidgetLists.updateAll(ctx) }
+                                },
+                                shape = SegmentedButtonDefaults.itemShape(i, styles.size),
+                            ) { Text(label) }
+                        }
+                    }
+                    Text(
+                        stringResource(if (Build.VERSION.SDK_INT >= 31) R.string.settings_widget_style_you_note else R.string.settings_widget_style_note),
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp),
+                    )
                 }
                 Text(
-                    "Add the JellyGlance widget from your launcher's widget picker. It updates in the background with your alerts.",
+                    stringResource(R.string.settings_widget_add_note),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(8.dp),
                 )
             }
 
             if (page == "about") item {
-                ProjectCard(vm, Modifier.fillMaxWidth().padding(top = 12.dp, bottom = 6.dp))
-                SectionHeader("App updates", Modifier.padding(top = 12.dp))
+                AppCard(vm, Modifier.fillMaxWidth().padding(top = 12.dp, bottom = 6.dp))
+                SectionHeader(stringResource(R.string.settings_app_updates), Modifier.padding(top = 12.dp))
                 Group { UpdateSettings(vm) }
-                SectionHeader("This app", Modifier.padding(top = 12.dp))
+                SectionHeader(stringResource(R.string.backup_header), Modifier.padding(top = 12.dp))
+                Group { BackupRows(vm) }
+                SectionHeader(stringResource(R.string.settings_your_server), Modifier.padding(top = 12.dp))
                 Group {
-                    Action(Icons.AutoMirrored.Rounded.OpenInNew, "Open JellyGlance in the browser") {
+                    Action(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.settings_open_dashboard)) {
                         runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(settings.baseUrl + "/"))) }
                     }
-                    Action(Icons.AutoMirrored.Rounded.Logout, "Disconnect from this server") { confirmSignOut = true }
+                    Action(Icons.AutoMirrored.Rounded.Logout, stringResource(R.string.settings_disconnect_server)) { confirmSignOut = true }
                 }
                 Spacer(Modifier.height(16.dp))
                 Text(
-                    "JellyGlance Companion ${BuildConfig.VERSION_NAME}\nUnofficial companion app for JellyGlance. MIT licensed.\n" +
-                        "JellyGlance grew out of Jellystat. Brand logos from Simple Icons (CC0).",
+                    stringResource(R.string.settings_about_text, BuildConfig.VERSION_NAME),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(horizontal = 4.dp),
                 )
-                TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.browser(ctx, Project.JELLYSTAT) }) { Text("Jellystat on GitHub") }
+                TextButton(onClick = { dev.nerdytech.jellyglance.ui.Links.browser(ctx, Project.JELLYSTAT) }) { Text(stringResource(R.string.settings_jellystat_github)) }
             }
         }
+    }
+
+    if (showServers) ServerSwitcherDialog(vm) { showServers = false }
+
+    if (pickingShows) {
+        // Series Sonarr knows about, plus any already followed that have since left the list.
+        val shows = remember { (dev.nerdytech.jellyglance.widget.WidgetExtras.series(ctx) + settings.followedShows).distinct().sortedBy { it.lowercase() } }
+        var chosen by remember { mutableStateOf(settings.followedShows) }
+        AlertDialog(
+            onDismissRequest = { pickingShows = false },
+            title = { Text(stringResource(R.string.settings_new_episodes)) },
+            text = {
+                if (shows.isEmpty()) Text(stringResource(R.string.settings_no_shows))
+                else androidx.compose.foundation.lazy.LazyColumn(Modifier.heightIn(max = 420.dp)) {
+                    items(shows.size) { i ->
+                        val name = shows[i]
+                        Row(
+                            Modifier.fillMaxWidth().clickable { chosen = if (name in chosen) chosen - name else chosen + name }.padding(vertical = 2.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            androidx.compose.material3.Checkbox(checked = name in chosen, onCheckedChange = { chosen = if (it) chosen + name else chosen - name })
+                            Text(name, style = MaterialTheme.typography.bodyLarge)
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    pickingShows = false
+                    val before = settings.followedShows
+                    vm.updateSettings { it.copy(followedShows = chosen) }
+                    if (chosen.isNotEmpty() && before.isEmpty()) enableNotifications("episodes", true)
+                }) { Text(stringResource(R.string.save)) }
+            },
+            dismissButton = { TextButton(onClick = { pickingShows = false }) { Text(stringResource(R.string.settings_cancel)) } },
+        )
     }
 
     if (confirmSignOut) {
         AlertDialog(
             onDismissRequest = { confirmSignOut = false },
-            title = { Text("Disconnect?") },
-            text = { Text("This removes the server URL, API key and your dashboard layout from this device.") },
-            confirmButton = { TextButton(onClick = { confirmSignOut = false; vm.signOut() }) { Text("Disconnect") } },
-            dismissButton = { OutlinedButton(onClick = { confirmSignOut = false }) { Text("Cancel") } },
+            title = { Text(stringResource(R.string.settings_disconnect_title)) },
+            text = { Text(stringResource(R.string.settings_disconnect_text)) },
+            confirmButton = { TextButton(onClick = { confirmSignOut = false; vm.signOut() }) { Text(stringResource(R.string.settings_disconnect)) } },
+            dismissButton = { OutlinedButton(onClick = { confirmSignOut = false }) { Text(stringResource(R.string.settings_cancel)) } },
         )
     }
 }
@@ -531,12 +699,12 @@ private fun Action(icon: androidx.compose.ui.graphics.vector.ImageVector, label:
 private fun ThemePicker(selected: String, onPick: (String) -> Unit) {
     var group by remember { mutableStateOf(ThemePresets.byName(selected).group) }
     Text(
-        "The same presets as the JellyGlance web dashboard. Pick the one you use there.",
+        stringResource(R.string.settings_theme_picker_note),
         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
     )
     Spacer(Modifier.height(10.dp))
     Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        ThemePresets.groups.forEach { g -> FilterChip(selected = group == g, onClick = { group = g }, label = { Text(g) }) }
+        ThemePresets.groups.forEach { g -> FilterChip(selected = group == g, onClick = { group = g }, label = { Text(stringResource(ThemePresets.groupRes(g))) }) }
     }
     Spacer(Modifier.height(12.dp))
     FlowRow(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -565,26 +733,56 @@ private fun ThemePicker(selected: String, onPick: (String) -> Unit) {
     }
 }
 
-private data class SettingsPage(val key: String, val title: String, val icon: androidx.compose.ui.graphics.vector.ImageVector, val summary: (dev.nerdytech.jellyglance.data.AppSettings) -> String)
+private data class SettingsPage(val key: String, @StringRes val title: Int, val icon: androidx.compose.ui.graphics.vector.ImageVector, val summary: (Resources, dev.nerdytech.jellyglance.data.AppSettings) -> String)
+
+private fun themeModeLabel(m: ThemeMode): Int = when (m) {
+    ThemeMode.SYSTEM -> R.string.settings_mode_system
+    ThemeMode.DARK -> R.string.settings_mode_dark
+    ThemeMode.LIGHT -> R.string.settings_mode_light
+}
 
 private val PAGES = listOf(
-    SettingsPage("account", "Account", Icons.Rounded.Person) { if (it.signedIn) "Signed in as ${it.sessionUser}" else "Not signed in" },
-    SettingsPage("connection", "Connection", Icons.Rounded.Link) { s ->
-        listOfNotNull(s.baseUrl.removePrefix("https://").removePrefix("http://"), if (PlainHttp.isPlain(s.baseUrl)) "not encrypted" else null, "refresh ${s.refreshSeconds}s", if (s.apiKey.isNotBlank()) "API key set" else "no API key").joinToString(" · ")
+    SettingsPage("account", R.string.settings_page_account, Icons.Rounded.Person) { r, s -> if (s.signedIn) r.getString(R.string.settings_summary_signed_in_as, s.sessionUser) else r.getString(R.string.settings_not_signed_in) },
+    SettingsPage("connection", R.string.settings_page_connection, Icons.Rounded.Link) { r, s ->
+        listOfNotNull(
+            s.baseUrl.removePrefix("https://").removePrefix("http://"),
+            if (PlainHttp.isPlain(s.baseUrl)) r.getString(R.string.settings_summary_not_encrypted) else null,
+            r.getString(R.string.settings_summary_refresh, s.refreshSeconds),
+            r.getString(if (s.apiKey.isNotBlank()) R.string.settings_summary_api_key_set else R.string.settings_summary_no_api_key),
+        ).joinToString(" · ")
     },
-    SettingsPage("appearance", "Appearance", Icons.Rounded.Palette) { s ->
-        listOf(s.theme.name.lowercase().replaceFirstChar { it.uppercase() }, if (s.dynamicColor) "Material You" else if (s.themeName == "Server") "Web dashboard theme" else s.themeName).joinToString(" · ")
+    SettingsPage("appearance", R.string.settings_page_appearance, Icons.Rounded.Palette) { r, s ->
+        listOf(r.getString(themeModeLabel(s.theme)), if (s.dynamicColor) "Material You" else if (s.themeName == "Server") r.getString(R.string.settings_summary_web_theme) else s.themeName).joinToString(" · ")
     },
-    SettingsPage("notifications", "Notifications", Icons.Rounded.Notifications) { s ->
-        listOfNotNull("Alerts".takeIf { s.alerts }, "New streams".takeIf { s.streamAlerts }).joinToString(" & ").ifBlank { "Off" } + if (s.instantAlerts) " · instant" else " · every ${s.alertMinutes} min"
+    SettingsPage("notifications", R.string.notifications, Icons.Rounded.Notifications) { r, s ->
+        // Every kind that's on, by its toggle's name: the first two, then "+N" for the rest.
+        val on = listOfNotNull(
+            R.string.settings_alerts_server.takeIf { s.alerts },
+            R.string.settings_alerts_streams.takeIf { s.streamAlerts },
+            R.string.settings_alerts_requests.takeIf { s.requestAlerts },
+            R.string.settings_alerts_ready.takeIf { s.readyAlerts },
+            R.string.settings_alerts_transcodes.takeIf { s.transcodeAlerts },
+            R.string.settings_low_space.takeIf { s.lowSpaceAlert },
+            R.string.settings_digest.takeIf { s.digest },
+            R.string.settings_weekly_recap.takeIf { s.weeklyRecap },
+            R.string.settings_new_episodes.takeIf { s.followedShows.isNotEmpty() },
+        ).map { r.getString(it) }
+        val which = when {
+            on.isEmpty() -> r.getString(R.string.settings_summary_off)
+            on.size <= 2 -> on.joinToString(", ")
+            else -> on.take(2).joinToString(", ") + " +${on.size - 2}"
+        }
+        if (s.instantAlerts) r.getString(R.string.settings_summary_instant, which) else r.getString(R.string.settings_summary_every, which, s.alertMinutes)
     },
-    SettingsPage("home", "Home layout", Icons.Rounded.ViewAgenda) { s ->
+    SettingsPage("home", R.string.settings_page_home, Icons.Rounded.ViewAgenda) { r, s ->
         val hidden = dev.nerdytech.jellyglance.data.HomeLayout.entries(s.homeLayout).count { !it.second }
-        if (s.homeLayout.isEmpty()) "Default order" else if (hidden > 0) "Custom · $hidden hidden" else "Custom order"
+        if (s.homeLayout.isEmpty()) r.getString(R.string.settings_summary_default_order)
+        else if (hidden > 0) r.getQuantityString(R.plurals.settings_summary_custom_hidden, hidden, hidden)
+        else r.getString(R.string.settings_summary_custom_order)
     },
-    SettingsPage("security", "Privacy & security", Icons.Rounded.Lock) { if (it.appLock) "App lock on" else "App lock off" },
-    SettingsPage("dashboard", "Dashboard & widget", Icons.Rounded.Dashboard) { "${it.dashboard.size} pinned widgets" },
-    SettingsPage("about", "About & disconnect", Icons.Rounded.Info) { "Version ${BuildConfig.VERSION_NAME}" },
+    SettingsPage("security", R.string.settings_page_security, Icons.Rounded.Lock) { r, s -> listOfNotNull(r.getString(if (s.appLock) R.string.settings_summary_lock_on else R.string.settings_summary_lock_off), r.getString(R.string.readonly_on).takeIf { s.readOnly }).joinToString(" · ") },
+    SettingsPage("dashboard", R.string.settings_page_dashboard, Icons.Rounded.Dashboard) { r, s -> r.getQuantityString(R.plurals.settings_summary_pinned, s.dashboard.size, s.dashboard.size) },
+    SettingsPage("about", R.string.settings_page_about, Icons.Rounded.Info) { r, _ -> r.getString(R.string.settings_summary_version, BuildConfig.VERSION_NAME) },
 )
 
 @Composable
@@ -615,14 +813,14 @@ private fun ProfileCard(vm: AppViewModel, s: dev.nerdytech.jellyglance.data.AppS
                 else dev.nerdytech.jellyglance.ui.components.Avatar(s.sessionUser.ifBlank { "?" }, 56.dp)
                 Spacer(Modifier.width(14.dp))
                 Column(Modifier.weight(1f)) {
-                    Text(if (s.signedIn) s.sessionUser else "Not signed in", style = MaterialTheme.typography.titleLarge)
+                    Text(if (s.signedIn) s.sessionUser else stringResource(R.string.settings_not_signed_in), style = MaterialTheme.typography.titleLarge)
                     Text(
                         if (s.signedIn) listOfNotNull(s.sessionRole.ifBlank { null }, s.baseUrl.removePrefix("https://").removePrefix("http://")).joinToString(" · ")
-                        else if (s.sessionExpired) "Your session ended. Tap to sign in again." else "Tap to sign in with your JellyGlance account",
+                        else stringResource(if (s.sessionExpired) R.string.settings_profile_session_ended else R.string.settings_profile_tap_sign_in),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                     if (s.signedIn && s.sessionExp > 0) Text(
-                        "Session ends " + dev.nerdytech.jellyglance.data.Fields.relative(java.time.Instant.ofEpochSecond(s.sessionExp)),
+                        stringResource(R.string.settings_session_ends, dev.nerdytech.jellyglance.data.Fields.relative(java.time.Instant.ofEpochSecond(s.sessionExp))),
                         style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }

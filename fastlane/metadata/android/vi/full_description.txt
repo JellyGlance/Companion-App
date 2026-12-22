@@ -1,0 +1,32 @@
+JellyGlance Companion là ứng dụng Android chính thức của JellyGlance, bảng điều khiển cho máy chủ đa phương tiện Jellyfin. Xem ai đang xem gì, xử lý yêu cầu, theo dõi tình trạng máy chủ và nhận thông báo, ngay trên điện thoại hoặc màn hình chính.
+
+<b>Luồng phát</b>
+• Mọi luồng phát với áp phích, người xem, thiết bị và tiến độ
+• Tạm dừng, tua, gửi tin nhắn lên màn hình hoặc dừng luồng phát
+• Nhấn vào người xem để mở hồ sơ: đang xem gì, thiết bị và mục yêu thích
+
+<b>Yêu cầu</b>
+• Khám phá và tìm kiếm, yêu cầu phim và các mùa
+• Duyệt hoặc từ chối trong ứng dụng, từ thông báo hoặc widget màn hình chính, từng cái hoặc tất cả cùng lúc
+
+<b>Hoạt động và thống kê</b>
+• Lịch sử phát, tổng kết, bản đồ sở thích, tình trạng thư viện và nhiều hơn nữa
+• Lịch hoạt động, so sánh tuần này với tuần trước, và các tập còn thiếu trong phim bộ
+
+<b>Thông báo</b>
+• Sự cố máy chủ, luồng phát mới, yêu cầu mới, chuyển mã, ổ đĩa sắp đầy, tập mới của các chương trình bạn theo dõi
+• Bản tóm tắt hằng ngày và tổng kết hằng tuần, giờ yên lặng, và thông báo tức thì trong vài giây
+• Lịch sử mọi thông báo đã nhận
+
+<b>Widget</b>
+• Tổng quan, Đang phát, Yêu cầu chờ duyệt, Tình trạng máy chủ, Tải máy chủ, Mới thêm, Sắp ra mắt, Tải xuống, Tối nay và Lưu trữ
+• Kiểu tối, sáng hoặc Material You
+
+<b>Dành cho quản trị viên và gia đình</b>
+• Công cụ quản trị: tác vụ, tải xuống, webhook, tích hợp, sao lưu, lời mời, tác vụ đã lên lịch của Jellyfin và nhiều hơn nữa
+• Nhiều máy chủ với nút chuyển nhanh, và mã QR để thiết lập điện thoại khác
+• Chế độ chỉ đọc khi đưa điện thoại cho người khác, và khóa ứng dụng
+• Vẫn hiển thị dữ liệu gần nhất khi không kết nối được máy chủ
+• Có 54 ngôn ngữ, với đủ 55 giao diện JellyGlance hoặc giao diện web của bạn
+
+JellyGlance Companion cần một máy chủ JellyGlance. Ứng dụng là mã nguồn mở theo giấy phép MIT.

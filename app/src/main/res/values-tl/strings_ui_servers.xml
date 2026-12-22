@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Filipino (Tagalog) -->
+<resources>
+    <string name="servers_row">Mga server</string>
+    <string name="servers_row_summary_one">Ito lang ang server. Magdagdag ng isa pa para makapagpalipat-lipat</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d naka-save na server</item>
+        <item quantity="other">%d naka-save na server</item>
+    </plurals>
+    <string name="servers_title">Mga server</string>
+    <string name="servers_current">Ginagamit ngayon</string>
+    <string name="servers_signed_in_as">Naka-sign in bilang %1$s</string>
+    <string name="servers_api_key">Nakakonekta gamit ang API key</string>
+    <string name="servers_add">Magdagdag ng ibang server</string>
+    <string name="servers_close">Isara</string>
+    <string name="servers_cancel">Kanselahin</string>
+    <string name="servers_switch">Lumipat</string>
+    <string name="servers_switch_title">Lumipat sa %1$s?</string>
+    <string name="servers_switch_text">Ipapakita ng dashboard, mga widget at alerto mo ang server na ito. Kasama nito ang sarili nitong sign-in; kung nag-expire na iyon, hihilingin sa iyong mag-sign in ulit.</string>
+    <string name="servers_remove">Alisin</string>
+    <string name="servers_remove_named">Alisin ang %1$s</string>
+    <string name="servers_remove_title">Alisin ang %1$s?</string>
+    <string name="servers_remove_text">Buburahin sa phone na ito ang naka-save nitong sign-in. Puwede mo itong idagdag ulit anumang oras.</string>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French -->
+<resources>
+    <string name="streamctl_pause">Pause</string>
+    <string name="streamctl_resume">Reprendre</string>
+    <string name="streamctl_back_30">Reculer de 30 secondes</string>
+    <string name="streamctl_forward_30">Avancer de 30 secondes</string>
+    <string name="streamctl_seek">Position de lecture</string>
+    <string name="streamctl_command_failed">Le lecteur n\'a pas accepté cette commande</string>
+    <string name="streamctl_more">Plus d\'options</string>
+    <string name="streamctl_message_all">Message à tous</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d flux</item>
+        <item quantity="many">%1$d flux</item>
+        <item quantity="other">%1$d flux</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} et {time} sont remplis pour chaque flux.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d lecteur ne peut pas afficher de messages et sera ignoré.</item>
+        <item quantity="many">%1$d lecteurs ne peuvent pas afficher de messages et seront ignorés.</item>
+        <item quantity="other">%1$d lecteurs ne peuvent pas afficher de messages et seront ignorés.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Envoyé à %1$d flux</item>
+        <item quantity="many">Envoyé à %1$d flux</item>
+        <item quantity="other">Envoyé à %1$d flux</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Envoyé à %1$d · %2$d flux ne l\'a pas reçu</item>
+        <item quantity="many">Envoyé à %1$d · %2$d flux ne l\'ont pas reçu</item>
+        <item quantity="other">Envoyé à %1$d · %2$d flux ne l\'ont pas reçu</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Impossible d\'envoyer le message : %1$s</string>
+    <string name="streamctl_stop_all">Arrêter tous les flux</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Cela arrête %1$d flux pour la personne qui le regarde.</item>
+        <item quantity="many">Cela arrête les %1$d flux pour tous les spectateurs.</item>
+        <item quantity="other">Cela arrête les %1$d flux pour tous les spectateurs.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Arrêter %1$d flux</item>
+        <item quantity="many">Arrêter %1$d flux</item>
+        <item quantity="other">Arrêter %1$d flux</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Confirmez qu\'il s\'agit de vous</string>
+    <string name="streamctl_unlock_subtitle">Déverrouillez pour arrêter tous les flux</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d flux arrêté</item>
+        <item quantity="many">%1$d flux arrêtés</item>
+        <item quantity="other">%1$d flux arrêtés</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d arrêté(s) · %2$d flux n\'a pas pu être arrêté</item>
+        <item quantity="many">%1$d arrêté(s) · %2$d flux n\'ont pas pu être arrêtés</item>
+        <item quantity="other">%1$d arrêté(s) · %2$d flux n\'ont pas pu être arrêtés</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Impossible d\'arrêter les flux : %1$s</string>
+</resources>

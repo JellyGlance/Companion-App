@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Portuguese (Portugal) -->
+<resources>
+    <string name="servers_row">Servidores</string>
+    <string name="servers_row_summary_one">Apenas este servidor. Adicione outro para alternar entre eles</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d servidor guardado</item>
+        <item quantity="many">%d servidores guardados</item>
+        <item quantity="other">%d servidores guardados</item>
+    </plurals>
+    <string name="servers_title">Servidores</string>
+    <string name="servers_current">Em uso agora</string>
+    <string name="servers_signed_in_as">Sessão iniciada como %1$s</string>
+    <string name="servers_api_key">Ligado com uma chave de API</string>
+    <string name="servers_add">Adicionar outro servidor</string>
+    <string name="servers_close">Fechar</string>
+    <string name="servers_cancel">Cancelar</string>
+    <string name="servers_switch">Mudar</string>
+    <string name="servers_switch_title">Mudar para %1$s?</string>
+    <string name="servers_switch_text">O painel, os widgets e os alertas vão mostrar este servidor. A sessão dele vem com ele; se tiver expirado, ser-lhe-á pedido que inicie sessão novamente.</string>
+    <string name="servers_remove">Remover</string>
+    <string name="servers_remove_named">Remover %1$s</string>
+    <string name="servers_remove_title">Remover %1$s?</string>
+    <string name="servers_remove_text">A sessão guardada é apagada deste telemóvel. Pode voltar a adicioná-lo a qualquer momento.</string>
+</resources>

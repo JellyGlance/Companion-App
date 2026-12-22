@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hungarian -->
+<resources>
+    <string name="history_back">Vissza</string>
+    <string name="history_cancel">Mégse</string>
+    <string name="history_today">Ma</string>
+    <string name="history_yesterday">Tegnap</string>
+    <string name="history_alerts_title">Értesítési előzmények</string>
+    <string name="history_alerts_about">Minden értesítés, amit az app küldött</string>
+    <string name="history_clear">Törlés</string>
+    <string name="history_clear_title">Törlöd az értesítési előzményeket?</string>
+    <string name="history_clear_text">Ez minden bejegyzést eltávolít a listából. Az értesítési sávban lévő értesítések megmaradnak.</string>
+    <string name="history_alerts_empty_title">Még nincs értesítés</string>
+    <string name="history_alerts_empty_text">Az app által küldött értesítések itt jelennek meg, a legújabb elöl, így visszanézheted, amit elhúztál.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d értesítés</item>
+        <item quantity="other">%d értesítés</item>
+    </plurals>
+    <string name="history_kind_stream">Stream elindult</string>
+    <string name="history_kind_stream_ended">Stream véget ért</string>
+    <string name="history_kind_transcode">Átkódolás</string>
+    <string name="history_kind_request">Új kérés</string>
+    <string name="history_kind_ready">Megnézhető</string>
+    <string name="history_kind_episode">Új epizód</string>
+    <string name="history_kind_server">Szerverhiba</string>
+    <string name="history_kind_signin">Bejelentkezés</string>
+    <string name="history_kind_update">Appfrissítés</string>
+    <string name="history_kind_digest">Napi összefoglaló</string>
+    <string name="history_kind_weekly">Heti összefoglaló</string>
+    <string name="history_kind_other">Értesítés</string>
+    <string name="history_health_title">Állapotelőzmények</string>
+    <string name="history_health_about">Rendelkezésre állás és incidensek az elmúlt 7 napban</string>
+    <string name="history_health_week">Elmúlt 7 nap</string>
+    <string name="history_health_today_strip">Ma, óránként</string>
+    <string name="history_health_incidents">Incidensek</string>
+    <string name="history_health_no_incidents">Nem volt probléma az elmúlt 7 napban.</string>
+    <string name="history_health_uptime">%1$s rendelkezésre állás</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d ellenőrzés alapján</item>
+        <item quantity="other">%d ellenőrzés alapján</item>
+    </plurals>
+    <string name="history_health_empty_title">Még nincs sok mutatnivaló</string>
+    <string name="history_health_empty_text">A szerver állapota minden háttérellenőrzéskor rögzítésre kerül. Nézz vissza néhány óra múlva a napi képért, egy hét múlva pedig a teljes diagramért.</string>
+    <string name="history_health_ongoing">folyamatban</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">A szerver nem érhető el</string>
+    <string name="history_health_failed">Sikertelen állapotellenőrzések</string>
+    <string name="history_health_lasted">Időtartam: %1$s</string>
+    <string name="history_health_for">Eddig %1$s</string>
+    <string name="history_duration_minutes">%1$d perc</string>
+    <string name="history_duration_hours">%1$d ó %2$d perc</string>
+    <string name="history_duration_days">%1$d nap %2$d ó</string>
+    <string name="history_legend_good">Rendben</string>
+    <string name="history_legend_warn">Néhány probléma</string>
+    <string name="history_legend_bad">Többnyire leállt</string>
+    <string name="history_legend_none">Nincs adat</string>
+    <string name="history_day_chart">Napi rendelkezésre állás: %1$s</string>
+</resources>

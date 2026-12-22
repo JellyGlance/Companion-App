@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">คืนนี้</string>
+    <string name="widget_tonight_description">สิ่งที่ออกอากาศวันนี้และสิ่งที่เพิ่มตั้งแต่เที่ยงคืน</string>
+    <string name="widget_tonight_title">คืนนี้</string>
+    <string name="widget_tonight_airing">ออกอากาศวันนี้</string>
+    <string name="widget_tonight_added">เพิ่มวันนี้</string>
+    <string name="widget_tonight_waiting">ยังไม่ได้ดาวน์โหลด</string>
+    <string name="widget_tonight_empty">คืนนี้ไม่มีอะไรใหม่</string>
+    <string name="widget_tonight_empty_sub">วันนี้ไม่มีรายการออกอากาศและยังไม่มีอะไรเพิ่ม</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="other">พร้อม %d รายการ</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">พร้อม 2 รายการ</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">ติดต่อเซิร์ฟเวอร์ไม่ได้ตั้งแต่ %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">ปฏิทิน</string>
+    <string name="stats_tab_compare">สัปดาห์นี้</string>
+    <string name="stats_tab_gaps">ตอนที่ขาดหาย</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">เดือนก่อน</string>
+    <string name="calendar_next_month">เดือนถัดไป</string>
+    <plurals name="calendar_active_days">
+        <item quantity="other">%d วันที่มีการเล่น</item>
+    </plurals>
+    <string name="calendar_no_plays">ไม่มีการเล่นในวันนี้</string>
+    <string name="calendar_too_far">วันนั้นย้อนไปไกลเกินกว่าจะแสดงทุกการเล่น แต่ยอดรวมด้านบนยังนับอยู่</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">เจ็ดวันล่าสุดรวมวันนี้ เทียบกับเจ็ดวันก่อนหน้า</string>
+    <string name="compare_last_week">สัปดาห์ที่แล้ว: %1$s</string>
+    <string name="compare_new">ใหม่</string>
+    <string name="compare_this_week">สัปดาห์นี้</string>
+    <string name="compare_top_viewers">ผู้ชมสูงสุด</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">กำลังตรวจสอบทุกซีซัน…</string>
+    <string name="gaps_none">ไม่มีตอนที่ขาดหาย ทุกซีซันครบแล้ว</string>
+    <plurals name="gaps_summary">
+        <item quantity="other">%1$d ซีรีส์ขาด %2$d ตอน</item>
+    </plurals>
+    <string name="gaps_sonarr_on">เทียบกับ %1$s การค้นหาจะขอให้ค้นหาตอนที่ขาดหาย</string>
+    <string name="gaps_sonarr_off">Sonarr ไม่ได้เชื่อมต่อ จึงหาตอนที่ขาดจากลำดับเลขตอน</string>
+    <plurals name="gaps_missing">
+        <item quantity="other">ขาด %d ตอน</item>
+    </plurals>
+    <string name="gaps_season">ซีซัน %1$d</string>
+    <string name="gaps_have_of">%1$d จาก %2$d</string>
+    <string name="gaps_search">ค้นหาตอนที่ขาด</string>
+    <string name="gaps_searching">กำลังถาม Sonarr…</string>
+    <string name="gaps_search_started">Sonarr กำลังค้นหา</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">แก้ไขการดำเนินการด่วน</string>
+    <string name="quick_edit_title">การดำเนินการด่วน</string>
+    <string name="quick_empty">ยังไม่ได้เลือกการดำเนินการ แตะดินสอเพื่อเพิ่ม</string>
+    <string name="quick_scan_libraries">สแกนคลังสื่อ</string>
+    <string name="quick_scan_started">เริ่มสแกนคลังสื่อแล้ว</string>
+    <string name="quick_open_streams">เปิดสตรีม</string>
+    <string name="quick_pinned_jobs">งาน Jellyfin ที่ปักหมุด</string>
+    <string name="quick_pin_hint">ปักหมุดงานใดก็ได้จาก ผู้ดูแลระบบ &gt; งานตามกำหนดเวลาของ Jellyfin เพื่อเพิ่มที่นี่</string>
+    <string name="quick_save">บันทึก</string>
+    <string name="quick_pin_job">ปักหมุด %1$s ไว้ในการดำเนินการด่วน</string>
+    <string name="quick_unpin_job">เลิกปักหมุด %1$s จากการดำเนินการด่วน</string>
+
+    <!-- Search history -->
+    <string name="search_saved">การค้นหาที่บันทึกไว้</string>
+    <string name="search_recent">ล่าสุด</string>
+    <string name="search_clear_recent">ล้าง</string>
+    <string name="search_forget">ลบ %1$s ออกจากการค้นหาล่าสุด</string>
+    <string name="search_unsave">ลบ %1$s ออกจากการค้นหาที่บันทึกไว้</string>
+    <string name="search_save_this">บันทึกการค้นหานี้</string>
+    <string name="search_unsave_this">ลบออกจากการค้นหาที่บันทึกไว้</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">โหมดอ่านอย่างเดียว</string>
+    <string name="readonly_title">โหมดอ่านอย่างเดียว</string>
+    <string name="readonly_desc">ดูได้แต่ห้ามแตะ: ซ่อนการอนุมัติ การหยุด การส่งข้อความ และการดำเนินการของผู้ดูแลระบบ และปฏิเสธหากมีการลองใช้ การปิดโหมดนี้จะขอการล็อกหน้าจอ หากโทรศัพท์ตั้งไว้</string>
+    <string name="readonly_on">อ่านอย่างเดียว</string>
+    <string name="readonly_unlock_title">ปิดโหมดอ่านอย่างเดียว</string>
+    <string name="readonly_unlock_sub">ยืนยันว่าเป็นคุณ</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">แชร์ข้อมูลวินิจฉัย</string>
+    <string name="diagnostics_building">กำลังทดสอบการเชื่อมต่อ…</string>
+</resources>

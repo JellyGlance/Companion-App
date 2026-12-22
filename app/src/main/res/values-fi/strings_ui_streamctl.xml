@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Finnish -->
+<resources>
+    <string name="streamctl_pause">Tauko</string>
+    <string name="streamctl_resume">Jatka</string>
+    <string name="streamctl_back_30">30 sekuntia taaksepäin</string>
+    <string name="streamctl_forward_30">30 sekuntia eteenpäin</string>
+    <string name="streamctl_seek">Toistokohta</string>
+    <string name="streamctl_command_failed">Soitin ei hyväksynyt komentoa</string>
+    <string name="streamctl_more">Lisää vaihtoehtoja</string>
+    <string name="streamctl_message_all">Viesti kaikille</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d toisto</item>
+        <item quantity="other">%1$d toistoa</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} ja {time} täytetään jokaiselle toistolle.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d soitin ei voi näyttää viestejä, joten se ohitetaan.</item>
+        <item quantity="other">%1$d soitinta ei voi näyttää viestejä, joten ne ohitetaan.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Lähetetty %1$d toistoon</item>
+        <item quantity="other">Lähetetty %1$d toistoon</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Lähetetty %1$d · %2$d toisto ei saanut sitä</item>
+        <item quantity="other">Lähetetty %1$d · %2$d toistoa ei saanut sitä</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Viestin lähetys epäonnistui: %1$s</string>
+    <string name="streamctl_stop_all">Pysäytä kaikki toistot</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Tämä pysäyttää %1$d toiston sitä katsovalta.</item>
+        <item quantity="other">Tämä pysäyttää kaikki %1$d toistoa kaikilta katsojilta.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Pysäytä %1$d toisto</item>
+        <item quantity="other">Pysäytä %1$d toistoa</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Vahvista henkilöllisyytesi</string>
+    <string name="streamctl_unlock_subtitle">Avaa lukitus pysäyttääksesi kaikki toistot</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d toisto pysäytetty</item>
+        <item quantity="other">%1$d toistoa pysäytetty</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Pysäytetty %1$d · %2$d toistoa ei voitu pysäyttää</item>
+        <item quantity="other">Pysäytetty %1$d · %2$d toistoa ei voitu pysäyttää</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Toistojen pysäytys epäonnistui: %1$s</string>
+</resources>

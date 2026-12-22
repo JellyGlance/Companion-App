@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Danish -->
+<resources>
+    <string name="item_in_your_library">I dit bibliotek</string>
+    <string name="item_plays">Afspilninger</string>
+    <string name="item_stat_watched">Set</string>
+    <string name="item_on_disk">På disken</string>
+    <string name="item_last_played">Sidst afspillet</string>
+    <string name="item_never">Aldrig</string>
+    <string name="item_runtime">Spilletid</string>
+    <string name="item_rating">Bedømmelse</string>
+    <string name="item_genres">Genrer</string>
+    <string name="item_video">Video</string>
+    <string name="item_audio">Lyd</string>
+    <plurals name="item_episodes_count">
+        <item quantity="one">%d afsnit</item>
+        <item quantity="other">%d afsnit</item>
+    </plurals>
+    <plurals name="item_missing_count">
+        <item quantity="one">%d mangler</item>
+        <item quantity="other">%d mangler</item>
+    </plurals>
+    <string name="item_counting_episodes">Tæller afsnit…</string>
+    <string name="item_season_options">Sæsonindstillinger</string>
+    <string name="item_play_history">Afspilningshistorik</string>
+    <string name="item_no_plays">Ingen har afspillet det endnu.</string>
+    <string name="item_no_plays_episode">Ingen har afspillet dette afsnit endnu.</string>
+    <string name="item_loading">Indlæser…</string>
+    <string name="item_transcode">Transkodning</string>
+    <string name="item_direct">Direkte</string>
+    <string name="item_rating_open">Åbn</string>
+    <string name="item_rt_audience">RT-publikum</string>
+    <string name="item_opening_in_jellyfin">Åbner %1$s i Jellyfin</string>
+    <string name="item_jump_title_failed">Kunne ikke gå til titlen: %1$s</string>
+    <string name="item_jump_episode_failed">Kunne ikke gå til afsnittet: %1$s</string>
+    <string name="item_open_in_jellyfin_app">Åbn i Jellyfin-appen</string>
+    <string name="item_open_in_jellyfin">Åbn i Jellyfin</string>
+    <string name="item_more_actions">Flere handlinger</string>
+    <string name="item_jellyfin_web">Jellyfin web</string>
+    <string name="item_jellyfin_web_sub">Åbner netop denne titel i browseren</string>
+    <string name="item_open_in_jellyglance">Åbn i JellyGlance</string>
+    <string name="item_open_in_jellyglance_sub">Denne titel på web-dashboardet</string>
+    <string name="item_play_on_another_device">Afspil på en anden enhed</string>
+    <string name="item_play_on_another_device_sub">Start den på dit tv, i en browser eller på en anden telefon</string>
+    <string name="item_refresh_metadata">Opdater metadata</string>
+    <string name="item_refresh_metadata_sub">Bed Jellyfin om at scanne denne titel igen</string>
+    <string name="item_unlink_jellyfin">Fjern Jellyfin-tilknytning</string>
+    <string name="item_unlink_jellyfin_sub">Stop med at åbne titler direkte i Jellyfin-appen</string>
+    <string name="item_link_jellyfin">Tilknyt Jellyfin</string>
+    <string name="item_link_jellyfin_sub">Lader knappen åbne titler direkte i Jellyfin-appen</string>
+    <string name="item_code_expired">Koden er udløbet. Hent en ny.</string>
+    <string name="item_link_jellyfin_explain">Jellyfin-appen kan ikke modtage et link, men Jellyfin kan fortælle den, hvilken titel den skal vise. Tilknyt én gang med Quick Connect.</string>
+    <string name="item_jellyfin_address">Jellyfin-adresse</string>
+    <string name="item_your_jellyfin_sign_in">dit Jellyfin-login</string>
+    <string name="item_get_quick_connect_code">Hent en Quick Connect-kode</string>
+    <string name="item_quick_connect_steps">I Jellyfin-appen: menu → Indstillinger → Quick Connect, indtast denne kode og godkend.</string>
+    <string name="item_waiting_for_approval">Venter på godkendelse…</string>
+    <string name="item_jellyfin_address_unknown">Jellyfins adresse er ikke kendt endnu</string>
+    <string name="item_action_done">%1$s: %2$s</string>
+    <string name="item_action_failed">Det kunne ikke lade sig gøre</string>
+    <string name="item_marked_watched">Markeret som set</string>
+    <string name="item_marked_unwatched">Markeret som uset</string>
+    <string name="item_added_to_favourites">Føjet til favoritter</string>
+    <string name="item_metadata_refresh_started">Opdatering af metadata startet</string>
+    <string name="item_unwatched">Uset</string>
+    <string name="item_favourite">Favorit</string>
+    <string name="item_cant_reach_jellyfin">Kunne ikke nå Jellyfin</string>
+    <string name="item_play_on">Afspil på…</string>
+    <string name="item_link_for_play_on">Tilknyt Jellyfin én gang (Quick Connect), så appen kan starte afspilning på dine andre enheder.</string>
+    <string name="item_no_devices">Ingen enheder er klar. Åbn Jellyfin på dit tv, i en browser eller på en anden telefon, og prøv igen. (Jellyfin til Roku kan ikke fjernstyres.)</string>
+    <string name="item_playing_on">Afspiller på %1$s</string>
+    <string name="item_device_refused">%1$s accepterede det ikke: %2$s</string>
+    <string name="item_refresh_devices">Opdater enheder</string>
+    <string name="item_mark_watched">Markér som set</string>
+    <string name="item_mark_unwatched">Markér som uset</string>
+    <string name="item_play_season_on_another_device">Afspil sæson på en anden enhed</string>
+    <string name="item_missing_episodes">Manglende afsnit</string>
+    <string name="item_no_gaps_flagged">JellyGlance har ikke fundet huller i denne serie.</string>
+    <string name="item_nothing_missing_season">Der mangler intet i denne sæson.</string>
+    <string name="item_gap_have_of">%1$d af %2$d afsnit · mangler %3$s</string>
+    <string name="item_gap_have">%1$d afsnit · mangler %2$s</string>
+    <string name="item_gap_from_numbering">%1$s (ud fra huller i nummereringen; forbind Sonarr for antal sendte afsnit)</string>
+    <string name="item_asked_sonarr_search">Sonarr er bedt om at søge</string>
+    <string name="item_search_in_sonarr">Søg i Sonarr</string>
+    <string name="item_open_in_sonarr">Åbn i Sonarr</string>
+    <string name="item_add_to_sonarr">Føj til Sonarr</string>
+    <string name="item_back">Tilbage</string>
+    <string name="item_refreshing_metadata">Jellyfin opdaterer metadata</string>
+    <string name="item_refresh_failed">Opdatering mislykkedes</string>
+    <string name="item_web">Web</string>
+    <string name="item_request">Anmodning</string>
+    <string name="item_not_requested">Ikke anmodet via Seerr</string>
+    <string name="item_download">Download</string>
+    <string name="item_not_in_queue">Ikke i downloadkøen</string>
+    <string name="item_release">Udgivelse</string>
+    <string name="item_no_upcoming_release">Ingen kommende udgivelse i Arr-kalenderen</string>
+    <string name="item_missing">Mangler</string>
+    <string name="item_also_connected">Også forbundet: %1$s</string>
+    <string name="item_status_approved">Godkendt</string>
+    <string name="item_status_requested">Anmodet</string>
+    <string name="item_requested_and_approved">Anmodet og godkendt: %1$s</string>
+    <string name="item_requested_waiting">%1$s anmodet. Venter på godkendelse.</string>
+    <string name="item_request_failed">Anmodning mislykkedes</string>
+    <string name="item_type_series">Serie</string>
+    <string name="item_type_movie">Film</string>
+    <string name="item_runtime_minutes">%1$d min.</string>
+    <string name="item_request_action">Anmod</string>
+    <string name="item_trailer">Trailer</string>
+    <plurals name="item_quota_tv">
+        <item quantity="one">Du har brugt %1$d af %2$d serieanmodning de sidste %3$d dage.</item>
+        <item quantity="other">Du har brugt %1$d af %2$d serieanmodninger de sidste %3$d dage.</item>
+    </plurals>
+    <plurals name="item_quota_movie">
+        <item quantity="one">Du har brugt %1$d af %2$d filmanmodning de sidste %3$d dage.</item>
+        <item quantity="other">Du har brugt %1$d af %2$d filmanmodninger de sidste %3$d dage.</item>
+    </plurals>
+    <string name="item_cast">Medvirkende</string>
+    <string name="item_request_title">Anmod om %1$s</string>
+    <string name="item_choose_seasons">Vælg de sæsoner, du vil anmode om.</string>
+    <string name="item_seasons_load_failed">Kunne ikke hente sæsonlisten fra Seerr.</string>
+    <string name="item_all_seasons">Alle sæsoner</string>
+    <string name="item_cancel">Annuller</string>
+    <plurals name="item_request_seasons">
+        <item quantity="one">Anmod om %d sæson</item>
+        <item quantity="other">Anmod om %d sæsoner</item>
+    </plurals>
+
+    <plurals name="library_shows_count">
+        <item quantity="one">%1$s serie</item>
+        <item quantity="other">%1$s serier</item>
+    </plurals>
+    <plurals name="library_episodes_count">
+        <item quantity="one">%1$s afsnit</item>
+        <item quantity="other">%1$s afsnit</item>
+    </plurals>
+    <plurals name="library_items_count">
+        <item quantity="one">%1$s element</item>
+        <item quantity="other">%1$s elementer</item>
+    </plurals>
+    <plurals name="library_titles_count">
+        <item quantity="one">%1$s titel</item>
+        <item quantity="other">%1$s titler</item>
+    </plurals>
+    <string name="library_time_watched">%1$s set</string>
+    <string name="library_last_played">sidst: %1$s</string>
+    <plurals name="library_hide_empty">
+        <item quantity="one">Skjul %d tomt bibliotek</item>
+        <item quantity="other">Skjul %d tomme biblioteker</item>
+    </plurals>
+    <plurals name="library_show_empty">
+        <item quantity="one">Vis %d bibliotek uden synkroniseret indhold</item>
+        <item quantity="other">Vis %d biblioteker uden synkroniseret indhold</item>
+    </plurals>
+    <string name="library_empty_explain">JellyGlance har ingen titler gemt for disse. De er måske fjernet fra Jellyfin eller aldrig blevet synkroniseret.</string>
+    <string name="library_last_reported">Jellyfin rapporterede sidst %1$s</string>
+    <string name="library_sort_title">Titel</string>
+    <string name="library_sort_most_played">Mest afspillet</string>
+    <string name="library_sort_watch_time">Visningstid</string>
+    <string name="library_sort_size">Størrelse</string>
+    <string name="library_search_in">Søg i %1$s</string>
+    <string name="library_clear">Ryd</string>
+    <plurals name="library_plays_count">
+        <item quantity="one">%d afspilning</item>
+        <item quantity="other">%d afspilninger</item>
+    </plurals>
+    <string name="library_is_empty">Dette bibliotek er tomt</string>
+    <string name="library_no_matches">Intet matcher \"%1$s\"</string>
+    <string name="library_nothing_stored">Intet gemt for dette bibliotek</string>
+    <plurals name="library_not_synced_explain">
+        <item quantity="one">Jellyfin rapporterede sidst %1$s element i %2$s, men JellyGlance har intet gemt under det. Hvis biblioteket stadig findes i Jellyfin, henter en fuld synkronisering det tilbage; hvis det er fjernet, er der intet at vise.</item>
+        <item quantity="other">Jellyfin rapporterede sidst %1$s elementer i %2$s, men JellyGlance har intet gemt under det. Hvis biblioteket stadig findes i Jellyfin, henter en fuld synkronisering det tilbage; hvis det er fjernet, er der intet at vise.</item>
+    </plurals>
+    <string name="library_starting">Starter…</string>
+    <string name="library_sync_started">Fuld synkronisering startet. Det kan tage flere minutter; genindlæs, når den er færdig.</string>
+    <string name="library_sync_failed">Kunne ikke starte synkroniseringen: %1$s</string>
+    <string name="library_run_full_sync">Kør fuld synkronisering</string>
+    <string name="library_reload">Genindlæs</string>
+
+    <string name="browse_widgets">Widgets</string>
+    <string name="browse_all_widgets">Alle widgets</string>
+    <string name="browse_pinned">Fastgjort</string>
+    <string name="browse_search_widgets">Søg i widgets</string>
+    <string name="browse_remove_from_dashboard">Fjern fra dashboard</string>
+    <string name="browse_add_to_dashboard">Føj til dashboard</string>
+    <string name="browse_custom_route">Brugerdefineret rute</string>
+    <string name="browse_custom_route_hint">Åbn en vilkårlig JellyGlance-widgetrute, f.eks. /api/widgets/health.</string>
+    <string name="browse_open">Åbn</string>
+    <string name="browse_pinned_hint">Fastgjorte widgets vises nederst på Hjem. Ændr rækkefølgen her; fastgør flere fra Alle widgets.</string>
+    <string name="browse_move_up">Flyt op</string>
+    <string name="browse_move_down">Flyt ned</string>
+
+    <string name="detail_show_fields">Vis felter</string>
+    <string name="detail_show_raw_json">Vis rå JSON</string>
+    <string name="detail_refresh">Opdater</string>
+    <string name="detail_loading">Indlæser</string>
+    <string name="detail_updated">Opdateret %1$s</string>
+    <string name="detail_manage_streams">Administrer streams</string>
+    <string name="detail_raw_json">Rå JSON</string>
+    <string name="detail_fields_header">Felter · tryk på nålen for at vise et på kortet</string>
+    <string name="detail_unpin">Frigør</string>
+    <string name="detail_pin">Fastgør</string>
+    <string name="detail_pin_count">Fastgør antal</string>
+    <string name="detail_empty">Tom</string>
+
+    <string name="upcoming_title">Kommende udgivelser</string>
+    <string name="upcoming_tab_coming_up">Kommende %1$d</string>
+    <string name="upcoming_tab_missing">Mangler %1$d</string>
+    <string name="upcoming_partial_note">Viser de få udgivelser, som kalenderwidgetten indeholder. En nøgle med fuld adgang viser hele kalenderen.</string>
+    <string name="upcoming_nothing_scheduled">Intet planlagt</string>
+    <string name="upcoming_nothing_missing">Intet mangler</string>
+    <string name="upcoming_add_to_calendar">Føj til kalender</string>
+    <string name="upcoming_event_source">Fra %1$s via JellyGlance</string>
+    <string name="upcoming_no_calendar_app">Ingen kalenderapp fundet</string>
+
+    <string name="issues_title">Kræver opmærksomhed</string>
+    <string name="issues_test_sent">Testlevering sendt. Webhooken virker igen.</string>
+    <string name="issues_still_failing">Fejler stadig. Se fejlen nedenfor.</string>
+    <string name="issues_test_failed">Kunne ikke sende en testlevering</string>
+    <string name="issues_dismissed_msg">Afvist. Det vender tilbage, hvis det sker igen.</string>
+    <string name="issues_undo">Fortryd</string>
+    <string name="issues_all_clear">Alt i orden</string>
+    <string name="issues_nothing">Intet kræver opmærksomhed.</string>
+    <plurals name="issues_dismissed_count">
+        <item quantity="one">%d afvist.</item>
+        <item quantity="other">%d afvist.</item>
+    </plurals>
+    <string name="issues_resumed">Genoptaget</string>
+    <string name="issues_paused">Sat på pause</string>
+    <string name="issues_failed">Mislykkedes</string>
+    <string name="issues_need_full_key">Fejldetaljer og testleveringer kræver en API-nøgle med fuld adgang.</string>
+    <string name="issues_hide_dismissed">Skjul afviste</string>
+    <plurals name="issues_show_dismissed">
+        <item quantity="one">Vis %d afvist</item>
+        <item quantity="other">Vis %d afviste</item>
+    </plurals>
+    <string name="issues_restore">Gendan</string>
+    <string name="issues_last_seen">sidst %1$s</string>
+    <string name="issues_recent_failures">Seneste fejl</string>
+    <string name="issues_send_test">Send test</string>
+    <string name="issues_resume">Genoptag</string>
+    <string name="issues_pause">Pause</string>
+    <string name="issues_dismiss">Afvis</string>
+
+    <string name="library_tdarr_title">Aktive transkodninger</string>
+    <string name="library_tdarr_online">Online</string>
+    <string name="library_tdarr_offline">Offline</string>
+    <string name="library_tdarr_active">Aktive</string>
+    <string name="library_tdarr_queue">Kø</string>
+    <string name="library_tdarr_processed">Behandlet</string>
+    <string name="library_tdarr_saved">Sparet</string>
+    <plurals name="library_tdarr_errored">
+        <item quantity="one">%d med fejl</item>
+        <item quantity="other">%d med fejl</item>
+    </plurals>
+    <string name="library_tdarr_node">Node %1$s</string>
+    <string name="library_tdarr_node_resumed">Node genoptaget</string>
+    <string name="library_tdarr_node_paused">Node sat på pause</string>
+    <string name="library_tdarr_tab_active">Aktive %1$d</string>
+    <string name="library_tdarr_tab_queued">I kø %1$d</string>
+    <string name="library_tdarr_tab_history">Historik</string>
+    <string name="library_tdarr_nothing">Intet transkodes lige nu</string>
+    <string name="library_tdarr_job_saved">Sparet %1$s (%2$d%%)</string>
+    <string name="library_tdarr_skip">Spring over</string>
+    <string name="library_tdarr_skip_title">Spring dette job over?</string>
+    <string name="library_tdarr_will_cancel">Tdarr annullerer \"%1$s\".</string>
+    <string name="library_tdarr_will_skip">Tdarr springer \"%1$s\" over.</string>
+    <string name="library_tdarr_skipped">Sprunget over</string>
+    <string name="library_nothing_watched">Intet set endnu</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vietnamese -->
+<resources>
+    <string name="streamctl_pause">Tạm dừng</string>
+    <string name="streamctl_resume">Tiếp tục</string>
+    <string name="streamctl_back_30">Lùi 30 giây</string>
+    <string name="streamctl_forward_30">Tới 30 giây</string>
+    <string name="streamctl_seek">Vị trí phát</string>
+    <string name="streamctl_command_failed">Trình phát không nhận lệnh đó</string>
+    <string name="streamctl_more">Tùy chọn khác</string>
+    <string name="streamctl_message_all">Nhắn cho mọi người</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="other">%1$d luồng phát</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} và {time} sẽ được điền cho từng luồng phát.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="other">%1$d trình phát không hiển thị được tin nhắn và sẽ bị bỏ qua.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="other">Đã gửi tới %1$d luồng phát</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="other">Đã gửi tới %1$d · %2$d luồng phát không nhận được</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Không gửi được tin nhắn: %1$s</string>
+    <string name="streamctl_stop_all">Dừng mọi luồng phát</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="other">Thao tác này dừng cả %1$d luồng phát với mọi người đang xem.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="other">Dừng %1$d luồng phát</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Xác nhận đó là bạn</string>
+    <string name="streamctl_unlock_subtitle">Mở khóa để dừng mọi luồng phát</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="other">Đã dừng %1$d luồng phát</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="other">Đã dừng %1$d · %2$d luồng phát không dừng được</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Không dừng được các luồng phát: %1$s</string>
+</resources>

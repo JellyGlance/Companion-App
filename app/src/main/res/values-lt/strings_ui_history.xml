@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lithuanian -->
+<resources>
+    <string name="history_back">Atgal</string>
+    <string name="history_cancel">Atšaukti</string>
+    <string name="history_today">Šiandien</string>
+    <string name="history_yesterday">Vakar</string>
+    <string name="history_alerts_title">Įspėjimų istorija</string>
+    <string name="history_alerts_about">Visi programėlės išsiųsti pranešimai</string>
+    <string name="history_clear">Išvalyti</string>
+    <string name="history_clear_title">Išvalyti įspėjimų istoriją?</string>
+    <string name="history_clear_text">Bus pašalinti visi sąrašo įrašai. Pranešimų skydelyje esantys pranešimai neliečiami.</string>
+    <string name="history_alerts_empty_title">Įspėjimų dar nėra</string>
+    <string name="history_alerts_empty_text">Programėlės siunčiami pranešimai bus rodomi čia, naujausi viršuje, kad galėtumėte peržiūrėti ir tuos, kuriuos nubraukėte.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d įspėjimas</item>
+        <item quantity="few">%d įspėjimai</item>
+        <item quantity="many">%d įspėjimo</item>
+        <item quantity="other">%d įspėjimų</item>
+    </plurals>
+    <string name="history_kind_stream">Srautas pradėtas</string>
+    <string name="history_kind_stream_ended">Srautas baigtas</string>
+    <string name="history_kind_transcode">Perkodavimas</string>
+    <string name="history_kind_request">Nauja užklausa</string>
+    <string name="history_kind_ready">Paruošta žiūrėti</string>
+    <string name="history_kind_episode">Nauja serija</string>
+    <string name="history_kind_server">Serverio problema</string>
+    <string name="history_kind_signin">Prisijungimas</string>
+    <string name="history_kind_update">Programėlės naujinys</string>
+    <string name="history_kind_digest">Dienos suvestinė</string>
+    <string name="history_kind_weekly">Savaitės apžvalga</string>
+    <string name="history_kind_other">Įspėjimas</string>
+    <string name="history_health_title">Būklės istorija</string>
+    <string name="history_health_about">Veikimo laikas ir incidentai per pastarąsias 7 dienas</string>
+    <string name="history_health_week">Pastarosios 7 dienos</string>
+    <string name="history_health_today_strip">Šiandien, kas valandą</string>
+    <string name="history_health_incidents">Incidentai</string>
+    <string name="history_health_no_incidents">Per pastarąsias 7 dienas problemų nebuvo.</string>
+    <string name="history_health_uptime">Veikimo laikas: %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Pagal %d patikrą</item>
+        <item quantity="few">Pagal %d patikras</item>
+        <item quantity="many">Pagal %d patikros</item>
+        <item quantity="other">Pagal %d patikrų</item>
+    </plurals>
+    <string name="history_health_empty_title">Kol kas mažai duomenų</string>
+    <string name="history_health_empty_text">Serverio būklė įrašoma per kiekvieną foninę patikrą. Užsukite po kelių valandų, kad pamatytumėte dienos vaizdą, ir po savaitės – visą diagramą.</string>
+    <string name="history_health_ongoing">tęsiasi</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Serveris nepasiekiamas</string>
+    <string name="history_health_failed">Būklės patikros nepavyko</string>
+    <string name="history_health_lasted">Truko %1$s</string>
+    <string name="history_health_for">Kol kas %1$s</string>
+    <string name="history_duration_minutes">%1$d min.</string>
+    <string name="history_duration_hours">%1$d val. %2$d min.</string>
+    <string name="history_duration_days">%1$d d. %2$d val.</string>
+    <string name="history_legend_good">Veikia gerai</string>
+    <string name="history_legend_warn">Yra problemų</string>
+    <string name="history_legend_bad">Beveik neveikia</string>
+    <string name="history_legend_none">Nėra duomenų</string>
+    <string name="history_day_chart">Veikimo laikas per dieną: %1$s</string>
+</resources>

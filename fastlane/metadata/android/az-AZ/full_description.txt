@@ -1,0 +1,32 @@
+JellyGlance Companion Jellyfin media serverləri üçün idarə paneli olan JellyGlance-in rəsmi Android tətbiqidir. Kimin nə izlədiyini görün, sorğuları idarə edin, serverin vəziyyətini izləyin və xəbərdarlıqlar alın, telefondan və ya ana ekrandan.
+
+<b>Yayımlar</b>
+• Hər yayım poster, izləyici, cihaz və irəliləyişlə
+• Fasilə verin, irəli-geri çəkin, ekrana mesaj göndərin və ya yayımı dayandırın
+• İzləyiciyə toxunub profilini açın: nə izləyir, cihazları və sevimliləri
+
+<b>Sorğular</b>
+• Kəşf edin və axtarın, filmlər və mövsümlər istəyin
+• Tətbiqdən, bildirişdən və ya vidcetdən təsdiqləyin ya da rədd edin, bir-bir və ya hamısını birdən
+
+<b>Fəaliyyət və statistika</b>
+• Oynatma tarixçəsi, xülasə, zövq xəritəsi, kitabxananın vəziyyəti və s.
+• Fəaliyyət təqvimi, bu həftə ilə keçən həftənin müqayisəsi və seriallarınızda çatışmayan bölümlər
+
+<b>Xəbərdarlıqlar</b>
+• Server problemləri, yeni yayımlar, yeni sorğular, transkodlama, az disk sahəsi, izlədiyiniz serialların yeni bölümləri
+• Gündəlik və həftəlik xülasə, sakit saatlar və saniyələr ərzində ani xəbərdarlıqlar
+• Gələn hər şeyin xəbərdarlıq tarixçəsi
+
+<b>Vidcetlər</b>
+• Bir baxışda, İndi oynayır, Gözləyən sorğular, Serverin vəziyyəti, Server yükü, Son əlavə olunanlar, Gələcək, Endirmələr, Bu axşam və Yaddaş
+• Tünd, açıq və ya Material You üslubu
+
+<b>Adminlər və ailələr üçün</b>
+• Admin alətləri: tapşırıqlar, endirmələr, vebhuklar, inteqrasiyalar, ehtiyat nüsxələr, dəvətlər, Jellyfin planlı tapşırıqları və s.
+• Sürətli keçidli bir neçə server və başqa telefonu qurmaq üçün QR kod
+• Telefonu başqasına verəndə yalnız oxu rejimi və tətbiq kilidi
+• Serverə qoşulmaq mümkün olmayanda son məlumatları göstərməyə davam edir
+• 54 dildə, bütün 55 JellyGlance mövzusu və ya veb mövzunuzla
+
+JellyGlance Companion üçün JellyGlance serveri lazımdır. MIT lisenziyası ilə açıq mənbəlidir.

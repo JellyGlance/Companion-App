@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ukrainian -->
+<resources>
+    <string name="streamctl_pause">Пауза</string>
+    <string name="streamctl_resume">Продовжити</string>
+    <string name="streamctl_back_30">Назад на 30 секунд</string>
+    <string name="streamctl_forward_30">Вперед на 30 секунд</string>
+    <string name="streamctl_seek">Позиція відтворення</string>
+    <string name="streamctl_command_failed">Програвач не прийняв цю команду</string>
+    <string name="streamctl_more">Інші параметри</string>
+    <string name="streamctl_message_all">Повідомлення всім</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d трансляція</item>
+        <item quantity="few">%1$d трансляції</item>
+        <item quantity="many">%1$d трансляцій</item>
+        <item quantity="other">%1$d трансляції</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} і {time} підставляються для кожної трансляції.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d програвач не може показувати повідомлення, його буде пропущено.</item>
+        <item quantity="few">%1$d програвачі не можуть показувати повідомлення, їх буде пропущено.</item>
+        <item quantity="many">%1$d програвачів не можуть показувати повідомлення, їх буде пропущено.</item>
+        <item quantity="other">%1$d програвача не можуть показувати повідомлення, їх буде пропущено.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Надіслано на %1$d трансляцію</item>
+        <item quantity="few">Надіслано на %1$d трансляції</item>
+        <item quantity="many">Надіслано на %1$d трансляцій</item>
+        <item quantity="other">Надіслано на %1$d трансляції</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Надіслано: %1$d · %2$d трансляція не отримала</item>
+        <item quantity="few">Надіслано: %1$d · %2$d трансляції не отримали</item>
+        <item quantity="many">Надіслано: %1$d · %2$d трансляцій не отримали</item>
+        <item quantity="other">Надіслано: %1$d · %2$d трансляції не отримали</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Не вдалося надіслати повідомлення: %1$s</string>
+    <string name="streamctl_stop_all">Зупинити всі трансляції</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Це зупинить %1$d трансляцію для глядача.</item>
+        <item quantity="few">Це зупинить усі %1$d трансляції для всіх глядачів.</item>
+        <item quantity="many">Це зупинить усі %1$d трансляцій для всіх глядачів.</item>
+        <item quantity="other">Це зупинить усі %1$d трансляції для всіх глядачів.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Зупинити %1$d трансляцію</item>
+        <item quantity="few">Зупинити %1$d трансляції</item>
+        <item quantity="many">Зупинити %1$d трансляцій</item>
+        <item quantity="other">Зупинити %1$d трансляції</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Підтвердьте, що це ви</string>
+    <string name="streamctl_unlock_subtitle">Розблокуйте, щоб зупинити всі трансляції</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Зупинено %1$d трансляцію</item>
+        <item quantity="few">Зупинено %1$d трансляції</item>
+        <item quantity="many">Зупинено %1$d трансляцій</item>
+        <item quantity="other">Зупинено %1$d трансляції</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Зупинено %1$d · %2$d трансляцію не вдалося зупинити</item>
+        <item quantity="few">Зупинено %1$d · %2$d трансляції не вдалося зупинити</item>
+        <item quantity="many">Зупинено %1$d · %2$d трансляцій не вдалося зупинити</item>
+        <item quantity="other">Зупинено %1$d · %2$d трансляції не вдалося зупинити</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Не вдалося зупинити трансляції: %1$s</string>
+</resources>

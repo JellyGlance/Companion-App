@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Turkish -->
+<resources>
+    <string name="servers_row">Sunucular</string>
+    <string name="servers_row_summary_one">Yalnızca bu sunucu. Aralarında geçiş yapmak için başka bir tane ekle</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d kayıtlı sunucu</item>
+        <item quantity="other">%d kayıtlı sunucu</item>
+    </plurals>
+    <string name="servers_title">Sunucular</string>
+    <string name="servers_current">Şu an kullanılan</string>
+    <string name="servers_signed_in_as">%1$s olarak oturum açıldı</string>
+    <string name="servers_api_key">API anahtarıyla bağlı</string>
+    <string name="servers_add">Başka bir sunucu ekle</string>
+    <string name="servers_close">Kapat</string>
+    <string name="servers_cancel">İptal</string>
+    <string name="servers_switch">Geçiş yap</string>
+    <string name="servers_switch_title">%1$s sunucusuna geçilsin mi?</string>
+    <string name="servers_switch_text">Panon, widget\'ların ve bildirimlerin bu sunucuyu gösterecek. Kendi oturumu da onunla gelir; süresi dolduysa yeniden oturum açman istenir.</string>
+    <string name="servers_remove">Kaldır</string>
+    <string name="servers_remove_named">%1$s sunucusunu kaldır</string>
+    <string name="servers_remove_title">%1$s kaldırılsın mı?</string>
+    <string name="servers_remove_text">Kayıtlı oturumu bu telefondan silinir. İstediğin zaman yeniden ekleyebilirsin.</string>
+</resources>

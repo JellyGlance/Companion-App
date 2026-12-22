@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Ngayong gabi</string>
+    <string name="widget_tonight_description">Ano ang ipapalabas ngayon at ano ang naidagdag mula hatinggabi</string>
+    <string name="widget_tonight_title">Ngayong gabi</string>
+    <string name="widget_tonight_airing">Ipapalabas ngayon</string>
+    <string name="widget_tonight_added">Naidagdag ngayon</string>
+    <string name="widget_tonight_waiting">Hindi pa nada-download</string>
+    <string name="widget_tonight_empty">Walang bago ngayong gabi</string>
+    <string name="widget_tonight_empty_sub">Walang ipapalabas ngayon at wala pang naidagdag</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d handa</item>
+        <item quantity="other">%d handa</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 handa</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Hindi maabot ang server mula %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalendaryo</string>
+    <string name="stats_tab_compare">Ngayong linggo</string>
+    <string name="stats_tab_gaps">Kulang na episode</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Nakaraang buwan</string>
+    <string name="calendar_next_month">Susunod na buwan</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d araw na may play</item>
+        <item quantity="other">%d araw na may play</item>
+    </plurals>
+    <string name="calendar_no_plays">Walang na-play sa araw na ito.</string>
+    <string name="calendar_too_far">Masyadong malayo ang araw na iyon para ilista ang bawat play. Bilang pa rin ang mga kabuuan sa itaas.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Ang huling pitong araw, kasama ngayon, laban sa pitong nauna.</string>
+    <string name="compare_last_week">Nakaraang linggo: %1$s</string>
+    <string name="compare_new">Bago</string>
+    <string name="compare_this_week">Ngayong linggo</string>
+    <string name="compare_top_viewers">Nangungunang manonood</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Sinusuri ang bawat season…</string>
+    <string name="gaps_none">Walang kulang na episode. Kumpleto ang bawat season.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d series ang kulang ng %2$d episode</item>
+        <item quantity="other">%1$d series ang kulang ng %2$d episode</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Ikinumpara sa %1$s. Hihilingin ng Search na hanapin nito ang mga kulang na episode.</string>
+    <string name="gaps_sonarr_off">Hindi naka-connect ang Sonarr, kaya hinahanap ang mga kulang mula sa numero ng episode.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d episode ang kulang</item>
+        <item quantity="other">%d episode ang kulang</item>
+    </plurals>
+    <string name="gaps_season">Season %1$d</string>
+    <string name="gaps_have_of">%1$d sa %2$d</string>
+    <string name="gaps_search">Hanapin ang kulang</string>
+    <string name="gaps_searching">Tinatanong ang Sonarr…</string>
+    <string name="gaps_search_started">Naghahanap ang Sonarr</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">I-edit ang Mabibilis na aksyon</string>
+    <string name="quick_edit_title">Mabibilis na aksyon</string>
+    <string name="quick_empty">Walang napiling aksyon. I-tap ang lapis para magdagdag.</string>
+    <string name="quick_scan_libraries">I-scan ang mga library</string>
+    <string name="quick_scan_started">Nagsimula ang scan ng library</string>
+    <string name="quick_open_streams">Buksan ang mga stream</string>
+    <string name="quick_pinned_jobs">Mga naka-pin na task ng Jellyfin</string>
+    <string name="quick_pin_hint">I-pin ang anumang task mula sa Admin &gt; Mga naka-schedule na task ng Jellyfin para idagdag dito.</string>
+    <string name="quick_save">I-save</string>
+    <string name="quick_pin_job">I-pin ang %1$s sa Mabibilis na aksyon</string>
+    <string name="quick_unpin_job">Alisin ang pin ng %1$s sa Mabibilis na aksyon</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Mga naka-save na paghahanap</string>
+    <string name="search_recent">Kamakailan</string>
+    <string name="search_clear_recent">I-clear</string>
+    <string name="search_forget">Alisin ang %1$s sa mga kamakailang paghahanap</string>
+    <string name="search_unsave">Alisin ang %1$s sa mga naka-save na paghahanap</string>
+    <string name="search_save_this">I-save ang paghahanap na ito</string>
+    <string name="search_unsave_this">Alisin sa mga naka-save na paghahanap</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Read-only mode</string>
+    <string name="readonly_title">Read-only mode</string>
+    <string name="readonly_desc">Tingin lang, walang galaw: itinatago ang pag-apruba, pag-stop, pagmemensahe at mga admin action, at tinatanggihan kung susubukan. Hihingin ang screen lock para i-off ito, kung mayroon ang telepono.</string>
+    <string name="readonly_on">Read-only</string>
+    <string name="readonly_unlock_title">I-off ang read-only mode</string>
+    <string name="readonly_unlock_sub">Kumpirmahing ikaw ito</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Ibahagi ang diagnostics</string>
+    <string name="diagnostics_building">Sinusubok ang koneksyon…</string>
+</resources>

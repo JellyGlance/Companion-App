@@ -55,7 +55,7 @@ fun JellyMark(size: Dp, modifier: Modifier = Modifier, animate: Boolean = true) 
 
 /** Full-area loading state: the jellyfish bobbing with a short line. */
 @Composable
-fun JellyLoading(modifier: Modifier = Modifier, text: String = "Loading…", size: Dp = 72.dp) {
+fun JellyLoading(modifier: Modifier = Modifier, text: String = androidx.compose.ui.res.stringResource(R.string.common_loading), size: Dp = 72.dp) {
     Column(modifier, horizontalAlignment = Alignment.CenterHorizontally) {
         JellyMark(size)
         Spacer(Modifier.height(8.dp))

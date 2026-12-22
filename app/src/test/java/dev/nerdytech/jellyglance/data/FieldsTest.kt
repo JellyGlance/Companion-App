@@ -148,6 +148,16 @@ class FieldsTest {
         assertTrue(u.items.single().admin)
     }
 
+    /** The English text for the few strings Issues builds itself. */
+    private val TEXT = Issues.Text { id, args ->
+        when (id) {
+            dev.nerdytech.jellyglance.R.string.issue_http_error -> "HTTP %1\$d: %2\$s"
+            dev.nerdytech.jellyglance.R.string.issue_http -> "HTTP %1\$d"
+            dev.nerdytech.jellyglance.R.string.issue_delivery_failed -> "%1\$s delivery failed"
+            else -> "text"
+        }.format(*args)
+    }
+
     @Test fun webhookIssuesGroupAndRecover() {
         val log = Issues.deliveries(listOf(
             mapOf("webhookId" to 3.0, "name" to "Discord", "webhookType" to "discord", "eventType" to "playback_started", "ok" to false, "error" to "timeout of 10000ms exceeded", "timestamp" to "2026-11-25T10:00:00Z"),
@@ -158,7 +168,7 @@ class FieldsTest {
         val health = Models.health(mapOf("digestOk" to false, "items" to listOf(
             mapOf("type" to "webhook", "label" to "Discord delivery failed"), mapOf("type" to "audit", "label" to "backup.failed"),
         )))
-        val all = Issues.build(health, log, null)
+        val all = Issues.build(TEXT, health, log, null)
         val discord = all.single { it.kind == Issue.Kind.WEBHOOK }
         assertEquals(2, discord.count)
         assertEquals("HTTP 429: rate limited", discord.summary)
@@ -169,7 +179,7 @@ class FieldsTest {
         assertFalse(Issues.visible(all, dismissed).contains(discord))
         assertTrue(Issues.visible(all, mapOf(discord.key to discord.latestMs - 1)).contains(discord))
         // Without the log, digest lines are grouped with a count.
-        val fallback = Issues.build(Models.health(mapOf("items" to List(8) { mapOf("type" to "webhook", "label" to "Discord delivery failed") })), null, null)
+        val fallback = Issues.build(TEXT, Models.health(mapOf("items" to List(8) { mapOf("type" to "webhook", "label" to "Discord delivery failed") })), null, null)
         assertEquals(8, fallback.single().count)
     }
 

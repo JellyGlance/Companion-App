@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vietnamese -->
+<resources>
+    <string name="history_back">Quay lại</string>
+    <string name="history_cancel">Hủy</string>
+    <string name="history_today">Hôm nay</string>
+    <string name="history_yesterday">Hôm qua</string>
+    <string name="history_alerts_title">Lịch sử thông báo</string>
+    <string name="history_alerts_about">Mọi thông báo ứng dụng đã gửi</string>
+    <string name="history_clear">Xóa</string>
+    <string name="history_clear_title">Xóa lịch sử thông báo?</string>
+    <string name="history_clear_text">Thao tác này xóa mọi mục khỏi danh sách. Thông báo còn trong bảng thông báo sẽ không bị ảnh hưởng.</string>
+    <string name="history_alerts_empty_title">Chưa có thông báo</string>
+    <string name="history_alerts_empty_text">Thông báo ứng dụng gửi sẽ hiện ở đây, mới nhất ở trên, để bạn xem lại những gì đã vuốt bỏ.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d thông báo</item>
+    </plurals>
+    <string name="history_kind_stream">Bắt đầu phát</string>
+    <string name="history_kind_stream_ended">Kết thúc phát</string>
+    <string name="history_kind_transcode">Chuyển mã</string>
+    <string name="history_kind_request">Yêu cầu mới</string>
+    <string name="history_kind_ready">Sẵn sàng xem</string>
+    <string name="history_kind_episode">Tập mới</string>
+    <string name="history_kind_server">Sự cố máy chủ</string>
+    <string name="history_kind_signin">Đăng nhập</string>
+    <string name="history_kind_update">Cập nhật ứng dụng</string>
+    <string name="history_kind_digest">Tóm tắt hằng ngày</string>
+    <string name="history_kind_weekly">Tổng kết tuần</string>
+    <string name="history_kind_other">Thông báo</string>
+    <string name="history_health_title">Lịch sử tình trạng</string>
+    <string name="history_health_about">Thời gian hoạt động và sự cố trong 7 ngày qua</string>
+    <string name="history_health_week">7 ngày qua</string>
+    <string name="history_health_today_strip">Hôm nay, theo từng giờ</string>
+    <string name="history_health_incidents">Sự cố</string>
+    <string name="history_health_no_incidents">Không có sự cố nào trong 7 ngày qua.</string>
+    <string name="history_health_uptime">Hoạt động %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">Từ %d lần kiểm tra</item>
+    </plurals>
+    <string name="history_health_empty_title">Chưa có nhiều dữ liệu</string>
+    <string name="history_health_empty_text">Tình trạng máy chủ được ghi lại sau mỗi lần kiểm tra nền. Quay lại sau vài giờ để xem bức tranh trong ngày, và sau một tuần để xem biểu đồ đầy đủ.</string>
+    <string name="history_health_ongoing">đang diễn ra</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Không kết nối được máy chủ</string>
+    <string name="history_health_failed">Kiểm tra tình trạng thất bại</string>
+    <string name="history_health_lasted">Kéo dài %1$s</string>
+    <string name="history_health_for">Đã %1$s</string>
+    <string name="history_duration_minutes">%1$d phút</string>
+    <string name="history_duration_hours">%1$d giờ %2$d phút</string>
+    <string name="history_duration_days">%1$d ngày %2$d giờ</string>
+    <string name="history_legend_good">Ổn định</string>
+    <string name="history_legend_warn">Có sự cố</string>
+    <string name="history_legend_bad">Gần như ngừng</string>
+    <string name="history_legend_none">Không có dữ liệu</string>
+    <string name="history_day_chart">Thời gian hoạt động mỗi ngày: %1$s</string>
+</resources>

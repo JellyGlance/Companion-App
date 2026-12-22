@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu -->
+<resources>
+    <string name="setupshare_row">دوسرا فون سیٹ اپ کریں</string>
+    <string name="setupshare_row_desc">اس سرور اور آپ کی ترجیحات کے ساتھ QR کوڈ دکھائیں</string>
+    <string name="setupshare_title">دوسرا فون سیٹ اپ کریں</string>
+    <string name="setupshare_scan">اسے دوسرے فون کے کیمرے سے اسکین کریں۔ یہ JellyGlance کو اس سرور اور آپ کی ترجیحات کے ساتھ کھولے گا؛ سائن ان آپ کو وہیں کرنا ہوگا۔</string>
+    <string name="setupshare_no_secrets">آپ کی API کلید اور سائن ان کبھی کوڈ میں شامل نہیں ہوتے۔</string>
+    <string name="setupshare_qr_desc">دوسرا فون سیٹ اپ کرنے کا QR کوڈ</string>
+    <string name="setupshare_prefilled">سرور اور ترجیحات آپ کے دوسرے فون سے۔ جاری رکھنے پر لاگو ہو جائیں گی۔</string>
+    <string name="setupshare_apply_title">دوسرے فون کی ترتیبات استعمال کریں؟</string>
+    <string name="setupshare_apply_text">اس سے صرف آپ کی ترجیحات بدلیں گی۔ سرور اور آپ کا سائن ان ویسے ہی رہیں گے۔</string>
+    <string name="setupshare_nothing">آپ کی ترجیحات پہلے ہی دوسرے فون جیسی ہیں۔</string>
+    <string name="setupshare_apply">استعمال کریں</string>
+    <string name="backup_header">ترتیبات کا بیک اپ</string>
+    <string name="backup_save">ترتیبات کا بیک اپ لیں</string>
+    <string name="backup_save_desc">اپنی ترجیحات اور سرور کا پتہ فائل میں محفوظ کریں۔ کوئی کلید یا سائن ان شامل نہیں۔</string>
+    <string name="backup_restore">ترتیبات بحال کریں</string>
+    <string name="backup_restore_desc">بیک اپ فائل سے ترجیحات لوڈ کریں</string>
+    <string name="backup_saved">ترتیبات محفوظ ہو گئیں</string>
+    <string name="backup_save_failed">بیک اپ محفوظ نہیں ہو سکا</string>
+    <string name="backup_bad_file">یہ JellyGlance کی ترتیبات کا بیک اپ نہیں، یا کسی نئے ورژن کا ہے۔</string>
+    <string name="backup_restore_title">ترتیبات بحال کریں؟</string>
+    <string name="backup_will_change">یہ بدلے گا:</string>
+    <string name="backup_restored">ترتیبات بحال ہو گئیں</string>
+    <string name="backup_restore_action">بحال کریں</string>
+    <string name="backup_switch_title">سرور بھی بدلیں؟</string>
+    <string name="backup_switch_text">یہ بیک اپ %1$s کا ہے، لیکن یہ فون %2$s استعمال کرتا ہے۔ بدلنے پر دوبارہ سائن ان کرنا ہوگا۔</string>
+    <string name="backup_switch_yes">سرور بدلیں</string>
+    <string name="backup_switch_no">یہی سرور رکھیں</string>
+    <string name="backup_ok">ٹھیک ہے</string>
+    <string name="backup_item_appearance">تھیم اور رنگ</string>
+    <string name="backup_item_widgets">ویجیٹ کی شکل</string>
+    <string name="backup_item_dashboard">ڈیش بورڈ کارڈز</string>
+    <string name="backup_item_home">ہوم لے آؤٹ</string>
+    <string name="backup_item_alerts">الرٹس</string>
+    <string name="backup_item_quiet">خاموش اوقات</string>
+    <string name="backup_item_digest">خلاصہ اور ہفتہ وار جائزہ</string>
+</resources>

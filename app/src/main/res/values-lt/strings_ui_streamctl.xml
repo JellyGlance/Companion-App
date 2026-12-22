@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lithuanian -->
+<resources>
+    <string name="streamctl_pause">Pristabdyti</string>
+    <string name="streamctl_resume">Tęsti</string>
+    <string name="streamctl_back_30">Atgal 30 sekundžių</string>
+    <string name="streamctl_forward_30">Pirmyn 30 sekundžių</string>
+    <string name="streamctl_seek">Atkūrimo vieta</string>
+    <string name="streamctl_command_failed">Grotuvas nepriėmė šios komandos</string>
+    <string name="streamctl_more">Daugiau parinkčių</string>
+    <string name="streamctl_message_all">Žinutė visiems</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d srautas</item>
+        <item quantity="few">%1$d srautai</item>
+        <item quantity="many">%1$d srauto</item>
+        <item quantity="other">%1$d srautų</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} ir {time} užpildomi kiekvienam srautui.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d grotuvas negali rodyti žinučių ir bus praleistas.</item>
+        <item quantity="few">%1$d grotuvai negali rodyti žinučių ir bus praleisti.</item>
+        <item quantity="many">%1$d grotuvo negali rodyti žinučių ir bus praleisti.</item>
+        <item quantity="other">%1$d grotuvų negali rodyti žinučių ir bus praleisti.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Išsiųsta į %1$d srautą</item>
+        <item quantity="few">Išsiųsta į %1$d srautus</item>
+        <item quantity="many">Išsiųsta į %1$d srauto</item>
+        <item quantity="other">Išsiųsta į %1$d srautų</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Išsiųsta: %1$d · %2$d srautas negavo</item>
+        <item quantity="few">Išsiųsta: %1$d · %2$d srautai negavo</item>
+        <item quantity="many">Išsiųsta: %1$d · %2$d srauto negavo</item>
+        <item quantity="other">Išsiųsta: %1$d · %2$d srautų negavo</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Nepavyko išsiųsti žinutės: %1$s</string>
+    <string name="streamctl_stop_all">Stabdyti visus srautus</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Tai sustabdys %1$d srautą jį žiūrinčiam asmeniui.</item>
+        <item quantity="few">Tai sustabdys visus %1$d srautus visiems žiūrintiems.</item>
+        <item quantity="many">Tai sustabdys visus %1$d srauto visiems žiūrintiems.</item>
+        <item quantity="other">Tai sustabdys visus %1$d srautų visiems žiūrintiems.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Stabdyti %1$d srautą</item>
+        <item quantity="few">Stabdyti %1$d srautus</item>
+        <item quantity="many">Stabdyti %1$d srauto</item>
+        <item quantity="other">Stabdyti %1$d srautų</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Patvirtinkite, kad tai jūs</string>
+    <string name="streamctl_unlock_subtitle">Atrakinkite, kad sustabdytumėte visus srautus</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Sustabdytas %1$d srautas</item>
+        <item quantity="few">Sustabdyti %1$d srautai</item>
+        <item quantity="many">Sustabdyta %1$d srauto</item>
+        <item quantity="other">Sustabdyta %1$d srautų</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Sustabdyta: %1$d · %2$d srauto nepavyko sustabdyti</item>
+        <item quantity="few">Sustabdyta: %1$d · %2$d srautų nepavyko sustabdyti</item>
+        <item quantity="many">Sustabdyta: %1$d · %2$d srauto nepavyko sustabdyti</item>
+        <item quantity="other">Sustabdyta: %1$d · %2$d srautų nepavyko sustabdyti</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Nepavyko sustabdyti srautų: %1$s</string>
+</resources>

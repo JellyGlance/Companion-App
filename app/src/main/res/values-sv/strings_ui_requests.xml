@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swedish -->
+<resources>
+    <string name="requests_back">Tillbaka</string>
+    <string name="requests_clear">Rensa</string>
+    <string name="requests_cancel">Avbryt</string>
+    <string name="requests_close">Stäng</string>
+    <string name="requests_done">Klar</string>
+    <string name="requests_all">Alla</string>
+    <string name="requests_kind_series">Serie</string>
+    <string name="requests_kind_movie">Film</string>
+    <string name="requests_request">Begär</string>
+    <string name="requests_someone">någon</string>
+    <string name="requests_error">fel</string>
+    <string name="requests_filter_count">%1$s %2$d</string>
+    <string name="requests_requested_by">Begärd av %1$s</string>
+    <string name="requests_runtime_min">%1$d min</string>
+    <string name="requests_open_in_library">Öppna i biblioteket</string>
+    <string name="requests_request_number">Begäran #%1$s</string>
+    <string name="requests_request_number_lower">begäran #%1$s</string>
+    <string name="requests_something_wrong">Något gick fel</string>
+    <string name="requests_action_failed">Misslyckades</string>
+
+    <string name="requests_status_pending">Väntande</string>
+    <string name="requests_status_approved">Godkänd</string>
+    <string name="requests_status_failed">Misslyckad</string>
+    <string name="requests_status_declined">Avböjd</string>
+    <string name="requests_status_in_progress">Pågår</string>
+    <string name="requests_status_processing">Bearbetas</string>
+    <string name="requests_status_partial">Delvis</string>
+    <string name="requests_status_requested">Begärd</string>
+
+    <string name="discover_badge_in_library">I biblioteket</string>
+    <string name="discover_badge_partly_in_library">Delvis i biblioteket</string>
+
+    <string name="requests_approved_title">Godkände %1$s</string>
+    <string name="requests_declined_title">Avböjde %1$s</string>
+    <string name="requests_retrying_title">Försöker igen: %1$s</string>
+    <plurals name="requests_bulk_approved">
+        <item quantity="one">%d godkänd</item>
+        <item quantity="other">%d godkända</item>
+    </plurals>
+    <plurals name="requests_bulk_declined">
+        <item quantity="one">%d avböjd</item>
+        <item quantity="other">%d avböjda</item>
+    </plurals>
+    <plurals name="requests_bulk_retried">
+        <item quantity="one">%d försökt igen</item>
+        <item quantity="other">%d försökta igen</item>
+    </plurals>
+    <string name="requests_bulk_approved_partial">%1$d godkända, %2$d misslyckades</string>
+    <string name="requests_bulk_declined_partial">%1$d avböjda, %2$d misslyckades</string>
+    <string name="requests_bulk_retried_partial">%1$d försökta igen, %2$d misslyckades</string>
+
+    <string name="requests_tab_discover">Upptäck</string>
+    <string name="requests_total">Totalt</string>
+    <plurals name="requests_titles_hidden">
+        <item quantity="one">JellyGlance skickar inte titlar på begäranden till API-nycklar, så nedan visas den senaste %d efter nummer. Öppna webbsidan för hela listan.</item>
+        <item quantity="other">JellyGlance skickar inte titlar på begäranden till API-nycklar, så nedan visas de senaste %d efter nummer. Öppna webbsidan för hela listan.</item>
+    </plurals>
+    <string name="requests_open_in_jellyglance">Öppna begäranden i JellyGlance</string>
+    <string name="requests_latest">SENASTE BEGÄRANDEN</string>
+    <string name="requests_none">Inga begäranden</string>
+    <string name="requests_none_pending">Inga väntande begäranden</string>
+    <string name="requests_none_approved">Inga godkända begäranden</string>
+    <string name="requests_none_available">Inga tillgängliga begäranden</string>
+    <string name="requests_none_failed">Inga misslyckade begäranden</string>
+    <string name="requests_none_declined">Inga avböjda begäranden</string>
+
+    <plurals name="requests_selected_count">
+        <item quantity="one">%d vald</item>
+        <item quantity="other">%d valda</item>
+    </plurals>
+    <string name="requests_select_all_count">Alla %1$d</string>
+    <string name="requests_approve_count">Godkänn %1$d</string>
+    <string name="requests_retry_count">Försök igen %1$d</string>
+    <string name="requests_only_pending_hint">Endast väntande begäranden kan godkännas eller avböjas, och endast misslyckade kan försökas igen.</string>
+    <string name="requests_pending_approval">Väntar på godkännande</string>
+    <string name="requests_needs_attention">Behöver åtgärdas</string>
+    <string name="requests_synced">Synkad %1$s</string>
+    <string name="requests_read_only">skrivskyddad anslutning</string>
+    <string name="requests_approve_all_count">Godkänn alla %1$d</string>
+    <string name="requests_cancel_select">Avbryt markering</string>
+    <string name="requests_select">Markera</string>
+    <string name="requests_rules">Regler</string>
+    <string name="requests_issues">Problem</string>
+    <string name="requests_search_hint">Sök titlar eller personer</string>
+    <string name="requests_everyone">Alla</string>
+    <string name="requests_type_tv">TV</string>
+    <string name="requests_sort_newest">Nyast</string>
+    <string name="requests_sort_oldest">Äldst</string>
+    <string name="requests_sort_title">Titel</string>
+    <string name="requests_sort_requester">Beställare</string>
+    <string name="requests_sort_status">Status</string>
+    <string name="requests_none_yet">Inga begäranden än</string>
+    <string name="requests_no_matches">Inget matchar filtren</string>
+    <string name="requests_select_for_details">Välj en begäran för att se detaljer.</string>
+    <string name="requests_confirm_approve_one">Godkänn %1$s?</string>
+    <string name="requests_confirm_decline_one">Avböj %1$s?</string>
+    <string name="requests_confirm_retry_one">Försök igen med %1$s?</string>
+    <plurals name="requests_confirm_approve_many">
+        <item quantity="one">Godkänn %d begäran?</item>
+        <item quantity="other">Godkänn %d begäranden?</item>
+    </plurals>
+    <plurals name="requests_confirm_decline_many">
+        <item quantity="one">Avböj %d begäran?</item>
+        <item quantity="other">Avböj %d begäranden?</item>
+    </plurals>
+    <plurals name="requests_confirm_retry_many">
+        <item quantity="one">Försök igen med %d begäran?</item>
+        <item quantity="other">Försök igen med %d begäranden?</item>
+    </plurals>
+    <plurals name="requests_and_more">
+        <item quantity="one">…och %d till</item>
+        <item quantity="other">…och %d till</item>
+    </plurals>
+    <string name="requests_decline_note">Avböjda begäranden tas bort från kön i Seerr.</string>
+    <string name="requests_progress">Förlopp</string>
+    <string name="requests_in_jellyfin">I Jellyfin: %1$s</string>
+    <string name="requests_edit">Redigera</string>
+    <string name="requests_open_in">Öppna i %1$s</string>
+    <string name="requests_choose">Välj…</string>
+
+    <string name="requests_edit_title">Redigera begäran</string>
+    <string name="requests_service_server">%1$s-server</string>
+    <string name="requests_server">Server</string>
+    <string name="requests_option_default">%1$s (standard)</string>
+    <string name="requests_quality_profile">Kvalitetsprofil</string>
+    <string name="requests_root_folder">Rotmapp</string>
+    <string name="requests_root_folder_free">%1$s  ·  %2$s ledigt</string>
+    <string name="requests_language_profile">Språkprofil</string>
+    <string name="requests_tags">Taggar</string>
+    <string name="requests_updated_in">Begäran uppdaterad i %1$s</string>
+    <string name="requests_saving">Sparar…</string>
+
+    <string name="requests_rules_title">Regler för begäranden</string>
+    <string name="requests_saved">Sparat</string>
+    <string name="requests_rule_limit">Begränsa begäranden</string>
+    <string name="requests_rule_limit_about">Begränsa hur många filmer och serier varje person kan begära.</string>
+    <string name="requests_rule_series">Serier</string>
+    <string name="requests_rule_exempt">Administratörer undantas</string>
+    <string name="requests_rule_exempt_about">Ägare och administratörer kan alltid begära.</string>
+    <string name="requests_rule_auto_all">Godkänn allt automatiskt</string>
+    <string name="requests_rule_auto_all_about">Nya begäranden hoppar över godkännandekön.</string>
+    <string name="requests_rule_as_seerr">Begär som Seerr-användaren</string>
+    <string name="requests_rule_as_seerr_about">Skicka begäranden via varje persons eget Seerr-konto när det finns.</string>
+    <string name="requests_usage_period">Användning denna period</string>
+    <string name="requests_usage_line">%1$d/%2$d filmer · %3$d/%4$d serier</string>
+    <string name="requests_per_person">Per person</string>
+    <string name="requests_person_usage">%1$d filmer, %2$d serier denna period</string>
+    <string name="requests_person_none">Inget begärt denna period</string>
+    <string name="requests_limit_label">Gräns: %1$s</string>
+    <string name="requests_auto_approve_label">Autogodkänn: %1$s</string>
+    <string name="requests_mode_default">Standard</string>
+    <string name="requests_mode_custom">Anpassad</string>
+    <string name="requests_mode_unlimited">Ingen gräns</string>
+    <string name="requests_mode_always">Alltid</string>
+    <string name="requests_mode_never">Aldrig</string>
+    <string name="requests_suffix_movies">filmer</string>
+    <string name="requests_suffix_series">serier</string>
+    <string name="requests_suffix_per">per</string>
+    <string name="requests_suffix_days">dagar</string>
+    <string name="requests_smart_routing_note">Smart routning behålls som den är; ändra den i JellyGlance på webben.</string>
+
+    <string name="requests_load_failed">Kunde inte läsa in begäranden</string>
+    <plurals name="requests_approve_all_title">
+        <item quantity="one">Godkänn alla %d?</item>
+        <item quantity="other">Godkänn alla %d?</item>
+    </plurals>
+    <string name="requests_nothing_waiting">Inget väntar.</string>
+    <string name="requests_item_by">%1$s · %2$s</string>
+    <plurals name="requests_approved_count">
+        <item quantity="one">Godkände %d begäran.</item>
+        <item quantity="other">Godkände %d begäranden.</item>
+    </plurals>
+    <string name="requests_approved_partial">Godkände %1$d, %2$d misslyckades.</string>
+    <string name="requests_approve_failed">Kunde inte godkänna: %1$s</string>
+    <string name="requests_approve_all">Godkänn alla</string>
+
+    <string name="share_sign_in">Logga in på JellyGlance för att begära titlar.</string>
+    <string name="share_shared_title">Delad titel</string>
+    <string name="share_year">År %1$s</string>
+    <string name="share_edit_hint">Redigera och sök om det inte stämmer</string>
+    <string name="share_looking_up">Söker…</string>
+    <string name="share_nothing_found">Inget hittades. Prova en kortare titel.</string>
+
+    <string name="discover_search_hint">Sök filmer och serier</string>
+    <string name="discover_nothing_found">Inget hittades för ”%1$s”</string>
+    <string name="discover_see_all">Visa alla</string>
+
+    <string name="search_failed">Sökningen misslyckades</string>
+    <string name="search_hint">Sök titlar, personer, inställningar</string>
+    <string name="search_intro">Hitta en film eller serie (i ditt bibliotek eller att begära), en person eller vilken skärm eller inställning som helst i appen.</string>
+    <string name="search_in_app">I appen</string>
+    <string name="search_people">Personer</string>
+    <plurals name="search_plays">
+        <item quantity="one">%d uppspelning</item>
+        <item quantity="other">%d uppspelningar</item>
+    </plurals>
+    <string name="search_searching">Söker…</string>
+    <string name="search_in_library">I ditt bibliotek</string>
+    <string name="search_titles_failed">Kunde inte söka titlar: %1$s</string>
+    <string name="search_nothing_found">Inget hittades för ”%1$s”.</string>
+
+    <string name="search_place_statistics_about">Uppspelningar, sammanfattning, smakkarta, enheter</string>
+    <string name="search_place_timeline_about">Allt som hänt, dag för dag</string>
+    <string name="search_place_transcodes">Omkodningar</string>
+    <string name="search_place_transcodes_about">Vad som omkodas och varför</string>
+    <string name="search_place_recent_about">Nytt i biblioteket</string>
+    <string name="search_place_libraries_about">Alla Jellyfin-bibliotek</string>
+    <string name="search_place_users_about">Personer, uppspelningar och tittartid</string>
+    <string name="search_place_upcoming">Kommande släpp</string>
+    <string name="search_place_upcoming_about">Sonarr / Radarr-kalender och saknade</string>
+    <string name="search_place_issues_about">Serverproblem som behöver åtgärdas</string>
+    <string name="search_place_rules_about">Gränser och autogodkännande</string>
+    <string name="search_place_repair">Reparationscenter</string>
+    <string name="search_place_repair_about">Saknade bilder, tomma serier, misslyckade uppgifter</string>
+    <string name="search_place_reported">Rapporterade problem</string>
+    <string name="search_place_reported_about">Seerr-problem att lösa</string>
+    <string name="search_place_tasks">Serveruppgifter</string>
+    <string name="search_place_tasks_about">Synkningar, säkerhetskopior och uppdateringar</string>
+    <string name="search_place_jobs">Schemalagda uppgifter i Jellyfin</string>
+    <string name="search_place_jobs_about">Biblioteksskanning, metadata, rensning</string>
+    <string name="search_place_downloads_about">Nedladdningsklienter och kö</string>
+    <string name="search_place_backups_about">Säkerhetskopiera och återställ</string>
+    <string name="search_place_webhooks_about">Utgående aviseringar</string>
+    <string name="search_place_keys">API-nycklar</string>
+    <string name="search_place_keys_about">Skapa och återkalla nycklar</string>
+    <string name="search_place_logs">Uppgiftsloggar</string>
+    <string name="search_place_logs_about">Vad synkningar och uppgifter gjorde</string>
+    <string name="search_place_appearance">Inställningar: Utseende</string>
+    <string name="search_place_appearance_about">Tema och färger</string>
+    <string name="search_place_notifications">Inställningar: Aviseringar</string>
+    <string name="search_place_notifications_about">Larm, strömmar, begäranden</string>
+    <string name="search_place_home">Inställningar: Startsidans layout</string>
+    <string name="search_place_home_about">Välj vad startsidan visar</string>
+    <string name="search_place_security">Inställningar: Integritet och säkerhet</string>
+    <string name="search_place_security_about">Applås, kraschrapporter</string>
+    <string name="search_place_about">Inställningar: Om</string>
+    <string name="search_place_about_about">Version, uppdateringar, länkar</string>
+</resources>

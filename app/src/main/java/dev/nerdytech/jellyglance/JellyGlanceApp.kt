@@ -84,25 +84,35 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         }
 
         val nm = getSystemService(NotificationManager::class.java)
-        nm.createNotificationChannel(NotificationChannel(CHANNEL_ALERTS, "Server alerts", NotificationManager.IMPORTANCE_DEFAULT).apply {
-            description = "Health failures, stalled downloads and open issues"
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_ALERTS, getString(R.string.channel_alerts_name), NotificationManager.IMPORTANCE_DEFAULT).apply {
+            description = getString(R.string.channel_alerts_description)
         })
-        nm.createNotificationChannel(NotificationChannel(CHANNEL_STREAMS, "New streams", NotificationManager.IMPORTANCE_LOW).apply {
-            description = "Someone started playing on Jellyfin"
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_STREAMS, getString(R.string.channel_streams_name), NotificationManager.IMPORTANCE_LOW).apply {
+            description = getString(R.string.channel_streams_description)
         })
-        nm.createNotificationChannel(NotificationChannel(CHANNEL_REQUESTS, "New requests", NotificationManager.IMPORTANCE_DEFAULT).apply {
-            description = "Someone requested a movie or series (Approve / Decline from the notification)"
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_REQUESTS, getString(R.string.channel_requests_name), NotificationManager.IMPORTANCE_DEFAULT).apply {
+            description = getString(R.string.channel_requests_description)
         })
-        nm.createNotificationChannel(NotificationChannel(CHANNEL_UPDATES, "App updates", NotificationManager.IMPORTANCE_LOW).apply {
-            description = "A new version of JellyGlance Companion is out"
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_UPDATES, getString(R.string.channel_updates_name), NotificationManager.IMPORTANCE_LOW).apply {
+            description = getString(R.string.channel_updates_description)
         })
-        nm.createNotificationChannel(NotificationChannel(CHANNEL_INSTANT, "Instant alerts", NotificationManager.IMPORTANCE_MIN).apply {
-            description = "Shown while JellyGlance keeps a live connection open for instant alerts"
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_TRANSCODES, getString(R.string.channel_transcodes_name), NotificationManager.IMPORTANCE_DEFAULT).apply {
+            description = getString(R.string.channel_transcodes_description)
+        })
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_EPISODES, getString(R.string.channel_episodes_name), NotificationManager.IMPORTANCE_DEFAULT).apply {
+            description = getString(R.string.channel_episodes_description)
+        })
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_DIGEST, getString(R.string.channel_digest_name), NotificationManager.IMPORTANCE_LOW).apply {
+            description = getString(R.string.channel_digest_description)
+        })
+        nm.createNotificationChannel(NotificationChannel(CHANNEL_INSTANT, getString(R.string.channel_instant_name), NotificationManager.IMPORTANCE_MIN).apply {
+            description = getString(R.string.channel_instant_description)
         })
         SyncWorker.schedule(this)
         // Refresh widgets and the Quick Settings tile whenever the app starts.
         if (settings.value.configured) SyncWorker.runNow(this)
         dev.nerdytech.jellyglance.work.UpdateWorker.schedule(this)
+        dev.nerdytech.jellyglance.work.DigestWorker.schedule(this)
     }
 
     companion object {
@@ -111,6 +121,9 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         const val CHANNEL_UPDATES = "updates"
         const val CHANNEL_REQUESTS = "requests"
         const val CHANNEL_INSTANT = "instant"
+        const val CHANNEL_TRANSCODES = "transcodes"
+        const val CHANNEL_DIGEST = "digest"
+        const val CHANNEL_EPISODES = "episodes"
         lateinit var instance: JellyGlanceApp
             private set
     }

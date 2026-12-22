@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Bu gece</string>
+    <string name="widget_tonight_description">Bugün yayınlananlar ve gece yarısından beri eklenenler</string>
+    <string name="widget_tonight_title">Bu gece</string>
+    <string name="widget_tonight_airing">Bugün yayında</string>
+    <string name="widget_tonight_added">Bugün eklendi</string>
+    <string name="widget_tonight_waiting">Henüz indirilmedi</string>
+    <string name="widget_tonight_empty">Bu gece yeni bir şey yok</string>
+    <string name="widget_tonight_empty_sub">Bugün yayın yok ve henüz bir şey eklenmedi</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d hazır</item>
+        <item quantity="other">%d hazır</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 hazır</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">%1$s itibarıyla sunucuya ulaşılamıyor</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Takvim</string>
+    <string name="stats_tab_compare">Bu hafta</string>
+    <string name="stats_tab_gaps">Eksik bölümler</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Önceki ay</string>
+    <string name="calendar_next_month">Sonraki ay</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">Oynatma olan %d gün</item>
+        <item quantity="other">Oynatma olan %d gün</item>
+    </plurals>
+    <string name="calendar_no_plays">Bu gün hiçbir şey oynatılmadı.</string>
+    <string name="calendar_too_far">Bu gün her oynatmayı listelemek için çok eski. Yukarıdaki toplamlar yine de sayılır.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Bugün dahil son yedi gün, önceki yedi güne karşı.</string>
+    <string name="compare_last_week">Geçen hafta: %1$s</string>
+    <string name="compare_new">Yeni</string>
+    <string name="compare_this_week">Bu hafta</string>
+    <string name="compare_top_viewers">En çok izleyenler</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Tüm sezonlar kontrol ediliyor…</string>
+    <string name="gaps_none">Eksik bölüm yok. Tüm sezonlar tamam.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d dizide %2$d bölüm eksik</item>
+        <item quantity="other">%1$d dizide %2$d bölüm eksik</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$s ile karşılaştırıldı. Arama, eksik bölümleri aramasını ister.</string>
+    <string name="gaps_sonarr_off">Sonarr bağlı değil, eksikler bölüm numaralarından bulunur.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d bölüm eksik</item>
+        <item quantity="other">%d bölüm eksik</item>
+    </plurals>
+    <string name="gaps_season">Sezon %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">Eksikleri ara</string>
+    <string name="gaps_searching">Sonarr\'a soruluyor…</string>
+    <string name="gaps_search_started">Sonarr arıyor</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Hızlı işlemleri düzenle</string>
+    <string name="quick_edit_title">Hızlı işlemler</string>
+    <string name="quick_empty">İşlem seçilmedi. Eklemek için kaleme dokunun.</string>
+    <string name="quick_scan_libraries">Kitaplıkları tara</string>
+    <string name="quick_scan_started">Kitaplık taraması başladı</string>
+    <string name="quick_open_streams">Yayınları aç</string>
+    <string name="quick_pinned_jobs">Sabitlenmiş Jellyfin görevleri</string>
+    <string name="quick_pin_hint">Buraya eklemek için Yönetici &gt; Jellyfin zamanlanmış görevleri bölümünden bir görev sabitleyin.</string>
+    <string name="quick_save">Kaydet</string>
+    <string name="quick_pin_job">%1$s öğesini Hızlı işlemlere sabitle</string>
+    <string name="quick_unpin_job">%1$s öğesini Hızlı işlemlerden kaldır</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Kayıtlı aramalar</string>
+    <string name="search_recent">Son aramalar</string>
+    <string name="search_clear_recent">Temizle</string>
+    <string name="search_forget">%1$s öğesini son aramalardan kaldır</string>
+    <string name="search_unsave">%1$s öğesini kayıtlı aramalardan kaldır</string>
+    <string name="search_save_this">Bu aramayı kaydet</string>
+    <string name="search_unsave_this">Kayıtlı aramalardan kaldır</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Salt okunur mod</string>
+    <string name="readonly_title">Salt okunur mod</string>
+    <string name="readonly_desc">Bak ama dokunma: onaylama, durdurma, mesaj ve yönetici işlemlerini gizler, denenirse reddeder. Kapatmak için telefonda ekran kilidi varsa o istenir.</string>
+    <string name="readonly_on">Salt okunur</string>
+    <string name="readonly_unlock_title">Salt okunur modu kapat</string>
+    <string name="readonly_unlock_sub">Siz olduğunuzu doğrulayın</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Tanılamayı paylaş</string>
+    <string name="diagnostics_building">Bağlantı test ediliyor…</string>
+</resources>

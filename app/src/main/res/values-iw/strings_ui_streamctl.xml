@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hebrew -->
+<resources>
+    <string name="streamctl_pause">השהיה</string>
+    <string name="streamctl_resume">המשך</string>
+    <string name="streamctl_back_30">30 שניות אחורה</string>
+    <string name="streamctl_forward_30">30 שניות קדימה</string>
+    <string name="streamctl_seek">מיקום ההפעלה</string>
+    <string name="streamctl_command_failed">הנגן לא קיבל את הפקודה</string>
+    <string name="streamctl_more">אפשרויות נוספות</string>
+    <string name="streamctl_message_all">הודעה לכולם</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">סטרים %1$d</item>
+        <item quantity="two">%1$d סטרימים</item>
+        <item quantity="other">%1$d סטרימים</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} ו-{time} ימולאו עבור כל סטרים.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">נגן %1$d לא יכול להציג הודעות וידולג.</item>
+        <item quantity="two">%1$d נגנים לא יכולים להציג הודעות וידולגו.</item>
+        <item quantity="other">%1$d נגנים לא יכולים להציג הודעות וידולגו.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">נשלח לסטרים %1$d</item>
+        <item quantity="two">נשלח ל-%1$d סטרימים</item>
+        <item quantity="other">נשלח ל-%1$d סטרימים</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">נשלח ל-%1$d · סטרים %2$d לא קיבל</item>
+        <item quantity="two">נשלח ל-%1$d · %2$d סטרימים לא קיבלו</item>
+        <item quantity="other">נשלח ל-%1$d · %2$d סטרימים לא קיבלו</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">לא ניתן לשלוח את ההודעה: %1$s</string>
+    <string name="streamctl_stop_all">עצירת כל הסטרימים</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">פעולה זו עוצרת סטרים %1$d עבור מי שצופה בו.</item>
+        <item quantity="two">פעולה זו עוצרת את כל %1$d הסטרימים עבור כל הצופים.</item>
+        <item quantity="other">פעולה זו עוצרת את כל %1$d הסטרימים עבור כל הצופים.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">עצירת סטרים %1$d</item>
+        <item quantity="two">עצירת %1$d סטרימים</item>
+        <item quantity="other">עצירת %1$d סטרימים</item>
+    </plurals>
+    <string name="streamctl_unlock_title">אישור זהות</string>
+    <string name="streamctl_unlock_subtitle">יש לבטל את הנעילה כדי לעצור את כל הסטרימים</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">נעצר סטרים %1$d</item>
+        <item quantity="two">נעצרו %1$d סטרימים</item>
+        <item quantity="other">נעצרו %1$d סטרימים</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">נעצרו %1$d · לא ניתן היה לעצור סטרים %2$d</item>
+        <item quantity="two">נעצרו %1$d · לא ניתן היה לעצור %2$d סטרימים</item>
+        <item quantity="other">נעצרו %1$d · לא ניתן היה לעצור %2$d סטרימים</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">לא ניתן לעצור את הסטרימים: %1$s</string>
+</resources>

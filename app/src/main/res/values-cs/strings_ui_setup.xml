@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Czech -->
+<resources>
+    <string name="setupshare_row">Nastavit jiný telefon</string>
+    <string name="setupshare_row_desc">Zobrazit QR kód s tímto serverem a vašimi předvolbami</string>
+    <string name="setupshare_title">Nastavit jiný telefon</string>
+    <string name="setupshare_scan">Naskenujte ho fotoaparátem druhého telefonu. Otevře JellyGlance s tímto serverem a vašimi předvolbami; přihlásit se tam ale musíte sami.</string>
+    <string name="setupshare_no_secrets">Váš API klíč a přihlášení nikdy nejsou součástí kódu.</string>
+    <string name="setupshare_qr_desc">QR kód pro nastavení jiného telefonu</string>
+    <string name="setupshare_prefilled">Server a předvolby z vašeho druhého telefonu. Použijí se, až budete pokračovat.</string>
+    <string name="setupshare_apply_title">Použít nastavení z jiného telefonu?</string>
+    <string name="setupshare_apply_text">Změní se jen vaše předvolby. Server a přihlášení zůstanou beze změny.</string>
+    <string name="setupshare_nothing">Vaše předvolby už odpovídají druhému telefonu.</string>
+    <string name="setupshare_apply">Použít</string>
+    <string name="backup_header">Záloha nastavení</string>
+    <string name="backup_save">Zálohovat nastavení</string>
+    <string name="backup_save_desc">Uložit předvolby a adresu serveru do souboru. Bez klíčů a přihlášení.</string>
+    <string name="backup_restore">Obnovit nastavení</string>
+    <string name="backup_restore_desc">Načíst předvolby ze zálohy</string>
+    <string name="backup_saved">Nastavení uloženo</string>
+    <string name="backup_save_failed">Zálohu se nepodařilo uložit</string>
+    <string name="backup_bad_file">Toto není záloha nastavení JellyGlance, nebo pochází z novější verze.</string>
+    <string name="backup_restore_title">Obnovit nastavení?</string>
+    <string name="backup_will_change">Změní se:</string>
+    <string name="backup_restored">Nastavení obnoveno</string>
+    <string name="backup_restore_action">Obnovit</string>
+    <string name="backup_switch_title">Přepnout i server?</string>
+    <string name="backup_switch_text">Záloha je pro %1$s, ale tento telefon používá %2$s. Přepnutí znamená nové přihlášení.</string>
+    <string name="backup_switch_yes">Přepnout server</string>
+    <string name="backup_switch_no">Ponechat tento server</string>
+    <string name="backup_ok">OK</string>
+    <string name="backup_item_appearance">Motiv a barvy</string>
+    <string name="backup_item_widgets">Vzhled widgetů</string>
+    <string name="backup_item_dashboard">Karty nástěnky</string>
+    <string name="backup_item_home">Rozvržení domovské obrazovky</string>
+    <string name="backup_item_alerts">Upozornění</string>
+    <string name="backup_item_quiet">Klidové hodiny</string>
+    <string name="backup_item_digest">Denní přehled a týdenní souhrn</string>
+</resources>

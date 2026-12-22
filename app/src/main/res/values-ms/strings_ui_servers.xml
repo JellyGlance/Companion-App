@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malay -->
+<resources>
+    <string name="servers_row">Pelayan</string>
+    <string name="servers_row_summary_one">Hanya pelayan ini. Tambah satu lagi untuk bertukar antara keduanya</string>
+    <plurals name="servers_row_summary">
+        <item quantity="other">%d pelayan disimpan</item>
+    </plurals>
+    <string name="servers_title">Pelayan</string>
+    <string name="servers_current">Sedang digunakan</string>
+    <string name="servers_signed_in_as">Log masuk sebagai %1$s</string>
+    <string name="servers_api_key">Disambungkan dengan kunci API</string>
+    <string name="servers_add">Tambah pelayan lain</string>
+    <string name="servers_close">Tutup</string>
+    <string name="servers_cancel">Batal</string>
+    <string name="servers_switch">Tukar</string>
+    <string name="servers_switch_title">Tukar ke %1$s?</string>
+    <string name="servers_switch_text">Papan pemuka, widget dan amaran anda akan menunjukkan pelayan ini. Log masuknya sendiri turut dibawa; jika sudah tamat, anda akan diminta log masuk semula.</string>
+    <string name="servers_remove">Alih keluar</string>
+    <string name="servers_remove_named">Alih keluar %1$s</string>
+    <string name="servers_remove_title">Alih keluar %1$s?</string>
+    <string name="servers_remove_text">Log masuk yang disimpan akan dipadamkan daripada telefon ini. Anda boleh menambahnya semula bila-bila masa.</string>
+</resources>

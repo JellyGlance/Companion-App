@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dutch -->
+<resources>
+    <string name="history_back">Terug</string>
+    <string name="history_cancel">Annuleren</string>
+    <string name="history_today">Vandaag</string>
+    <string name="history_yesterday">Gisteren</string>
+    <string name="history_alerts_title">Meldingengeschiedenis</string>
+    <string name="history_alerts_about">Elke melding die de app heeft verstuurd</string>
+    <string name="history_clear">Wissen</string>
+    <string name="history_clear_title">Meldingengeschiedenis wissen?</string>
+    <string name="history_clear_text">Hiermee verwijder je alle items uit de lijst. Meldingen die nog in het meldingenpaneel staan, blijven staan.</string>
+    <string name="history_alerts_empty_title">Nog geen meldingen</string>
+    <string name="history_alerts_empty_text">Meldingen die de app verstuurt, verschijnen hier, nieuwste eerst, zodat je alles kunt terugzien wat je hebt weggeveegd.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d melding</item>
+        <item quantity="other">%d meldingen</item>
+    </plurals>
+    <string name="history_kind_stream">Stream gestart</string>
+    <string name="history_kind_stream_ended">Stream beëindigd</string>
+    <string name="history_kind_transcode">Transcodering</string>
+    <string name="history_kind_request">Nieuwe aanvraag</string>
+    <string name="history_kind_ready">Klaar om te kijken</string>
+    <string name="history_kind_episode">Nieuwe aflevering</string>
+    <string name="history_kind_server">Serverprobleem</string>
+    <string name="history_kind_signin">Inloggen</string>
+    <string name="history_kind_update">App-update</string>
+    <string name="history_kind_digest">Dagelijks overzicht</string>
+    <string name="history_kind_weekly">Weekoverzicht</string>
+    <string name="history_kind_other">Melding</string>
+    <string name="history_health_title">Statusgeschiedenis</string>
+    <string name="history_health_about">Uptime en incidenten van de afgelopen 7 dagen</string>
+    <string name="history_health_week">Afgelopen 7 dagen</string>
+    <string name="history_health_today_strip">Vandaag, per uur</string>
+    <string name="history_health_incidents">Incidenten</string>
+    <string name="history_health_no_incidents">Geen problemen in de afgelopen 7 dagen.</string>
+    <string name="history_health_uptime">%1$s uptime</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Op basis van %d controle</item>
+        <item quantity="other">Op basis van %d controles</item>
+    </plurals>
+    <string name="history_health_empty_title">Nog niet veel te zien</string>
+    <string name="history_health_empty_text">De serverstatus wordt bij elke achtergrondcontrole vastgelegd. Kom over een paar uur terug voor een beeld van de dag, en over een week voor de volledige grafiek.</string>
+    <string name="history_health_ongoing">nog bezig</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server onbereikbaar</string>
+    <string name="history_health_failed">Statuscontroles mislukt</string>
+    <string name="history_health_lasted">Duurde %1$s</string>
+    <string name="history_health_for">Tot nu toe %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d u %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d u</string>
+    <string name="history_legend_good">Gezond</string>
+    <string name="history_legend_warn">Enkele problemen</string>
+    <string name="history_legend_bad">Grotendeels offline</string>
+    <string name="history_legend_none">Geen gegevens</string>
+    <string name="history_day_chart">Uptime per dag: %1$s</string>
+</resources>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">I aften</string>
+    <string name="widget_tonight_description">Hvad der sendes i dag, og hvad der er tilføjet siden midnat</string>
+    <string name="widget_tonight_title">I aften</string>
+    <string name="widget_tonight_airing">Sendes i dag</string>
+    <string name="widget_tonight_added">Tilføjet i dag</string>
+    <string name="widget_tonight_waiting">Ikke hentet endnu</string>
+    <string name="widget_tonight_empty">Intet nyt i aften</string>
+    <string name="widget_tonight_empty_sub">Intet sendes i dag, og intet er tilføjet endnu</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d klar</item>
+        <item quantity="other">%d klar</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 klar</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Serveren har ikke svaret siden %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalender</string>
+    <string name="stats_tab_compare">Denne uge</string>
+    <string name="stats_tab_gaps">Manglende afsnit</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Forrige måned</string>
+    <string name="calendar_next_month">Næste måned</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dag med afspilninger</item>
+        <item quantity="other">%d dage med afspilninger</item>
+    </plurals>
+    <string name="calendar_no_plays">Intet blev afspillet denne dag.</string>
+    <string name="calendar_too_far">Den dag er for langt tilbage til at vise hver afspilning. Totalerne ovenfor tæller stadig.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">De sidste syv dage, inklusive i dag, mod de syv før.</string>
+    <string name="compare_last_week">Sidste uge: %1$s</string>
+    <string name="compare_new">Ny</string>
+    <string name="compare_this_week">Denne uge</string>
+    <string name="compare_top_viewers">Topseere</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Tjekker alle sæsoner…</string>
+    <string name="gaps_none">Ingen manglende afsnit. Alle sæsoner er komplette.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serie mangler %2$d afsnit</item>
+        <item quantity="other">%1$d serier mangler %2$d afsnit</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Sammenholdt med %1$s. Søg beder den lede efter de manglende afsnit.</string>
+    <string name="gaps_sonarr_off">Sonarr er ikke forbundet, så huller findes ud fra afsnitsnummereringen.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d afsnit mangler</item>
+        <item quantity="other">%d afsnit mangler</item>
+    </plurals>
+    <string name="gaps_season">Sæson %1$d</string>
+    <string name="gaps_have_of">%1$d af %2$d</string>
+    <string name="gaps_search">Søg efter manglende</string>
+    <string name="gaps_searching">Spørger Sonarr…</string>
+    <string name="gaps_search_started">Sonarr søger</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Rediger hurtige handlinger</string>
+    <string name="quick_edit_title">Hurtige handlinger</string>
+    <string name="quick_empty">Ingen handlinger valgt. Tryk på blyanten for at tilføje nogle.</string>
+    <string name="quick_scan_libraries">Scan biblioteker</string>
+    <string name="quick_scan_started">Biblioteksscanning startet</string>
+    <string name="quick_open_streams">Åbn streams</string>
+    <string name="quick_pinned_jobs">Fastgjorte Jellyfin-opgaver</string>
+    <string name="quick_pin_hint">Fastgør en opgave fra Administrator &gt; Planlagte Jellyfin-opgaver for at tilføje den her.</string>
+    <string name="quick_save">Gem</string>
+    <string name="quick_pin_job">Fastgør %1$s til hurtige handlinger</string>
+    <string name="quick_unpin_job">Frigør %1$s fra hurtige handlinger</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Gemte søgninger</string>
+    <string name="search_recent">Seneste</string>
+    <string name="search_clear_recent">Ryd</string>
+    <string name="search_forget">Fjern %1$s fra seneste søgninger</string>
+    <string name="search_unsave">Fjern %1$s fra gemte søgninger</string>
+    <string name="search_save_this">Gem denne søgning</string>
+    <string name="search_unsave_this">Fjern fra gemte søgninger</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Skrivebeskyttet tilstand</string>
+    <string name="readonly_title">Skrivebeskyttet tilstand</string>
+    <string name="readonly_desc">Se, men rør ikke: skjuler godkend, stop, besked og admin-handlinger og afviser dem, hvis de forsøges. Når den slås fra, bedes du om din skærmlås, hvis telefonen har en.</string>
+    <string name="readonly_on">Skrivebeskyttet</string>
+    <string name="readonly_unlock_title">Slå skrivebeskyttet tilstand fra</string>
+    <string name="readonly_unlock_sub">Bekræft, at det er dig</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Del diagnostik</string>
+    <string name="diagnostics_building">Tester forbindelsen…</string>
+</resources>

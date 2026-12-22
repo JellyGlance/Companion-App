@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu -->
+<resources>
+    <string name="streamctl_pause">روکیں</string>
+    <string name="streamctl_resume">جاری رکھیں</string>
+    <string name="streamctl_back_30">30 سیکنڈ پیچھے</string>
+    <string name="streamctl_forward_30">30 سیکنڈ آگے</string>
+    <string name="streamctl_seek">پلے بیک کی جگہ</string>
+    <string name="streamctl_command_failed">پلیئر نے یہ کمانڈ قبول نہیں کی</string>
+    <string name="streamctl_more">مزید اختیارات</string>
+    <string name="streamctl_message_all">سب کو پیغام بھیجیں</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d اسٹریم</item>
+        <item quantity="other">%1$d اسٹریمز</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}، {title}، {device} اور {time} ہر اسٹریم کے لیے خود بھر دیے جاتے ہیں۔</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d پلیئر پیغام نہیں دکھا سکتا اور چھوڑ دیا جائے گا۔</item>
+        <item quantity="other">%1$d پلیئرز پیغام نہیں دکھا سکتے اور چھوڑ دیے جائیں گے۔</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">%1$d اسٹریم کو بھیج دیا</item>
+        <item quantity="other">%1$d اسٹریمز کو بھیج دیا</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">%1$d کو بھیج دیا · %2$d اسٹریم کو نہیں ملا</item>
+        <item quantity="other">%1$d کو بھیج دیا · %2$d اسٹریمز کو نہیں ملا</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">پیغام نہیں بھیجا جا سکا: %1$s</string>
+    <string name="streamctl_stop_all">تمام اسٹریمز روکیں</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">یہ دیکھنے والے کے لیے %1$d اسٹریم روک دے گا۔</item>
+        <item quantity="other">یہ تمام دیکھنے والوں کے لیے سبھی %1$d اسٹریمز روک دے گا۔</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">%1$d اسٹریم روکیں</item>
+        <item quantity="other">%1$d اسٹریمز روکیں</item>
+    </plurals>
+    <string name="streamctl_unlock_title">تصدیق کریں کہ یہ آپ ہیں</string>
+    <string name="streamctl_unlock_subtitle">تمام اسٹریمز روکنے کے لیے ان لاک کریں</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d اسٹریم روک دی</item>
+        <item quantity="other">%1$d اسٹریمز روک دیں</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">%1$d روک دیں · %2$d اسٹریم نہیں رک سکی</item>
+        <item quantity="other">%1$d روک دیں · %2$d اسٹریمز نہیں رک سکیں</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">اسٹریمز نہیں روکی جا سکیں: %1$s</string>
+</resources>

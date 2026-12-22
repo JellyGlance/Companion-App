@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chinese (Simplified) -->
+<resources>
+    <string name="setupshare_row">设置另一部手机</string>
+    <string name="setupshare_row_desc">显示包含此服务器和你的偏好设置的二维码</string>
+    <string name="setupshare_title">设置另一部手机</string>
+    <string name="setupshare_scan">用另一部手机的相机扫描。它会用此服务器和你的偏好设置打开 JellyGlance；你仍需在那部手机上登录。</string>
+    <string name="setupshare_no_secrets">你的 API 密钥和登录信息绝不会包含在二维码中。</string>
+    <string name="setupshare_qr_desc">用于设置另一部手机的二维码</string>
+    <string name="setupshare_prefilled">服务器和偏好设置来自你的另一部手机。继续后即会应用。</string>
+    <string name="setupshare_apply_title">使用另一部手机的设置？</string>
+    <string name="setupshare_apply_text">这只会更改你的偏好设置。服务器和登录状态保持不变。</string>
+    <string name="setupshare_nothing">你的偏好设置已与另一部手机一致。</string>
+    <string name="setupshare_apply">使用</string>
+    <string name="backup_header">设置备份</string>
+    <string name="backup_save">备份设置</string>
+    <string name="backup_save_desc">将偏好设置和服务器地址保存到文件。不含密钥和登录信息。</string>
+    <string name="backup_restore">恢复设置</string>
+    <string name="backup_restore_desc">从备份文件加载偏好设置</string>
+    <string name="backup_saved">设置已保存</string>
+    <string name="backup_save_failed">无法保存备份</string>
+    <string name="backup_bad_file">这不是 JellyGlance 设置备份，或来自更新的版本。</string>
+    <string name="backup_restore_title">恢复设置？</string>
+    <string name="backup_will_change">将更改：</string>
+    <string name="backup_restored">设置已恢复</string>
+    <string name="backup_restore_action">恢复</string>
+    <string name="backup_switch_title">同时切换服务器？</string>
+    <string name="backup_switch_text">此备份对应 %1$s，但这部手机使用的是 %2$s。切换后需要重新登录。</string>
+    <string name="backup_switch_yes">切换服务器</string>
+    <string name="backup_switch_no">保留此服务器</string>
+    <string name="backup_ok">确定</string>
+    <string name="backup_item_appearance">主题和颜色</string>
+    <string name="backup_item_widgets">小组件外观</string>
+    <string name="backup_item_dashboard">仪表板卡片</string>
+    <string name="backup_item_home">主页布局</string>
+    <string name="backup_item_alerts">通知</string>
+    <string name="backup_item_quiet">免打扰时段</string>
+    <string name="backup_item_digest">摘要和每周回顾</string>
+</resources>

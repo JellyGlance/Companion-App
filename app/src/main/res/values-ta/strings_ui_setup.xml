@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tamil -->
+<resources>
+    <string name="setupshare_row">மற்றொரு ஃபோனை அமை</string>
+    <string name="setupshare_row_desc">இந்த சர்வர் மற்றும் உங்கள் விருப்பங்களுடன் QR குறியீட்டைக் காட்டு</string>
+    <string name="setupshare_title">மற்றொரு ஃபோனை அமை</string>
+    <string name="setupshare_scan">மற்ற ஃபோனின் கேமராவால் இதை ஸ்கேன் செய்யவும். இது இந்த சர்வர் மற்றும் உங்கள் விருப்பங்களுடன் JellyGlance-ஐத் திறக்கும்; அங்கே நீங்கள் உள்நுழைய வேண்டும்.</string>
+    <string name="setupshare_no_secrets">உங்கள் API கீயும் உள்நுழைவும் ஒருபோதும் குறியீட்டில் சேர்க்கப்படாது.</string>
+    <string name="setupshare_qr_desc">மற்றொரு ஃபோனை அமைப்பதற்கான QR குறியீடு</string>
+    <string name="setupshare_prefilled">உங்கள் மற்ற ஃபோனிலிருந்து வந்த சர்வரும் விருப்பங்களும். தொடரும்போது இவை பயன்படுத்தப்படும்.</string>
+    <string name="setupshare_apply_title">மற்றொரு ஃபோனின் அமைப்புகளைப் பயன்படுத்தவா?</string>
+    <string name="setupshare_apply_text">இது உங்கள் விருப்பங்களை மட்டுமே மாற்றும். சர்வரும் உள்நுழைவும் அப்படியே இருக்கும்.</string>
+    <string name="setupshare_nothing">உங்கள் விருப்பங்கள் ஏற்கெனவே மற்ற ஃபோனுடன் பொருந்துகின்றன.</string>
+    <string name="setupshare_apply">பயன்படுத்து</string>
+    <string name="backup_header">அமைப்புகள் காப்புப்பிரதி</string>
+    <string name="backup_save">அமைப்புகளைக் காப்புப்பிரதி எடு</string>
+    <string name="backup_save_desc">உங்கள் விருப்பங்களையும் சர்வர் முகவரியையும் கோப்பில் சேமிக்கவும். கீகளோ உள்நுழைவோ இல்லை.</string>
+    <string name="backup_restore">அமைப்புகளை மீட்டமை</string>
+    <string name="backup_restore_desc">காப்புப்பிரதிக் கோப்பிலிருந்து விருப்பங்களை ஏற்று</string>
+    <string name="backup_saved">அமைப்புகள் சேமிக்கப்பட்டன</string>
+    <string name="backup_save_failed">காப்புப்பிரதியைச் சேமிக்க முடியவில்லை</string>
+    <string name="backup_bad_file">இது JellyGlance அமைப்புகள் காப்புப்பிரதி அல்ல, அல்லது புதிய பதிப்பிலிருந்து வந்தது.</string>
+    <string name="backup_restore_title">அமைப்புகளை மீட்டமைக்கவா?</string>
+    <string name="backup_will_change">இவை மாறும்:</string>
+    <string name="backup_restored">அமைப்புகள் மீட்டமைக்கப்பட்டன</string>
+    <string name="backup_restore_action">மீட்டமை</string>
+    <string name="backup_switch_title">சர்வரையும் மாற்றவா?</string>
+    <string name="backup_switch_text">இந்தக் காப்புப்பிரதி %1$s-க்கானது, ஆனால் இந்த ஃபோன் %2$s-ஐப் பயன்படுத்துகிறது. மாற்றினால் மீண்டும் உள்நுழைய வேண்டும்.</string>
+    <string name="backup_switch_yes">சர்வரை மாற்று</string>
+    <string name="backup_switch_no">இந்த சர்வரே போதும்</string>
+    <string name="backup_ok">சரி</string>
+    <string name="backup_item_appearance">தீம் மற்றும் வண்ணங்கள்</string>
+    <string name="backup_item_widgets">விட்ஜெட் தோற்றம்</string>
+    <string name="backup_item_dashboard">டாஷ்போர்டு கார்டுகள்</string>
+    <string name="backup_item_home">முகப்பு அமைப்பு</string>
+    <string name="backup_item_alerts">அறிவிப்புகள்</string>
+    <string name="backup_item_quiet">அமைதி நேரம்</string>
+    <string name="backup_item_digest">சுருக்கம் மற்றும் வாராந்திரச் சுருக்கம்</string>
+</resources>

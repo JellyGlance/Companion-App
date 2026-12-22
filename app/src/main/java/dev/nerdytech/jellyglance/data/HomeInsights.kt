@@ -1,5 +1,10 @@
 package dev.nerdytech.jellyglance.data
 
+import android.content.Context
+import androidx.annotation.PluralsRes
+import androidx.annotation.StringRes
+import dev.nerdytech.jellyglance.R
+
 /*
  * The extra sections of the web dashboard's Home page (apps/web/src/pages/home.jsx): peak hours,
  * disk runway, hall of fame, the week's pulse, milestones, watch tonight and app health.
@@ -86,30 +91,37 @@ class HomeInsights(private val api: JellyGlanceApi) {
     companion object {
         private fun next(value: Double, steps: List<Int>) = steps.firstOrNull { value < it } ?: steps.last()
 
-        /** Same milestones and thresholds as the web dashboard's buildHomeMilestones(). */
-        fun milestones(d: Dashboard, requestWins: Int, healthOk: Boolean): List<Milestone> {
+        /** Same milestones and thresholds as the web dashboard's buildHomeMilestones(), in [ctx]'s language. */
+        fun milestones(ctx: Context, d: Dashboard, requestWins: Int, healthOk: Boolean): List<Milestone> {
             val hours = d.watchSeconds / 3600
             val pt = next(d.totalPlays.toDouble(), listOf(10, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000))
             val ht = next(hours, listOf(10, 25, 50, 100, 250, 500, 1000, 2500, 5000, 10000))
             val ct = next(d.catalogItems.toDouble(), listOf(50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000))
             val top = d.pulse?.topPlays ?: 0
             fun p(v: Double, t: Int) = (v / t).toFloat().coerceIn(0f, 1f)
+            fun s(@StringRes id: Int, vararg args: Any) = ctx.getString(id, *args)
+            fun q(@PluralsRes id: Int, n: Int, vararg args: Any) = ctx.resources.getQuantityString(id, n, *args)
+            fun f(v: Number) = Fields.fmtNum(v.toDouble())
+            val playsLeft = (pt - d.totalPlays).coerceAtLeast(0)
+            val hoursLeft = (ht - hours).coerceAtLeast(0.0).let(Math::ceil)
+            val itemsLeft = (ct - d.catalogItems).coerceAtLeast(0)
+            val fullHouse = s(R.string.insight_full_house)
             return listOf(
-                Milestone(if (d.totalPlays >= 10000) "10K Play Club" else "Playback Climber", Fields.fmtNum(d.totalPlays.toDouble()),
-                    "${Fields.fmtNum((pt - d.totalPlays).coerceAtLeast(0).toDouble())} plays to ${Fields.fmtNum(pt.toDouble())}", p(d.totalPlays.toDouble(), pt), d.totalPlays >= 10),
-                Milestone(if (hours >= 1000) "Thousand-Hour Theatre" else "Time Collector", "${Fields.fmtNum(Math.floor(hours))} h",
-                    "${Fields.fmtNum((ht - hours).coerceAtLeast(0.0).let(Math::ceil))} hours to ${Fields.fmtNum(ht.toDouble())}", p(hours, ht), hours >= 10),
-                Milestone(if (d.viewers >= 5) "Full House" else "Household Spark", Fields.fmtNum(d.viewers.toDouble()),
-                    if (d.viewers >= 5) "Five or more viewers have synced activity" else "${5 - d.viewers} more viewers to Full House", p(d.viewers.toDouble(), 5), d.viewers >= 5),
-                Milestone(if (top >= 10) "Binge Beacon" else "Weekly Favourite", Fields.fmtNum(top.toDouble()),
-                    "${d.pulse?.topItem?.ifBlank { null } ?: "Nothing"} leads this week", p(top.toDouble(), 10), top >= 10),
-                Milestone(if (d.catalogItems >= 1000) "Vault Builder" else "Catalog Builder", Fields.fmtNum(d.catalogItems.toDouble()),
-                    "${Fields.fmtNum((ct - d.catalogItems).coerceAtLeast(0).toDouble())} items to ${Fields.fmtNum(ct.toDouble())}", p(d.catalogItems.toDouble(), ct), d.catalogItems >= 50),
-                Milestone(if (healthOk && d.libraryIssues == 0) "Clean Bill" else "Care Package", if (healthOk) "Healthy" else "Watch",
-                    if (d.libraryIssues == 0) "No library issues" else "${Fields.fmtNum(d.libraryIssues.toDouble())} library issues tracked",
+                Milestone(if (d.totalPlays >= 10000) s(R.string.insight_play_club) else s(R.string.insight_playback_climber), f(d.totalPlays),
+                    q(R.plurals.insight_plays_to, playsLeft, f(playsLeft), f(pt)), p(d.totalPlays.toDouble(), pt), d.totalPlays >= 10),
+                Milestone(if (hours >= 1000) s(R.string.insight_thousand_hour) else s(R.string.insight_time_collector), s(R.string.insight_hours_value, f(Math.floor(hours))),
+                    q(R.plurals.insight_hours_to, hoursLeft.toInt(), f(hoursLeft), f(ht)), p(hours, ht), hours >= 10),
+                Milestone(if (d.viewers >= 5) fullHouse else s(R.string.insight_household_spark), f(d.viewers),
+                    if (d.viewers >= 5) s(R.string.insight_full_house_done) else q(R.plurals.insight_viewers_to, 5 - d.viewers, 5 - d.viewers, fullHouse), p(d.viewers.toDouble(), 5), d.viewers >= 5),
+                Milestone(if (top >= 10) s(R.string.insight_binge_beacon) else s(R.string.insight_weekly_favourite), f(top),
+                    s(R.string.insight_leads_week, d.pulse?.topItem?.ifBlank { null } ?: s(R.string.insight_nothing)), p(top.toDouble(), 10), top >= 10),
+                Milestone(if (d.catalogItems >= 1000) s(R.string.insight_vault_builder) else s(R.string.insight_catalog_builder), f(d.catalogItems),
+                    q(R.plurals.insight_items_to, itemsLeft, f(itemsLeft), f(ct)), p(d.catalogItems.toDouble(), ct), d.catalogItems >= 50),
+                Milestone(if (healthOk && d.libraryIssues == 0) s(R.string.insight_clean_bill) else s(R.string.insight_care_package), if (healthOk) s(R.string.insight_healthy) else s(R.string.insight_watch),
+                    if (d.libraryIssues == 0) s(R.string.insight_no_library_issues) else q(R.plurals.insight_library_issues, d.libraryIssues, f(d.libraryIssues)),
                     if (healthOk && d.libraryIssues == 0) 1f else if (healthOk) 0.65f else 0.28f, healthOk && d.libraryIssues == 0),
-                Milestone(if (requestWins >= 25) "Request Hero" else "Request Ripple", Fields.fmtNum(requestWins.toDouble()),
-                    "$requestWins requests approved or available", p(requestWins.toDouble(), 25), requestWins >= 25),
+                Milestone(if (requestWins >= 25) s(R.string.insight_request_hero) else s(R.string.insight_request_ripple), f(requestWins),
+                    q(R.plurals.insight_requests_won, requestWins, requestWins), p(requestWins.toDouble(), 25), requestWins >= 25),
             )
         }
     }

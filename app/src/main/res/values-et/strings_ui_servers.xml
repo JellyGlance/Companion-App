@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="servers_row">Serverid</string>
+    <string name="servers_row_summary_one">Ainult see server. Lisa veel üks, et nende vahel vahetada</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d salvestatud server</item>
+        <item quantity="other">%d salvestatud serverit</item>
+    </plurals>
+    <string name="servers_title">Serverid</string>
+    <string name="servers_current">Praegu kasutusel</string>
+    <string name="servers_signed_in_as">Sisse logitud kui %1$s</string>
+    <string name="servers_api_key">Ühendatud API-võtmega</string>
+    <string name="servers_add">Lisa veel üks server</string>
+    <string name="servers_close">Sulge</string>
+    <string name="servers_cancel">Tühista</string>
+    <string name="servers_switch">Vaheta</string>
+    <string name="servers_switch_title">Kas vahetada serverile %1$s?</string>
+    <string name="servers_switch_text">Juhtpaneel, vidinad ja hoiatused näitavad seda serverit. Selle oma sisselogimine tuleb kaasa; kui see on aegunud, palutakse sul uuesti sisse logida.</string>
+    <string name="servers_remove">Eemalda</string>
+    <string name="servers_remove_named">Eemalda %1$s</string>
+    <string name="servers_remove_title">Kas eemaldada %1$s?</string>
+    <string name="servers_remove_text">Selle salvestatud sisselogimine kustutatakse sellest telefonist. Saad selle igal ajal uuesti lisada.</string>
+</resources>

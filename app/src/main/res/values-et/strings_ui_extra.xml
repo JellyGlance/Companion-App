@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Storage widget and low-space alert, viewer profiles, calendar export, alert history kinds. -->
+<resources>
+    <!-- Storage widget -->
+    <string name="widget_storage_name">Salvestusruum</string>
+    <string name="widget_storage_description">Vaba kettaruum ja kui kaua, kuni see täis saab</string>
+    <string name="widget_storage_title">Salvestusruum</string>
+    <string name="widget_storage_free_pct">%1$d%% vaba</string>
+    <string name="widget_storage_free_of">vaba, kokku %1$s</string>
+    <string name="widget_storage_empty">Kettaandmeid veel pole</string>
+    <string name="widget_storage_empty_sub">Need ilmuvad pärast järgmist kontrolli sisselogitud kontodel</string>
+    <string name="widget_preview_storage_pct" formatted="false">58% vaba</string>
+    <string name="widget_preview_storage_of">vaba, kokku 43.6 TB</string>
+
+    <!-- Low-space alert -->
+    <string name="settings_low_space">Vähe kettaruumi</string>
+    <string name="settings_low_space_desc">Kui vaba ruumi jääb alla %1$d%% või ketas saab kuu jooksul täis</string>
+    <string name="storage_alert_title">Vaba ainult %1$s (%2$d%%)</string>
+    <string name="storage_alert_text">Kokku %1$s. Aeg ruumi teha.</string>
+    <plurals name="storage_alert_days">
+        <item quantity="one">Praeguses tempos täis umbes %d päevaga</item>
+        <item quantity="other">Praeguses tempos täis umbes %d päevaga</item>
+    </plurals>
+    <string name="storage_alert_headline">Kettaruum hakkab otsa saama</string>
+    <string name="storage_alert_caption">Salvestusruum</string>
+    <string name="storage_free_of">%1$s vaba / %2$s</string>
+
+    <!-- Viewer profiles -->
+    <string name="profile_open">Ava kasutaja %1$s profiil</string>
+    <string name="profile_watching_now">Vaatab praegu</string>
+    <string name="profile_this_week">See nädal</string>
+    <string name="profile_devices">Seadmed</string>
+    <string name="profile_most_watched">Enim vaadatud</string>
+    <plurals name="profile_based_on">
+        <item quantity="one">Viimase esituse põhjal</item>
+        <item quantity="other">Viimase %d esituse põhjal</item>
+    </plurals>
+
+    <!-- Calendar export -->
+    <string name="upcoming_export_all">Ekspordi kõik kalendrisse</string>
+
+    <!-- Alert history -->
+    <string name="history_kind_action">Toiming tehtud</string>
+    <string name="history_kind_storage">Vähe kettaruumi</string>
+</resources>

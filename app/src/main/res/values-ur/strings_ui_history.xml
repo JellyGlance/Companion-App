@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Urdu -->
+<resources>
+    <string name="history_back">واپس</string>
+    <string name="history_cancel">منسوخ کریں</string>
+    <string name="history_today">آج</string>
+    <string name="history_yesterday">کل</string>
+    <string name="history_alerts_title">الرٹ کی سرگزشت</string>
+    <string name="history_alerts_about">ایپ کی بھیجی ہوئی ہر اطلاع</string>
+    <string name="history_clear">صاف کریں</string>
+    <string name="history_clear_title">الرٹ کی سرگزشت صاف کریں؟</string>
+    <string name="history_clear_text">اس سے فہرست کی ہر اندراج ہٹ جائے گی۔ نوٹیفکیشن شیڈ میں موجود اطلاعات متاثر نہیں ہوں گی۔</string>
+    <string name="history_alerts_empty_title">ابھی کوئی الرٹ نہیں</string>
+    <string name="history_alerts_empty_text">ایپ کی بھیجی گئی اطلاعات یہاں تازہ ترین پہلے دکھائی جائیں گی، تاکہ آپ سوائپ کر کے ہٹائی گئی کوئی بھی چیز دوبارہ دیکھ سکیں۔</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d الرٹ</item>
+        <item quantity="other">%d الرٹس</item>
+    </plurals>
+    <string name="history_kind_stream">اسٹریم شروع ہوئی</string>
+    <string name="history_kind_stream_ended">اسٹریم ختم ہوئی</string>
+    <string name="history_kind_transcode">ٹرانس کوڈ</string>
+    <string name="history_kind_request">نئی درخواست</string>
+    <string name="history_kind_ready">دیکھنے کے لیے تیار</string>
+    <string name="history_kind_episode">نئی قسط</string>
+    <string name="history_kind_server">سرور کا مسئلہ</string>
+    <string name="history_kind_signin">سائن ان</string>
+    <string name="history_kind_update">ایپ اپ ڈیٹ</string>
+    <string name="history_kind_digest">روزانہ خلاصہ</string>
+    <string name="history_kind_weekly">ہفتہ وار خلاصہ</string>
+    <string name="history_kind_other">الرٹ</string>
+    <string name="history_health_title">صحت کی سرگزشت</string>
+    <string name="history_health_about">پچھلے 7 دنوں میں اپ ٹائم اور واقعات</string>
+    <string name="history_health_week">پچھلے 7 دن</string>
+    <string name="history_health_today_strip">آج، گھنٹہ بہ گھنٹہ</string>
+    <string name="history_health_incidents">واقعات</string>
+    <string name="history_health_no_incidents">پچھلے 7 دنوں میں کوئی مسئلہ نہیں۔</string>
+    <string name="history_health_uptime">%1$s اپ ٹائم</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d جانچ سے</item>
+        <item quantity="other">%d جانچوں سے</item>
+    </plurals>
+    <string name="history_health_empty_title">ابھی دکھانے کو زیادہ کچھ نہیں</string>
+    <string name="history_health_empty_text">سرور کی صحت ہر پس منظر جانچ کے ساتھ ریکارڈ ہوتی ہے۔ دن کی تصویر کے لیے چند گھنٹوں بعد اور مکمل چارٹ کے لیے ایک ہفتے بعد واپس آئیں۔</string>
+    <string name="history_health_ongoing">جاری</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">سرور تک رسائی نہیں</string>
+    <string name="history_health_failed">صحت کی جانچ ناکام</string>
+    <string name="history_health_lasted">دورانیہ %1$s</string>
+    <string name="history_health_for">اب تک %1$s سے</string>
+    <string name="history_duration_minutes">%1$d منٹ</string>
+    <string name="history_duration_hours">%1$d گھنٹے %2$d منٹ</string>
+    <string name="history_duration_days">%1$d دن %2$d گھنٹے</string>
+    <string name="history_legend_good">ٹھیک</string>
+    <string name="history_legend_warn">کچھ مسائل</string>
+    <string name="history_legend_bad">زیادہ تر بند</string>
+    <string name="history_legend_none">کوئی ڈیٹا نہیں</string>
+    <string name="history_day_chart">روزانہ اپ ٹائم: %1$s</string>
+</resources>

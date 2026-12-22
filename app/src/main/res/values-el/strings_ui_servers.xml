@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Greek -->
+<resources>
+    <string name="servers_row">Διακομιστές</string>
+    <string name="servers_row_summary_one">Μόνο αυτός ο διακομιστής. Προσθέστε κι άλλον για εναλλαγή</string>
+    <plurals name="servers_row_summary">
+        <item quantity="one">%d αποθηκευμένος διακομιστής</item>
+        <item quantity="other">%d αποθηκευμένοι διακομιστές</item>
+    </plurals>
+    <string name="servers_title">Διακομιστές</string>
+    <string name="servers_current">Σε χρήση τώρα</string>
+    <string name="servers_signed_in_as">Σύνδεση ως %1$s</string>
+    <string name="servers_api_key">Σύνδεση με κλειδί API</string>
+    <string name="servers_add">Προσθήκη άλλου διακομιστή</string>
+    <string name="servers_close">Κλείσιμο</string>
+    <string name="servers_cancel">Ακύρωση</string>
+    <string name="servers_switch">Εναλλαγή</string>
+    <string name="servers_switch_title">Εναλλαγή σε %1$s;</string>
+    <string name="servers_switch_text">Ο πίνακας ελέγχου, τα widget και οι ειδοποιήσεις θα δείχνουν αυτόν τον διακομιστή. Η δική του σύνδεση έρχεται μαζί· αν έχει λήξει, θα σας ζητηθεί να συνδεθείτε ξανά.</string>
+    <string name="servers_remove">Αφαίρεση</string>
+    <string name="servers_remove_named">Αφαίρεση %1$s</string>
+    <string name="servers_remove_title">Αφαίρεση %1$s;</string>
+    <string name="servers_remove_text">Η αποθηκευμένη σύνδεσή του διαγράφεται από αυτό το τηλέφωνο. Μπορείτε να τον προσθέσετε ξανά οποτεδήποτε.</string>
+</resources>

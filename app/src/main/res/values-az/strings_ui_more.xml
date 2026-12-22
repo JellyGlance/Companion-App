@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">Bu axşam</string>
+    <string name="widget_tonight_description">Bu gün nə yayımlanır və gecə yarısından bəri nə əlavə olunub</string>
+    <string name="widget_tonight_title">Bu axşam</string>
+    <string name="widget_tonight_airing">Bu gün yayımlanır</string>
+    <string name="widget_tonight_added">Bu gün əlavə olunub</string>
+    <string name="widget_tonight_waiting">Hələ yüklənməyib</string>
+    <string name="widget_tonight_empty">Bu axşam yenilik yoxdur</string>
+    <string name="widget_tonight_empty_sub">Bu gün heç nə yayımlanmır və hələ heç nə əlavə olunmayıb</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d hazır</item>
+        <item quantity="other">%d hazır</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 hazır</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Serverə %1$s vaxtından qoşulmaq olmur</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Təqvim</string>
+    <string name="stats_tab_compare">Bu həftə</string>
+    <string name="stats_tab_gaps">Çatışmayan epizodlar</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Əvvəlki ay</string>
+    <string name="calendar_next_month">Növbəti ay</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">Oxutma olan %d gün</item>
+        <item quantity="other">Oxutma olan %d gün</item>
+    </plurals>
+    <string name="calendar_no_plays">Bu gün heç nə oxudulmayıb.</string>
+    <string name="calendar_too_far">Bu gün hər oxutmanı göstərmək üçün çox köhnədir. Yuxarıdakı cəmlər yenə hesablanır.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">Bu gün daxil son yeddi gün, ondan əvvəlki yeddi günlə müqayisədə.</string>
+    <string name="compare_last_week">Keçən həftə: %1$s</string>
+    <string name="compare_new">Yeni</string>
+    <string name="compare_this_week">Bu həftə</string>
+    <string name="compare_top_viewers">Ən fəal izləyicilər</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Hər mövsüm yoxlanılır…</string>
+    <string name="gaps_none">Çatışmayan epizod yoxdur. Bütün mövsümlər tamdır.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serialda %2$d epizod çatışmır</item>
+        <item quantity="other">%1$d serialda %2$d epizod çatışmır</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$s ilə müqayisə edilib. Axtarış ondan çatışmayan epizodları axtarmağı xahiş edir.</string>
+    <string name="gaps_sonarr_off">Sonarr qoşulmayıb, ona görə boşluqlar epizod nömrələnməsinə görə tapılır.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d epizod çatışmır</item>
+        <item quantity="other">%d epizod çatışmır</item>
+    </plurals>
+    <string name="gaps_season">Mövsüm %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">Çatışmayanları axtar</string>
+    <string name="gaps_searching">Sonarr soruşulur…</string>
+    <string name="gaps_search_started">Sonarr axtarır</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Sürətli əməliyyatları redaktə et</string>
+    <string name="quick_edit_title">Sürətli əməliyyatlar</string>
+    <string name="quick_empty">Əməliyyat seçilməyib. Əlavə etmək üçün qələmə toxunun.</string>
+    <string name="quick_scan_libraries">Kitabxanaları skan et</string>
+    <string name="quick_scan_started">Kitabxana skanı başladı</string>
+    <string name="quick_open_streams">Yayımları aç</string>
+    <string name="quick_pinned_jobs">Bərkidilmiş Jellyfin tapşırıqları</string>
+    <string name="quick_pin_hint">Buraya əlavə etmək üçün Admin &gt; Jellyfin planlı tapşırıqları bölməsindən istənilən tapşırığı bərkidin.</string>
+    <string name="quick_save">Yadda saxla</string>
+    <string name="quick_pin_job">%1$s sürətli əməliyyatlara bərkit</string>
+    <string name="quick_unpin_job">%1$s sürətli əməliyyatlardan çıxar</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Saxlanmış axtarışlar</string>
+    <string name="search_recent">Son</string>
+    <string name="search_clear_recent">Təmizlə</string>
+    <string name="search_forget">%1$s son axtarışlardan sil</string>
+    <string name="search_unsave">%1$s saxlanmış axtarışlardan sil</string>
+    <string name="search_save_this">Bu axtarışı saxla</string>
+    <string name="search_unsave_this">Saxlanmış axtarışlardan sil</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Yalnız oxumaq rejimi</string>
+    <string name="readonly_title">Yalnız oxumaq rejimi</string>
+    <string name="readonly_desc">Bax, amma toxunma: təsdiqləmə, dayandırma, mesaj və admin əməliyyatlarını gizlədir və cəhd edildikdə rədd edir. Söndürmək üçün telefonda varsa ekran kilidi soruşulur.</string>
+    <string name="readonly_on">Yalnız oxumaq</string>
+    <string name="readonly_unlock_title">Yalnız oxumaq rejimini söndür</string>
+    <string name="readonly_unlock_sub">Siz olduğunuzu təsdiqləyin</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Diaqnostikanı paylaş</string>
+    <string name="diagnostics_building">Bağlantı yoxlanılır…</string>
+</resources>

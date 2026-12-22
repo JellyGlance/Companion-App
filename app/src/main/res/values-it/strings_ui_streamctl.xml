@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Italian -->
+<resources>
+    <string name="streamctl_pause">Pausa</string>
+    <string name="streamctl_resume">Riprendi</string>
+    <string name="streamctl_back_30">Indietro di 30 secondi</string>
+    <string name="streamctl_forward_30">Avanti di 30 secondi</string>
+    <string name="streamctl_seek">Posizione di riproduzione</string>
+    <string name="streamctl_command_failed">Il player non ha accettato il comando</string>
+    <string name="streamctl_more">Altre opzioni</string>
+    <string name="streamctl_message_all">Messaggio a tutti</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d stream</item>
+        <item quantity="many">%1$d stream</item>
+        <item quantity="other">%1$d stream</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} e {time} vengono compilati per ogni stream.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d player non può mostrare messaggi e verrà saltato.</item>
+        <item quantity="many">%1$d player non possono mostrare messaggi e verranno saltati.</item>
+        <item quantity="other">%1$d player non possono mostrare messaggi e verranno saltati.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Inviato a %1$d stream</item>
+        <item quantity="many">Inviato a %1$d stream</item>
+        <item quantity="other">Inviato a %1$d stream</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Inviato a %1$d · %2$d stream non l\'ha ricevuto</item>
+        <item quantity="many">Inviato a %1$d · %2$d stream non l\'hanno ricevuto</item>
+        <item quantity="other">Inviato a %1$d · %2$d stream non l\'hanno ricevuto</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Impossibile inviare il messaggio: %1$s</string>
+    <string name="streamctl_stop_all">Ferma tutti gli stream</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Ferma %1$d stream per la persona che lo sta guardando.</item>
+        <item quantity="many">Ferma tutti i %1$d stream per chiunque stia guardando.</item>
+        <item quantity="other">Ferma tutti i %1$d stream per chiunque stia guardando.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Ferma %1$d stream</item>
+        <item quantity="many">Ferma %1$d stream</item>
+        <item quantity="other">Ferma %1$d stream</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Conferma che sei tu</string>
+    <string name="streamctl_unlock_subtitle">Sblocca per fermare tutti gli stream</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">%1$d stream fermato</item>
+        <item quantity="many">%1$d stream fermati</item>
+        <item quantity="other">%1$d stream fermati</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Fermati %1$d · %2$d stream non è stato fermato</item>
+        <item quantity="many">Fermati %1$d · %2$d stream non sono stati fermati</item>
+        <item quantity="other">Fermati %1$d · %2$d stream non sono stati fermati</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Impossibile fermare gli stream: %1$s</string>
+</resources>

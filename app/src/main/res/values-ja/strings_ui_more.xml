@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">今夜</string>
+    <string name="widget_tonight_description">今日放送されるものと、0時以降に追加されたもの</string>
+    <string name="widget_tonight_title">今夜</string>
+    <string name="widget_tonight_airing">今日の放送</string>
+    <string name="widget_tonight_added">今日の追加</string>
+    <string name="widget_tonight_waiting">未ダウンロード</string>
+    <string name="widget_tonight_empty">今夜は新着なし</string>
+    <string name="widget_tonight_empty_sub">今日の放送も追加もまだありません</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="other">%d 件準備完了</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 件準備完了</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">%1$s からサーバーに接続できません</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">カレンダー</string>
+    <string name="stats_tab_compare">今週</string>
+    <string name="stats_tab_gaps">欠落エピソード</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">前の月</string>
+    <string name="calendar_next_month">次の月</string>
+    <plurals name="calendar_active_days">
+        <item quantity="other">再生のあった日: %d 日</item>
+    </plurals>
+    <string name="calendar_no_plays">この日は再生がありませんでした。</string>
+    <string name="calendar_too_far">この日は古すぎるため、再生を個別に表示できません。上の合計には含まれています。</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">今日を含む直近7日間と、その前の7日間の比較です。</string>
+    <string name="compare_last_week">先週: %1$s</string>
+    <string name="compare_new">新規</string>
+    <string name="compare_this_week">今週</string>
+    <string name="compare_top_viewers">上位の視聴者</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">すべてのシーズンを確認中…</string>
+    <string name="gaps_none">欠落エピソードはありません。すべてのシーズンが揃っています。</string>
+    <plurals name="gaps_summary">
+        <item quantity="other">%1$d シリーズで %2$d 件のエピソードが欠落</item>
+    </plurals>
+    <string name="gaps_sonarr_on">%1$s と照合しました。検索すると欠落エピソードを探すよう依頼します。</string>
+    <string name="gaps_sonarr_off">Sonarr が未接続のため、エピソード番号から欠落を判定しています。</string>
+    <plurals name="gaps_missing">
+        <item quantity="other">%d 件のエピソードが欠落</item>
+    </plurals>
+    <string name="gaps_season">シーズン %1$d</string>
+    <string name="gaps_have_of">%1$d / %2$d</string>
+    <string name="gaps_search">欠落分を検索</string>
+    <string name="gaps_searching">Sonarr に依頼中…</string>
+    <string name="gaps_search_started">Sonarr が検索中です</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">クイック操作を編集</string>
+    <string name="quick_edit_title">クイック操作</string>
+    <string name="quick_empty">操作が選ばれていません。鉛筆をタップして追加します。</string>
+    <string name="quick_scan_libraries">ライブラリをスキャン</string>
+    <string name="quick_scan_started">ライブラリスキャンを開始しました</string>
+    <string name="quick_open_streams">ストリームを開く</string>
+    <string name="quick_pinned_jobs">固定した Jellyfin タスク</string>
+    <string name="quick_pin_hint">管理者 &gt; Jellyfin のスケジュールタスク からタスクを固定すると、ここに追加されます。</string>
+    <string name="quick_save">保存</string>
+    <string name="quick_pin_job">%1$s をクイック操作に固定</string>
+    <string name="quick_unpin_job">%1$s をクイック操作から外す</string>
+
+    <!-- Search history -->
+    <string name="search_saved">保存した検索</string>
+    <string name="search_recent">最近</string>
+    <string name="search_clear_recent">消去</string>
+    <string name="search_forget">最近の検索から %1$s を削除</string>
+    <string name="search_unsave">保存した検索から %1$s を削除</string>
+    <string name="search_save_this">この検索を保存</string>
+    <string name="search_unsave_this">保存した検索から削除</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">読み取り専用モード</string>
+    <string name="readonly_title">読み取り専用モード</string>
+    <string name="readonly_desc">見るだけで操作しないモード: 承認、停止、メッセージ、管理の操作を隠し、試みても拒否します。オフにするには画面ロックの解除が必要です (設定している場合)。</string>
+    <string name="readonly_on">読み取り専用</string>
+    <string name="readonly_unlock_title">読み取り専用モードをオフ</string>
+    <string name="readonly_unlock_sub">本人確認</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">診断情報を共有</string>
+    <string name="diagnostics_building">接続をテスト中…</string>
+</resources>

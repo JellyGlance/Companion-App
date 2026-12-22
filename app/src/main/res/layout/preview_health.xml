@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Server health widget preview. Shown in the launcher's widget picker (Android 12+); sample data only. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" tools:ignore="UseAppTint"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:gravity="center" android:padding="6dp">
+    <FrameLayout android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/preview_pill_good">
+        <ImageView android:layout_width="18dp" android:layout_height="18dp" android:layout_gravity="center" android:src="@drawable/ic_w_health" android:tint="#FF2FBF71" android:contentDescription="@null" />
+    </FrameLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="@string/widget_healthy" android:textColor="#FFF4F1FC" android:textSize="11sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▶ 2" android:textColor="#FFA9A3C2" android:textSize="10sp" />
+</LinearLayout>

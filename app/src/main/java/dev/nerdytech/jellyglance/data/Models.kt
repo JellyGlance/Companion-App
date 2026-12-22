@@ -46,6 +46,14 @@ data class Stream(
     val remoteControl: Boolean? = null,
     val mediaControl: Boolean? = null,
     val commands: List<String> = emptyList(),
+    /** Bits per second being sent, when Jellyfin says (0 when unknown). */
+    val bitrate: Long = 0,
+    /** The video itself is being converted (not just the audio or the container). */
+    val videoTranscode: Boolean = false,
+    /** What a transcode turns it into, e.g. "1080p · H264". */
+    val transcodeTo: String = "",
+    /** Hardware acceleration used for the transcode, e.g. "NVENC"; blank for software or none. */
+    val hardware: String = "",
 ) {
     /** Jellyfin can pop a message up on this client. */
     val canMessage: Boolean? get() = remoteControl?.let { it && (commands.isEmpty() || "DisplayMessage" in commands) }
@@ -114,6 +122,14 @@ object Models {
                 remoteControl = s["SupportsRemoteControl"] as? Boolean,
                 mediaControl = s["SupportsMediaControl"] as? Boolean,
                 commands = ((s["Capabilities"] as? Map<*, *>)?.get("SupportedCommands") as? List<*>)?.map { it.toString() }.orEmpty(),
+                bitrate = trans.num("Bitrate").toLong().takeIf { it > 0 }
+                    ?: item.maps("MediaStreams").filter { it.str("Type") == "Video" || it.str("Type") == "Audio" }.sumOf { it.num("BitRate").toLong() },
+                videoTranscode = trans.isNotEmpty() && trans["IsVideoDirect"] == false,
+                transcodeTo = if (trans.isEmpty()) "" else listOfNotNull(
+                    trans.int("Height").takeIf { it > 0 }?.let { h -> if (h >= 2000) "4K" else "${h}p" },
+                    trans.str("VideoCodec").uppercase().ifBlank { null },
+                ).joinToString(" · "),
+                hardware = trans.str("HardwareAccelerationType").takeIf { it.isNotBlank() && !it.equals("none", true) }?.uppercase().orEmpty(),
             )
         }
         return NowPlaying(streams.size, streams.count { it.transcoding }, streams, live = true)

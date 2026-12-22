@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonight widget, activity calendar, week comparison, library gaps, Quick actions, search history, read-only mode, diagnostics. -->
+<resources>
+    <!-- Tonight widget -->
+    <string name="widget_tonight_name">I kväll</string>
+    <string name="widget_tonight_description">Det som sänds i dag och det som lagts till sedan midnatt</string>
+    <string name="widget_tonight_title">I kväll</string>
+    <string name="widget_tonight_airing">Sänds i dag</string>
+    <string name="widget_tonight_added">Tillagt i dag</string>
+    <string name="widget_tonight_waiting">Inte nedladdat än</string>
+    <string name="widget_tonight_empty">Inget nytt i kväll</string>
+    <string name="widget_tonight_empty_sub">Inget sänds i dag och inget har lagts till än</string>
+    <plurals name="widget_tonight_ready">
+        <item quantity="one">%d klar</item>
+        <item quantity="other">%d klara</item>
+    </plurals>
+    <string name="widget_preview_tonight_ready">2 klara</string>
+    <string name="widget_preview_tonight_episode">21:00 · S02E04</string>
+    <string name="widget_preview_tonight_episode2">22:00 · S05E01</string>
+    <string name="widget_unreachable_since">Servern har inte nåtts sedan %1$s</string>
+
+    <!-- Statistics tabs -->
+    <string name="stats_tab_calendar">Kalender</string>
+    <string name="stats_tab_compare">Den här veckan</string>
+    <string name="stats_tab_gaps">Saknade avsnitt</string>
+
+    <!-- Activity calendar -->
+    <string name="calendar_previous_month">Föregående månad</string>
+    <string name="calendar_next_month">Nästa månad</string>
+    <plurals name="calendar_active_days">
+        <item quantity="one">%d dag med uppspelningar</item>
+        <item quantity="other">%d dagar med uppspelningar</item>
+    </plurals>
+    <string name="calendar_no_plays">Inget spelades den här dagen.</string>
+    <string name="calendar_too_far">Den dagen ligger för långt bak för att visa varje uppspelning. Summorna ovan räknas fortfarande.</string>
+
+    <!-- Week comparison -->
+    <string name="compare_intro">De senaste sju dagarna, i dag inräknat, mot de sju dessförinnan.</string>
+    <string name="compare_last_week">Förra veckan: %1$s</string>
+    <string name="compare_new">Nytt</string>
+    <string name="compare_this_week">Den här veckan</string>
+    <string name="compare_top_viewers">Flitigaste tittare</string>
+
+    <!-- Library gaps -->
+    <string name="gaps_scanning">Kontrollerar varje säsong…</string>
+    <string name="gaps_none">Inga saknade avsnitt. Alla säsonger är kompletta.</string>
+    <plurals name="gaps_summary">
+        <item quantity="one">%1$d serie saknar %2$d avsnitt</item>
+        <item quantity="other">%1$d serier saknar %2$d avsnitt</item>
+    </plurals>
+    <string name="gaps_sonarr_on">Jämfört med %1$s. Sök ber den leta efter de saknade avsnitten.</string>
+    <string name="gaps_sonarr_off">Sonarr är inte ansluten, så luckor hittas utifrån avsnittsnumreringen.</string>
+    <plurals name="gaps_missing">
+        <item quantity="one">%d avsnitt saknas</item>
+        <item quantity="other">%d avsnitt saknas</item>
+    </plurals>
+    <string name="gaps_season">Säsong %1$d</string>
+    <string name="gaps_have_of">%1$d av %2$d</string>
+    <string name="gaps_search">Sök efter saknade</string>
+    <string name="gaps_searching">Frågar Sonarr…</string>
+    <string name="gaps_search_started">Sonarr söker</string>
+
+    <!-- Quick actions -->
+    <string name="quick_edit">Redigera Snabbåtgärder</string>
+    <string name="quick_edit_title">Snabbåtgärder</string>
+    <string name="quick_empty">Inga åtgärder valda. Tryck på pennan för att lägga till.</string>
+    <string name="quick_scan_libraries">Skanna bibliotek</string>
+    <string name="quick_scan_started">Biblioteksskanning startad</string>
+    <string name="quick_open_streams">Öppna strömmar</string>
+    <string name="quick_pinned_jobs">Fästa Jellyfin-uppgifter</string>
+    <string name="quick_pin_hint">Fäst valfri uppgift från Administratör &gt; Schemalagda uppgifter i Jellyfin för att lägga till den här.</string>
+    <string name="quick_save">Spara</string>
+    <string name="quick_pin_job">Fäst %1$s i Snabbåtgärder</string>
+    <string name="quick_unpin_job">Lossa %1$s från Snabbåtgärder</string>
+
+    <!-- Search history -->
+    <string name="search_saved">Sparade sökningar</string>
+    <string name="search_recent">Senaste</string>
+    <string name="search_clear_recent">Rensa</string>
+    <string name="search_forget">Ta bort %1$s från senaste sökningar</string>
+    <string name="search_unsave">Ta bort %1$s från sparade sökningar</string>
+    <string name="search_save_this">Spara den här sökningen</string>
+    <string name="search_unsave_this">Ta bort från sparade sökningar</string>
+
+    <!-- Read-only mode -->
+    <string name="readonly_section">Skrivskyddat läge</string>
+    <string name="readonly_title">Skrivskyddat läge</string>
+    <string name="readonly_desc">Titta men rör inte: döljer åtgärder för att godkänna, stoppa, skicka meddelanden och administrera, och nekar dem om de försöks. Att stänga av det kräver skärmlåset, om telefonen har ett.</string>
+    <string name="readonly_on">Skrivskyddat</string>
+    <string name="readonly_unlock_title">Stäng av skrivskyddat läge</string>
+    <string name="readonly_unlock_sub">Bekräfta att det är du</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_share">Dela diagnostik</string>
+    <string name="diagnostics_building">Testar anslutningen…</string>
+</resources>

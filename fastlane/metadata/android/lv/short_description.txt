@@ -1,0 +1,1 @@
+Jellyfin kabatā: straumes, pieprasījumi, statistika, brīdinājumi un logrīki.

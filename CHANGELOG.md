@@ -1,5 +1,68 @@
 # Changelog
 
+## v1.0.9
+
+Redesigned notifications and widgets, six new widgets, more statistics, several servers in one app, read-only mode, offline mode, and the app in 54 languages.
+
+### Notifications
+
+- Notifications have a new card look. Now playing shows who is watching what, on which device, with the device's logo, and groups several streams together.
+- Approve or decline requests from the notification, or "Approve all" when several are waiting. "Follow live" keeps a stream's progress in the notification.
+- New alerts, each with its own switch in Settings → Notifications: transcodes, low disk space, new episodes of the shows you follow, a daily digest and a weekly recap.
+- Quiet hours: alerts arrive silently at night; server problems and sign-in warnings still make a sound.
+- Alert history lists everything that came in, including what you approved, declined, stopped or messaged.
+- Better update and "sign-in ends soon" notifications.
+
+### Widgets
+
+- Every widget has been redone, with a dark, light or Material You style and a preview in the widget picker.
+- New widgets: Server load (bandwidth and transcodes), Recently added, Upcoming, Downloads, Tonight (what airs today and what was added since midnight) and Storage (free space and how long until full).
+- Pending requests has an "Approve all" button.
+- When the server stops answering, widgets say "Can't reach server since …" instead of showing old numbers as current.
+
+### Statistics
+
+- Calendar: each day shaded by plays or watch time; tap a day to see what was played.
+- This week: plays, watch time and transcodes against last week, the top viewers and top titles.
+- Missing episodes (admins): series with gaps in their seasons, with a Sonarr search for the missing ones.
+- Health history shows when the server was unreachable or failing checks, kept separately for each server.
+
+### Streams and people
+
+- Pause, resume and seek a stream, message everyone or stop all streams at once, and show or hide the details.
+- Viewer profiles: what someone is watching now (with Message), their devices, what they watch most and their week.
+
+### Home and search
+
+- Quick actions can be chosen with the pencil, and any Jellyfin scheduled task can be pinned there.
+- Recent and saved searches in search and in the request search.
+- Offline mode: Home, Streams, Requests and Upcoming keep showing the last data with "showing what JellyGlance said … ago", and the status says Offline.
+- Export every upcoming release to your calendar as one file.
+
+### Servers and setup
+
+- Save several servers and switch between them from Settings → Connection; each keeps its own sign-in.
+- "Set up another phone" shows a QR code with the server and your preferences (never your sign-in).
+- Back up and restore your settings to a file.
+
+### Privacy and safety
+
+- Read-only mode hides approve, stop, message and admin actions and refuses them if tried. Turning it off asks for your screen lock.
+- Share diagnostics: a report with a connection test, the state of each server route and recent errors, without keys or the server address.
+- Signing out or disconnecting now also removes that server's saved sign-in from the server list.
+
+### Look and languages
+
+- The app is translated into 53 languages besides English.
+- Fixed the launcher icon, which was cropped, and its themed (monochrome) version.
+- The About page is about the app: version, updates, links and support.
+- A side rail on short screens and in landscape, and fixes for text that was cut off in longer languages.
+
+### Upgrading
+
+- New alerts are off by default; turn them on in Settings → Notifications.
+- Existing health history is kept for the server you're using now.
+
 ## v1.0.8
 
 Stay signed in for days instead of hours, get alerts within seconds, and a new app icon.

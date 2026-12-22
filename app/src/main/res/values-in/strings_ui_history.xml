@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Indonesian -->
+<resources>
+    <string name="history_back">Kembali</string>
+    <string name="history_cancel">Batal</string>
+    <string name="history_today">Hari ini</string>
+    <string name="history_yesterday">Kemarin</string>
+    <string name="history_alerts_title">Riwayat notifikasi</string>
+    <string name="history_alerts_about">Semua notifikasi yang dikirim aplikasi</string>
+    <string name="history_clear">Hapus</string>
+    <string name="history_clear_title">Hapus riwayat notifikasi?</string>
+    <string name="history_clear_text">Ini menghapus semua entri dari daftar. Notifikasi yang masih ada di panel tidak tersentuh.</string>
+    <string name="history_alerts_empty_title">Belum ada notifikasi</string>
+    <string name="history_alerts_empty_text">Notifikasi yang dikirim aplikasi akan tercantum di sini, terbaru lebih dulu, jadi Anda bisa melihat lagi apa pun yang sudah digeser.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="other">%d notifikasi</item>
+    </plurals>
+    <string name="history_kind_stream">Stream dimulai</string>
+    <string name="history_kind_stream_ended">Stream berakhir</string>
+    <string name="history_kind_transcode">Transcode</string>
+    <string name="history_kind_request">Permintaan baru</string>
+    <string name="history_kind_ready">Siap ditonton</string>
+    <string name="history_kind_episode">Episode baru</string>
+    <string name="history_kind_server">Masalah server</string>
+    <string name="history_kind_signin">Masuk</string>
+    <string name="history_kind_update">Pembaruan aplikasi</string>
+    <string name="history_kind_digest">Ringkasan harian</string>
+    <string name="history_kind_weekly">Rekap mingguan</string>
+    <string name="history_kind_other">Notifikasi</string>
+    <string name="history_health_title">Riwayat kesehatan</string>
+    <string name="history_health_about">Uptime dan insiden selama 7 hari terakhir</string>
+    <string name="history_health_week">7 hari terakhir</string>
+    <string name="history_health_today_strip">Hari ini, per jam</string>
+    <string name="history_health_incidents">Insiden</string>
+    <string name="history_health_no_incidents">Tidak ada masalah dalam 7 hari terakhir.</string>
+    <string name="history_health_uptime">Uptime %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="other">Dari %d pemeriksaan</item>
+    </plurals>
+    <string name="history_health_empty_title">Belum banyak yang bisa ditampilkan</string>
+    <string name="history_health_empty_text">Kesehatan server dicatat pada setiap pemeriksaan latar belakang. Kembali beberapa jam lagi untuk gambaran hari ini, dan seminggu lagi untuk grafik lengkap.</string>
+    <string name="history_health_ongoing">berlangsung</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server tidak terjangkau</string>
+    <string name="history_health_failed">Pemeriksaan kesehatan gagal</string>
+    <string name="history_health_lasted">Berlangsung %1$s</string>
+    <string name="history_health_for">Sudah %1$s</string>
+    <string name="history_duration_minutes">%1$d mnt</string>
+    <string name="history_duration_hours">%1$d j %2$d mnt</string>
+    <string name="history_duration_days">%1$d h %2$d j</string>
+    <string name="history_legend_good">Sehat</string>
+    <string name="history_legend_warn">Ada masalah</string>
+    <string name="history_legend_bad">Sebagian besar mati</string>
+    <string name="history_legend_none">Tidak ada data</string>
+    <string name="history_day_chart">Uptime per hari: %1$s</string>
+</resources>

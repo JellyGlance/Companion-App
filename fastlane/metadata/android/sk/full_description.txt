@@ -1,0 +1,32 @@
+JellyGlance Companion je oficiálna aplikácia pre Android pre JellyGlance, panel pre mediálne servery Jellyfin. Pozrite sa, kto čo sleduje, vybavujte žiadosti, sledujte stav servera a dostávajte upozornenia, z telefónu alebo z plochy.
+
+<b>Streamy</b>
+• Každý stream s plagátom, divákom, zariadením a priebehom
+• Pozastavte, pretočte, pošlite správu na obrazovku alebo zastavte stream
+• Ťuknite na diváka a zobrazí sa jeho profil: čo sleduje, jeho zariadenia a obľúbené
+
+<b>Žiadosti</b>
+• Objavujte a vyhľadávajte, žiadajte o filmy a série
+• Schvaľujte alebo zamietajte v aplikácii, z upozornenia alebo z widgetu na ploche, po jednej alebo všetky naraz
+
+<b>Aktivita a štatistiky</b>
+• História prehrávania, rekapitulácia, mapa vkusu, stav knižnice a ďalšie
+• Kalendár aktivity, tento týždeň oproti minulému a chýbajúce epizódy vašich seriálov
+
+<b>Upozornenia</b>
+• Problémy so serverom, nové streamy, nové žiadosti, prekódovanie, málo miesta na disku, nové epizódy sledovaných seriálov
+• Denný prehľad a týždenný súhrn, tiché hodiny a okamžité upozornenia do niekoľkých sekúnd
+• História všetkých prijatých upozornení
+
+<b>Widgety</b>
+• Prehľad, Práve hrá, Čakajúce žiadosti, Stav servera, Záťaž servera, Nedávno pridané, Nadchádzajúce, Sťahovanie, Dnes večer a Úložisko
+• Tmavý, svetlý štýl alebo Material You
+
+<b>Pre správcov a rodiny</b>
+• Nástroje správcu: úlohy, sťahovanie, webhooky, integrácie, zálohy, pozvánky, naplánované úlohy Jellyfin a ďalšie
+• Viac serverov s rýchlym prepínaním a QR kód na nastavenie ďalšieho telefónu
+• Režim iba na čítanie, keď telefón podáte niekomu inému, a zámok aplikácie
+• Zobrazuje posledné údaje, keď je server nedostupný
+• V 54 jazykoch so všetkými 55 témami JellyGlance alebo vašou webovou témou
+
+JellyGlance Companion potrebuje server JellyGlance. Je open source pod licenciou MIT.

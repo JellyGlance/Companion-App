@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estonian -->
+<resources>
+    <string name="history_back">Tagasi</string>
+    <string name="history_cancel">Tühista</string>
+    <string name="history_today">Täna</string>
+    <string name="history_yesterday">Eile</string>
+    <string name="history_alerts_title">Hoiatuste ajalugu</string>
+    <string name="history_alerts_about">Kõik teavitused, mille rakendus on saatnud</string>
+    <string name="history_clear">Tühjenda</string>
+    <string name="history_clear_title">Kas tühjendada hoiatuste ajalugu?</string>
+    <string name="history_clear_text">See eemaldab loendist kõik kirjed. Teavitusribal olevaid teavitusi see ei puuduta.</string>
+    <string name="history_alerts_empty_title">Hoiatusi veel pole</string>
+    <string name="history_alerts_empty_text">Rakenduse saadetud teavitused kuvatakse siin, uusimad eespool, et saaksid kõike ära pühitut uuesti vaadata.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d hoiatus</item>
+        <item quantity="other">%d hoiatust</item>
+    </plurals>
+    <string name="history_kind_stream">Voog algas</string>
+    <string name="history_kind_stream_ended">Voog lõppes</string>
+    <string name="history_kind_transcode">Transkodeerimine</string>
+    <string name="history_kind_request">Uus taotlus</string>
+    <string name="history_kind_ready">Valmis vaatamiseks</string>
+    <string name="history_kind_episode">Uus osa</string>
+    <string name="history_kind_server">Serveri probleem</string>
+    <string name="history_kind_signin">Sisselogimine</string>
+    <string name="history_kind_update">Rakenduse värskendus</string>
+    <string name="history_kind_digest">Päeva kokkuvõte</string>
+    <string name="history_kind_weekly">Nädala kokkuvõte</string>
+    <string name="history_kind_other">Hoiatus</string>
+    <string name="history_health_title">Seisundi ajalugu</string>
+    <string name="history_health_about">Tööaeg ja intsidendid viimase 7 päeva jooksul</string>
+    <string name="history_health_week">Viimased 7 päeva</string>
+    <string name="history_health_today_strip">Täna, tund-tunnilt</string>
+    <string name="history_health_incidents">Intsidendid</string>
+    <string name="history_health_no_incidents">Viimase 7 päeva jooksul probleeme polnud.</string>
+    <string name="history_health_uptime">Tööaeg %1$s</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">%d kontrolli põhjal</item>
+        <item quantity="other">%d kontrolli põhjal</item>
+    </plurals>
+    <string name="history_health_empty_title">Veel pole palju näidata</string>
+    <string name="history_health_empty_text">Serveri seisund salvestatakse iga taustakontrolliga. Tule mõne tunni pärast tagasi päeva ülevaate ja nädala pärast täieliku graafiku jaoks.</string>
+    <string name="history_health_ongoing">käimas</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Server pole kättesaadav</string>
+    <string name="history_health_failed">Seisundikontrollid ebaõnnestusid</string>
+    <string name="history_health_lasted">Kestis %1$s</string>
+    <string name="history_health_for">Seni %1$s</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d h %2$d min</string>
+    <string name="history_duration_days">%1$d p %2$d h</string>
+    <string name="history_legend_good">Korras</string>
+    <string name="history_legend_warn">Mõned probleemid</string>
+    <string name="history_legend_bad">Enamasti maas</string>
+    <string name="history_legend_none">Andmed puuduvad</string>
+    <string name="history_day_chart">Tööaeg päeviti: %1$s</string>
+</resources>

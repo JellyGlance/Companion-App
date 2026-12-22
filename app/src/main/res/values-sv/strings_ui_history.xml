@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swedish -->
+<resources>
+    <string name="history_back">Tillbaka</string>
+    <string name="history_cancel">Avbryt</string>
+    <string name="history_today">Idag</string>
+    <string name="history_yesterday">Igår</string>
+    <string name="history_alerts_title">Aviseringshistorik</string>
+    <string name="history_alerts_about">Alla aviseringar som appen har skickat</string>
+    <string name="history_clear">Rensa</string>
+    <string name="history_clear_title">Rensa aviseringshistoriken?</string>
+    <string name="history_clear_text">Det här tar bort alla poster från listan. Aviseringar som fortfarande finns i aviseringsfältet påverkas inte.</string>
+    <string name="history_alerts_empty_title">Inga aviseringar än</string>
+    <string name="history_alerts_empty_text">Aviseringar som appen skickar listas här, nyast först, så att du kan se tillbaka på allt du svept bort.</string>
+    <plurals name="history_alerts_count">
+        <item quantity="one">%d avisering</item>
+        <item quantity="other">%d aviseringar</item>
+    </plurals>
+    <string name="history_kind_stream">Ström startad</string>
+    <string name="history_kind_stream_ended">Ström avslutad</string>
+    <string name="history_kind_transcode">Omkodning</string>
+    <string name="history_kind_request">Ny förfrågan</string>
+    <string name="history_kind_ready">Redo att titta</string>
+    <string name="history_kind_episode">Nytt avsnitt</string>
+    <string name="history_kind_server">Serverproblem</string>
+    <string name="history_kind_signin">Inloggning</string>
+    <string name="history_kind_update">Appuppdatering</string>
+    <string name="history_kind_digest">Daglig sammanfattning</string>
+    <string name="history_kind_weekly">Veckosammanfattning</string>
+    <string name="history_kind_other">Avisering</string>
+    <string name="history_health_title">Hälsohistorik</string>
+    <string name="history_health_about">Drifttid och incidenter de senaste 7 dagarna</string>
+    <string name="history_health_week">Senaste 7 dagarna</string>
+    <string name="history_health_today_strip">Idag, timme för timme</string>
+    <string name="history_health_incidents">Incidenter</string>
+    <string name="history_health_no_incidents">Inga problem de senaste 7 dagarna.</string>
+    <string name="history_health_uptime">%1$s drifttid</string>
+    <plurals name="history_health_samples">
+        <item quantity="one">Från %d kontroll</item>
+        <item quantity="other">Från %d kontroller</item>
+    </plurals>
+    <string name="history_health_empty_title">Inte mycket att visa än</string>
+    <string name="history_health_empty_text">Serverns hälsa registreras vid varje bakgrundskontroll. Kom tillbaka om några timmar för en bild av dagen och om en vecka för hela diagrammet.</string>
+    <string name="history_health_ongoing">pågår</string>
+    <string name="history_health_range">%1$s → %2$s</string>
+    <string name="history_health_offline">Servern kan inte nås</string>
+    <string name="history_health_failed">Hälsokontroller misslyckades</string>
+    <string name="history_health_lasted">Varade %1$s</string>
+    <string name="history_health_for">I %1$s hittills</string>
+    <string name="history_duration_minutes">%1$d min</string>
+    <string name="history_duration_hours">%1$d tim %2$d min</string>
+    <string name="history_duration_days">%1$d d %2$d tim</string>
+    <string name="history_legend_good">Frisk</string>
+    <string name="history_legend_warn">Vissa problem</string>
+    <string name="history_legend_bad">Mestadels nere</string>
+    <string name="history_legend_none">Ingen data</string>
+    <string name="history_day_chart">Drifttid per dag: %1$s</string>
+</resources>

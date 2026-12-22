@@ -39,6 +39,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
@@ -61,6 +63,13 @@ fun SetupScreen(vm: AppViewModel) {
     var busy by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
+    val ctx = LocalContext.current
+    // Opened from another phone's QR code: prefill its server; its preferences are applied on Continue.
+    val shared by dev.nerdytech.jellyglance.data.SettingsBackup.pending.collectAsStateWithLifecycle()
+    val applyShared = rememberApplyPrefs(vm)
+    androidx.compose.runtime.LaunchedEffect(shared) {
+        shared?.let { link -> link.server?.let { url = it; insecure = link.insecure; signIn = false } }
+    }
 
     fun next() {
         val clean = url.trim().trimEnd('/').let { if (it.startsWith("http://") || it.startsWith("https://")) it else "https://$it" }
@@ -69,12 +78,13 @@ fun SetupScreen(vm: AppViewModel) {
         error = null
         scope.launch {
             vm.updateSettings { it.copy(baseUrl = clean, insecure = insecure) }
+            shared?.let { dev.nerdytech.jellyglance.data.SettingsBackup.pending.value = null; applyShared(it.prefs) }
             runCatching { vm.auth.config(clean) }
                 .onSuccess { signIn = true }
                 .onFailure { e ->
                     error = (e as? ApiException)?.let {
                         when (it.kind) {
-                            ApiException.Kind.MISSING, ApiException.Kind.NOT_JSON -> "That address doesn't look like a JellyGlance server."
+                            ApiException.Kind.MISSING, ApiException.Kind.NOT_JSON -> ctx.getString(R.string.setup_not_jellyglance)
                             else -> it.kind.message + if (it.detail.isNotBlank()) " (${it.detail})" else ""
                         }
                     } ?: e.message.orEmpty()
@@ -86,7 +96,7 @@ fun SetupScreen(vm: AppViewModel) {
     if (signIn) {
         SignInScreen(
             vm, url, onDone = {}, onBack = { signIn = false }, allowApiKey = false,
-            notice = if (current.sessionExpired) "Your session ended. Sign in again to carry on." else null,
+            notice = if (current.sessionExpired) stringResource(R.string.setup_session_ended) else null,
         )
         return
     }
@@ -106,32 +116,38 @@ fun SetupScreen(vm: AppViewModel) {
             Spacer(Modifier.height(16.dp))
             Text("JellyGlance", style = MaterialTheme.typography.displaySmall)
             Text(
-                "Your Jellyfin server at a glance: streams, stats, downloads, requests and health.",
+                stringResource(R.string.setup_tagline),
                 style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center,
             )
             Spacer(Modifier.height(32.dp))
             OutlinedTextField(
-                value = url, onValueChange = { url = it }, label = { Text("JellyGlance address") },
+                value = url, onValueChange = { url = it }, label = { Text(stringResource(R.string.setup_address_label)) },
                 placeholder = { Text("https://glance.example.com") },
                 leadingIcon = { Icon(Icons.Rounded.Link, null) }, singleLine = true,
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri, imeAction = ImeAction.Go),
                 keyboardActions = KeyboardActions(onGo = { if (url.length > 8) next() }),
-                supportingText = { Text("The address you open JellyGlance on in a browser.") },
+                supportingText = { Text(stringResource(R.string.setup_address_hint)) },
                 modifier = Modifier.fillMaxWidth(),
             )
             PlainHttpWarning(url, Modifier.fillMaxWidth())
+            if (shared != null) {
+                Text(
+                    stringResource(R.string.setupshare_prefilled),
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary, modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
+                )
+            }
             Spacer(Modifier.height(4.dp))
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text("Allow self-signed certificates", style = MaterialTheme.typography.bodyLarge)
-                    Text("Trusts your server's own certificate the first time, then refuses any other", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(stringResource(R.string.settings_self_signed), style = MaterialTheme.typography.bodyLarge)
+                    Text(stringResource(R.string.setup_self_signed_desc), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 Switch(checked = insecure, onCheckedChange = { insecure = it })
             }
             Spacer(Modifier.height(24.dp))
             Button(onClick = ::next, enabled = !busy && url.length > 8, modifier = Modifier.fillMaxWidth().height(52.dp)) {
                 if (busy) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp, color = MaterialTheme.colorScheme.onPrimary)
-                else Text("Continue")
+                else Text(stringResource(R.string.setup_continue))
             }
             error?.let {
                 Spacer(Modifier.height(16.dp))
@@ -139,7 +155,7 @@ fun SetupScreen(vm: AppViewModel) {
             }
             Spacer(Modifier.height(24.dp))
             Text(
-                "You'll sign in with your JellyGlance account next.",
+                stringResource(R.string.setup_sign_in_next),
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.8f),
                 textAlign = TextAlign.Center,
             )

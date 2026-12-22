@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thai -->
+<resources>
+    <string name="channel_alerts_name">การแจ้งเตือนเซิร์ฟเวอร์</string>
+    <string name="channel_alerts_description">การตรวจสอบสถานะล้มเหลว การดาวน์โหลดค้าง และปัญหาที่ยังไม่ได้แก้</string>
+    <string name="channel_streams_name">สตรีมใหม่</string>
+    <string name="channel_streams_description">มีคนเริ่มเล่นบน Jellyfin</string>
+    <string name="channel_requests_name">คำขอใหม่</string>
+    <string name="channel_requests_description">มีคนขอภาพยนตร์หรือซีรีส์ (อนุมัติ / ปฏิเสธได้จากการแจ้งเตือน)</string>
+    <string name="channel_updates_name">อัปเดตแอป</string>
+    <string name="channel_updates_description">JellyGlance Companion เวอร์ชันใหม่มาแล้ว</string>
+    <string name="channel_transcodes_name">การแปลงรหัส</string>
+    <string name="channel_transcodes_description">สตรีมเริ่มแปลงรหัสวิดีโอ ซึ่งเพิ่มภาระให้เซิร์ฟเวอร์</string>
+    <string name="channel_episodes_name">ตอนใหม่</string>
+    <string name="channel_episodes_description">รายการที่คุณติดตามมีตอนใหม่พร้อมให้ดูแล้ว</string>
+    <string name="channel_digest_name">สรุปประจำวัน</string>
+    <string name="channel_digest_description">สรุปช่วงเย็นของการเล่นและรายการใหม่ในวันนั้น</string>
+    <string name="channel_instant_name">การแจ้งเตือนทันที</string>
+    <string name="channel_instant_description">แสดงขณะที่ JellyGlance เปิดการเชื่อมต่อสดไว้สำหรับการแจ้งเตือนทันที</string>
+
+    <plurals name="notif_summary_more">
+        <item quantity="other">+อีก %d รายการ</item>
+    </plurals>
+    <string name="notif_error_fallback">ข้อผิดพลาด</string>
+
+    <plurals name="notif_stream_summary">
+        <item quantity="other">กำลังเล่น %d สตรีม</item>
+    </plurals>
+    <string name="notif_stream_stopped">%1$s หยุดดูแล้ว</string>
+    <string name="notif_stream_paused">หยุดชั่วคราว</string>
+    <string name="notif_stream_on_device">บน %1$s</string>
+    <string name="notif_stream_viewer_on">%1$s บน %2$s</string>
+    <string name="notif_stream_follow_live">ติดตามสด</string>
+    <string name="notif_stream_message">ข้อความ</string>
+    <string name="notif_stream_message_to">ข้อความถึง %1$s</string>
+    <string name="notif_stream_stop">หยุด</string>
+    <string name="notif_stream_stop_failed">หยุด %1$s ไม่ได้: %2$s</string>
+    <string name="notif_stream_message_failed">ส่งข้อความถึง %1$s ไม่ได้: %2$s</string>
+    <string name="notif_stream_stopping">กำลังหยุด %1$s ของ %2$s</string>
+    <string name="notif_stream_message_sent">ส่งข้อความถึง %1$s แล้ว</string>
+
+    <string name="notif_follow_live">กำลังติดตามสด</string>
+    <string name="notif_follow_stop">หยุดติดตาม</string>
+
+    <string name="notif_request_series">ซีรีส์</string>
+    <string name="notif_request_movie">ภาพยนตร์</string>
+    <plurals name="notif_request_summary">
+        <item quantity="other">คำขอใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="notif_request_approve_all">
+        <item quantity="other">อนุมัติทั้ง %d รายการ</item>
+    </plurals>
+    <string name="notif_request_by">ขอโดย %1$s</string>
+    <string name="notif_request_someone">ใครบางคน</string>
+    <string name="notif_request_approve">อนุมัติ</string>
+    <string name="notif_request_decline">ปฏิเสธ</string>
+    <plurals name="notif_request_approved_count">
+        <item quantity="other">อนุมัติ %d คำขอแล้ว</item>
+    </plurals>
+    <string name="notif_request_approved_partial">อนุมัติ %1$d รายการ ล้มเหลว %2$d รายการ</string>
+    <string name="notif_request_approve_failed">อนุมัติไม่ได้: %1$s</string>
+    <string name="notif_request_approved">อนุมัติ %1$s แล้ว</string>
+    <string name="notif_request_declined">ปฏิเสธ %1$s แล้ว</string>
+    <string name="notif_request_approve_title_failed">อนุมัติ %1$s ไม่ได้: %2$s</string>
+    <string name="notif_request_decline_title_failed">ปฏิเสธ %1$s ไม่ได้: %2$s</string>
+
+    <plurals name="notif_ready_summary">
+        <item quantity="other">คำขอ %d รายการพร้อมให้ดูแล้ว</item>
+    </plurals>
+    <string name="notif_ready_status">พร้อมให้ดู</string>
+
+    <string name="notif_transcode_original">ต้นฉบับ</string>
+    <string name="notif_transcode_lower">คุณภาพต่ำลง</string>
+    <string name="notif_transcode_why">สาเหตุ: %1$s</string>
+    <string name="notif_transcode_hardware">ฮาร์ดแวร์: %1$s</string>
+    <string name="notif_transcode_software">แปลงรหัสด้วยซอฟต์แวร์ (CPU)</string>
+    <string name="notif_transcode_4k">แปลงรหัส 4K</string>
+    <string name="notif_transcode_headline">กำลังแปลงรหัส</string>
+    <string name="notif_transcode_title_4k">แปลงรหัส 4K: %1$s</string>
+    <string name="notif_transcode_title">กำลังแปลงรหัส: %1$s</string>
+
+    <string name="notif_digest_hours_minutes">%1$d ชม. %2$d น.</string>
+    <string name="notif_digest_minutes">%1$d น.</string>
+    <string name="notif_digest_watched_by">ดูโดย %1$s</string>
+    <string name="notif_digest_watched">ดูไป %1$s</string>
+    <string name="notif_digest_most_watched">ดูมากที่สุด: %1$s</string>
+    <plurals name="notif_digest_most_watched_plays">
+        <item quantity="other">ดูมากที่สุด: %1$s (เล่น %2$d ครั้ง)</item>
+    </plurals>
+    <string name="notif_digest_new">ใหม่: %1$s</string>
+    <string name="notif_digest_this_week">สัปดาห์นี้: %1$s</string>
+    <string name="notif_digest_this_week_viewer">สัปดาห์นี้: %1$s · ผู้ชมอันดับหนึ่ง %2$s</string>
+    <plurals name="notif_digest_plays">
+        <item quantity="other">เล่น %d ครั้ง</item>
+    </plurals>
+    <plurals name="notif_digest_new_titles">
+        <item quantity="other">รายการใหม่ %d เรื่อง</item>
+    </plurals>
+    <string name="notif_digest_title">วันนี้: %1$s</string>
+    <string name="notif_digest_quiet">วันที่เงียบสงบ</string>
+    <plurals name="notif_digest_headline">
+        <item quantity="other">วันนี้เล่น %d ครั้ง</item>
+    </plurals>
+    <string name="notif_digest_caption">วันของคุณบน JellyGlance · %1$s</string>
+
+    <string name="notif_week_total">ดูไปทั้งหมด %1$s</string>
+    <string name="notif_week_top">ยอดนิยม: %1$s</string>
+    <string name="notif_week_added">เพิ่มแล้ว: %1$s</string>
+    <string name="notif_week_busiest">วันที่คึกคักที่สุด: %1$s</string>
+    <plurals name="notif_week_plays">
+        <item quantity="other">เล่น %d ครั้ง</item>
+    </plurals>
+    <plurals name="notif_week_new">
+        <item quantity="other">ใหม่ %d รายการ</item>
+    </plurals>
+    <string name="notif_week_title">สัปดาห์ของคุณ: %1$s</string>
+    <string name="notif_week_quiet">สัปดาห์ที่เงียบสงบ</string>
+    <plurals name="notif_week_headline">
+        <item quantity="other">สัปดาห์นี้เล่น %d ครั้ง</item>
+    </plurals>
+    <string name="notif_week_caption">สัปดาห์ของคุณบน JellyGlance</string>
+
+    <plurals name="notif_episode_summary">
+        <item quantity="other">ตอนใหม่ %d ตอน</item>
+    </plurals>
+    <string name="notif_episode_new">ตอนใหม่ · %1$s</string>
+
+    <string name="notif_session_sign_in">ลงชื่อเข้าใช้</string>
+    <string name="notif_session_soon_title">การลงชื่อเข้าใช้ของคุณใกล้หมดอายุ</string>
+    <string name="notif_session_soon_text">ลงชื่อเข้าใช้อีกครั้งเพื่อให้การแจ้งเตือน วิดเจ็ต และปุ่มอนุมัติทำงานต่อไป</string>
+    <string name="notif_session_soon_headline">การลงชื่อเข้าใช้ใกล้หมดอายุ</string>
+    <string name="notif_session_ends_at">หมดอายุเวลา %1$s</string>
+    <string name="notif_session_soon_row_stop">การแจ้งเตือน วิดเจ็ต และปุ่มอนุมัติจะหยุดทำงานเมื่อหมดอายุ</string>
+    <string name="notif_session_soon_row_renew">ลงชื่อเข้าใช้อีกครั้งตอนนี้เพื่อให้ทำงานต่อไป</string>
+    <string name="notif_session_out_title">คุณถูกออกจากระบบแล้ว</string>
+    <string name="notif_session_out_text">การแจ้งเตือน วิดเจ็ต และปุ่มอนุมัติจะหยุดชั่วคราวจนกว่าคุณจะลงชื่อเข้าใช้อีกครั้ง</string>
+    <string name="notif_session_out_headline">ออกจากระบบแล้ว</string>
+    <string name="notif_session_ended">เซสชันของคุณสิ้นสุดแล้ว</string>
+    <string name="notif_session_out_row_paused">การแจ้งเตือน วิดเจ็ต และปุ่มอนุมัติหยุดชั่วคราว</string>
+    <string name="notif_session_out_row_tap">แตะลงชื่อเข้าใช้เพื่อทำต่อจากที่ค้างไว้</string>
+
+    <string name="notif_update_action">อัปเดต</string>
+    <string name="notif_update_skip">ข้ามเวอร์ชันนี้</string>
+    <string name="notif_update_title">มีอัปเดตใหม่</string>
+    <string name="notif_update_text">JellyGlance Companion %1$s · คุณใช้ %2$s อยู่</string>
+    <string name="notif_update_caption">อัปเดต JellyGlance Companion</string>
+
+    <string name="notif_problems_health">%1$s: การตรวจสอบสถานะล้มเหลว</string>
+    <string name="notif_problems_offline">เชื่อมต่อ JellyGlance ไม่ได้</string>
+    <string name="notif_problems_open">เปิดแดชบอร์ด</string>
+    <plurals name="notif_problems_count">
+        <item quantity="other">%d รายการต้องได้รับการดูแล</item>
+    </plurals>
+    <string name="notif_problems_tap">แตะเพื่อเปิดแดชบอร์ด</string>
+    <string name="notif_problems_headline">ต้องได้รับการดูแล</string>
+    <string name="notif_problems_caption">บนเซิร์ฟเวอร์ JellyGlance ของคุณ</string>
+
+    <string name="notif_instant_title">เปิดการแจ้งเตือนทันทีอยู่</string>
+    <string name="notif_instant_text">กำลังเฝ้าดูสตรีมและคำขอใหม่</string>
+
+    <plurals name="shortcut_approve_all">
+        <item quantity="other">อนุมัติทั้ง %d รายการ</item>
+    </plurals>
+    <plurals name="shortcut_approve_all_long">
+        <item quantity="other">อนุมัติคำขอที่รออยู่ทั้ง %d รายการ</item>
+    </plurals>
+
+    <string name="widget_refresh">รีเฟรช</string>
+    <string name="widget_offline">ออฟไลน์</string>
+    <string name="widget_healthy">ปกติ</string>
+    <string name="widget_problem">มีปัญหา</string>
+    <string name="widget_streams">สตรีม</string>
+    <string name="widget_downloads">ดาวน์โหลด</string>
+    <string name="widget_requests">คำขอ</string>
+    <string name="widget_series">ซีรีส์</string>
+    <string name="widget_movie">ภาพยนตร์</string>
+
+    <string name="widget_cant_refresh">รีเฟรชไม่ได้: %1$s</string>
+    <string name="widget_nothing_playing">ไม่มีการเล่น</string>
+
+    <string name="widget_now_playing">กำลังเล่น</string>
+    <plurals name="widget_live_count">
+        <item quantity="other">สด %d</item>
+    </plurals>
+    <string name="widget_nothing_is_playing">ไม่มีอะไรกำลังเล่น</string>
+    <string name="widget_nothing_is_playing_sub">สตรีมจะแสดงที่นี่เมื่อเริ่มเล่น</string>
+
+    <plurals name="widget_pending_count">
+        <item quantity="other">รอ %d</item>
+    </plurals>
+    <string name="widget_admins_only">เฉพาะผู้ดูแลระบบ</string>
+    <string name="widget_admins_only_sub">ลงชื่อเข้าใช้ด้วยบัญชีผู้ดูแล JellyGlance เพื่ออนุมัติที่นี่</string>
+    <string name="widget_caught_up">จัดการครบแล้ว</string>
+    <string name="widget_caught_up_sub">ไม่มีคำขอที่รออยู่</string>
+    <string name="widget_someone">ใครบางคน</string>
+    <string name="widget_approve">อนุมัติ</string>
+    <string name="widget_decline">ปฏิเสธ</string>
+    <string name="widget_the_request">คำขอนี้</string>
+
+    <string name="widget_load_title">ภาระเซิร์ฟเวอร์</string>
+    <string name="widget_load_idle">ว่าง</string>
+    <plurals name="widget_load_transcoding">
+        <item quantity="other">แปลงรหัส %d</item>
+    </plurals>
+    <string name="widget_load_all_direct">เล่นตรงทั้งหมด</string>
+    <string name="widget_load_mbps_out">Mbps ขาออก</string>
+    <string name="widget_load_chart">แบนด์วิดท์ในช่วงหกชั่วโมงที่ผ่านมา</string>
+    <string name="widget_load_transcode">แปลงรหัส</string>
+    <string name="widget_load_transcode_hw">แปลงรหัส · HW %1$d</string>
+    <string name="widget_load_direct">เล่นตรง</string>
+    <string name="widget_load_mbps">%1$s Mbps</string>
+
+    <string name="widget_recent_title">เพิ่มล่าสุด</string>
+    <plurals name="widget_recent_today">
+        <item quantity="other">วันนี้ %d</item>
+    </plurals>
+    <string name="widget_recent_empty">ยังไม่มีอะไรใหม่</string>
+    <string name="widget_recent_empty_sub">รายการใหม่จะแสดงที่นี่</string>
+
+    <string name="widget_upcoming_title">เร็ว ๆ นี้</string>
+    <plurals name="widget_upcoming_week">
+        <item quantity="other">สัปดาห์นี้ %d</item>
+    </plurals>
+    <string name="widget_upcoming_empty">ไม่มีกำหนดการ</string>
+    <string name="widget_upcoming_empty_sub">รายการที่จะออกจาก Sonarr และ Radarr จะแสดงที่นี่</string>
+    <string name="widget_upcoming_downloaded">ดาวน์โหลดแล้ว</string>
+    <string name="widget_today">วันนี้</string>
+    <string name="widget_today_at">วันนี้ %1$s</string>
+    <string name="widget_tomorrow">พรุ่งนี้</string>
+
+    <plurals name="widget_downloads_stalled">
+        <item quantity="other">ค้าง %d</item>
+    </plurals>
+    <plurals name="widget_downloads_active">
+        <item quantity="other">กำลังโหลด %d</item>
+    </plurals>
+    <string name="widget_downloads_empty">ไม่มีการดาวน์โหลด</string>
+    <string name="widget_downloads_empty_sub">การดาวน์โหลดที่กำลังทำงานจะแสดงที่นี่</string>
+    <string name="widget_downloads_stalled_label">ค้าง</string>
+
+    <string name="widget_preview_live">สด 2</string>
+    <string name="widget_preview_transcoding">แปลงรหัส 1</string>
+    <string name="widget_preview_today">วันนี้ 3</string>
+    <string name="widget_preview_this_week">สัปดาห์นี้ 4</string>
+    <string name="widget_preview_pending">รอ 2</string>
+    <string name="widget_preview_active">กำลังโหลด 2</string>
+    <string name="widget_preview_movie_year">ภาพยนตร์ · 2024</string>
+    <string name="widget_preview_series_year">ซีรีส์ · 2022</string>
+    <string name="widget_preview_request_movie">Sam · ภาพยนตร์ · 2024</string>
+    <string name="widget_preview_request_series">Kim · ซีรีส์ · 2022</string>
+    <string name="widget_preview_today_time">วันนี้ 21:00</string>
+    <string name="widget_preview_friday">ศ.</string>
+    <string name="widget_preview_movie_release">ภาพยนตร์เข้าฉาย</string>
+</resources>

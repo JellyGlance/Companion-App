@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Swedish -->
+<resources>
+    <string name="streamctl_pause">Pausa</string>
+    <string name="streamctl_resume">Fortsätt</string>
+    <string name="streamctl_back_30">Bakåt 30 sekunder</string>
+    <string name="streamctl_forward_30">Framåt 30 sekunder</string>
+    <string name="streamctl_seek">Uppspelningsposition</string>
+    <string name="streamctl_command_failed">Spelaren godtog inte kommandot</string>
+    <string name="streamctl_more">Fler alternativ</string>
+    <string name="streamctl_message_all">Meddela alla</string>
+    <plurals name="streamctl_message_all_count">
+        <item quantity="one">%1$d ström</item>
+        <item quantity="other">%1$d strömmar</item>
+    </plurals>
+    <string name="streamctl_tokens_hint">{user}, {title}, {device} och {time} fylls i för varje ström.</string>
+    <plurals name="streamctl_message_skipped">
+        <item quantity="one">%1$d spelare kan inte visa meddelanden och hoppas över.</item>
+        <item quantity="other">%1$d spelare kan inte visa meddelanden och hoppas över.</item>
+    </plurals>
+    <plurals name="streamctl_sent_all">
+        <item quantity="one">Skickat till %1$d ström</item>
+        <item quantity="other">Skickat till %1$d strömmar</item>
+    </plurals>
+    <plurals name="streamctl_sent_partial">
+        <item quantity="one">Skickat till %1$d · %2$d ström fick det inte</item>
+        <item quantity="other">Skickat till %1$d · %2$d strömmar fick det inte</item>
+    </plurals>
+    <string name="streamctl_send_all_failed">Kunde inte skicka meddelandet: %1$s</string>
+    <string name="streamctl_stop_all">Stoppa alla strömmar</string>
+    <plurals name="streamctl_stop_all_body">
+        <item quantity="one">Det här stoppar %1$d ström för den som tittar.</item>
+        <item quantity="other">Det här stoppar alla %1$d strömmar för alla som tittar.</item>
+    </plurals>
+    <plurals name="streamctl_stop_all_confirm">
+        <item quantity="one">Stoppa %1$d ström</item>
+        <item quantity="other">Stoppa %1$d strömmar</item>
+    </plurals>
+    <string name="streamctl_unlock_title">Bekräfta att det är du</string>
+    <string name="streamctl_unlock_subtitle">Lås upp för att stoppa alla strömmar</string>
+    <plurals name="streamctl_stopped_all">
+        <item quantity="one">Stoppade %1$d ström</item>
+        <item quantity="other">Stoppade %1$d strömmar</item>
+    </plurals>
+    <plurals name="streamctl_stopped_partial">
+        <item quantity="one">Stoppade %1$d · %2$d ström kunde inte stoppas</item>
+        <item quantity="other">Stoppade %1$d · %2$d strömmar kunde inte stoppas</item>
+    </plurals>
+    <string name="streamctl_stop_all_failed">Kunde inte stoppa strömmarna: %1$s</string>
+</resources>
