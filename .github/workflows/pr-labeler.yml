@@ -6,6 +6,10 @@ name: PR Labeler
 # read the event payload and call the API. actions/labeler reads
 # .github/labeler.yml from the base repo through the API, not from the PR.
 # Do NOT add actions/checkout of the PR head/merge ref or run PR scripts here.
+#
+# Every label, label creation and assignment is made as JellyGlance Check Bot
+# (CHECK_BOT_APP_ID / CHECK_BOT_PRIVATE_KEY), never as github-actions[bot].
+# The job tokens below are read-only; the app token does the writing.
 on:
   pull_request_target:
     types: [opened, synchronize, reopened, ready_for_review]
@@ -17,11 +21,19 @@ jobs:
     name: Ensure labels exist
     runs-on: ubuntu-latest
     permissions:
-      issues: write
+      contents: read
     steps:
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
       - name: Create path + size labels if missing
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
+          github-token: ${{ steps.bot.outputs.token }}
           script: |
             const labels = [
               { name: 'ci', color: 'ededed', description: 'CI / GitHub Actions / workflows' },
@@ -53,12 +65,18 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      pull-requests: write
     steps:
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
       - name: Label by paths
         uses: actions/labeler@bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13 # v7
         with:
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          repo-token: ${{ steps.bot.outputs.token }}
           sync-labels: true
 
   size:
@@ -66,11 +84,19 @@ jobs:
     needs: [ensure-labels]
     runs-on: ubuntu-latest
     permissions:
-      pull-requests: write
+      contents: read
     steps:
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
       - name: Apply size label
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
+          github-token: ${{ steps.bot.outputs.token }}
           script: |
             const pr = context.payload.pull_request;
             if (!pr) return;
@@ -110,11 +136,19 @@ jobs:
     name: Assign maintainer
     runs-on: ubuntu-latest
     permissions:
-      pull-requests: write
+      contents: read
     steps:
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
       - name: Assign Nerdy-Technician
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
+          github-token: ${{ steps.bot.outputs.token }}
           script: |
             const ASSIGNEE = 'Nerdy-Technician';
             const pr = context.payload.pull_request;
