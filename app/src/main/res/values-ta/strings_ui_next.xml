@@ -57,4 +57,13 @@
         <item quantity="one">%d இயக்கத்தைக் காட்டு</item>
         <item quantity="other">அனைத்து %d இயக்கங்களையும் காட்டு</item>
     </plurals>
+    <string name="settings_server_notifications">சர்வர் அறிவிப்பு அமைப்புகள்</string>
+    <string name="settings_server_notifications_desc">%1$s அனுப்பும் Discord, மின்னஞ்சல் மற்றும் webhook விழிப்பூட்டல்கள். உலாவியில் திறக்கும்.</string>
+    <string name="setuplink_add_title">இந்தச் சர்வரைச் சேர்க்கவா?</string>
+    <string name="setuplink_add_text">இந்த இணைப்பு %1$s க்கானது. அதை %2$s அருகில் சேர்த்து அங்கே உள்நுழையவும்; சர்வர் மெனுவில் அவற்றுக்கிடையே மாறலாம்.</string>
+    <string name="setuplink_add">சேர்த்து உள்நுழை</string>
+    <string name="setuplink_switch_title">சர்வரை மாற்றவா?</string>
+    <string name="setuplink_switch_text">இந்த இணைப்பு ஏற்கனவே சேமித்த %1$s க்கானது. %2$s இலிருந்து அதற்கு மாறவா?</string>
+    <string name="setuplink_switch">மாற்று</string>
+    <string name="setuplink_prefilled_server">JellyGlance அமைவு இணைப்பிலிருந்து சர்வர். சரிபார்த்துத் தொடரவும்.</string>
 </resources>

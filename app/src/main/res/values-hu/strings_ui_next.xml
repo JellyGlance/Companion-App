@@ -57,4 +57,13 @@
         <item quantity="one">%d lejátszás megjelenítése</item>
         <item quantity="other">Mind a(z) %d lejátszás megjelenítése</item>
     </plurals>
+    <string name="settings_server_notifications">Szerver értesítési beállításai</string>
+    <string name="settings_server_notifications_desc">A(z) %1$s által küldött Discord-, e-mail- és webhook-értesítések. Böngészőben nyílik meg.</string>
+    <string name="setuplink_add_title">Hozzáadod ezt a szervert?</string>
+    <string name="setuplink_add_text">Ez a link a(z) %1$s szerverhez tartozik. Add hozzá a(z) %2$s mellé, és jelentkezz be ott; a szervermenüben válthatsz köztük.</string>
+    <string name="setuplink_add">Hozzáadás és bejelentkezés</string>
+    <string name="setuplink_switch_title">Szervert váltasz?</string>
+    <string name="setuplink_switch_text">Ez a link a már mentett %1$s szerverhez tartozik. Átváltasz rá innen: %2$s?</string>
+    <string name="setuplink_switch">Váltás</string>
+    <string name="setuplink_prefilled_server">Szerver egy JellyGlance beállítási linkből. Ellenőrizd, majd folytasd.</string>
 </resources>

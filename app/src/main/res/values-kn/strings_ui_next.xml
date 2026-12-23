@@ -57,4 +57,13 @@
         <item quantity="one">%d ಪ್ಲೇ ತೋರಿಸಿ</item>
         <item quantity="other">ಎಲ್ಲಾ %d ಪ್ಲೇಗಳನ್ನು ತೋರಿಸಿ</item>
     </plurals>
+    <string name="settings_server_notifications">ಸರ್ವರ್ ಅಧಿಸೂಚನೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_server_notifications_desc">%1$s ಕಳುಹಿಸುವ Discord, ಇಮೇಲ್ ಮತ್ತು webhook ಎಚ್ಚರಿಕೆಗಳು. ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆಯುತ್ತದೆ.</string>
+    <string name="setuplink_add_title">ಈ ಸರ್ವರ್ ಸೇರಿಸುವುದೇ?</string>
+    <string name="setuplink_add_text">ಈ ಲಿಂಕ್ %1$s ಗಾಗಿ. ಇದನ್ನು %2$s ಪಕ್ಕದಲ್ಲಿ ಸೇರಿಸಿ ಅಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ; ಸರ್ವರ್ ಮೆನುವಿನಲ್ಲಿ ಅವುಗಳ ನಡುವೆ ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string name="setuplink_add">ಸೇರಿಸಿ ಮತ್ತು ಸೈನ್ ಇನ್ ಮಾಡಿ</string>
+    <string name="setuplink_switch_title">ಸರ್ವರ್ ಬದಲಾಯಿಸುವುದೇ?</string>
+    <string name="setuplink_switch_text">ಈ ಲಿಂಕ್ ಈಗಾಗಲೇ ಉಳಿಸಿರುವ %1$s ಗಾಗಿ. %2$s ನಿಂದ ಅದಕ್ಕೆ ಬದಲಾಯಿಸುವುದೇ?</string>
+    <string name="setuplink_switch">ಬದಲಾಯಿಸಿ</string>
+    <string name="setuplink_prefilled_server">JellyGlance ಸೆಟಪ್ ಲಿಂಕ್‌ನಿಂದ ಸರ್ವರ್. ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮುಂದುವರಿಸಿ.</string>
 </resources>

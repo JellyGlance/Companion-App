@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">Hiện tất cả %d lượt phát</item>
     </plurals>
+    <string name="settings_server_notifications">Cài đặt thông báo của máy chủ</string>
+    <string name="settings_server_notifications_desc">Cảnh báo Discord, email và webhook do %1$s gửi. Mở trong trình duyệt.</string>
+    <string name="setuplink_add_title">Thêm máy chủ này?</string>
+    <string name="setuplink_add_text">Liên kết này dành cho %1$s. Thêm nó bên cạnh %2$s và đăng nhập ở đó; bạn có thể chuyển giữa chúng trong menu máy chủ.</string>
+    <string name="setuplink_add">Thêm và đăng nhập</string>
+    <string name="setuplink_switch_title">Chuyển máy chủ?</string>
+    <string name="setuplink_switch_text">Liên kết này dành cho %1$s, đã được lưu. Chuyển sang đó từ %2$s?</string>
+    <string name="setuplink_switch">Chuyển</string>
+    <string name="setuplink_prefilled_server">Máy chủ từ liên kết thiết lập JellyGlance. Kiểm tra rồi tiếp tục.</string>
 </resources>

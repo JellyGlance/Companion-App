@@ -61,4 +61,13 @@
         <item quantity="many">Pokaż wszystkie %d odtworzeń</item>
         <item quantity="other">Pokaż wszystkie %d odtworzenia</item>
     </plurals>
+    <string name="settings_server_notifications">Ustawienia powiadomień serwera</string>
+    <string name="settings_server_notifications_desc">Alerty Discord, e-mail i webhook wysyłane przez %1$s. Otwiera się w przeglądarce.</string>
+    <string name="setuplink_add_title">Dodać ten serwer?</string>
+    <string name="setuplink_add_text">Ten link jest dla %1$s. Dodaj go obok %2$s i zaloguj się tam; możesz przełączać się między nimi w menu serwerów.</string>
+    <string name="setuplink_add">Dodaj i zaloguj</string>
+    <string name="setuplink_switch_title">Zmienić serwer?</string>
+    <string name="setuplink_switch_text">Ten link jest dla %1$s, który jest już zapisany. Przełączyć się na niego z %2$s?</string>
+    <string name="setuplink_switch">Przełącz</string>
+    <string name="setuplink_prefilled_server">Serwer z linku konfiguracji JellyGlance. Sprawdź go i kontynuuj.</string>
 </resources>

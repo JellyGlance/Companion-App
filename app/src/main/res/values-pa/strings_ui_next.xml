@@ -57,4 +57,13 @@
         <item quantity="one">ਸਾਰੇ %d ਪਲੇ ਦਿਖਾਓ</item>
         <item quantity="other">ਸਾਰੇ %d ਪਲੇ ਦਿਖਾਓ</item>
     </plurals>
+    <string name="settings_server_notifications">ਸਰਵਰ ਸੂਚਨਾ ਸੈਟਿੰਗਾਂ</string>
+    <string name="settings_server_notifications_desc">%1$s ਵੱਲੋਂ ਭੇਜੀਆਂ Discord, ਈਮੇਲ ਅਤੇ webhook ਚਿਤਾਵਨੀਆਂ। ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ।</string>
+    <string name="setuplink_add_title">ਇਹ ਸਰਵਰ ਜੋੜਨਾ ਹੈ?</string>
+    <string name="setuplink_add_text">ਇਹ ਲਿੰਕ %1$s ਲਈ ਹੈ। ਇਸਨੂੰ %2$s ਦੇ ਨਾਲ ਜੋੜੋ ਅਤੇ ਉੱਥੇ ਸਾਈਨ ਇਨ ਕਰੋ; ਸਰਵਰ ਮੀਨੂ ਤੋਂ ਇਹਨਾਂ ਵਿੱਚ ਬਦਲ ਸਕਦੇ ਹੋ।</string>
+    <string name="setuplink_add">ਜੋੜੋ ਅਤੇ ਸਾਈਨ ਇਨ ਕਰੋ</string>
+    <string name="setuplink_switch_title">ਸਰਵਰ ਬਦਲਣਾ ਹੈ?</string>
+    <string name="setuplink_switch_text">ਇਹ ਲਿੰਕ ਪਹਿਲਾਂ ਤੋਂ ਸੰਭਾਲੇ %1$s ਲਈ ਹੈ। %2$s ਤੋਂ ਇਸ ’ਤੇ ਬਦਲਣਾ ਹੈ?</string>
+    <string name="setuplink_switch">ਬਦਲੋ</string>
+    <string name="setuplink_prefilled_server">JellyGlance ਸੈੱਟਅੱਪ ਲਿੰਕ ਤੋਂ ਸਰਵਰ। ਜਾਂਚ ਕਰੋ ਅਤੇ ਜਾਰੀ ਰੱਖੋ।</string>
 </resources>

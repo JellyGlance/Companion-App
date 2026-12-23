@@ -59,4 +59,13 @@
         <item quantity="few">Прикажи сва %d пуштања</item>
         <item quantity="other">Прикажи свих %d пуштања</item>
     </plurals>
+    <string name="settings_server_notifications">Подешавања обавештења сервера</string>
+    <string name="settings_server_notifications_desc">Discord, имејл и webhook упозорења која шаље %1$s. Отвара се у прегледачу.</string>
+    <string name="setuplink_add_title">Додати овај сервер?</string>
+    <string name="setuplink_add_text">Ова веза је за %1$s. Додајте га поред %2$s и пријавите се тамо; између њих можете да прелазите у менију сервера.</string>
+    <string name="setuplink_add">Додај и пријави се</string>
+    <string name="setuplink_switch_title">Променити сервер?</string>
+    <string name="setuplink_switch_text">Ова веза је за %1$s, који је већ сачуван. Прећи на њега са %2$s?</string>
+    <string name="setuplink_switch">Промени</string>
+    <string name="setuplink_prefilled_server">Сервер из JellyGlance везе за подешавање. Проверите га и наставите.</string>
 </resources>

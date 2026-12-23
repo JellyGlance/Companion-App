@@ -57,4 +57,13 @@
         <item quantity="one">%d oynatmayı göster</item>
         <item quantity="other">%d oynatmanın tümünü göster</item>
     </plurals>
+    <string name="settings_server_notifications">Sunucu bildirim ayarları</string>
+    <string name="settings_server_notifications_desc">%1$s tarafından gönderilen Discord, e-posta ve webhook uyarıları. Tarayıcıda açılır.</string>
+    <string name="setuplink_add_title">Bu sunucu eklensin mi?</string>
+    <string name="setuplink_add_text">Bu bağlantı %1$s içindir. Onu %2$s yanına ekleyin ve orada oturum açın; sunucu menüsünden aralarında geçiş yapabilirsiniz.</string>
+    <string name="setuplink_add">Ekle ve oturum aç</string>
+    <string name="setuplink_switch_title">Sunucu değiştirilsin mi?</string>
+    <string name="setuplink_switch_text">Bu bağlantı zaten kayıtlı olan %1$s içindir. %2$s sunucusundan ona geçilsin mi?</string>
+    <string name="setuplink_switch">Geç</string>
+    <string name="setuplink_prefilled_server">JellyGlance kurulum bağlantısından gelen sunucu. Kontrol edip devam edin.</string>
 </resources>

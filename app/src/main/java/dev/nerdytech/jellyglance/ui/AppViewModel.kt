@@ -318,6 +318,12 @@ class AppViewModel : ViewModel() {
 
     fun removeServer(key: String) = servers.remove(key)
 
+    /** The saved server with this address, if any (first account on it). */
+    fun savedServer(url: String): dev.nerdytech.jellyglance.data.ServerProfiles.Profile? {
+        val want = url.trim().trimEnd('/').lowercase()
+        return servers.all().firstOrNull { it.baseUrl.trim().trimEnd('/').lowercase() == want }
+    }
+
     fun signOut() {
         endSessionOnServer()
         servers.remove(servers.of(settings.value).key)

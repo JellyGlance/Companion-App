@@ -59,4 +59,13 @@
         <item quantity="two">הצג את %d ההפעלות</item>
         <item quantity="other">הצג את כל %d ההפעלות</item>
     </plurals>
+    <string name="settings_server_notifications">הגדרות התראות של השרת</string>
+    <string name="settings_server_notifications_desc">התראות Discord, דוא\"ל ו-webhook ש-%1$s שולח. נפתח בדפדפן.</string>
+    <string name="setuplink_add_title">להוסיף את השרת הזה?</string>
+    <string name="setuplink_add_text">הקישור הזה מיועד ל-%1$s. הוסיפו אותו לצד %2$s והתחברו שם; אפשר לעבור ביניהם בתפריט השרתים.</string>
+    <string name="setuplink_add">הוספה והתחברות</string>
+    <string name="setuplink_switch_title">להחליף שרת?</string>
+    <string name="setuplink_switch_text">הקישור הזה מיועד ל-%1$s, שכבר שמור. לעבור אליו מ-%2$s?</string>
+    <string name="setuplink_switch">החלפה</string>
+    <string name="setuplink_prefilled_server">שרת מקישור הגדרה של JellyGlance. בדקו אותו והמשיכו.</string>
 </resources>

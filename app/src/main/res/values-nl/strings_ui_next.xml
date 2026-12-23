@@ -57,4 +57,13 @@
         <item quantity="one">%d afspeelbeurt tonen</item>
         <item quantity="other">Alle %d afspeelbeurten tonen</item>
     </plurals>
+    <string name="settings_server_notifications">Meldingen van de server</string>
+    <string name="settings_server_notifications_desc">Discord-, e-mail- en webhookmeldingen die %1$s verstuurt. Opent in de browser.</string>
+    <string name="setuplink_add_title">Deze server toevoegen?</string>
+    <string name="setuplink_add_text">Deze link is voor %1$s. Voeg hem toe naast %2$s en meld je daar aan; in het servermenu wissel je tussen beide.</string>
+    <string name="setuplink_add">Toevoegen en aanmelden</string>
+    <string name="setuplink_switch_title">Van server wisselen?</string>
+    <string name="setuplink_switch_text">Deze link is voor %1$s, die al is opgeslagen. Overschakelen vanaf %2$s?</string>
+    <string name="setuplink_switch">Wisselen</string>
+    <string name="setuplink_prefilled_server">Server uit een JellyGlance-instellink. Controleer hem en ga verder.</string>
 </resources>

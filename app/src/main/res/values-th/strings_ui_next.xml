@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">แสดงการเล่นทั้งหมด %d ครั้ง</item>
     </plurals>
+    <string name="settings_server_notifications">การตั้งค่าการแจ้งเตือนของเซิร์ฟเวอร์</string>
+    <string name="settings_server_notifications_desc">การแจ้งเตือนทาง Discord อีเมล และ webhook ที่ %1$s ส่ง เปิดในเบราว์เซอร์</string>
+    <string name="setuplink_add_title">เพิ่มเซิร์ฟเวอร์นี้ไหม</string>
+    <string name="setuplink_add_text">ลิงก์นี้สำหรับ %1$s เพิ่มไว้คู่กับ %2$s แล้วลงชื่อเข้าใช้ที่นั่น สลับระหว่างกันได้ในเมนูเซิร์ฟเวอร์</string>
+    <string name="setuplink_add">เพิ่มและลงชื่อเข้าใช้</string>
+    <string name="setuplink_switch_title">สลับเซิร์ฟเวอร์ไหม</string>
+    <string name="setuplink_switch_text">ลิงก์นี้สำหรับ %1$s ซึ่งบันทึกไว้แล้ว สลับไปจาก %2$s ไหม</string>
+    <string name="setuplink_switch">สลับ</string>
+    <string name="setuplink_prefilled_server">เซิร์ฟเวอร์จากลิงก์ตั้งค่า JellyGlance ตรวจสอบแล้วดำเนินการต่อ</string>
 </resources>

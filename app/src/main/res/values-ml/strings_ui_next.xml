@@ -57,4 +57,13 @@
         <item quantity="one">%d പ്ലേ കാണിക്കുക</item>
         <item quantity="other">എല്ലാ %d പ്ലേകളും കാണിക്കുക</item>
     </plurals>
+    <string name="settings_server_notifications">സെർവർ അറിയിപ്പ് ക്രമീകരണങ്ങൾ</string>
+    <string name="settings_server_notifications_desc">%1$s അയയ്ക്കുന്ന Discord, ഇമെയിൽ, webhook അലേർട്ടുകൾ. ബ്രൗസറിൽ തുറക്കും.</string>
+    <string name="setuplink_add_title">ഈ സെർവർ ചേർക്കണോ?</string>
+    <string name="setuplink_add_text">ഈ ലിങ്ക് %1$s-നുള്ളതാണ്. ഇത് %2$s-നൊപ്പം ചേർത്ത് അവിടെ സൈൻ ഇൻ ചെയ്യുക; സെർവർ മെനുവിൽ അവയ്ക്കിടയിൽ മാറാം.</string>
+    <string name="setuplink_add">ചേർത്ത് സൈൻ ഇൻ ചെയ്യുക</string>
+    <string name="setuplink_switch_title">സെർവർ മാറണോ?</string>
+    <string name="setuplink_switch_text">ഈ ലിങ്ക് ഇതിനകം സംരക്ഷിച്ച %1$s-നുള്ളതാണ്. %2$s-ൽ നിന്ന് അതിലേക്ക് മാറണോ?</string>
+    <string name="setuplink_switch">മാറുക</string>
+    <string name="setuplink_prefilled_server">JellyGlance സജ്ജീകരണ ലിങ്കിൽ നിന്നുള്ള സെർവർ. പരിശോധിച്ച് തുടരുക.</string>
 </resources>

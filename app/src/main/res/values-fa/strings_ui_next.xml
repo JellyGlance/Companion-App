@@ -57,4 +57,13 @@
         <item quantity="one">نمایش همهٔ %d پخش</item>
         <item quantity="other">نمایش همهٔ %d پخش</item>
     </plurals>
+    <string name="settings_server_notifications">تنظیمات اعلان سرور</string>
+    <string name="settings_server_notifications_desc">هشدارهای Discord، ایمیل و webhook که %1$s می‌فرستد. در مرورگر باز می‌شود.</string>
+    <string name="setuplink_add_title">این سرور اضافه شود؟</string>
+    <string name="setuplink_add_text">این پیوند برای %1$s است. آن را کنار %2$s اضافه کنید و همان‌جا وارد شوید؛ از منوی سرورها می‌توانید بین آن‌ها جابه‌جا شوید.</string>
+    <string name="setuplink_add">افزودن و ورود</string>
+    <string name="setuplink_switch_title">سرور عوض شود؟</string>
+    <string name="setuplink_switch_text">این پیوند برای %1$s است که از قبل ذخیره شده. از %2$s به آن بروید؟</string>
+    <string name="setuplink_switch">تغییر</string>
+    <string name="setuplink_prefilled_server">سرور از پیوند راه‌اندازی JellyGlance. آن را بررسی کنید و ادامه دهید.</string>
 </resources>

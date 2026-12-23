@@ -59,4 +59,13 @@
         <item quantity="few">Afișează toate cele %d redări</item>
         <item quantity="other">Afișează toate cele %d de redări</item>
     </plurals>
+    <string name="settings_server_notifications">Setări de notificări ale serverului</string>
+    <string name="settings_server_notifications_desc">Alerte Discord, e-mail și webhook trimise de %1$s. Se deschide în browser.</string>
+    <string name="setuplink_add_title">Adaugi acest server?</string>
+    <string name="setuplink_add_text">Acest link este pentru %1$s. Adaugă-l lângă %2$s și conectează-te acolo; poți comuta între ele din meniul de servere.</string>
+    <string name="setuplink_add">Adaugă și conectează-te</string>
+    <string name="setuplink_switch_title">Schimbi serverul?</string>
+    <string name="setuplink_switch_text">Acest link este pentru %1$s, care este deja salvat. Comuți la el de pe %2$s?</string>
+    <string name="setuplink_switch">Comută</string>
+    <string name="setuplink_prefilled_server">Server dintr-un link de configurare JellyGlance. Verifică-l și continuă.</string>
 </resources>

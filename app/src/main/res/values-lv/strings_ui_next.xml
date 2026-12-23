@@ -59,4 +59,13 @@
         <item quantity="one">Rādīt %d atskaņojumu</item>
         <item quantity="other">Rādīt visus %d atskaņojumus</item>
     </plurals>
+    <string name="settings_server_notifications">Servera paziņojumu iestatījumi</string>
+    <string name="settings_server_notifications_desc">Discord, e-pasta un webhook brīdinājumi, ko sūta %1$s. Atveras pārlūkā.</string>
+    <string name="setuplink_add_title">Pievienot šo serveri?</string>
+    <string name="setuplink_add_text">Šī saite ir serverim %1$s. Pievienojiet to blakus %2$s un piesakieties tur; servera izvēlnē varat pārslēgties starp tiem.</string>
+    <string name="setuplink_add">Pievienot un pieteikties</string>
+    <string name="setuplink_switch_title">Pārslēgt serveri?</string>
+    <string name="setuplink_switch_text">Šī saite ir jau saglabātajam %1$s. Pārslēgties uz to no %2$s?</string>
+    <string name="setuplink_switch">Pārslēgt</string>
+    <string name="setuplink_prefilled_server">Serveris no JellyGlance iestatīšanas saites. Pārbaudiet un turpiniet.</string>
 </resources>

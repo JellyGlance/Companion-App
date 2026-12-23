@@ -53,6 +53,17 @@
     <string name="person_dept_directing">Director</string>
     <string name="person_dept_writing">Writer</string>
     <string name="person_dept_production">Producer</string>
+    <!-- Settings > Notifications: the server's own notification page in the browser -->
+    <string name="settings_server_notifications">Server notification settings</string>
+    <string name="settings_server_notifications_desc">Discord, email and webhook alerts sent by %1$s. Opens in the browser.</string>
+    <!-- A set-up link or QR code for another server, opened on a phone that is already set up -->
+    <string name="setuplink_add_title">Add this server?</string>
+    <string name="setuplink_add_text">This link is for %1$s. Add it next to %2$s and sign in there; you can switch between them in the server menu.</string>
+    <string name="setuplink_add">Add and sign in</string>
+    <string name="setuplink_switch_title">Switch server?</string>
+    <string name="setuplink_switch_text">This link is for %1$s, which is already saved. Switch to it from %2$s?</string>
+    <string name="setuplink_switch">Switch</string>
+    <string name="setuplink_prefilled_server">Server from a JellyGlance set-up link. Check it and continue.</string>
     <plurals name="item_show_all_plays">
         <item quantity="one">Show all %d play</item>
         <item quantity="other">Show all %d plays</item>

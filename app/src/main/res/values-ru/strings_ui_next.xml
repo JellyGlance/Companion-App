@@ -61,4 +61,13 @@
         <item quantity="many">Показать все %d просмотров</item>
         <item quantity="other">Показать все %d просмотра</item>
     </plurals>
+    <string name="settings_server_notifications">Уведомления сервера</string>
+    <string name="settings_server_notifications_desc">Оповещения в Discord, по почте и через webhook, которые отправляет %1$s. Откроется в браузере.</string>
+    <string name="setuplink_add_title">Добавить этот сервер?</string>
+    <string name="setuplink_add_text">Эта ссылка для %1$s. Добавьте его рядом с %2$s и войдите там; переключаться между ними можно в меню серверов.</string>
+    <string name="setuplink_add">Добавить и войти</string>
+    <string name="setuplink_switch_title">Сменить сервер?</string>
+    <string name="setuplink_switch_text">Эта ссылка для %1$s, он уже сохранён. Переключиться на него с %2$s?</string>
+    <string name="setuplink_switch">Переключить</string>
+    <string name="setuplink_prefilled_server">Сервер из ссылки настройки JellyGlance. Проверьте его и продолжите.</string>
 </resources>

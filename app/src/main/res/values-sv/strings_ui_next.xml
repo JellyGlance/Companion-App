@@ -57,4 +57,13 @@
         <item quantity="one">Visa %d uppspelning</item>
         <item quantity="other">Visa alla %d uppspelningar</item>
     </plurals>
+    <string name="settings_server_notifications">Serverns aviseringsinställningar</string>
+    <string name="settings_server_notifications_desc">Discord-, e-post- och webhookaviseringar som %1$s skickar. Öppnas i webbläsaren.</string>
+    <string name="setuplink_add_title">Lägga till den här servern?</string>
+    <string name="setuplink_add_text">Länken är för %1$s. Lägg till den bredvid %2$s och logga in där; du kan växla mellan dem i servermenyn.</string>
+    <string name="setuplink_add">Lägg till och logga in</string>
+    <string name="setuplink_switch_title">Byta server?</string>
+    <string name="setuplink_switch_text">Länken är för %1$s, som redan är sparad. Byta till den från %2$s?</string>
+    <string name="setuplink_switch">Byt</string>
+    <string name="setuplink_prefilled_server">Server från en JellyGlance-inställningslänk. Kontrollera den och fortsätt.</string>
 </resources>

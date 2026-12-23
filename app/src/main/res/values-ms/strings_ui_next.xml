@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">Tunjukkan semua %d main</item>
     </plurals>
+    <string name="settings_server_notifications">Tetapan pemberitahuan pelayan</string>
+    <string name="settings_server_notifications_desc">Amaran Discord, e-mel dan webhook yang dihantar oleh %1$s. Dibuka dalam pelayar.</string>
+    <string name="setuplink_add_title">Tambah pelayan ini?</string>
+    <string name="setuplink_add_text">Pautan ini untuk %1$s. Tambahkannya di sebelah %2$s dan log masuk di sana; anda boleh bertukar dalam menu pelayan.</string>
+    <string name="setuplink_add">Tambah dan log masuk</string>
+    <string name="setuplink_switch_title">Tukar pelayan?</string>
+    <string name="setuplink_switch_text">Pautan ini untuk %1$s, yang sudah disimpan. Tukar kepadanya daripada %2$s?</string>
+    <string name="setuplink_switch">Tukar</string>
+    <string name="setuplink_prefilled_server">Pelayan daripada pautan persediaan JellyGlance. Semak dan teruskan.</string>
 </resources>

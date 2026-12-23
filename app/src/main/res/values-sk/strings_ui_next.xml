@@ -61,4 +61,13 @@
         <item quantity="many">Zobraziť všetkých %d prehratí</item>
         <item quantity="other">Zobraziť všetkých %d prehratí</item>
     </plurals>
+    <string name="settings_server_notifications">Nastavenia upozornení servera</string>
+    <string name="settings_server_notifications_desc">Upozornenia cez Discord, e-mail a webhook, ktoré posiela %1$s. Otvorí sa v prehliadači.</string>
+    <string name="setuplink_add_title">Pridať tento server?</string>
+    <string name="setuplink_add_text">Tento odkaz je pre %1$s. Pridajte ho vedľa %2$s a prihláste sa tam; medzi nimi môžete prepínať v ponuke serverov.</string>
+    <string name="setuplink_add">Pridať a prihlásiť</string>
+    <string name="setuplink_switch_title">Prepnúť server?</string>
+    <string name="setuplink_switch_text">Tento odkaz je pre %1$s, ktorý je už uložený. Prepnúť naň z %2$s?</string>
+    <string name="setuplink_switch">Prepnúť</string>
+    <string name="setuplink_prefilled_server">Server z odkazu na nastavenie JellyGlance. Skontrolujte ho a pokračujte.</string>
 </resources>

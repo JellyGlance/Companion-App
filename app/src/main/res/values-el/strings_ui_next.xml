@@ -57,4 +57,13 @@
         <item quantity="one">Εμφάνιση %d αναπαραγωγής</item>
         <item quantity="other">Εμφάνιση όλων των %d αναπαραγωγών</item>
     </plurals>
+    <string name="settings_server_notifications">Ρυθμίσεις ειδοποιήσεων διακομιστή</string>
+    <string name="settings_server_notifications_desc">Ειδοποιήσεις Discord, email και webhook που στέλνει ο %1$s. Ανοίγει στο πρόγραμμα περιήγησης.</string>
+    <string name="setuplink_add_title">Προσθήκη αυτού του διακομιστή;</string>
+    <string name="setuplink_add_text">Αυτός ο σύνδεσμος είναι για τον %1$s. Προσθέστε τον δίπλα στον %2$s και συνδεθείτε εκεί· μπορείτε να εναλλάσσεστε από το μενού διακομιστών.</string>
+    <string name="setuplink_add">Προσθήκη και σύνδεση</string>
+    <string name="setuplink_switch_title">Αλλαγή διακομιστή;</string>
+    <string name="setuplink_switch_text">Αυτός ο σύνδεσμος είναι για τον %1$s, που είναι ήδη αποθηκευμένος. Αλλαγή σε αυτόν από τον %2$s;</string>
+    <string name="setuplink_switch">Αλλαγή</string>
+    <string name="setuplink_prefilled_server">Διακομιστής από σύνδεσμο ρύθμισης JellyGlance. Ελέγξτε τον και συνεχίστε.</string>
 </resources>

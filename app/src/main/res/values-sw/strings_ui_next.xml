@@ -57,4 +57,13 @@
         <item quantity="one">Onyesha uchezaji %d</item>
         <item quantity="other">Onyesha uchezaji wote %d</item>
     </plurals>
+    <string name="settings_server_notifications">Mipangilio ya arifa za seva</string>
+    <string name="settings_server_notifications_desc">Arifa za Discord, barua pepe na webhook zinazotumwa na %1$s. Hufunguka kwenye kivinjari.</string>
+    <string name="setuplink_add_title">Ongeza seva hii?</string>
+    <string name="setuplink_add_text">Kiungo hiki ni cha %1$s. Kiongeze kando ya %2$s na uingie hapo; unaweza kubadilisha kati yao kwenye menyu ya seva.</string>
+    <string name="setuplink_add">Ongeza na uingie</string>
+    <string name="setuplink_switch_title">Badilisha seva?</string>
+    <string name="setuplink_switch_text">Kiungo hiki ni cha %1$s, ambayo tayari imehifadhiwa. Badilisha kwenda huko kutoka %2$s?</string>
+    <string name="setuplink_switch">Badilisha</string>
+    <string name="setuplink_prefilled_server">Seva kutoka kiungo cha kuweka JellyGlance. Ikague kisha uendelee.</string>
 </resources>

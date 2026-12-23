@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">재생 %d회 모두 보기</item>
     </plurals>
+    <string name="settings_server_notifications">서버 알림 설정</string>
+    <string name="settings_server_notifications_desc">%1$s에서 보내는 Discord, 이메일, 웹훅 알림입니다. 브라우저에서 열립니다.</string>
+    <string name="setuplink_add_title">이 서버를 추가할까요?</string>
+    <string name="setuplink_add_text">이 링크는 %1$s용입니다. %2$s 옆에 추가하고 거기서 로그인하세요. 서버 메뉴에서 전환할 수 있습니다.</string>
+    <string name="setuplink_add">추가하고 로그인</string>
+    <string name="setuplink_switch_title">서버를 전환할까요?</string>
+    <string name="setuplink_switch_text">이 링크는 이미 저장된 %1$s용입니다. %2$s에서 전환할까요?</string>
+    <string name="setuplink_switch">전환</string>
+    <string name="setuplink_prefilled_server">JellyGlance 설정 링크의 서버입니다. 확인 후 계속하세요.</string>
 </resources>

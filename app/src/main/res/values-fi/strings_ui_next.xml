@@ -57,4 +57,13 @@
         <item quantity="one">Näytä %d toisto</item>
         <item quantity="other">Näytä kaikki %d toistoa</item>
     </plurals>
+    <string name="settings_server_notifications">Palvelimen ilmoitusasetukset</string>
+    <string name="settings_server_notifications_desc">Discord-, sähköposti- ja webhook-ilmoitukset, joita %1$s lähettää. Avautuu selaimessa.</string>
+    <string name="setuplink_add_title">Lisätäänkö tämä palvelin?</string>
+    <string name="setuplink_add_text">Linkki on palvelimelle %1$s. Lisää se palvelimen %2$s rinnalle ja kirjaudu siellä; voit vaihtaa niiden välillä palvelinvalikosta.</string>
+    <string name="setuplink_add">Lisää ja kirjaudu</string>
+    <string name="setuplink_switch_title">Vaihdetaanko palvelinta?</string>
+    <string name="setuplink_switch_text">Linkki on palvelimelle %1$s, joka on jo tallennettu. Vaihdetaanko siihen palvelimelta %2$s?</string>
+    <string name="setuplink_switch">Vaihda</string>
+    <string name="setuplink_prefilled_server">Palvelin JellyGlancen asennuslinkistä. Tarkista se ja jatka.</string>
 </resources>

@@ -58,6 +58,8 @@ import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Notifications
+import dev.nerdytech.jellyglance.data.Fields
+import androidx.compose.material.icons.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Sync
@@ -404,6 +406,13 @@ fun SettingsScreen(
                             ) { Text(if (m < 60) stringResource(R.string.settings_minutes_short, m) else stringResource(R.string.settings_hours_short, m / 60)) }
                         }
                     }
+                }
+                // What the server itself sends (Discord, email, webhooks) is set up on its web page.
+                if (settings.signedIn && settings.access.adminTools) Group {
+                    PageRow(
+                        Icons.Rounded.OpenInNew, stringResource(R.string.settings_server_notifications),
+                        stringResource(R.string.settings_server_notifications_desc, Fields.displayHost(settings.baseUrl)),
+                    ) { dev.nerdytech.jellyglance.ui.Links.browser(ctx, settings.baseUrl.trim().trimEnd('/') + "/settings/notifications") }
                 }
             }
 

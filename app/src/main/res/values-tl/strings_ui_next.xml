@@ -57,4 +57,13 @@
         <item quantity="one">Ipakita ang %d play</item>
         <item quantity="other">Ipakita ang lahat ng %d play</item>
     </plurals>
+    <string name="settings_server_notifications">Mga setting ng notification ng server</string>
+    <string name="settings_server_notifications_desc">Mga alerto sa Discord, email at webhook na ipinapadala ng %1$s. Bubukas sa browser.</string>
+    <string name="setuplink_add_title">Idagdag ang server na ito?</string>
+    <string name="setuplink_add_text">Para sa %1$s ang link na ito. Idagdag ito katabi ng %2$s at mag-sign in doon; maaari kang lumipat sa server menu.</string>
+    <string name="setuplink_add">Idagdag at mag-sign in</string>
+    <string name="setuplink_switch_title">Lumipat ng server?</string>
+    <string name="setuplink_switch_text">Para sa %1$s ang link na ito, na naka-save na. Lumipat dito mula sa %2$s?</string>
+    <string name="setuplink_switch">Lumipat</string>
+    <string name="setuplink_prefilled_server">Server mula sa JellyGlance setup link. Suriin ito at magpatuloy.</string>
 </resources>

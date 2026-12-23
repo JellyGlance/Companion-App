@@ -57,4 +57,13 @@
         <item quantity="one">Покажи %d пускане</item>
         <item quantity="other">Покажи всички %d пускания</item>
     </plurals>
+    <string name="settings_server_notifications">Настройки за известия на сървъра</string>
+    <string name="settings_server_notifications_desc">Известия в Discord, имейл и webhook, изпращани от %1$s. Отваря се в браузъра.</string>
+    <string name="setuplink_add_title">Добавяне на този сървър?</string>
+    <string name="setuplink_add_text">Тази връзка е за %1$s. Добавете го до %2$s и влезте там; можете да превключвате между тях от менюто със сървъри.</string>
+    <string name="setuplink_add">Добавяне и вход</string>
+    <string name="setuplink_switch_title">Смяна на сървъра?</string>
+    <string name="setuplink_switch_text">Тази връзка е за %1$s, който вече е запазен. Да се превключи ли към него от %2$s?</string>
+    <string name="setuplink_switch">Превключване</string>
+    <string name="setuplink_prefilled_server">Сървър от връзка за настройка на JellyGlance. Проверете го и продължете.</string>
 </resources>

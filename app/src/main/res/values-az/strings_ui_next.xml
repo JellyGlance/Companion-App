@@ -57,4 +57,13 @@
         <item quantity="one">Bütün %d oxutmanı göstər</item>
         <item quantity="other">Bütün %d oxutmanı göstər</item>
     </plurals>
+    <string name="settings_server_notifications">Server bildiriş ayarları</string>
+    <string name="settings_server_notifications_desc">%1$s tərəfindən göndərilən Discord, e-poçt və webhook xəbərdarlıqları. Brauzerdə açılır.</string>
+    <string name="setuplink_add_title">Bu server əlavə edilsin?</string>
+    <string name="setuplink_add_text">Bu keçid %1$s üçündür. Onu %2$s yanına əlavə edin və orada daxil olun; server menyusunda aralarında keçid edə bilərsiniz.</string>
+    <string name="setuplink_add">Əlavə et və daxil ol</string>
+    <string name="setuplink_switch_title">Server dəyişdirilsin?</string>
+    <string name="setuplink_switch_text">Bu keçid artıq saxlanmış %1$s üçündür. %2$s serverindən ona keçilsin?</string>
+    <string name="setuplink_switch">Keç</string>
+    <string name="setuplink_prefilled_server">Server JellyGlance quraşdırma keçidindəndir. Yoxlayın və davam edin.</string>
 </resources>

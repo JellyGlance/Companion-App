@@ -57,4 +57,13 @@
         <item quantity="one">সব %dটি প্লে দেখুন</item>
         <item quantity="other">সব %dটি প্লে দেখুন</item>
     </plurals>
+    <string name="settings_server_notifications">সার্ভার বিজ্ঞপ্তি সেটিংস</string>
+    <string name="settings_server_notifications_desc">%1$s যে Discord, ইমেল ও webhook সতর্কতা পাঠায়। ব্রাউজারে খোলে।</string>
+    <string name="setuplink_add_title">এই সার্ভার যোগ করবেন?</string>
+    <string name="setuplink_add_text">এই লিঙ্কটি %1$s-এর জন্য। এটি %2$s-এর পাশে যোগ করে সেখানে সাইন ইন করুন; সার্ভার মেনু থেকে এদের মধ্যে বদলাতে পারবেন।</string>
+    <string name="setuplink_add">যোগ করুন ও সাইন ইন করুন</string>
+    <string name="setuplink_switch_title">সার্ভার বদলাবেন?</string>
+    <string name="setuplink_switch_text">এই লিঙ্কটি %1$s-এর জন্য, যা আগেই সংরক্ষিত। %2$s থেকে এতে বদলাবেন?</string>
+    <string name="setuplink_switch">বদলান</string>
+    <string name="setuplink_prefilled_server">JellyGlance সেটআপ লিঙ্ক থেকে সার্ভার। যাচাই করে চালিয়ে যান।</string>
 </resources>

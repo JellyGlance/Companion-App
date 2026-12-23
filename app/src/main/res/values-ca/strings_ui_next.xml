@@ -59,4 +59,13 @@
         <item quantity="many">Mostra les %d reproduccions</item>
         <item quantity="other">Mostra les %d reproduccions</item>
     </plurals>
+    <string name="settings_server_notifications">Configuració de notificacions del servidor</string>
+    <string name="settings_server_notifications_desc">Avisos de Discord, correu i webhook que envia %1$s. S\'obre al navegador.</string>
+    <string name="setuplink_add_title">Vols afegir aquest servidor?</string>
+    <string name="setuplink_add_text">Aquest enllaç és per a %1$s. Afegeix-lo al costat de %2$s i inicia-hi la sessió; pots canviar entre ells al menú de servidors.</string>
+    <string name="setuplink_add">Afegeix i inicia la sessió</string>
+    <string name="setuplink_switch_title">Vols canviar de servidor?</string>
+    <string name="setuplink_switch_text">Aquest enllaç és per a %1$s, que ja està desat. Vols canviar-hi des de %2$s?</string>
+    <string name="setuplink_switch">Canvia</string>
+    <string name="setuplink_prefilled_server">Servidor d\'un enllaç de configuració de JellyGlance. Comprova\'l i continua.</string>
 </resources>

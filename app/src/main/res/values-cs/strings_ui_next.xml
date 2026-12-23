@@ -61,4 +61,13 @@
         <item quantity="many">Zobrazit všech %d přehrání</item>
         <item quantity="other">Zobrazit všech %d přehrání</item>
     </plurals>
+    <string name="settings_server_notifications">Nastavení oznámení serveru</string>
+    <string name="settings_server_notifications_desc">Upozornění přes Discord, e-mail a webhook, která posílá %1$s. Otevře se v prohlížeči.</string>
+    <string name="setuplink_add_title">Přidat tento server?</string>
+    <string name="setuplink_add_text">Tento odkaz je pro %1$s. Přidejte ho vedle %2$s a přihlaste se tam; mezi nimi můžete přepínat v nabídce serverů.</string>
+    <string name="setuplink_add">Přidat a přihlásit</string>
+    <string name="setuplink_switch_title">Přepnout server?</string>
+    <string name="setuplink_switch_text">Tento odkaz je pro %1$s, který už je uložený. Přepnout na něj z %2$s?</string>
+    <string name="setuplink_switch">Přepnout</string>
+    <string name="setuplink_prefilled_server">Server z odkazu pro nastavení JellyGlance. Zkontrolujte ho a pokračujte.</string>
 </resources>

@@ -61,4 +61,13 @@
         <item quantity="few">Prikaži vsa %d predvajanja</item>
         <item quantity="other">Prikaži vseh %d predvajanj</item>
     </plurals>
+    <string name="settings_server_notifications">Nastavitve obvestil strežnika</string>
+    <string name="settings_server_notifications_desc">Opozorila Discord, e-pošte in webhook, ki jih pošilja %1$s. Odpre se v brskalniku.</string>
+    <string name="setuplink_add_title">Dodam ta strežnik?</string>
+    <string name="setuplink_add_text">Ta povezava je za %1$s. Dodajte ga poleg %2$s in se tam prijavite; med njima lahko preklapljate v meniju strežnikov.</string>
+    <string name="setuplink_add">Dodaj in prijavi</string>
+    <string name="setuplink_switch_title">Zamenjam strežnik?</string>
+    <string name="setuplink_switch_text">Ta povezava je za %1$s, ki je že shranjen. Preklopim nanj z %2$s?</string>
+    <string name="setuplink_switch">Preklopi</string>
+    <string name="setuplink_prefilled_server">Strežnik iz povezave za nastavitev JellyGlance. Preverite ga in nadaljujte.</string>
 </resources>

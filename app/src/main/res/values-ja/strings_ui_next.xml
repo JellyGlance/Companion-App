@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">%d 件の再生をすべて表示</item>
     </plurals>
+    <string name="settings_server_notifications">サーバーの通知設定</string>
+    <string name="settings_server_notifications_desc">%1$s が送る Discord・メール・Webhook の通知。ブラウザで開きます。</string>
+    <string name="setuplink_add_title">このサーバーを追加しますか？</string>
+    <string name="setuplink_add_text">このリンクは %1$s 用です。%2$s と並べて追加し、そこでサインインしてください。サーバーメニューで切り替えられます。</string>
+    <string name="setuplink_add">追加してサインイン</string>
+    <string name="setuplink_switch_title">サーバーを切り替えますか？</string>
+    <string name="setuplink_switch_text">このリンクは保存済みの %1$s 用です。%2$s から切り替えますか？</string>
+    <string name="setuplink_switch">切り替え</string>
+    <string name="setuplink_prefilled_server">JellyGlance のセットアップリンクのサーバーです。確認して続行してください。</string>
 </resources>

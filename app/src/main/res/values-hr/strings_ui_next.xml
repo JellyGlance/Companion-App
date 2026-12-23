@@ -59,4 +59,13 @@
         <item quantity="few">Prikaži sve %d reprodukcije</item>
         <item quantity="other">Prikaži svih %d reprodukcija</item>
     </plurals>
+    <string name="settings_server_notifications">Postavke obavijesti poslužitelja</string>
+    <string name="settings_server_notifications_desc">Discord, e-mail i webhook obavijesti koje šalje %1$s. Otvara se u pregledniku.</string>
+    <string name="setuplink_add_title">Dodati ovaj poslužitelj?</string>
+    <string name="setuplink_add_text">Ova je poveznica za %1$s. Dodajte ga uz %2$s i prijavite se ondje; između njih možete mijenjati u izborniku poslužitelja.</string>
+    <string name="setuplink_add">Dodaj i prijavi se</string>
+    <string name="setuplink_switch_title">Promijeniti poslužitelj?</string>
+    <string name="setuplink_switch_text">Ova je poveznica za %1$s, koji je već spremljen. Prebaciti se na njega s %2$s?</string>
+    <string name="setuplink_switch">Promijeni</string>
+    <string name="setuplink_prefilled_server">Poslužitelj iz JellyGlance poveznice za postavljanje. Provjerite ga i nastavite.</string>
 </resources>

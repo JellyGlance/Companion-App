@@ -65,4 +65,13 @@
         <item quantity="many">عرض كل الـ %d مرة تشغيل</item>
         <item quantity="other">عرض كل الـ %d مرة تشغيل</item>
     </plurals>
+    <string name="settings_server_notifications">إعدادات إشعارات الخادم</string>
+    <string name="settings_server_notifications_desc">تنبيهات Discord والبريد الإلكتروني وwebhook التي يرسلها %1$s. تُفتح في المتصفح.</string>
+    <string name="setuplink_add_title">إضافة هذا الخادم؟</string>
+    <string name="setuplink_add_text">هذا الرابط لـ %1$s. أضفه بجانب %2$s وسجّل الدخول هناك؛ يمكنك التبديل بينهما من قائمة الخوادم.</string>
+    <string name="setuplink_add">إضافة وتسجيل الدخول</string>
+    <string name="setuplink_switch_title">تبديل الخادم؟</string>
+    <string name="setuplink_switch_text">هذا الرابط لـ %1$s، وهو محفوظ بالفعل. هل تريد التبديل إليه من %2$s؟</string>
+    <string name="setuplink_switch">تبديل</string>
+    <string name="setuplink_prefilled_server">الخادم من رابط إعداد JellyGlance. تحقق منه ثم تابع.</string>
 </resources>

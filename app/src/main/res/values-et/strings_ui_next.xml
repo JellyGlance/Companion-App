@@ -57,4 +57,13 @@
         <item quantity="one">Näita %d esitust</item>
         <item quantity="other">Näita kõiki %d esitust</item>
     </plurals>
+    <string name="settings_server_notifications">Serveri teavituste seaded</string>
+    <string name="settings_server_notifications_desc">Discordi, e-posti ja webhooki teavitused, mida %1$s saadab. Avaneb brauseris.</string>
+    <string name="setuplink_add_title">Kas lisada see server?</string>
+    <string name="setuplink_add_text">See link on serverile %1$s. Lisa see %2$s kõrvale ja logi seal sisse; serverite menüüs saad nende vahel vahetada.</string>
+    <string name="setuplink_add">Lisa ja logi sisse</string>
+    <string name="setuplink_switch_title">Kas vahetada serverit?</string>
+    <string name="setuplink_switch_text">See link on serverile %1$s, mis on juba salvestatud. Kas vahetada %2$s pealt sellele?</string>
+    <string name="setuplink_switch">Vaheta</string>
+    <string name="setuplink_prefilled_server">Server JellyGlance\'i seadistuslingist. Kontrolli ja jätka.</string>
 </resources>

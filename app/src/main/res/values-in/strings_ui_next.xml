@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">Tampilkan semua %d pemutaran</item>
     </plurals>
+    <string name="settings_server_notifications">Setelan notifikasi server</string>
+    <string name="settings_server_notifications_desc">Peringatan Discord, email, dan webhook yang dikirim %1$s. Terbuka di browser.</string>
+    <string name="setuplink_add_title">Tambahkan server ini?</string>
+    <string name="setuplink_add_text">Tautan ini untuk %1$s. Tambahkan di samping %2$s dan masuk di sana; Anda bisa beralih di menu server.</string>
+    <string name="setuplink_add">Tambah dan masuk</string>
+    <string name="setuplink_switch_title">Ganti server?</string>
+    <string name="setuplink_switch_text">Tautan ini untuk %1$s, yang sudah disimpan. Beralih ke sana dari %2$s?</string>
+    <string name="setuplink_switch">Ganti</string>
+    <string name="setuplink_prefilled_server">Server dari tautan penyiapan JellyGlance. Periksa lalu lanjutkan.</string>
 </resources>

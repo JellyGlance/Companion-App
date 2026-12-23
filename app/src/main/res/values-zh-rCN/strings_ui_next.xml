@@ -55,4 +55,13 @@
     <plurals name="item_show_all_plays">
         <item quantity="other">显示全部 %d 次播放</item>
     </plurals>
+    <string name="settings_server_notifications">服务器通知设置</string>
+    <string name="settings_server_notifications_desc">%1$s 发送的 Discord、电子邮件和 Webhook 提醒。在浏览器中打开。</string>
+    <string name="setuplink_add_title">添加此服务器？</string>
+    <string name="setuplink_add_text">此链接适用于 %1$s。将其添加到 %2$s 旁边并在那里登录；可在服务器菜单中切换。</string>
+    <string name="setuplink_add">添加并登录</string>
+    <string name="setuplink_switch_title">切换服务器？</string>
+    <string name="setuplink_switch_text">此链接适用于已保存的 %1$s。要从 %2$s 切换过去吗？</string>
+    <string name="setuplink_switch">切换</string>
+    <string name="setuplink_prefilled_server">来自 JellyGlance 设置链接的服务器。请检查后继续。</string>
 </resources>

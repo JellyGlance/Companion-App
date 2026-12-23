@@ -61,4 +61,13 @@
         <item quantity="many">Rodyti visus %d paleidimo</item>
         <item quantity="other">Rodyti visus %d paleidimų</item>
     </plurals>
+    <string name="settings_server_notifications">Serverio pranešimų nustatymai</string>
+    <string name="settings_server_notifications_desc">Discord, el. pašto ir webhook įspėjimai, kuriuos siunčia %1$s. Atsidaro naršyklėje.</string>
+    <string name="setuplink_add_title">Pridėti šį serverį?</string>
+    <string name="setuplink_add_text">Ši nuoroda skirta %1$s. Pridėkite jį šalia %2$s ir prisijunkite ten; serverių meniu galite perjungti tarp jų.</string>
+    <string name="setuplink_add">Pridėti ir prisijungti</string>
+    <string name="setuplink_switch_title">Perjungti serverį?</string>
+    <string name="setuplink_switch_text">Ši nuoroda skirta jau išsaugotam %1$s. Perjungti į jį iš %2$s?</string>
+    <string name="setuplink_switch">Perjungti</string>
+    <string name="setuplink_prefilled_server">Serveris iš JellyGlance sąrankos nuorodos. Patikrinkite ir tęskite.</string>
 </resources>

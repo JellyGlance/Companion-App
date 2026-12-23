@@ -57,4 +57,13 @@
         <item quantity="one">%d ప్లేను చూపించు</item>
         <item quantity="other">అన్ని %d ప్లేలను చూపించు</item>
     </plurals>
+    <string name="settings_server_notifications">సర్వర్ నోటిఫికేషన్ సెట్టింగ్‌లు</string>
+    <string name="settings_server_notifications_desc">%1$s పంపే Discord, ఇమెయిల్, webhook హెచ్చరికలు. బ్రౌజర్‌లో తెరుచుకుంటుంది.</string>
+    <string name="setuplink_add_title">ఈ సర్వర్‌ను జోడించాలా?</string>
+    <string name="setuplink_add_text">ఈ లింక్ %1$s కోసం. దీన్ని %2$s పక్కన జోడించి అక్కడ సైన్ ఇన్ చేయండి; సర్వర్ మెనూలో వాటి మధ్య మారవచ్చు.</string>
+    <string name="setuplink_add">జోడించి సైన్ ఇన్ చేయండి</string>
+    <string name="setuplink_switch_title">సర్వర్ మార్చాలా?</string>
+    <string name="setuplink_switch_text">ఈ లింక్ ఇప్పటికే సేవ్ చేసిన %1$s కోసం. %2$s నుండి దానికి మారాలా?</string>
+    <string name="setuplink_switch">మారండి</string>
+    <string name="setuplink_prefilled_server">JellyGlance సెటప్ లింక్ నుండి సర్వర్. తనిఖీ చేసి కొనసాగండి.</string>
 </resources>

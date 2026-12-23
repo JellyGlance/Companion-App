@@ -132,7 +132,8 @@ fun SetupScreen(vm: AppViewModel) {
             PlainHttpWarning(url, Modifier.fillMaxWidth())
             if (shared != null) {
                 Text(
-                    stringResource(R.string.setupshare_prefilled),
+                    // A link from the server's web page carries only the address; one from another phone also has preferences.
+                    stringResource(if (shared?.prefs?.length() == 0) R.string.setuplink_prefilled_server else R.string.setupshare_prefilled),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary, modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
                 )
             }
