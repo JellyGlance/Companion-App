@@ -13,12 +13,20 @@ jobs:
     if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     permissions:
-      contents: write
-      pull-requests: read
+      contents: read
     steps:
+      - name: Mint JellyGlance Security Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.SECURITY_BOT_APP_ID }}
+          private-key: ${{ secrets.SECURITY_BOT_PRIVATE_KEY }}
+
       - name: Delete merged head branch
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
+          # The branch is deleted as JellyGlance Security Bot, never github-actions[bot].
+          github-token: ${{ steps.bot.outputs.token }}
           script: |
             const pr = context.payload.pull_request;
             const head = pr.head;

@@ -204,7 +204,6 @@ jobs:
           QUALITY: ${{ needs.quality.result }}
           SECRETS: ${{ needs.secrets.result }}
           SECURITY: ${{ needs.security.result }}
-          USING_BOT: ${{ steps.bot.outputs.using-bot }}
         with:
           github-token: ${{ steps.bot.outputs.token }}
           script: |
@@ -228,9 +227,7 @@ jobs:
               `- Commit: \`${sha.slice(0, 7)}\``,
               `- Run: [View details](${runUrl})`,
               '',
-              process.env.USING_BOT === 'true'
-                ? '_Posted by **JellyGlance Check Bot**._'
-                : '_Posted by github-actions[bot] (configure CHECK_BOT_APP_ID / CHECK_BOT_PRIVATE_KEY to use JellyGlance Check Bot)._',
+              '_Posted by **JellyGlance Check Bot**._',
             ].join('\n');
             await core.summary.addRaw(body).write();
             const prNumber = context.payload.pull_request?.number;

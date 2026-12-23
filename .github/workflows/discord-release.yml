@@ -34,10 +34,18 @@ jobs:
           persist-credentials: false
           sparse-checkout: .github/scripts
 
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
       - name: Read release
         id: release
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Read as JellyGlance Check Bot, so no step in this repo uses github-actions[bot].
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
           REPO: ${{ github.repository }}
           RUN_TITLE: ${{ github.event.workflow_run.display_title }}
           INPUT_TAG: ${{ inputs.tag }}
