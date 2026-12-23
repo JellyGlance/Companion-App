@@ -92,8 +92,8 @@ Signing out of the app also ends that session on the server, so it disappears fr
 ## Privacy and security
 
 - Set-up links and QR codes carry only the server address (and, from another phone, display preferences). API keys, passwords and sign-in tokens are never in them.
-- Sign-in tokens and keys are stored encrypted with the Android Keystore. Sessions last 7 days and renew themselves.
-- On Android 11 and newer, stopping streams and turning off read-only mode need your fingerprint, face or screen lock, tied to a hardware-backed key.
+- Sign-in tokens and keys are stored encrypted with the Android Keystore. App sign-ins last 7 days and renew themselves (12 hours on servers older than 1.4.4).
+- On Android 11 and newer, Stop all and turning off read-only mode need your fingerprint, face or screen lock, tied to a hardware-backed key.
 - Self-signed certificates are opt-in and pinned on first use, so a different certificate is refused afterwards.
 - The app talks only to your own server and, for updates, to GitHub Releases. There's no analytics or tracking.
 
