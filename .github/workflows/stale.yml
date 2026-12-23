@@ -12,13 +12,21 @@ jobs:
   stale:
     runs-on: ubuntu-latest
     permissions:
-      issues: write
-      pull-requests: write
-      # actions/stale deletes and re-saves its progress cache between runs.
+      # actions/stale saves its progress cache between runs. Every comment, label,
+      # close and cache delete is made with the JellyGlance Check Bot token, so the
+      # Check Bot app needs Issues, Pull requests and Actions write.
       actions: write
     steps:
+      - name: Mint JellyGlance Check Bot token
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
+
       - uses: actions/stale@4391f3da665fdf50b6810c1a66712fb9ba21aa93 # v11.0.0
         with:
+          repo-token: ${{ steps.bot.outputs.token }}
           days-before-issue-stale: 60
           days-before-issue-close: 14
           days-before-pr-stale: 45

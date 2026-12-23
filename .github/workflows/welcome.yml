@@ -21,8 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      issues: write
-      pull-requests: write
+      contents: read
     steps:
       - name: Checkout (main, for the bot token action)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -40,8 +39,6 @@ jobs:
 
       - name: Post welcome
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
-        env:
-          ACTIONS_TOKEN: ${{ github.token }}
         with:
           github-token: ${{ steps.bot.outputs.token }}
           script: |
@@ -163,9 +160,9 @@ jobs:
             try {
               await github.rest.issues.createComment(payload);
             } catch (error) {
-              // Bot app without access to this kind of item: post as github-actions[bot].
+              // Never fall back to github-actions[bot]: without access, skip the welcome.
               if (![403, 404].includes(error.status)) throw error;
-              core.warning(`Check Bot could not comment (${error.status}); using github-actions[bot].`);
-              await getOctokit(process.env.ACTIONS_TOKEN).rest.issues.createComment(payload);
+              core.warning(`Check Bot could not comment (${error.status}); grant it Issues and Pull requests write. No welcome posted.`);
+              return;
             }
             core.info(`Welcomed ${mention(people)} on #${number}`);

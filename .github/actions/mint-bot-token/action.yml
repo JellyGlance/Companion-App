@@ -1,4 +1,6 @@
-# Mint a JellyGlance GitHub App token, or fall back to github-actions[bot].
+# Mint a JellyGlance GitHub App token. Never falls back to github-actions[bot]:
+# when no JellyGlance app can mint a token the step fails, so nothing is ever
+# commented, labelled, merged, pushed, tagged or released as github-actions.
 #
 # Secrets expected per bot (create matching GitHub Apps first):
 #   CHECK_BOT_APP_ID / CHECK_BOT_PRIVATE_KEY         → JellyGlance Check Bot
@@ -8,7 +10,7 @@
 #   RELEASE_BOT_APP_ID / RELEASE_BOT_PRIVATE_KEY     → JellyGlance Release Bot
 #   DOCS_BOT_APP_ID / DOCS_BOT_PRIVATE_KEY           → JellyGlance Docs Bot
 name: Mint JellyGlance bot token
-description: Create a GitHub App installation token for a JellyGlance bot, with GITHUB_TOKEN fallback
+description: Create a GitHub App installation token for a JellyGlance bot (another JellyGlance bot as backup, never GITHUB_TOKEN)
 
 inputs:
   app-id:
@@ -22,6 +24,14 @@ inputs:
   bot-name:
     description: Human-readable bot name for notices
     required: true
+  backup-app-id:
+    description: Another JellyGlance bot's App ID, used when the first app's credentials are missing
+    required: false
+    default: ""
+  backup-private-key:
+    description: Private key PEM for the backup JellyGlance bot
+    required: false
+    default: ""
   permission-pull-requests:
     description: Optional pull-requests scope for the app token (read or write). Empty keeps all app permissions.
     required: false
@@ -33,13 +43,13 @@ inputs:
 
 outputs:
   token:
-    description: App token or fallback github.token
+    description: The JellyGlance app token
     value: ${{ steps.resolve.outputs.token }}
   app-slug:
-    description: App slug when minted; empty on fallback
-    value: ${{ steps.app.outputs.app-slug }}
+    description: Slug of the app that minted the token
+    value: ${{ steps.resolve.outputs.app-slug }}
   using-bot:
-    description: true when the GitHub App token was minted
+    description: Always true when the step succeeds (kept for existing summaries)
     value: ${{ steps.resolve.outputs.using-bot }}
 
 runs:
@@ -56,26 +66,41 @@ runs:
         permission-pull-requests: ${{ inputs.permission-pull-requests }}
         permission-issues: ${{ inputs.permission-issues }}
 
+    - name: Create backup GitHub App token
+      id: backup
+      if: ${{ steps.app.outcome != 'success' && inputs.backup-app-id != '' && inputs.backup-private-key != '' }}
+      continue-on-error: true
+      uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+      with:
+        app-id: ${{ inputs.backup-app-id }}
+        private-key: ${{ inputs.backup-private-key }}
+        permission-pull-requests: ${{ inputs.permission-pull-requests }}
+        permission-issues: ${{ inputs.permission-issues }}
+
     - name: Resolve token
       id: resolve
       shell: bash
       env:
         APP_TOKEN: ${{ steps.app.outputs.token }}
-        FALLBACK_TOKEN: ${{ github.token }}
+        APP_SLUG: ${{ steps.app.outputs.app-slug }}
+        BACKUP_TOKEN: ${{ steps.backup.outputs.token }}
+        BACKUP_SLUG: ${{ steps.backup.outputs.app-slug }}
         BOT_NAME: ${{ inputs.bot-name }}
-        APP_OUTCOME: ${{ steps.app.outcome }}
       run: |
         set -euo pipefail
-        if [ "${APP_OUTCOME:-skipped}" = "success" ] && [ -n "${APP_TOKEN:-}" ]; then
-          {
-            echo "token=${APP_TOKEN}"
-            echo "using-bot=true"
-          } >> "$GITHUB_OUTPUT"
-          echo "Authenticated as ${BOT_NAME}"
+        if [ -n "${APP_TOKEN:-}" ]; then
+          token="$APP_TOKEN"; slug="$APP_SLUG"
+        elif [ -n "${BACKUP_TOKEN:-}" ]; then
+          token="$BACKUP_TOKEN"; slug="$BACKUP_SLUG"
+          echo "::notice::${BOT_NAME} credentials missing or invalid; using ${slug} instead."
         else
-          {
-            echo "token=${FALLBACK_TOKEN}"
-            echo "using-bot=false"
-          } >> "$GITHUB_OUTPUT"
-          echo "::notice::${BOT_NAME} app credentials missing or invalid; using github-actions[bot] until secrets are configured."
+          echo "::error::${BOT_NAME} could not mint a token (app ID / private key secrets missing or invalid). Refusing to act as github-actions[bot]."
+          exit 1
         fi
+        echo "::add-mask::${token}"
+        {
+          echo "token=${token}"
+          echo "app-slug=${slug}"
+          echo "using-bot=true"
+        } >> "$GITHUB_OUTPUT"
+        echo "Authenticated as ${slug}"

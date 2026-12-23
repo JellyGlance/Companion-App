@@ -102,6 +102,9 @@ jobs:
           bot-name: JellyGlance Release Bot
           app-id: ${{ secrets.RELEASE_BOT_APP_ID }}
           private-key: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}
+          # Until a Release Bot app is installed, Check Bot publishes; never github-actions[bot].
+          backup-app-id: ${{ secrets.CHECK_BOT_APP_ID }}
+          backup-private-key: ${{ secrets.CHECK_BOT_PRIVATE_KEY }}
 
       - name: Publish the release
         env:
