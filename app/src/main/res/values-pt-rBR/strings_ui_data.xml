@@ -81,7 +81,6 @@
     <string name="section_today_title">Hoje</string>
     <string name="section_today_about">Reproduções, espectadores e tempo assistido</string>
     <string name="section_actions_title">Ações rápidas</string>
-    <string name="section_actions_about">Sincronizar, testar integrações, backup (admins)</string>
     <string name="section_peak_title">Horários de pico</string>
     <string name="section_peak_about">Quando o pessoal assiste</string>
     <string name="section_runway_title">Autonomia do disco</string>

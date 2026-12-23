@@ -201,7 +201,7 @@ fun RecentlyAddedScreen(vm: AppViewModel, openItem: (String, String) -> Unit, on
                     LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                         items(s.items) { i ->
                             Column(Modifier.width(100.dp).clickable { openItem(i.imageId, i.series.ifBlank { i.name }) }) {
-                                Poster(Models.posterUrl(settings.baseUrl, i.imageId, 240), 100.dp)
+                                Poster(Models.posterUrl(settings.baseUrl, i.imageId, 240), 100.dp, title = i.series.ifBlank { i.name })
                                 Text(i.series.ifBlank { i.name }, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
                                 Text(
                                     listOfNotNull(if (i.series.isNotBlank()) i.name else null, i.added?.let { Fields.formatString(it) }).joinToString(" · "),
@@ -224,7 +224,12 @@ fun TimelineScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBack:
     var rows by remember { mutableStateOf<List<TimelineRow>?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(Unit) {
-        runCatching { vm.extras.timelineUsers() }.onSuccess { users = it; if (user.isBlank()) user = it.firstOrNull()?.first.orEmpty() }.onFailure { error = errText(it) }
+        runCatching { vm.extras.timelineUsers() }.onSuccess {
+            users = it
+            if (user.isBlank()) user = it.firstOrNull()?.first.orEmpty()
+            // Nobody to show a timeline for: stop loading rather than wait for a pick that can't happen.
+            if (it.isEmpty()) rows = emptyList()
+        }.onFailure { error = errText(it) }
     }
     LaunchedEffect(user) {
         if (user.isBlank()) return@LaunchedEffect
@@ -241,7 +246,9 @@ fun TimelineScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onBack:
             }
             error?.let { e -> item { Text(e, color = MaterialTheme.colorScheme.error, modifier = col) } }
             if (rows == null && error == null) item { dev.nerdytech.jellyglance.ui.components.JellyLoading(Modifier.padding(32.dp)) }
-            if (rows?.isEmpty() == true) item { Text(stringResource(R.string.library_nothing_watched), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col) }
+            if (rows?.isEmpty() == true) item {
+                Text(stringResource(if (users.isEmpty()) R.string.timeline_no_users else R.string.library_nothing_watched), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = col)
+            }
             items(rows ?: emptyList()) { r ->
                 Card(col.clickable { if (r.itemId.isNotBlank()) openItem(r.itemId, r.title) }, shape = RoundedCornerShape(16.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
                     Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {

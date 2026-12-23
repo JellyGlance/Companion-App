@@ -155,21 +155,35 @@ object Fields {
         return s
     }
 
-    /** "5 min ago", "in 2 hours", "12 Jan 2026": Android's own wording, so it follows the app's language. */
+    /**
+     * "5 min ago", "in 2 hours" within a week; after that a short date in the phone's language
+     * ("11 Dec", or "3 Dec 2025" from another year), so one list never mixes formats.
+     */
     fun relative(t: Instant): String {
         val now = System.currentTimeMillis()
-        if (abs(now - t.toEpochMilli()) < 60_000) {
-            // Seconds rather than "0 minutes ago"; Android words it in the app's language.
-            return android.text.format.DateUtils.getRelativeTimeSpanString(t.toEpochMilli(), now, android.text.format.DateUtils.SECOND_IN_MILLIS)
-                .toString().replaceFirstChar { it.lowercase(java.util.Locale.getDefault()) }
-        }
-        if (abs(now - t.toEpochMilli()) >= 14 * 86_400_000L) {
-            return DateTimeFormatter.ofPattern("d MMM yyyy").withZone(ZoneId.systemDefault()).format(t)
-        }
+        val ms = t.toEpochMilli()
+        if (abs(now - ms) >= 7 * 86_400_000L) return shortDate(t)
         // Lower-case first letter: it's mostly used mid-sentence ("Session ends in 7 days", German "endet in 7 Tagen").
-        return android.text.format.DateUtils.getRelativeTimeSpanString(
-            t.toEpochMilli(), now, android.text.format.DateUtils.MINUTE_IN_MILLIS, android.text.format.DateUtils.FORMAT_ABBREV_RELATIVE,
-        ).toString().replaceFirstChar { it.lowercase(java.util.Locale.getDefault()) }
+        // Only for this relative wording; a date's month name keeps its capital.
+        val unit = if (abs(now - ms) < 60_000) android.text.format.DateUtils.SECOND_IN_MILLIS else android.text.format.DateUtils.MINUTE_IN_MILLIS
+        return android.text.format.DateUtils.getRelativeTimeSpanString(ms, now, unit, android.text.format.DateUtils.FORMAT_ABBREV_RELATIVE)
+            .toString().replaceFirstChar { it.lowercase(Locale.getDefault()) }
+    }
+
+    /** "11 Dec" this year, "3 Dec 2025" otherwise, in the order and words of the phone's language. */
+    fun shortDate(t: Instant): String {
+        val zone = ZoneId.systemDefault()
+        val sameYear = t.atZone(zone).year == java.time.LocalDate.now(zone).year
+        val pattern = runCatching { android.text.format.DateFormat.getBestDateTimePattern(Locale.getDefault(), if (sameYear) "dMMM" else "dMMMyyyy") }
+            .getOrDefault(if (sameYear) "d MMM" else "d MMM yyyy")
+        return DateTimeFormatter.ofPattern(pattern, Locale.getDefault()).withZone(zone).format(t)
+    }
+
+    /** "jellyglance.example.com/sub" from "https://JellyGlance.Example.com/sub/": host names aren't case-sensitive, so show them quietly. */
+    fun displayHost(url: String): String {
+        val bare = url.trim().removePrefix("https://").removePrefix("http://").trimEnd('/')
+        val slash = bare.indexOf('/')
+        return if (slash < 0) bare.lowercase() else bare.substring(0, slash).lowercase() + bare.substring(slash)
     }
 
     fun fmtNum(v: Double): String {

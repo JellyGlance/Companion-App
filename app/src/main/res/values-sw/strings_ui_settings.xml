@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Mtindo wa wijeti</string>
     <string name="settings_widget_style_you_note">Material You hufuata rangi za mandhari ya skrini na hali ya mwanga au giza ya simu.</string>
     <string name="settings_widget_style_note">Inatumika kwa kila wijeti ya JellyGlance.</string>
-    <string name="settings_widget_add_note">Ongeza wijeti ya JellyGlance kutoka kichagua wijeti cha kizinduzi chako. Husasishwa chinichini pamoja na arifa zako.</string>
     <string name="settings_app_updates">Masasisho ya programu</string>
     <string name="settings_your_server">Seva yako</string>
     <string name="settings_open_dashboard">Fungua dashibodi ya JellyGlance</string>

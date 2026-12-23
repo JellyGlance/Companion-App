@@ -116,7 +116,6 @@
     <string name="settings_widget_style">小工具樣式</string>
     <string name="settings_widget_style_you_note">Material You 會跟隨你的桌布色彩以及手機的淺色或深色模式。</string>
     <string name="settings_widget_style_note">套用至所有 JellyGlance 小工具。</string>
-    <string name="settings_widget_add_note">從啟動器的小工具選擇器新增 JellyGlance 小工具。它會隨警示在背景更新。</string>
     <string name="settings_app_updates">應用程式更新</string>
     <string name="settings_your_server">你的伺服器</string>
     <string name="settings_open_dashboard">開啟 JellyGlance 儀表板</string>

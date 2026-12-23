@@ -79,7 +79,6 @@
     <string name="section_today_title">ഇന്ന്</string>
     <string name="section_today_about">പ്ലേകൾ, കാഴ്ചക്കാർ, കാണൽ സമയം</string>
     <string name="section_actions_title">ദ്രുത പ്രവർത്തനങ്ങൾ</string>
-    <string name="section_actions_about">സിങ്ക്, ഇന്റഗ്രേഷൻ പരിശോധന, ബാക്കപ്പ് (അഡ്മിനുകൾ)</string>
     <string name="section_peak_title">തിരക്കേറിയ സമയം</string>
     <string name="section_peak_about">ആളുകൾ എപ്പോൾ കാണുന്നു</string>
     <string name="section_runway_title">ഡിസ്ക് ശേഷി</string>

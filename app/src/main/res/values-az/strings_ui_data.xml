@@ -79,7 +79,6 @@
     <string name="section_today_title">Bu gün</string>
     <string name="section_today_about">Oynatmalar, izləyicilər və izləmə vaxtı</string>
     <string name="section_actions_title">Sürətli əməliyyatlar</string>
-    <string name="section_actions_about">Sinxronlaşdırma, inteqrasiya testi, ehtiyat nüsxə (adminlər)</string>
     <string name="section_peak_title">Pik saatlar</string>
     <string name="section_peak_about">İnsanlar nə vaxt izləyir</string>
     <string name="section_runway_title">Disk ehtiyatı</string>

@@ -81,7 +81,6 @@
     <string name="section_today_title">Aujourd\'hui</string>
     <string name="section_today_about">Lectures, spectateurs et temps de visionnage</string>
     <string name="section_actions_title">Actions rapides</string>
-    <string name="section_actions_about">Synchro, test des intégrations, sauvegarde (admins)</string>
     <string name="section_peak_title">Heures de pointe</string>
     <string name="section_peak_about">Quand les gens regardent</string>
     <string name="section_runway_title">Autonomie du disque</string>

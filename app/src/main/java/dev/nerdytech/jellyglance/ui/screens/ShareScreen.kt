@@ -119,7 +119,7 @@ fun ShareScreen(vm: AppViewModel, shared: String, openMedia: (MediaItem) -> Unit
                                 Text(m.title + if (m.year.isNotBlank()) " (${m.year})" else "", style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
                                 Text(requestsKindText(m.mediaType == "tv"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
-                            m.badge?.let { Pill(discoverBadgeText(it), if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
+                            m.badge?.let { Pill(discoverBadgeText(it), discoverBadgeColor(m)) }
                         }
                     }
                 }

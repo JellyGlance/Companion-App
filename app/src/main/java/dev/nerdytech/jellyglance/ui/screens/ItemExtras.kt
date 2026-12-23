@@ -70,7 +70,10 @@ import kotlinx.coroutines.launch
 
 /** Library stats, seasons/episodes and play history for an item; needs a signed-in session. */
 @Composable
-fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String = "", onRefresh: () -> Unit = {}) {
+fun ItemLibrarySections(
+    vm: AppViewModel, itemId: String, jellyGlanceUrl: String = "", onRefresh: () -> Unit = {},
+    openPerson: (dev.nerdytech.jellyglance.data.PersonRef) -> Unit = {}, openMedia: (dev.nerdytech.jellyglance.data.MediaItem) -> Unit = {},
+) {
     val settings by vm.settings.collectAsStateWithLifecycle()
     var stats by remember { mutableStateOf<ItemStats?>(null) }
     var seasons by remember { mutableStateOf<List<SeasonRow>>(emptyList()) }
@@ -81,17 +84,32 @@ fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String
         launch { runCatching { vm.library.itemHistory(itemId).items }.onSuccess { history = it }.onFailure { history = emptyList() } }
     }
     val s = stats
-    var seerr by remember { mutableStateOf<Map<String, Double>>(emptyMap()) }
+    // Seerr knows the cast, crew and facts the library doesn't keep; looked up by the title's TMDB id.
+    var seerrPage by remember { mutableStateOf<Pair<String, dev.nerdytech.jellyglance.data.MediaDetail>?>(null) }
+    var similar by remember { mutableStateOf<List<dev.nerdytech.jellyglance.data.MediaItem>>(emptyList()) }
+    val mediaType = if (s?.type == "Movie") "movie" else "tv"
     LaunchedEffect(s?.tmdb) {
         val tmdb = s?.tmdb ?: return@LaunchedEffect
-        seerr = vm.seerrRatings(if (s.type == "Movie") "movie" else "tv", tmdb)
+        // One more try after a moment: a failed lookup would otherwise leave the page without its cast.
+        seerrPage = vm.seerrDetail(mediaType, tmdb) ?: run { kotlinx.coroutines.delay(1500); vm.seerrDetail(mediaType, tmdb) }
+        seerrPage?.let { (src, _) -> tmdb.toIntOrNull()?.let { similar = vm.discover.recommendations(src, mediaType, it) } }
     }
+    val seerr = seerrPage?.second?.ratings ?: emptyMap()
     if (s != null) {
         ActionBar(vm, itemId, s, jellyGlanceUrl, onRefresh)
         RatingsRow(s, seerr)
+        seerrPage?.second?.tagline?.takeIf { it.isNotBlank() }?.let {
+            Spacer(Modifier.height(8.dp))
+            Text(it, style = MaterialTheme.typography.bodySmall, fontStyle = androidx.compose.ui.text.font.FontStyle.Italic, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
         if (s.overview.isNotBlank()) {
             Spacer(Modifier.height(12.dp))
             Text(s.overview, style = MaterialTheme.typography.bodyMedium)
+        }
+        seerrPage?.let { (src, d) ->
+            MediaDetails(mediaType, d)
+            if (d.cast.isNotEmpty()) CastRow(d.cast) { c -> openPerson(dev.nerdytech.jellyglance.data.PersonRef(src, c.id, c.name, c.imageUrl)) }
+            MoreLikeThis(similar, openMedia)
         }
         Spacer(Modifier.height(12.dp))
         Block(stringResource(R.string.item_in_your_library)) {
@@ -177,7 +195,12 @@ fun ItemLibrarySections(vm: AppViewModel, itemId: String, jellyGlanceUrl: String
     history?.let { h ->
         Block(stringResource(R.string.item_play_history)) {
             if (h.isEmpty()) Text(stringResource(R.string.item_no_plays), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            h.forEach { HistoryLine(it, showTitle = seasons.isNotEmpty(), baseUrl = settings.baseUrl) }
+            // The latest few, then the rest on request: a busy show's history would otherwise bury everything below it.
+            var all by remember(itemId) { mutableStateOf(false) }
+            (if (all) h else h.take(8)).forEach { HistoryLine(it, showTitle = seasons.isNotEmpty(), baseUrl = settings.baseUrl) }
+            if (!all && h.size > 8) androidx.compose.material3.TextButton(onClick = { all = true }) {
+                Text(pluralStringResource(R.plurals.item_show_all_plays, h.size, h.size))
+            }
         }
     }
 }
@@ -201,7 +224,7 @@ fun HistoryLine(r: HistoryRow, showTitle: Boolean = true, showUser: Boolean = tr
             Text(r.at?.let { Fields.formatString(it) } ?: "", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (r.method.isNotBlank()) {
                 val trans = r.method.contains("transcode", true)
-                Pill(if (trans) stringResource(R.string.item_transcode) else stringResource(R.string.item_direct), if (trans) Warn else MaterialTheme.colorScheme.primary)
+                Pill(if (trans) stringResource(R.string.item_transcode) else stringResource(R.string.item_direct), if (trans) Warn else StatusColors.Direct)
             }
         }
     }

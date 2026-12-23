@@ -148,16 +148,23 @@ class AppViewModel : ViewModel() {
     private var seerrSource: String? = null
 
     /** Ratings for a library title from Seerr (IMDb, Rotten Tomatoes...), found by its TMDB id. */
-    suspend fun seerrRatings(mediaType: String, tmdbId: String): Map<String, Double> {
-        val id = tmdbId.toIntOrNull() ?: return emptyMap()
-        val src = seerrSource ?: runCatching { app.discover.rows().first }.getOrNull()?.ifBlank { null }?.also { seerrSource = it } ?: return emptyMap()
-        return runCatching { app.discover.detail(src, mediaType, id).ratings }.getOrDefault(emptyMap())
+    suspend fun seerrRatings(mediaType: String, tmdbId: String): Map<String, Double> = seerrDetail(mediaType, tmdbId)?.second?.ratings ?: emptyMap()
+
+    /** Seerr's full page for a library title (cast, crew, facts), with the Seerr source it came from; null without Seerr. */
+    suspend fun seerrDetail(mediaType: String, tmdbId: String): Pair<String, dev.nerdytech.jellyglance.data.MediaDetail>? {
+        val id = tmdbId.toIntOrNull() ?: return null
+        val src = seerrSource ?: runCatching { app.discover.rows().first }.getOrNull()?.ifBlank { null }?.also { seerrSource = it } ?: return null
+        return runCatching { src to app.discover.detail(src, mediaType, id) }.getOrNull()
     }
     val library get() = app.library
     val admin get() = app.admin
 
     /** The title the media page shows; set before navigating there. */
     var selectedMedia: dev.nerdytech.jellyglance.data.MediaItem? = null
+    /** What each open title / person page shows, by back-stack entry, so going back shows the right one. */
+    val mediaPages = mutableMapOf<String, dev.nerdytech.jellyglance.data.MediaItem>()
+    var selectedPerson: dev.nerdytech.jellyglance.data.PersonRef? = null
+    val personPages = mutableMapOf<String, dev.nerdytech.jellyglance.data.PersonRef>()
     var selectedUser: dev.nerdytech.jellyglance.data.UserRow? = null
 
     /** Refreshes the request list after a new request so it shows up straight away. */
@@ -243,7 +250,20 @@ class AppViewModel : ViewModel() {
     }
 
     /** Ends this account's session; its saved copy in the server list goes too, so switching back needs a fresh sign-in. */
-    fun signOutAccount() = servers.remove(servers.of(settings.value).key).let { clearCache() }.also { app.live.stop(); clearStreamNotifications() }.let { updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionIssued = 0, sessionExpired = false, sessionPermissions = null) } }
+    /** Revokes the session server-side in the background, with the token captured before it's cleared here. */
+    private fun endSessionOnServer() {
+        val before = settings.value
+        kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.IO).launch { app.api.endSession(before) }
+    }
+
+    fun signOutAccount() {
+        endSessionOnServer()
+        servers.remove(servers.of(settings.value).key)
+        clearCache()
+        app.live.stop()
+        clearStreamNotifications()
+        updateSettings { it.copy(sessionToken = "", sessionUser = "", sessionRole = "", sessionUserId = "", sessionExp = 0, sessionIssued = 0, sessionExpired = false, sessionPermissions = null) }
+    }
 
     /** Recent and saved searches: search everything, and the request search. */
     val searchHistory = dev.nerdytech.jellyglance.data.SearchHistory(app, "search")
@@ -299,6 +319,7 @@ class AppViewModel : ViewModel() {
     fun removeServer(key: String) = servers.remove(key)
 
     fun signOut() {
+        endSessionOnServer()
         servers.remove(servers.of(settings.value).key)
         app.live.stop()
         clearStreamNotifications()

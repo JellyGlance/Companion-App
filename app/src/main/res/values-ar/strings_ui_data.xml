@@ -79,7 +79,6 @@
     <string name="section_today_title">اليوم</string>
     <string name="section_today_about">التشغيلات والمشاهدون ووقت المشاهدة</string>
     <string name="section_actions_title">إجراءات سريعة</string>
-    <string name="section_actions_about">المزامنة واختبار التكاملات والنسخ الاحتياطي (للمشرفين)</string>
     <string name="section_peak_title">ساعات الذروة</string>
     <string name="section_peak_about">متى يشاهد الناس</string>
     <string name="section_runway_title">مدى القرص</string>

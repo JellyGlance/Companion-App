@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Kol kas nėra naudotojų su veikla. JellyGlance čia parodys žmones, kai iš Jellyfin sinchronizuos jų peržiūras.</string>
+    <string name="requests_step_approved">Patvirtinta</string>
+    <string name="requests_step_grabbed">Paimta</string>
+    <string name="activity_hide_short">Slėpti trumpesnius nei 1 min.</string>
+    <string name="admin_group_server">Serveris</string>
+    <string name="admin_group_media">Medija</string>
+    <string name="admin_group_people">Žmonės</string>
+    <string name="admin_group_connections">Ryšiai</string>
+    <string name="home_card_expand">Rodyti: %1$s</string>
+    <string name="home_card_collapse">Slėpti: %1$s</string>
+    <string name="section_actions_about_custom">Jūsų mygtukai-nuorodos (administratoriams)</string>
+    <string name="settings_widget_add_note_all">JellyGlance valdiklius pridėkite per paleidimo programos valdiklių sąrašą: trumpa apžvalga, dabar leidžiama, užklausos, serverio būklė ir serverio apkrova, neseniai pridėta, netrukus, atsisiuntimai, šįvakar ir saugykla. Jie atnaujinami fone kartu su jūsų įspėjimais.</string>
+    <string name="request_pick_latest">Naujausias sezonas</string>
+    <string name="request_pick_upcoming">Tik būsimi</string>
+    <string name="request_season_upcoming">Dar neparodytas</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d sezonas</item>
+        <item quantity="few">%d sezonai</item>
+        <item quantity="many">%d sezono</item>
+        <item quantity="other">%d sezonų</item>
+    </plurals>
+    <string name="request_first_aired">Pirmą kartą parodyta %1$s</string>
+    <string name="request_released">Išleista %1$s</string>
+    <string name="request_open_in_seerr">Atidaryti Seerr</string>
+    <string name="detail_status">Būsena</string>
+    <string name="detail_next_episode">Kita serija</string>
+    <string name="detail_network">Kanalas</string>
+    <string name="detail_created_by">Kūrėjai</string>
+    <string name="detail_directed_by">Režisierius</string>
+    <string name="detail_written_by">Scenarijus</string>
+    <string name="detail_studio">Studija</string>
+    <string name="detail_rated">Amžiaus cenzas</string>
+    <string name="detail_collection">Kolekcija</string>
+    <string name="detail_budget">Biudžetas</string>
+    <string name="detail_box_office">Pajamos</string>
+    <string name="detail_more_like_this">Panašūs</string>
+    <string name="detail_status_returning">Tęsiamas serialas</string>
+    <string name="detail_status_ended">Baigtas</string>
+    <string name="detail_status_canceled">Atšauktas</string>
+    <string name="detail_status_in_production">Kuriamas</string>
+    <string name="detail_status_released">Išleistas</string>
+    <string name="detail_status_post_production">Postprodukcija</string>
+    <string name="detail_status_planned">Planuojamas</string>
+    <string name="person_read_more">Skaityti daugiau</string>
+    <string name="person_known_for">Žinomas iš</string>
+    <string name="person_behind_camera">Už kameros</string>
+    <string name="person_search_titles">Ieškoti jų kūrinių</string>
+    <string name="person_open_tmdb">Atidaryti TMDB</string>
+    <string name="person_born">Gimė %1$s (%2$d m.)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d m.)</string>
+    <string name="person_dept_acting">Aktorius</string>
+    <string name="person_dept_directing">Režisierius</string>
+    <string name="person_dept_writing">Scenaristas</string>
+    <string name="person_dept_production">Prodiuseris</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Rodyti %d paleidimą</item>
+        <item quantity="few">Rodyti visus %d paleidimus</item>
+        <item quantity="many">Rodyti visus %d paleidimo</item>
+        <item quantity="other">Rodyti visus %d paleidimų</item>
+    </plurals>
+</resources>

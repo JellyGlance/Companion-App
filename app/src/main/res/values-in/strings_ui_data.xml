@@ -81,7 +81,6 @@
     <string name="section_today_title">Hari ini</string>
     <string name="section_today_about">Putaran, penonton, dan waktu tonton</string>
     <string name="section_actions_title">Tindakan cepat</string>
-    <string name="section_actions_about">Sinkron, uji integrasi, cadangan (admin)</string>
     <string name="section_peak_title">Jam sibuk</string>
     <string name="section_peak_about">Kapan orang menonton</string>
     <string name="section_runway_title">Sisa ruang disk</string>

@@ -81,7 +81,6 @@
     <string name="section_today_title">Danas</string>
     <string name="section_today_about">Reprodukcije, gledatelji i vrijeme gledanja</string>
     <string name="section_actions_title">Brze radnje</string>
-    <string name="section_actions_about">Sinkronizacija, test integracija, sigurnosna kopija (administratori)</string>
     <string name="section_peak_title">Vršni sati</string>
     <string name="section_peak_about">Kada se gleda</string>
     <string name="section_runway_title">Preostali prostor diska</string>

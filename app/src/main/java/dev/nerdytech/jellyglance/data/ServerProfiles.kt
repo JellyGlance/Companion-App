@@ -19,7 +19,7 @@ class ServerProfiles(context: Context) {
     ) {
         /** One entry per server and account. */
         val key: String get() = baseUrl.trim().trimEnd('/').lowercase() + "|" + sessionUserId.ifBlank { sessionUser }
-        val host: String get() = baseUrl.removePrefix("https://").removePrefix("http://").trimEnd('/')
+        val host: String get() = Fields.displayHost(baseUrl)
     }
 
     private val prefs = context.getSharedPreferences("servers", Context.MODE_PRIVATE)

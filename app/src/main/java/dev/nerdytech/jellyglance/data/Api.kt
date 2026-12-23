@@ -22,6 +22,8 @@ class ApiException(
     val detail: String = "",
     /** With RATE_LIMITED: how long JellyGlance asked us to wait. */
     val retryAfterMs: Long = 0,
+    /** JellyGlance's machine-readable error code (1.4.5+), e.g. SESSION_REVOKED; "" from older servers. */
+    val code: String = "",
 ) : Exception(detail.ifBlank { kind.message }) {
     enum class Kind(val short: String, val message: String) {
         NOT_CONFIGURED("Setup", "Not configured yet: enter your JellyGlance URL."),
@@ -51,7 +53,7 @@ object ReadOnly {
     fun blocks(method: String, route: String): Boolean {
         val path = route.substringBefore('?')
         return if (method.startsWith("GET")) WRITE_GETS.any { path.endsWith(it) }
-        else READ_POSTS.none { path.startsWith(it) }
+        else path != "/api/login-sessions/current" && READ_POSTS.none { path.startsWith(it) }
     }
 }
 
@@ -83,6 +85,18 @@ class JellyGlanceApi(
     /** PUT and DELETE for admin routes; a non-JSON reply is fine. */
     suspend fun request(method: String, route: String, body: JSONObject?): Any? =
         withSessionFallback(true, null) { session -> request(method, route, body?.toString(), null, session) }
+
+    /** The server address requests currently go to. */
+    fun currentBaseUrl(): String = settings().baseUrl
+
+    /**
+     * Ends [s]'s session on the server too (newer servers list and revoke sessions), so a copied token
+     * stops working. Best effort: older servers don't have the route, and signing out never waits on it.
+     */
+    suspend fun endSession(s: AppSettings) {
+        if (!s.signedIn) return
+        runCatching { request("DELETE", "/api/login-sessions/current", null, s, session = true) }
+    }
 
     /** Swaps the current session for a fresh one (POST /auth/refresh). No API key fallback. */
     suspend fun renewSession(): Any? = request("POST", "/auth/refresh", JSONObject().put("client", Auth.APP_CLIENT).toString(), null, session = true)
@@ -174,6 +188,8 @@ class JellyGlanceApi(
             conn.readTimeout = 10000
             conn.setRequestProperty("Accept", "application/json")
             conn.setRequestProperty("User-Agent", "jellyglance-android/${BuildConfig.VERSION_NAME}")
+            // Which app and version is calling, so the server can log it (and later warn about old versions).
+            conn.setRequestProperty("X-Client", CLIENT_HEADER)
             if (session) conn.setRequestProperty("Authorization", "Bearer " + s.sessionToken)
             else if (s.apiKey.isNotBlank()) conn.setRequestProperty("x-api-token", s.apiKey.trim())
             if (body != null) {
@@ -220,7 +236,9 @@ class JellyGlanceApi(
         /** Reads rate limited for up to this long wait and retry once; longer waits show "Busy". */
         const val MAX_INLINE_RETRY_MS = 5_000L
 
-        private val OWN_AUTH_FAILURE = Regex("invalid token|authentication failed|invalid api key|no api keys", RegexOption.IGNORE_CASE)
+        /** "companion/1.0.10" (a debug build keeps its "-debug" suffix). */
+        val CLIENT_HEADER = "companion/" + BuildConfig.VERSION_NAME
+        private val OWN_AUTH_FAILURE = Regex("invalid token|authentication failed|invalid api key|no api keys|session was signed out", RegexOption.IGNORE_CASE)
         private val ACCOUNT_DISABLED = Regex("disabled in JellyGlance", RegexOption.IGNORE_CASE)
 
         /**
@@ -236,6 +254,15 @@ class JellyGlanceApi(
          */
         fun failureFor(code: Int, text: String): ApiException? {
             val msg = serverMessage(text)
+            // Newer servers say what went wrong with a code; that wins over reading the message.
+            val errorCode = runCatching { JSONObject(text).optString("code") }.getOrDefault("")
+            if (code !in 200..299 && errorCode.isNotBlank()) when (errorCode) {
+                "AUTH_INVALID", "SESSION_EXPIRED", "SESSION_REVOKED", "ACCOUNT_DISABLED" -> return ApiException(ApiException.Kind.AUTH, msg, code = errorCode)
+                "FORBIDDEN", "NOT_LINKED", "READ_ONLY_DEMO" -> return ApiException(ApiException.Kind.FORBIDDEN, msg, code = errorCode)
+                "NOT_FOUND" -> return ApiException(ApiException.Kind.MISSING, msg, code = errorCode)
+                "UNAVAILABLE", "SEERR_UNAVAILABLE", "JELLYFIN_UNREACHABLE" -> return ApiException(ApiException.Kind.UNAVAILABLE, msg, code = errorCode)
+                else -> Unit // BAD_REQUEST, INTERNAL, RATE_LIMITED and anything new: the status decides, below.
+            }
             return when {
                 code in 200..299 -> null
                 code == 401 && isOwnAuthFailure(text) -> ApiException(ApiException.Kind.AUTH, msg)

@@ -127,7 +127,6 @@
     <string name="settings_widget_style">سبک ویجت</string>
     <string name="settings_widget_style_you_note">Material You از رنگ‌های والپیپر و حالت روشن یا تیرهٔ گوشی پیروی می‌کند.</string>
     <string name="settings_widget_style_note">روی همهٔ ویجت‌های JellyGlance اعمال می‌شود.</string>
-    <string name="settings_widget_add_note">ویجت JellyGlance را از فهرست ویجت‌های لانچر اضافه کنید. همراه با هشدارهایتان در پس‌زمینه به‌روز می‌شود.</string>
 
     <string name="settings_app_updates">به‌روزرسانی‌های برنامه</string>
     <string name="settings_your_server">سرور شما</string>

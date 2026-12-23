@@ -137,7 +137,6 @@
     <string name="settings_widget_style">Widget style</string>
     <string name="settings_widget_style_you_note">Material You follows your wallpaper colours and the phone\'s light or dark mode.</string>
     <string name="settings_widget_style_note">Applies to every JellyGlance widget.</string>
-    <string name="settings_widget_add_note">Add the JellyGlance widget from your launcher\'s widget picker. It updates in the background with your alerts.</string>
 
     <!-- Settings: about -->
     <string name="settings_app_updates">App updates</string>

@@ -79,7 +79,6 @@
     <string name="section_today_title">오늘</string>
     <string name="section_today_about">재생, 시청자, 시청 시간</string>
     <string name="section_actions_title">빠른 작업</string>
-    <string name="section_actions_about">동기화, 연동 테스트, 백업 (관리자)</string>
     <string name="section_peak_title">피크 시간</string>
     <string name="section_peak_about">사람들이 시청하는 시간</string>
     <string name="section_runway_title">디스크 여유</string>

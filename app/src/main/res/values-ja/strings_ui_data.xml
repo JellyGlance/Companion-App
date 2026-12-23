@@ -81,7 +81,6 @@
     <string name="section_today_title">今日</string>
     <string name="section_today_about">再生、視聴者、視聴時間</string>
     <string name="section_actions_title">クイック操作</string>
-    <string name="section_actions_about">同期、連携テスト、バックアップ(管理者)</string>
     <string name="section_peak_title">ピーク時間</string>
     <string name="section_peak_about">視聴が多い時間帯</string>
     <string name="section_runway_title">ディスク残り期間</string>

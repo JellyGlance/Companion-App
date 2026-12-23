@@ -127,7 +127,6 @@
     <string name="settings_widget_style">विजेट स्टाइल</string>
     <string name="settings_widget_style_you_note">Material You आपके वॉलपेपर के रंग और फ़ोन के लाइट या डार्क मोड के हिसाब से चलता है।</string>
     <string name="settings_widget_style_note">सभी JellyGlance विजेट पर लागू होता है।</string>
-    <string name="settings_widget_add_note">अपने लॉन्चर के विजेट पिकर से JellyGlance विजेट जोड़ें। यह आपके अलर्ट के साथ बैकग्राउंड में अपडेट होता है।</string>
 
     <string name="settings_app_updates">ऐप अपडेट</string>
     <string name="settings_your_server">आपका सर्वर</string>

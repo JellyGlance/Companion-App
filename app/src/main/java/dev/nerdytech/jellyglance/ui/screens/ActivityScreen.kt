@@ -20,7 +20,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.LargeTopAppBar
+import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -93,7 +93,7 @@ private fun LegacyActivity(vm: AppViewModel, onUsers: () -> Unit, onLibraries: (
     Scaffold(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
-            LargeTopAppBar(
+            TopAppBar(
                 title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_activity)) }, scrollBehavior = scroll,
                 actions = {
                     androidx.compose.material3.IconButton(onClick = { open("alert-history") }) {

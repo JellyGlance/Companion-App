@@ -79,7 +79,6 @@
     <string name="section_today_title">Hoy</string>
     <string name="section_today_about">Reproducciones, espectadores y tiempo visto</string>
     <string name="section_actions_title">Acciones rápidas</string>
-    <string name="section_actions_about">Sincronizar, probar integraciones, copia (admins)</string>
     <string name="section_peak_title">Horas punta</string>
     <string name="section_peak_about">Cuándo se ve contenido</string>
     <string name="section_runway_title">Margen de disco</string>

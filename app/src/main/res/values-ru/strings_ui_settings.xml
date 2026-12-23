@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Стиль виджета</string>
     <string name="settings_widget_style_you_note">Material You следует цветам обоев и светлому или тёмному режиму телефона.</string>
     <string name="settings_widget_style_note">Применяется ко всем виджетам JellyGlance.</string>
-    <string name="settings_widget_add_note">Добавьте виджет JellyGlance через меню виджетов лаунчера. Он обновляется в фоне вместе с оповещениями.</string>
     <string name="settings_app_updates">Обновления приложения</string>
     <string name="settings_your_server">Ваш сервер</string>
     <string name="settings_open_dashboard">Открыть панель JellyGlance</string>

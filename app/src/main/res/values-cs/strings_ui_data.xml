@@ -79,7 +79,6 @@
     <string name="section_today_title">Dnes</string>
     <string name="section_today_about">Přehrání, diváci a doba sledování</string>
     <string name="section_actions_title">Rychlé akce</string>
-    <string name="section_actions_about">Synchronizace, test integrací, záloha (správci)</string>
     <string name="section_peak_title">Špičky</string>
     <string name="section_peak_about">Kdy se sleduje</string>
     <string name="section_runway_title">Rezerva disku</string>

@@ -81,7 +81,6 @@
     <string name="section_today_title">ఈరోజు</string>
     <string name="section_today_about">ప్లేలు, వీక్షకులు మరియు వీక్షణ సమయం</string>
     <string name="section_actions_title">త్వరిత చర్యలు</string>
-    <string name="section_actions_about">సింక్, ఇంటిగ్రేషన్‌ల పరీక్ష, బ్యాకప్ (అడ్మిన్‌లు)</string>
     <string name="section_peak_title">రద్దీ సమయాలు</string>
     <string name="section_peak_about">ప్రజలు ఎప్పుడు చూస్తారు</string>
     <string name="section_runway_title">డిస్క్ మిగులు</string>

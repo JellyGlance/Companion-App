@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Ainda não há utilizadores com atividade. O JellyGlance lista as pessoas aqui depois de sincronizar as reproduções delas a partir do Jellyfin.</string>
+    <string name="requests_step_approved">Aprovado</string>
+    <string name="requests_step_grabbed">Obtido</string>
+    <string name="activity_hide_short">Ocultar menos de 1 min</string>
+    <string name="admin_group_server">Servidor</string>
+    <string name="admin_group_media">Multimédia</string>
+    <string name="admin_group_people">Pessoas</string>
+    <string name="admin_group_connections">Ligações</string>
+    <string name="home_card_expand">Mostrar %1$s</string>
+    <string name="home_card_collapse">Ocultar %1$s</string>
+    <string name="section_actions_about_custom">Os seus próprios botões de atalho (administradores)</string>
+    <string name="settings_widget_add_note_all">Adicione widgets do JellyGlance a partir do seletor de widgets do seu launcher: visão geral, em reprodução, pedidos, estado e carga do servidor, adicionados recentemente, brevemente, transferências, esta noite e armazenamento. São atualizados em segundo plano juntamente com os seus alertas.</string>
+    <string name="request_pick_latest">Temporada mais recente</string>
+    <string name="request_pick_upcoming">Apenas futuras</string>
+    <string name="request_season_upcoming">Ainda não exibida</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d temporada</item>
+        <item quantity="many">%d de temporadas</item>
+        <item quantity="other">%d temporadas</item>
+    </plurals>
+    <string name="request_first_aired">Estreou a %1$s</string>
+    <string name="request_released">Lançado a %1$s</string>
+    <string name="request_open_in_seerr">Abrir no Seerr</string>
+    <string name="detail_status">Estado</string>
+    <string name="detail_next_episode">Próximo episódio</string>
+    <string name="detail_network">Canal</string>
+    <string name="detail_created_by">Criado por</string>
+    <string name="detail_directed_by">Realizado por</string>
+    <string name="detail_written_by">Escrito por</string>
+    <string name="detail_studio">Estúdio</string>
+    <string name="detail_rated">Classificação</string>
+    <string name="detail_collection">Coleção</string>
+    <string name="detail_budget">Orçamento</string>
+    <string name="detail_box_office">Bilheteira</string>
+    <string name="detail_more_like_this">Mais como este</string>
+    <string name="detail_status_returning">Em exibição</string>
+    <string name="detail_status_ended">Terminada</string>
+    <string name="detail_status_canceled">Cancelada</string>
+    <string name="detail_status_in_production">Em produção</string>
+    <string name="detail_status_released">Lançado</string>
+    <string name="detail_status_post_production">Pós-produção</string>
+    <string name="detail_status_planned">Planeado</string>
+    <string name="person_read_more">Ler mais</string>
+    <string name="person_known_for">Conhecido por</string>
+    <string name="person_behind_camera">Atrás das câmaras</string>
+    <string name="person_search_titles">Pesquisar títulos</string>
+    <string name="person_open_tmdb">Abrir no TMDB</string>
+    <string name="person_born">Nasceu a %1$s (%2$d anos)</string>
+    <string name="person_born_died">%1$s a %2$s (%3$d anos)</string>
+    <string name="person_dept_acting">Ator</string>
+    <string name="person_dept_directing">Realizador</string>
+    <string name="person_dept_writing">Argumentista</string>
+    <string name="person_dept_production">Produtor</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Mostrar %d reprodução</item>
+        <item quantity="many">Mostrar todas as %d reproduções</item>
+        <item quantity="other">Mostrar todas as %d reproduções</item>
+    </plurals>
+</resources>

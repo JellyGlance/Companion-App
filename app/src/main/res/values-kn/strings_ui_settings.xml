@@ -118,7 +118,6 @@
     <string name="settings_widget_style">ವಿಜೆಟ್ ಶೈಲಿ</string>
     <string name="settings_widget_style_you_note">Material You ನಿಮ್ಮ ವಾಲ್‌ಪೇಪರ್ ಬಣ್ಣಗಳು ಮತ್ತು ಫೋನ್‌ನ ಲೈಟ್ ಅಥವಾ ಡಾರ್ಕ್ ಮೋಡ್ ಅನುಸರಿಸುತ್ತದೆ.</string>
     <string name="settings_widget_style_note">ಎಲ್ಲಾ JellyGlance ವಿಜೆಟ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.</string>
-    <string name="settings_widget_add_note">ನಿಮ್ಮ ಲಾಂಚರ್‌ನ ವಿಜೆಟ್ ಪಿಕರ್‌ನಿಂದ JellyGlance ವಿಜೆಟ್ ಸೇರಿಸಿ. ಇದು ನಿಮ್ಮ ಎಚ್ಚರಿಕೆಗಳೊಂದಿಗೆ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತದೆ.</string>
     <string name="settings_app_updates">ಆ್ಯಪ್ ಅಪ್‌ಡೇಟ್‌ಗಳು</string>
     <string name="settings_your_server">ನಿಮ್ಮ ಸರ್ವರ್</string>
     <string name="settings_open_dashboard">JellyGlance ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ತೆರೆಯಿರಿ</string>

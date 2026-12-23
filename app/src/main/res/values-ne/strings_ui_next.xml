@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">अहिलेसम्म गतिविधि भएका प्रयोगकर्ता छैनन्। Jellyfin बाट उनीहरूका प्ले सिंक भएपछि JellyGlance ले यहाँ व्यक्तिहरू देखाउँछ।</string>
+    <string name="requests_step_approved">स्वीकृत</string>
+    <string name="requests_step_grabbed">प्राप्त गरियो</string>
+    <string name="activity_hide_short">1 मिनेटभन्दा कम लुकाउनुहोस्</string>
+    <string name="admin_group_server">सर्भर</string>
+    <string name="admin_group_media">मिडिया</string>
+    <string name="admin_group_people">व्यक्तिहरू</string>
+    <string name="admin_group_connections">जडानहरू</string>
+    <string name="home_card_expand">%1$s देखाउनुहोस्</string>
+    <string name="home_card_collapse">%1$s लुकाउनुहोस्</string>
+    <string name="section_actions_about_custom">तपाईंका आफ्नै सर्टकट बटनहरू (प्रशासक)</string>
+    <string name="settings_widget_add_note_all">आफ्नो लन्चरको विजेट छनोटबाट JellyGlance विजेटहरू थप्नुहोस्: एक नजरमा, अहिले प्ले हुँदै, अनुरोधहरू, सर्भर स्थिति र सर्भर भार, भर्खरै थपिएका, आगामी, डाउनलोडहरू, आज राति र भण्डारण। तिनीहरू तपाईंका सूचनाहरूसँगै पृष्ठभूमिमा अपडेट हुन्छन्।</string>
+    <string name="request_pick_latest">पछिल्लो सिजन</string>
+    <string name="request_pick_upcoming">आगामी मात्र</string>
+    <string name="request_season_upcoming">अझै प्रसारण भएको छैन</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d सिजन</item>
+        <item quantity="other">%d सिजनहरू</item>
+    </plurals>
+    <string name="request_first_aired">पहिलो प्रसारण %1$s</string>
+    <string name="request_released">रिलिज %1$s</string>
+    <string name="request_open_in_seerr">Seerr मा खोल्नुहोस्</string>
+    <string name="detail_status">स्थिति</string>
+    <string name="detail_next_episode">अर्को एपिसोड</string>
+    <string name="detail_network">नेटवर्क</string>
+    <string name="detail_created_by">सिर्जनाकर्ता</string>
+    <string name="detail_directed_by">निर्देशन</string>
+    <string name="detail_written_by">लेखन</string>
+    <string name="detail_studio">स्टुडियो</string>
+    <string name="detail_rated">उमेर सीमा</string>
+    <string name="detail_collection">संग्रह</string>
+    <string name="detail_budget">बजेट</string>
+    <string name="detail_box_office">कमाइ</string>
+    <string name="detail_more_like_this">यस्तै अरू</string>
+    <string name="detail_status_returning">जारी शृङ्खला</string>
+    <string name="detail_status_ended">सकियो</string>
+    <string name="detail_status_canceled">रद्द</string>
+    <string name="detail_status_in_production">निर्माणमा</string>
+    <string name="detail_status_released">रिलिज भयो</string>
+    <string name="detail_status_post_production">पोस्ट प्रोडक्सन</string>
+    <string name="detail_status_planned">योजनाबद्ध</string>
+    <string name="person_read_more">थप पढ्नुहोस्</string>
+    <string name="person_known_for">चर्चित कृतिहरू</string>
+    <string name="person_behind_camera">क्यामेरा पछाडि</string>
+    <string name="person_search_titles">उहाँका शीर्षकहरू खोज्नुहोस्</string>
+    <string name="person_open_tmdb">TMDB मा खोल्नुहोस्</string>
+    <string name="person_born">जन्म %1$s (उमेर %2$d)</string>
+    <string name="person_born_died">%1$s देखि %2$s (उमेर %3$d)</string>
+    <string name="person_dept_acting">अभिनेता</string>
+    <string name="person_dept_directing">निर्देशक</string>
+    <string name="person_dept_writing">लेखक</string>
+    <string name="person_dept_production">निर्माता</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">सबै %d प्ले देखाउनुहोस्</item>
+        <item quantity="other">सबै %d प्ले देखाउनुहोस्</item>
+    </plurals>
+</resources>

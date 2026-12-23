@@ -116,7 +116,6 @@
     <string name="settings_widget_style">สไตล์วิดเจ็ต</string>
     <string name="settings_widget_style_you_note">Material You ใช้สีจากวอลเปเปอร์และโหมดสว่างหรือมืดของโทรศัพท์</string>
     <string name="settings_widget_style_note">ใช้กับวิดเจ็ต JellyGlance ทั้งหมด</string>
-    <string name="settings_widget_add_note">เพิ่มวิดเจ็ต JellyGlance จากตัวเลือกวิดเจ็ตของลอนเชอร์ วิดเจ็ตจะอัปเดตเบื้องหลังพร้อมกับการแจ้งเตือน</string>
     <string name="settings_app_updates">การอัปเดตแอป</string>
     <string name="settings_your_server">เซิร์ฟเวอร์ของคุณ</string>
     <string name="settings_open_dashboard">เปิดแดชบอร์ด JellyGlance</string>

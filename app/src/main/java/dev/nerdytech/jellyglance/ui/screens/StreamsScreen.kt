@@ -47,7 +47,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LargeTopAppBar
+import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
@@ -138,7 +138,7 @@ fun StreamsScreen(vm: AppViewModel, openItem: (String, String) -> Unit, openUser
     Scaffold(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
-            LargeTopAppBar(
+            TopAppBar(
                 title = { BrandTitle(if (streams.isEmpty()) androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_streams) else pluralStringResource(R.plurals.streams_streaming_count, streams.size, streams.size)) },
                 scrollBehavior = scroll,
                 actions = {

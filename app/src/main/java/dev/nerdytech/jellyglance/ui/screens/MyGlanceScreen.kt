@@ -273,7 +273,7 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                                 items(comingUp) { r ->
                                     Column(Modifier.width(104.dp)) {
-                                        Poster(Models.absolute(settings.baseUrl, r.posterUrl), 104.dp)
+                                        Poster(Models.absolute(settings.baseUrl, r.posterUrl), 104.dp, title = r.title)
                                         Text(r.title, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                                         Text(dayLabel(r.date, ctx), style = MaterialTheme.typography.labelSmall, color = brand.primary)
                                     }
@@ -292,7 +292,7 @@ fun MyGlanceScreen(vm: AppViewModel, openItem: (String, String) -> Unit, onSetti
                         LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             items(myRequests.take(30)) { r ->
                                 Column(Modifier.width(104.dp).clickable { r.jellyfinItemId?.let { id -> openItem(id, r.title) } ?: onRequests() }) {
-                                    Poster(r.posterUrl, 104.dp)
+                                    Poster(r.posterUrl, 104.dp, title = r.title)
                                     Text(r.title, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                                     Text(r.statusLabel, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                 }
@@ -383,7 +383,7 @@ private fun androidx.compose.foundation.lazy.LazyListScope.rail(
             LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 items(items) { m ->
                     Column(Modifier.width(104.dp).clickable { onTap(m) }) {
-                        Poster(Models.posterUrl(baseUrl, m.imageId, 240), 104.dp)
+                        Poster(Models.posterUrl(baseUrl, m.imageId, 240), 104.dp, title = m.title)
                         if (m.progress in 1..99) MiniProgress(m.progress / 100f, MaterialTheme.colorScheme.primary, Modifier.padding(top = 4.dp))
                         Spacer(Modifier.height(4.dp))
                         Text(m.title, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)

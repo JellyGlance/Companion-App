@@ -30,7 +30,7 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LargeTopAppBar
+import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
@@ -124,7 +124,7 @@ fun RequestsScreen(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
             Column {
-                LargeTopAppBar(title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_requests)) }, scrollBehavior = scroll)
+                TopAppBar(title = { BrandTitle(androidx.compose.ui.res.stringResource(dev.nerdytech.jellyglance.R.string.tab_requests)) }, scrollBehavior = scroll)
                 if (settings.signedIn) androidx.compose.material3.PrimaryTabRow(selectedTabIndex = pane) {
                     listOf(stringResource(R.string.requests_tab_discover), stringResource(R.string.tab_requests)).forEachIndexed { i, t ->
                         androidx.compose.material3.Tab(selected = pane == i, onClick = { pane = i }, text = { Text(t) })
@@ -164,7 +164,7 @@ fun RequestsScreen(
                                     fun n(label: String, widget: Int) = if (full != null) all.count { it.statusLabel == label } else widget
                                     Count(if (full != null) all.size else summary.total, stringResource(R.string.requests_total), MaterialTheme.colorScheme.onSurface, Modifier.weight(1f))
                                     Count(n("Pending", summary.pending), stringResource(R.string.requests_status_pending), Color(Category.REQUESTS.color), Modifier.weight(1f))
-                                    Count(n("Approved", summary.approved), stringResource(R.string.requests_status_approved), MaterialTheme.colorScheme.primary, Modifier.weight(1f))
+                                    Count(n("Approved", summary.approved), stringResource(R.string.requests_status_in_progress), Warn, Modifier.weight(1f))
                                     Count(n("Available", summary.available), stringResource(R.string.available), Good, Modifier.weight(1f))
                                 }
                                 if (full == null && all.none { it.hasTitle }) {
@@ -308,7 +308,7 @@ private fun Count(n: Int, label: String, color: Color, modifier: Modifier) {
 @Composable
 private fun requestColor(label: String): Color = when (label) {
     "Pending" -> Color(Category.REQUESTS.color)
-    "Approved" -> MaterialTheme.colorScheme.primary
+    "Approved" -> Warn  // approved but not in the library yet: "in progress", as the request queue shows it
     "Available" -> Good
     "Declined", "Failed" -> Alert
     else -> MaterialTheme.colorScheme.onSurfaceVariant

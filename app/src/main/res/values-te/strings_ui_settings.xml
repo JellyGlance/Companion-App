@@ -118,7 +118,6 @@
     <string name="settings_widget_style">విడ్జెట్ శైలి</string>
     <string name="settings_widget_style_you_note">Material You మీ వాల్‌పేపర్ రంగులను, ఫోన్ లైట్ లేదా డార్క్ మోడ్‌ను అనుసరిస్తుంది.</string>
     <string name="settings_widget_style_note">అన్ని JellyGlance విడ్జెట్‌లకు వర్తిస్తుంది.</string>
-    <string name="settings_widget_add_note">మీ లాంచర్ విడ్జెట్ పికర్ నుండి JellyGlance విడ్జెట్‌ను జోడించండి. ఇది మీ అలర్ట్‌లతో పాటు బ్యాక్‌గ్రౌండ్‌లో అప్‌డేట్ అవుతుంది.</string>
     <string name="settings_app_updates">యాప్ అప్‌డేట్‌లు</string>
     <string name="settings_your_server">మీ సర్వర్</string>
     <string name="settings_open_dashboard">JellyGlance డాష్‌బోర్డ్ తెరువు</string>

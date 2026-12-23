@@ -215,7 +215,7 @@ fun LibraryScreen(vm: AppViewModel, libraryId: String, name: String, expected: I
             }
             items(items, key = { it.id }) { e ->
                 Column(Modifier.clickable { openItem(e.id, e.name) }) {
-                    Poster(Models.posterUrl(settings.baseUrl, e.id, 240), 104.dp)
+                    Poster(Models.posterUrl(settings.baseUrl, e.id, 240), 104.dp, title = e.name)
                     Spacer(Modifier.height(4.dp))
                     Text(e.name, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     Text(

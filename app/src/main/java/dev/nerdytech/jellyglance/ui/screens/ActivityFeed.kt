@@ -133,7 +133,9 @@ fun ActivityFeed(vm: AppViewModel, open: (String) -> Unit, openItem: (String, St
     }
     LaunchedEffect(query, reload) { if (query.isNotEmpty()) delay(400); more(true) }
 
+    val hideShort = settings.hideShortPlays
     val shown = rows.filter {
+        if (hideShort && it.seconds < 60) return@filter false
         when (filter) {
             "Movies" -> it.series.isBlank()
             "Episodes" -> it.series.isNotBlank()
@@ -204,6 +206,10 @@ fun ActivityFeed(vm: AppViewModel, open: (String) -> Unit, openItem: (String, St
                         )
                         Row(Modifier.horizontalScroll(rememberScrollState()).padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                             FILTERS.forEach { f -> FilterChip(selected = filter == f, onClick = { filter = f }, label = { Text(filterLabel(f)) }) }
+                            FilterChip(
+                                selected = hideShort, onClick = { vm.updateSettings { it.copy(hideShortPlays = !it.hideShortPlays) } },
+                                label = { Text(stringResource(R.string.activity_hide_short)) },
+                            )
                         }
                     }
                 }
@@ -268,7 +274,7 @@ private fun PlayRow(r: HistoryRow, baseUrl: String, modifier: Modifier, onOpen: 
                 Text(Fields.fmtDuration(r.seconds), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 if (r.method.isNotBlank()) {
                     val trans = r.method.contains("transcode", true)
-                    Pill(stringResource(if (trans) R.string.stats_transcode else R.string.activity_direct), if (trans) Warn else MaterialTheme.colorScheme.primary, Modifier.padding(top = 2.dp))
+                    Pill(stringResource(if (trans) R.string.stats_transcode else R.string.activity_direct), if (trans) Warn else StatusColors.Direct, Modifier.padding(top = 2.dp))
                 }
             }
         }

@@ -56,7 +56,11 @@ object RichNotify {
         tag: String? = null, item: String? = null, itemTitle: String = "",
     ): Boolean {
         val nm = androidx.core.app.NotificationManagerCompat.from(context)
-        try { nm.notify(tag, id, n) } catch (_: SecurityException) { return false }
+        // Android folds four or more ungrouped notifications from one app into a single collapsed
+        // bundle, which hid a server problem behind a weekly recap. A group per kind (streams and
+        // requests already have their own) keeps unrelated alerts apart.
+        val shown = if (n.group == null) android.app.Notification.Builder.recoverBuilder(context, n).setGroup("jg-$kind").build() else n
+        try { nm.notify(tag, id, shown) } catch (_: SecurityException) { return false }
         if (nm.areNotificationsEnabled()) {
             val extras = n.extras
             dev.nerdytech.jellyglance.data.AlertLog.add(

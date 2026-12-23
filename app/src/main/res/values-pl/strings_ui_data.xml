@@ -81,7 +81,6 @@
     <string name="section_today_title">Dziś</string>
     <string name="section_today_about">Odtworzenia, widzowie i czas oglądania</string>
     <string name="section_actions_title">Szybkie akcje</string>
-    <string name="section_actions_about">Synchronizacja, test integracji, kopia (administratorzy)</string>
     <string name="section_peak_title">Godziny szczytu</string>
     <string name="section_peak_about">Kiedy ludzie oglądają</string>
     <string name="section_runway_title">Zapas miejsca</string>

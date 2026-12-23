@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Bado hakuna watumiaji wenye shughuli. JellyGlance itaorodhesha watu hapa baada ya kusawazisha uchezaji wao kutoka Jellyfin.</string>
+    <string name="requests_step_approved">Imeidhinishwa</string>
+    <string name="requests_step_grabbed">Imenyakuliwa</string>
+    <string name="activity_hide_short">Ficha chini ya dak 1</string>
+    <string name="admin_group_server">Seva</string>
+    <string name="admin_group_media">Maudhui</string>
+    <string name="admin_group_people">Watu</string>
+    <string name="admin_group_connections">Miunganisho</string>
+    <string name="home_card_expand">Onyesha %1$s</string>
+    <string name="home_card_collapse">Ficha %1$s</string>
+    <string name="section_actions_about_custom">Vitufe vyako vya njia za mkato (wasimamizi)</string>
+    <string name="settings_widget_add_note_all">Ongeza wijeti za JellyGlance kutoka kichagua wijeti cha kizindua chako: kwa muhtasari, inacheza sasa, maombi, hali na mzigo wa seva, zilizoongezwa hivi karibuni, zinazokuja, vipakuliwa, usiku huu na hifadhi. Husasishwa chinichini pamoja na arifa zako.</string>
+    <string name="request_pick_latest">Msimu wa hivi karibuni</string>
+    <string name="request_pick_upcoming">Zinazokuja tu</string>
+    <string name="request_season_upcoming">Bado haujaonyeshwa</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">Msimu %d</item>
+        <item quantity="other">Misimu %d</item>
+    </plurals>
+    <string name="request_first_aired">Ilionyeshwa kwanza %1$s</string>
+    <string name="request_released">Ilitolewa %1$s</string>
+    <string name="request_open_in_seerr">Fungua katika Seerr</string>
+    <string name="detail_status">Hali</string>
+    <string name="detail_next_episode">Kipindi kijacho</string>
+    <string name="detail_network">Mtandao</string>
+    <string name="detail_created_by">Imeundwa na</string>
+    <string name="detail_directed_by">Imeongozwa na</string>
+    <string name="detail_written_by">Imeandikwa na</string>
+    <string name="detail_studio">Studio</string>
+    <string name="detail_rated">Daraja la umri</string>
+    <string name="detail_collection">Mkusanyiko</string>
+    <string name="detail_budget">Bajeti</string>
+    <string name="detail_box_office">Mapato</string>
+    <string name="detail_more_like_this">Zinazofanana</string>
+    <string name="detail_status_returning">Inaendelea</string>
+    <string name="detail_status_ended">Imeisha</string>
+    <string name="detail_status_canceled">Imesitishwa</string>
+    <string name="detail_status_in_production">Inatengenezwa</string>
+    <string name="detail_status_released">Imetolewa</string>
+    <string name="detail_status_post_production">Uhariri</string>
+    <string name="detail_status_planned">Imepangwa</string>
+    <string name="person_read_more">Soma zaidi</string>
+    <string name="person_known_for">Anajulikana kwa</string>
+    <string name="person_behind_camera">Nyuma ya kamera</string>
+    <string name="person_search_titles">Tafuta kazi zake</string>
+    <string name="person_open_tmdb">Fungua kwenye TMDB</string>
+    <string name="person_born">Alizaliwa %1$s (miaka %2$d)</string>
+    <string name="person_born_died">%1$s hadi %2$s (miaka %3$d)</string>
+    <string name="person_dept_acting">Mwigizaji</string>
+    <string name="person_dept_directing">Mwongozaji</string>
+    <string name="person_dept_writing">Mwandishi</string>
+    <string name="person_dept_production">Mtayarishaji</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Onyesha uchezaji %d</item>
+        <item quantity="other">Onyesha uchezaji wote %d</item>
+    </plurals>
+</resources>

@@ -79,7 +79,6 @@
     <string name="section_today_title">ਅੱਜ</string>
     <string name="section_today_about">ਪਲੇ, ਦਰਸ਼ਕ ਅਤੇ ਦੇਖਣ ਦਾ ਸਮਾਂ</string>
     <string name="section_actions_title">ਤੁਰੰਤ ਕਾਰਵਾਈਆਂ</string>
-    <string name="section_actions_about">ਸਿੰਕ, ਏਕੀਕਰਨ ਜਾਂਚ, ਬੈਕਅੱਪ (ਪ੍ਰਬੰਧਕ)</string>
     <string name="section_peak_title">ਸਿਖਰਲੇ ਘੰਟੇ</string>
     <string name="section_peak_about">ਲੋਕ ਕਦੋਂ ਦੇਖਦੇ ਹਨ</string>
     <string name="section_runway_title">ਡਿਸਕ ਮਿਆਦ</string>

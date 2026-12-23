@@ -51,9 +51,15 @@ class Statistics(private val api: JellyGlanceApi) {
 
     /** Plays and watch time per day for the last [days] days (days with nothing played may be missing). */
     suspend fun days(days: Int): List<Day> {
+        // Newer servers send DateIso ("2026-12-22") on each row; older ones only an en-US label ("Dec 22, 2026").
         val fmt = java.time.format.DateTimeFormatter.ofPattern("MMM dd, yyyy", java.util.Locale.US)
-        return series("/stats/getViewsOverTime?days=$days").mapNotNull { s ->
-            runCatching { java.time.LocalDate.parse(s.label, fmt) }.getOrNull()?.let { Day(it, s.count, s.minutes) }
+        val m = api.get("/stats/getViewsOverTime?days=$days") as? Map<*, *> ?: return emptyList()
+        return maps(m["stats"]).mapNotNull { row ->
+            var c = 0; var d = 0
+            row.forEach { (k, v) -> if (v is Map<*, *>) { c += v.n("count").toInt(); d += v.n("duration").toInt() } }
+            val date = row.s("DateIso").takeIf { it.length >= 10 }?.let { runCatching { java.time.LocalDate.parse(it.take(10)) }.getOrNull() }
+                ?: runCatching { java.time.LocalDate.parse(row.s("Key"), fmt) }.getOrNull()
+            date?.let { Day(it, c, d) }
         }
     }
 

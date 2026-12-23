@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Styl widgetu</string>
     <string name="settings_widget_style_you_note">Material You přebírá barvy tapety a světlý či tmavý režim telefonu.</string>
     <string name="settings_widget_style_note">Platí pro všechny widgety JellyGlance.</string>
-    <string name="settings_widget_add_note">Přidejte widget JellyGlance z výběru widgetů ve spouštěči. Aktualizuje se na pozadí spolu s upozorněními.</string>
     <string name="settings_app_updates">Aktualizace aplikace</string>
     <string name="settings_your_server">Váš server</string>
     <string name="settings_open_dashboard">Otevřít přehled JellyGlance</string>

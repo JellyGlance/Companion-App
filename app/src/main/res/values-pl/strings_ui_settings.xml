@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Styl widżetu</string>
     <string name="settings_widget_style_you_note">Material You używa kolorów tapety oraz jasnego lub ciemnego trybu telefonu.</string>
     <string name="settings_widget_style_note">Dotyczy wszystkich widżetów JellyGlance.</string>
-    <string name="settings_widget_add_note">Dodaj widżet JellyGlance z selektora widżetów launchera. Aktualizuje się w tle razem z alertami.</string>
     <string name="settings_app_updates">Aktualizacje aplikacji</string>
     <string name="settings_your_server">Twój serwer</string>
     <string name="settings_open_dashboard">Otwórz panel JellyGlance</string>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">ಇನ್ನೂ ಚಟುವಟಿಕೆ ಇರುವ ಬಳಕೆದಾರರಿಲ್ಲ. Jellyfin ನಿಂದ ಅವರ ಪ್ಲೇಗಳನ್ನು ಸಿಂಕ್ ಮಾಡಿದ ನಂತರ JellyGlance ಇಲ್ಲಿ ಜನರನ್ನು ತೋರಿಸುತ್ತದೆ.</string>
+    <string name="requests_step_approved">ಅನುಮೋದಿಸಲಾಗಿದೆ</string>
+    <string name="requests_step_grabbed">ಪಡೆಯಲಾಗಿದೆ</string>
+    <string name="activity_hide_short">1 ನಿಮಿಷಕ್ಕಿಂತ ಕಡಿಮೆ ಮರೆಮಾಡಿ</string>
+    <string name="admin_group_server">ಸರ್ವರ್</string>
+    <string name="admin_group_media">ಮಾಧ್ಯಮ</string>
+    <string name="admin_group_people">ಜನರು</string>
+    <string name="admin_group_connections">ಸಂಪರ್ಕಗಳು</string>
+    <string name="home_card_expand">%1$s ತೋರಿಸಿ</string>
+    <string name="home_card_collapse">%1$s ಮರೆಮಾಡಿ</string>
+    <string name="section_actions_about_custom">ನಿಮ್ಮದೇ ಶಾರ್ಟ್‌ಕಟ್ ಬಟನ್‌ಗಳು (ನಿರ್ವಾಹಕರು)</string>
+    <string name="settings_widget_add_note_all">ನಿಮ್ಮ ಲಾಂಚರ್‌ನ ವಿಜೆಟ್ ಪಿಕರ್‌ನಿಂದ JellyGlance ವಿಜೆಟ್‌ಗಳನ್ನು ಸೇರಿಸಿ: ಒಂದು ನೋಟದಲ್ಲಿ, ಈಗ ಪ್ಲೇ ಆಗುತ್ತಿದೆ, ವಿನಂತಿಗಳು, ಸರ್ವರ್ ಸ್ಥಿತಿ ಮತ್ತು ಸರ್ವರ್ ಲೋಡ್, ಇತ್ತೀಚೆಗೆ ಸೇರಿಸಿದವು, ಮುಂಬರುವವು, ಡೌನ್‌ಲೋಡ್‌ಗಳು, ಇಂದು ರಾತ್ರಿ ಮತ್ತು ಸಂಗ್ರಹಣೆ. ಅವು ನಿಮ್ಮ ಎಚ್ಚರಿಕೆಗಳೊಂದಿಗೆ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಅಪ್‌ಡೇಟ್ ಆಗುತ್ತವೆ.</string>
+    <string name="request_pick_latest">ಇತ್ತೀಚಿನ ಸೀಸನ್</string>
+    <string name="request_pick_upcoming">ಮುಂಬರುವವು ಮಾತ್ರ</string>
+    <string name="request_season_upcoming">ಇನ್ನೂ ಪ್ರಸಾರವಾಗಿಲ್ಲ</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d ಸೀಸನ್</item>
+        <item quantity="other">%d ಸೀಸನ್‌ಗಳು</item>
+    </plurals>
+    <string name="request_first_aired">ಮೊದಲ ಪ್ರಸಾರ %1$s</string>
+    <string name="request_released">ಬಿಡುಗಡೆ %1$s</string>
+    <string name="request_open_in_seerr">Seerr ನಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+    <string name="detail_status">ಸ್ಥಿತಿ</string>
+    <string name="detail_next_episode">ಮುಂದಿನ ಸಂಚಿಕೆ</string>
+    <string name="detail_network">ನೆಟ್‌ವರ್ಕ್</string>
+    <string name="detail_created_by">ರಚನೆಕಾರರು</string>
+    <string name="detail_directed_by">ನಿರ್ದೇಶನ</string>
+    <string name="detail_written_by">ಬರಹ</string>
+    <string name="detail_studio">ಸ್ಟುಡಿಯೋ</string>
+    <string name="detail_rated">ವಯೋಮಿತಿ</string>
+    <string name="detail_collection">ಸಂಗ್ರಹ</string>
+    <string name="detail_budget">ಬಜೆಟ್</string>
+    <string name="detail_box_office">ಗಳಿಕೆ</string>
+    <string name="detail_more_like_this">ಇದೇ ರೀತಿಯವು</string>
+    <string name="detail_status_returning">ಮುಂದುವರಿಯುತ್ತಿರುವ ಸರಣಿ</string>
+    <string name="detail_status_ended">ಮುಗಿದಿದೆ</string>
+    <string name="detail_status_canceled">ರದ್ದಾಗಿದೆ</string>
+    <string name="detail_status_in_production">ನಿರ್ಮಾಣದಲ್ಲಿದೆ</string>
+    <string name="detail_status_released">ಬಿಡುಗಡೆಯಾಗಿದೆ</string>
+    <string name="detail_status_post_production">ನಿರ್ಮಾಣೋತ್ತರ</string>
+    <string name="detail_status_planned">ಯೋಜಿತ</string>
+    <string name="person_read_more">ಇನ್ನಷ್ಟು ಓದಿ</string>
+    <string name="person_known_for">ಪ್ರಸಿದ್ಧ ಚಿತ್ರಗಳು</string>
+    <string name="person_behind_camera">ಕ್ಯಾಮೆರಾ ಹಿಂದೆ</string>
+    <string name="person_search_titles">ಅವರ ಶೀರ್ಷಿಕೆಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="person_open_tmdb">TMDB ನಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+    <string name="person_born">ಜನನ %1$s (ವಯಸ್ಸು %2$d)</string>
+    <string name="person_born_died">%1$s ರಿಂದ %2$s (ವಯಸ್ಸು %3$d)</string>
+    <string name="person_dept_acting">ನಟ</string>
+    <string name="person_dept_directing">ನಿರ್ದೇಶಕ</string>
+    <string name="person_dept_writing">ಬರಹಗಾರ</string>
+    <string name="person_dept_production">ನಿರ್ಮಾಪಕ</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">%d ಪ್ಲೇ ತೋರಿಸಿ</item>
+        <item quantity="other">ಎಲ್ಲಾ %d ಪ್ಲೇಗಳನ್ನು ತೋರಿಸಿ</item>
+    </plurals>
+</resources>

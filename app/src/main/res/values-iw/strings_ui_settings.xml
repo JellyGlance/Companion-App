@@ -129,7 +129,6 @@
     <string name="settings_widget_style">סגנון הווידג\'ט</string>
     <string name="settings_widget_style_you_note">Material You תואם לצבעי הטפט ולמצב הבהיר או הכהה של הטלפון.</string>
     <string name="settings_widget_style_note">חל על כל הווידג\'טים של JellyGlance.</string>
-    <string name="settings_widget_add_note">אפשר להוסיף את הווידג\'ט של JellyGlance מבוחר הווידג\'טים של מסך הבית. הוא מתעדכן ברקע יחד עם ההתראות.</string>
 
     <string name="settings_app_updates">עדכוני אפליקציה</string>
     <string name="settings_your_server">השרת שלך</string>

@@ -183,6 +183,20 @@ class FieldsTest {
         assertEquals(8, fallback.single().count)
     }
 
+    @Test fun errorCodesDecideOverMessages() {
+        // A code from a newer server wins, whatever the message says.
+        assertEquals(ApiException.Kind.AUTH, JellyGlanceApi.failureFor(401, """{"error":"This session was signed out","code":"SESSION_REVOKED"}""")!!.kind)
+        assertEquals("SESSION_REVOKED", JellyGlanceApi.failureFor(401, """{"error":"x","code":"SESSION_REVOKED"}""")!!.code)
+        assertEquals(ApiException.Kind.AUTH, JellyGlanceApi.failureFor(403, """{"error":"Your account is off","code":"ACCOUNT_DISABLED"}""")!!.kind)
+        // A permission problem never signs anyone out, even on a 401.
+        assertEquals(ApiException.Kind.FORBIDDEN, JellyGlanceApi.failureFor(401, """{"error":"Link Jellyfin first","code":"NOT_LINKED"}""")!!.kind)
+        assertEquals(ApiException.Kind.UNAVAILABLE, JellyGlanceApi.failureFor(503, """{"error":"db down","code":"UNAVAILABLE"}""")!!.kind)
+        // Unknown codes fall back to the status rules.
+        assertEquals(ApiException.Kind.HTTP, JellyGlanceApi.failureFor(500, """{"error":"boom","code":"INTERNAL"}""")!!.kind)
+        // Older servers (no code) still go by the message.
+        assertEquals(ApiException.Kind.AUTH, JellyGlanceApi.failureFor(401, """{"message":"Invalid token"}""")!!.kind)
+    }
+
     @Test fun onlyJellyGlanceOwn401SignsOut() {
         assertTrue(JellyGlanceApi.isOwnAuthFailure("""{"message":"Invalid token"}"""))
         assertTrue(JellyGlanceApi.isOwnAuthFailure("""{"message":"Authentication failed. No token or API key provided."}"""))

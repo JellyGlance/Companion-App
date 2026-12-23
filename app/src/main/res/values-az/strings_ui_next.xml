@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Hələ fəaliyyəti olan istifadəçi yoxdur. JellyGlance oxutmalarını Jellyfin-dən sinxronlaşdırdıqdan sonra şəxsləri burada göstərir.</string>
+    <string name="requests_step_approved">Təsdiqlənib</string>
+    <string name="requests_step_grabbed">Götürülüb</string>
+    <string name="activity_hide_short">1 dəqiqədən azı gizlət</string>
+    <string name="admin_group_server">Server</string>
+    <string name="admin_group_media">Media</string>
+    <string name="admin_group_people">Şəxslər</string>
+    <string name="admin_group_connections">Bağlantılar</string>
+    <string name="home_card_expand">%1$s göstər</string>
+    <string name="home_card_collapse">%1$s gizlət</string>
+    <string name="section_actions_about_custom">Öz qısayol düymələriniz (adminlər)</string>
+    <string name="settings_widget_add_note_all">JellyGlance vidjetlərini launcher-in vidjet seçicisindən əlavə edin: Bir baxışda, İndi oynayır, Gözləyən sorğular, Server vəziyyəti, Server yükü, Son əlavə edilənlər, Gələcək, Yükləmələr, Bu axşam və Yaddaş. Onlar bildirişlərinizlə birlikdə arxa planda yenilənir.</string>
+    <string name="request_pick_latest">Son mövsüm</string>
+    <string name="request_pick_upcoming">Yalnız gələcək</string>
+    <string name="request_season_upcoming">Hələ yayımlanmayıb</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d mövsüm</item>
+        <item quantity="other">%d mövsüm</item>
+    </plurals>
+    <string name="request_first_aired">İlk yayım %1$s</string>
+    <string name="request_released">Buraxılış %1$s</string>
+    <string name="request_open_in_seerr">Seerr-də aç</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_next_episode">Növbəti seriya</string>
+    <string name="detail_network">Kanal</string>
+    <string name="detail_created_by">Yaradıcı</string>
+    <string name="detail_directed_by">Rejissor</string>
+    <string name="detail_written_by">Ssenari</string>
+    <string name="detail_studio">Studiya</string>
+    <string name="detail_rated">Yaş həddi</string>
+    <string name="detail_collection">Kolleksiya</string>
+    <string name="detail_budget">Büdcə</string>
+    <string name="detail_box_office">Kassa</string>
+    <string name="detail_more_like_this">Oxşar başlıqlar</string>
+    <string name="detail_status_returning">Davam edir</string>
+    <string name="detail_status_ended">Bitib</string>
+    <string name="detail_status_canceled">Ləğv edilib</string>
+    <string name="detail_status_in_production">İstehsalda</string>
+    <string name="detail_status_released">Yayımlanıb</string>
+    <string name="detail_status_post_production">Post-prodakşn</string>
+    <string name="detail_status_planned">Planlaşdırılıb</string>
+    <string name="person_read_more">Ətraflı</string>
+    <string name="person_known_for">Tanındığı işlər</string>
+    <string name="person_behind_camera">Kamera arxasında</string>
+    <string name="person_search_titles">İşlərini axtar</string>
+    <string name="person_open_tmdb">TMDB-də aç</string>
+    <string name="person_born">Doğum: %1$s (%2$d yaş)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d yaşında)</string>
+    <string name="person_dept_acting">Aktyor</string>
+    <string name="person_dept_directing">Rejissor</string>
+    <string name="person_dept_writing">Ssenarist</string>
+    <string name="person_dept_production">Prodüser</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Bütün %d oxutmanı göstər</item>
+        <item quantity="other">Bütün %d oxutmanı göstər</item>
+    </plurals>
+</resources>

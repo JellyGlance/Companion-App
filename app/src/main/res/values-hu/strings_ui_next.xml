@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Még nincs aktív felhasználó. A JellyGlance itt sorolja fel az embereket, amint szinkronizálta a lejátszásaikat a Jellyfinből.</string>
+    <string name="requests_step_approved">Jóváhagyva</string>
+    <string name="requests_step_grabbed">Letöltve</string>
+    <string name="activity_hide_short">1 perc alatt elrejtve</string>
+    <string name="admin_group_server">Szerver</string>
+    <string name="admin_group_media">Média</string>
+    <string name="admin_group_people">Személyek</string>
+    <string name="admin_group_connections">Kapcsolatok</string>
+    <string name="home_card_expand">%1$s megjelenítése</string>
+    <string name="home_card_collapse">%1$s elrejtése</string>
+    <string name="section_actions_about_custom">Saját gyorsgombjaid (adminok)</string>
+    <string name="settings_widget_add_note_all">JellyGlance-widgeteket az indító widgetválasztójából adhatsz hozzá: egy pillantásra, most megy, kérések, szerverállapot és terhelés, nemrég hozzáadva, hamarosan, letöltések, ma este és tárhely. A háttérben frissülnek a riasztásaiddal együtt.</string>
+    <string name="request_pick_latest">Legújabb évad</string>
+    <string name="request_pick_upcoming">Csak a közelgők</string>
+    <string name="request_season_upcoming">Még nem adták le</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d évad</item>
+        <item quantity="other">%d évad</item>
+    </plurals>
+    <string name="request_first_aired">Első adás: %1$s</string>
+    <string name="request_released">Megjelent: %1$s</string>
+    <string name="request_open_in_seerr">Megnyitás a Seerrben</string>
+    <string name="detail_status">Állapot</string>
+    <string name="detail_next_episode">Következő rész</string>
+    <string name="detail_network">Csatorna</string>
+    <string name="detail_created_by">Készítette</string>
+    <string name="detail_directed_by">Rendezte</string>
+    <string name="detail_written_by">Írta</string>
+    <string name="detail_studio">Stúdió</string>
+    <string name="detail_rated">Korhatár</string>
+    <string name="detail_collection">Gyűjtemény</string>
+    <string name="detail_budget">Költségvetés</string>
+    <string name="detail_box_office">Bevétel</string>
+    <string name="detail_more_like_this">Hasonlók</string>
+    <string name="detail_status_returning">Futó sorozat</string>
+    <string name="detail_status_ended">Befejeződött</string>
+    <string name="detail_status_canceled">Törölve</string>
+    <string name="detail_status_in_production">Gyártás alatt</string>
+    <string name="detail_status_released">Megjelent</string>
+    <string name="detail_status_post_production">Utómunka</string>
+    <string name="detail_status_planned">Tervezett</string>
+    <string name="person_read_more">Tovább</string>
+    <string name="person_known_for">Ismert művei</string>
+    <string name="person_behind_camera">A kamera mögött</string>
+    <string name="person_search_titles">Címek keresése</string>
+    <string name="person_open_tmdb">Megnyitás a TMDB-n</string>
+    <string name="person_born">Született %1$s (%2$d éves)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d évesen)</string>
+    <string name="person_dept_acting">Színész</string>
+    <string name="person_dept_directing">Rendező</string>
+    <string name="person_dept_writing">Író</string>
+    <string name="person_dept_production">Producer</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">%d lejátszás megjelenítése</item>
+        <item quantity="other">Mind a(z) %d lejátszás megjelenítése</item>
+    </plurals>
+</resources>

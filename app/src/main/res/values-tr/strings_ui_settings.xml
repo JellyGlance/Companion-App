@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Widget stili</string>
     <string name="settings_widget_style_you_note">Material You, duvar kağıdı renklerini ve telefonun açık/koyu modunu takip eder.</string>
     <string name="settings_widget_style_note">Tüm JellyGlance widget\'larına uygulanır.</string>
-    <string name="settings_widget_add_note">JellyGlance widget\'ını başlatıcının widget seçicisinden ekle. Uyarılarınla birlikte arka planda güncellenir.</string>
     <string name="settings_app_updates">Uygulama güncellemeleri</string>
     <string name="settings_your_server">Sunucun</string>
     <string name="settings_open_dashboard">JellyGlance panelini aç</string>

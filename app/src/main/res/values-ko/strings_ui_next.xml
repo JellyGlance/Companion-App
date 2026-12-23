@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">아직 활동한 사용자가 없어요. Jellyfin에서 재생 기록을 동기화하면 JellyGlance가 여기에 사용자를 표시해요.</string>
+    <string name="requests_step_approved">승인됨</string>
+    <string name="requests_step_grabbed">가져옴</string>
+    <string name="activity_hide_short">1분 미만 숨기기</string>
+    <string name="admin_group_server">서버</string>
+    <string name="admin_group_media">미디어</string>
+    <string name="admin_group_people">사람</string>
+    <string name="admin_group_connections">연결</string>
+    <string name="home_card_expand">%1$s 보기</string>
+    <string name="home_card_collapse">%1$s 숨기기</string>
+    <string name="section_actions_about_custom">나만의 바로가기 버튼(관리자)</string>
+    <string name="settings_widget_add_note_all">런처의 위젯 선택기에서 JellyGlance 위젯을 추가하세요: 한눈에 보기, 지금 재생 중, 요청, 서버 상태 및 서버 부하, 최근 추가됨, 예정, 다운로드, 오늘 밤, 저장 공간. 알림과 함께 백그라운드에서 업데이트돼요.</string>
+    <string name="request_pick_latest">최신 시즌</string>
+    <string name="request_pick_upcoming">예정만</string>
+    <string name="request_season_upcoming">아직 방영 전</string>
+    <plurals name="request_seasons_count">
+        <item quantity="other">시즌 %d개</item>
+    </plurals>
+    <string name="request_first_aired">첫 방영 %1$s</string>
+    <string name="request_released">공개 %1$s</string>
+    <string name="request_open_in_seerr">Seerr에서 열기</string>
+    <string name="detail_status">상태</string>
+    <string name="detail_next_episode">다음 에피소드</string>
+    <string name="detail_network">방송사</string>
+    <string name="detail_created_by">제작</string>
+    <string name="detail_directed_by">감독</string>
+    <string name="detail_written_by">각본</string>
+    <string name="detail_studio">스튜디오</string>
+    <string name="detail_rated">관람 등급</string>
+    <string name="detail_collection">컬렉션</string>
+    <string name="detail_budget">제작비</string>
+    <string name="detail_box_office">흥행 수익</string>
+    <string name="detail_more_like_this">비슷한 작품</string>
+    <string name="detail_status_returning">방영 중</string>
+    <string name="detail_status_ended">종영</string>
+    <string name="detail_status_canceled">취소됨</string>
+    <string name="detail_status_in_production">제작 중</string>
+    <string name="detail_status_released">공개됨</string>
+    <string name="detail_status_post_production">후반 작업</string>
+    <string name="detail_status_planned">예정</string>
+    <string name="person_read_more">더 보기</string>
+    <string name="person_known_for">대표작</string>
+    <string name="person_behind_camera">제작진 참여작</string>
+    <string name="person_search_titles">작품 검색</string>
+    <string name="person_open_tmdb">TMDB에서 열기</string>
+    <string name="person_born">%1$s 출생 (%2$d세)</string>
+    <string name="person_born_died">%1$s ~ %2$s (향년 %3$d세)</string>
+    <string name="person_dept_acting">배우</string>
+    <string name="person_dept_directing">감독</string>
+    <string name="person_dept_writing">작가</string>
+    <string name="person_dept_production">프로듀서</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="other">재생 %d회 모두 보기</item>
+    </plurals>
+</resources>

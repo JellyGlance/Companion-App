@@ -235,6 +235,6 @@ private fun TitleRow(m: MediaItem, modifier: Modifier, onClick: () -> Unit) {
             Text(m.title + if (m.year.isNotBlank()) " (${m.year})" else "", style = MaterialTheme.typography.bodyLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(requestsKindText(m.mediaType == "tv"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        m.badge?.let { Pill(discoverBadgeText(it), if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
+        m.badge?.let { Pill(discoverBadgeText(it), discoverBadgeColor(m)) }
     }
 }

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">ఇంకా కార్యకలాపం ఉన్న వినియోగదారులు లేరు. Jellyfin నుండి వారి ప్లేలను సింక్ చేసిన తర్వాత JellyGlance వారిని ఇక్కడ చూపుతుంది.</string>
+    <string name="requests_step_approved">ఆమోదించబడింది</string>
+    <string name="requests_step_grabbed">పొందబడింది</string>
+    <string name="activity_hide_short">1 నిమి కంటే తక్కువవి దాచు</string>
+    <string name="admin_group_server">సర్వర్</string>
+    <string name="admin_group_media">మీడియా</string>
+    <string name="admin_group_people">వ్యక్తులు</string>
+    <string name="admin_group_connections">కనెక్షన్‌లు</string>
+    <string name="home_card_expand">%1$s చూపు</string>
+    <string name="home_card_collapse">%1$s దాచు</string>
+    <string name="section_actions_about_custom">మీ సొంత షార్ట్‌కట్ బటన్‌లు (అడ్మిన్‌లు)</string>
+    <string name="settings_widget_add_note_all">మీ లాంచర్ విడ్జెట్ పికర్ నుండి JellyGlance విడ్జెట్‌లను జోడించండి: ఒక చూపులో, ఇప్పుడు ప్లే అవుతోంది, అభ్యర్థనలు, సర్వర్ స్థితి మరియు సర్వర్ లోడ్, ఇటీవల జోడించినవి, రాబోయేవి, డౌన్‌లోడ్‌లు, ఈ రాత్రి మరియు నిల్వ. ఇవి మీ అలర్ట్‌లతో పాటు బ్యాక్‌గ్రౌండ్‌లో అప్‌డేట్ అవుతాయి.</string>
+    <string name="request_pick_latest">తాజా సీజన్</string>
+    <string name="request_pick_upcoming">రాబోయేవి మాత్రమే</string>
+    <string name="request_season_upcoming">ఇంకా ప్రసారం కాలేదు</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d సీజన్</item>
+        <item quantity="other">%d సీజన్‌లు</item>
+    </plurals>
+    <string name="request_first_aired">మొదటి ప్రసారం %1$s</string>
+    <string name="request_released">విడుదల %1$s</string>
+    <string name="request_open_in_seerr">Seerrలో తెరువు</string>
+    <string name="detail_status">స్థితి</string>
+    <string name="detail_next_episode">తదుపరి ఎపిసోడ్</string>
+    <string name="detail_network">నెట్‌వర్క్</string>
+    <string name="detail_created_by">సృష్టికర్త</string>
+    <string name="detail_directed_by">దర్శకత్వం</string>
+    <string name="detail_written_by">రచన</string>
+    <string name="detail_studio">స్టూడియో</string>
+    <string name="detail_rated">రేటింగ్</string>
+    <string name="detail_collection">కలెక్షన్</string>
+    <string name="detail_budget">బడ్జెట్</string>
+    <string name="detail_box_office">బాక్సాఫీస్</string>
+    <string name="detail_more_like_this">ఇలాంటివి మరిన్ని</string>
+    <string name="detail_status_returning">కొనసాగుతున్న సిరీస్</string>
+    <string name="detail_status_ended">ముగిసింది</string>
+    <string name="detail_status_canceled">రద్దు చేయబడింది</string>
+    <string name="detail_status_in_production">నిర్మాణంలో ఉంది</string>
+    <string name="detail_status_released">విడుదలైంది</string>
+    <string name="detail_status_post_production">పోస్ట్ ప్రొడక్షన్</string>
+    <string name="detail_status_planned">ప్రణాళికలో ఉంది</string>
+    <string name="person_read_more">మరింత చదవండి</string>
+    <string name="person_known_for">ప్రసిద్ధి</string>
+    <string name="person_behind_camera">కెమెరా వెనుక</string>
+    <string name="person_search_titles">వీరి టైటిల్స్ వెతకండి</string>
+    <string name="person_open_tmdb">TMDBలో తెరువు</string>
+    <string name="person_born">జననం %1$s (వయసు %2$d)</string>
+    <string name="person_born_died">%1$s నుండి %2$s వరకు (వయసు %3$d)</string>
+    <string name="person_dept_acting">నటుడు</string>
+    <string name="person_dept_directing">దర్శకుడు</string>
+    <string name="person_dept_writing">రచయిత</string>
+    <string name="person_dept_production">నిర్మాత</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">%d ప్లేను చూపించు</item>
+        <item quantity="other">అన్ని %d ప్లేలను చూపించు</item>
+    </plurals>
+</resources>

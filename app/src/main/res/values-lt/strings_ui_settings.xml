@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Valdiklio stilius</string>
     <string name="settings_widget_style_you_note">Material You naudoja ekrano fono spalvas ir telefono šviesų ar tamsų režimą.</string>
     <string name="settings_widget_style_note">Taikoma visiems JellyGlance valdikliams.</string>
-    <string name="settings_widget_add_note">Pridėkite JellyGlance valdiklį iš paleidimo programos valdiklių sąrašo. Jis atnaujinamas fone kartu su jūsų įspėjimais.</string>
     <string name="settings_app_updates">Programos naujiniai</string>
     <string name="settings_your_server">Jūsų serveris</string>
     <string name="settings_open_dashboard">Atidaryti JellyGlance skydelį</string>

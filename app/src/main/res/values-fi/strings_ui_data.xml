@@ -81,7 +81,6 @@
     <string name="section_today_title">Tänään</string>
     <string name="section_today_about">Toistot, katsojat ja katseluaika</string>
     <string name="section_actions_title">Pikatoiminnot</string>
-    <string name="section_actions_about">Synkronointi, integraatiotestit, varmuuskopio (ylläpitäjät)</string>
     <string name="section_peak_title">Ruuhkatunnit</string>
     <string name="section_peak_about">Milloin katsotaan</string>
     <string name="section_runway_title">Levytilan riittävyys</string>

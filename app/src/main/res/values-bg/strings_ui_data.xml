@@ -79,7 +79,6 @@
     <string name="section_today_title">Днес</string>
     <string name="section_today_about">Пускания, зрители и време за гледане</string>
     <string name="section_actions_title">Бързи действия</string>
-    <string name="section_actions_about">Синхронизация, тест на интеграции, копие (админи)</string>
     <string name="section_peak_title">Пикови часове</string>
     <string name="section_peak_about">Кога се гледа</string>
     <string name="section_runway_title">Резерв на диска</string>

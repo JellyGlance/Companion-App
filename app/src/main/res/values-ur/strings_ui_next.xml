@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">ابھی تک سرگرمی والے کوئی صارفین نہیں۔ Jellyfin سے ان کے پلے سنک کرنے کے بعد JellyGlance لوگوں کو یہاں دکھائے گا۔</string>
+    <string name="requests_step_approved">منظور شدہ</string>
+    <string name="requests_step_grabbed">حاصل کیا گیا</string>
+    <string name="activity_hide_short">1 منٹ سے کم چھپائیں</string>
+    <string name="admin_group_server">سرور</string>
+    <string name="admin_group_media">میڈیا</string>
+    <string name="admin_group_people">لوگ</string>
+    <string name="admin_group_connections">کنکشنز</string>
+    <string name="home_card_expand">%1$s دکھائیں</string>
+    <string name="home_card_collapse">%1$s چھپائیں</string>
+    <string name="section_actions_about_custom">آپ کے اپنے شارٹ کٹ بٹن (ایڈمنز)</string>
+    <string name="settings_widget_add_note_all">اپنے لانچر کے وجیٹ پکر سے JellyGlance وجیٹس شامل کریں: ایک نظر میں، ابھی چل رہا ہے، درخواستیں، سرور کی صحت اور سرور لوڈ، حال ہی میں شامل، آنے والے، ڈاؤن لوڈز، آج رات اور اسٹوریج۔ یہ آپ کے الرٹس کے ساتھ پس منظر میں اپ ڈیٹ ہوتے ہیں۔</string>
+    <string name="request_pick_latest">تازہ ترین سیزن</string>
+    <string name="request_pick_upcoming">صرف آنے والے</string>
+    <string name="request_season_upcoming">ابھی نشر نہیں ہوا</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d سیزن</item>
+        <item quantity="other">%d سیزنز</item>
+    </plurals>
+    <string name="request_first_aired">پہلی بار نشر %1$s</string>
+    <string name="request_released">ریلیز %1$s</string>
+    <string name="request_open_in_seerr">Seerr میں کھولیں</string>
+    <string name="detail_status">حیثیت</string>
+    <string name="detail_next_episode">اگلی قسط</string>
+    <string name="detail_network">نیٹ ورک</string>
+    <string name="detail_created_by">تخلیق کار</string>
+    <string name="detail_directed_by">ہدایت کار</string>
+    <string name="detail_written_by">مصنف</string>
+    <string name="detail_studio">اسٹوڈیو</string>
+    <string name="detail_rated">ریٹنگ</string>
+    <string name="detail_collection">مجموعہ</string>
+    <string name="detail_budget">بجٹ</string>
+    <string name="detail_box_office">باکس آفس</string>
+    <string name="detail_more_like_this">اس جیسے مزید</string>
+    <string name="detail_status_returning">جاری سیریز</string>
+    <string name="detail_status_ended">ختم</string>
+    <string name="detail_status_canceled">منسوخ</string>
+    <string name="detail_status_in_production">زیرِ تیاری</string>
+    <string name="detail_status_released">ریلیز شدہ</string>
+    <string name="detail_status_post_production">پوسٹ پروڈکشن</string>
+    <string name="detail_status_planned">منصوبہ بند</string>
+    <string name="person_read_more">مزید پڑھیں</string>
+    <string name="person_known_for">وجہِ شہرت</string>
+    <string name="person_behind_camera">کیمرے کے پیچھے</string>
+    <string name="person_search_titles">ان کے ٹائٹل تلاش کریں</string>
+    <string name="person_open_tmdb">TMDB میں کھولیں</string>
+    <string name="person_born">پیدائش %1$s (عمر %2$d)</string>
+    <string name="person_born_died">%1$s تا %2$s (عمر %3$d)</string>
+    <string name="person_dept_acting">اداکار</string>
+    <string name="person_dept_directing">ہدایت کار</string>
+    <string name="person_dept_writing">مصنف</string>
+    <string name="person_dept_production">پروڈیوسر</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">تمام %d پلے دکھائیں</item>
+        <item quantity="other">تمام %d پلے دکھائیں</item>
+    </plurals>
+</resources>

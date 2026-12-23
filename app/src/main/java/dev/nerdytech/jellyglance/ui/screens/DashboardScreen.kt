@@ -181,7 +181,7 @@ fun DashboardScreen(
                 modifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.statusBars),
             ) {
                 val col = Modifier.widthIn(max = 640.dp).fillMaxWidth()
-                item { Header(health, attention.size, firstError != null || healthState?.error?.kind in setOf(ApiException.Kind.OFFLINE, ApiException.Kind.TIMEOUT), android.net.Uri.parse(base).host ?: base, col, onIssues, onSearch, settings.readOnly) }
+                item { Header(health, attention.size, firstError != null || healthState?.error?.kind in setOf(ApiException.Kind.OFFLINE, ApiException.Kind.TIMEOUT), Fields.displayHost(base), col, onIssues, onSearch, settings.readOnly) }
                 item { UpdateBanner(vm, col) }
                 // A Jellyfin-based session lasts 12 hours. The app renews it, but if that fails, say so before it ends.
                 val left = if (settings.sessionExp > 0 && settings.sessionToken.isNotBlank()) settings.sessionExp * 1000 - System.currentTimeMillis() else -1
@@ -236,7 +236,8 @@ fun DashboardScreen(
                                 listOfNotNull(
                                     playback?.let { pluralStringResource(R.plurals.home_plays_24h, it.last24h, Fields.fmtNum(it.last24h.toDouble())) },
                                     watch?.let { stringResource(R.string.home_duration_this_week, Fields.fmtDuration(it.secondsWeek)) },
-                                    playback?.let { pluralStringResource(R.plurals.home_users_count, it.users, it.users) },
+                                    // The server's user count can be 0 while someone has clearly watched today; leave it out then.
+                                    playback?.users?.takeIf { it > 0 }?.let { pluralStringResource(R.plurals.home_users_count, it, it) },
                                 ).joinToString("  ·  "),
                                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )
@@ -295,7 +296,7 @@ fun DashboardScreen(
                             LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                                 items(recent) { r ->
                                     Column(Modifier.width(92.dp).clickable(enabled = r.id.isNotBlank()) { openItem(r.id, r.title) }) {
-                                        Poster(Models.posterUrl(base, r.id.ifBlank { null }, 240), 92.dp)
+                                        Poster(Models.posterUrl(base, r.id.ifBlank { null }, 240), 92.dp, title = r.title)
                                         Spacer(Modifier.height(4.dp))
                                         Text(r.title, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
                                         Text(
@@ -356,7 +357,7 @@ fun DashboardScreen(
                             // The widget misfiles Seerr statuses; count the full list when there is one.
                             fun n(label: String, widget: Int) = full?.count { it.statusLabel == label } ?: widget
                             CountChip(n("Pending", requests.pending), stringResource(R.string.common_pending), Color(Category.REQUESTS.color), Modifier.weight(1f))
-                            CountChip(n("Approved", requests.approved), stringResource(R.string.common_approved), MaterialTheme.colorScheme.primary, Modifier.weight(1f))
+                            CountChip(n("Approved", requests.approved), stringResource(R.string.requests_status_in_progress), Warn, Modifier.weight(1f))
                             CountChip(n("Available", requests.available), stringResource(R.string.available), Good, Modifier.weight(1f))
                         }
                         if (issues != null && issues.open > 0) {
@@ -383,7 +384,7 @@ fun DashboardScreen(
                                     )
                                     Spacer(Modifier.height(2.dp))
                                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                                        Pill(r.statusLabel, statusColor(r.statusLabel))
+                                        Pill(requestsStatusText(r.statusLabel), statusColor(r.statusLabel))
                                         val meta = listOfNotNull(
                                             r.requestedBy.takeIf { it.isNotBlank() },
                                             r.createdAt?.let { Fields.formatString(it) },
@@ -652,7 +653,7 @@ private fun Empty(text: String) {
 @Composable
 private fun statusColor(label: String): Color = when (label) {
     "Pending" -> Color(Category.REQUESTS.color)
-    "Approved" -> MaterialTheme.colorScheme.primary
+    "Approved" -> Warn  // approved but not in the library yet: "in progress", as the request queue shows it
     "Available" -> Good
     "Declined", "Failed" -> Alert
     else -> MaterialTheme.colorScheme.onSurfaceVariant

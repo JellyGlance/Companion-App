@@ -81,7 +81,6 @@
     <string name="section_today_title">Данас</string>
     <string name="section_today_about">Репродукције, гледаоци и време гледања</string>
     <string name="section_actions_title">Брзе радње</string>
-    <string name="section_actions_about">Синхронизација, тест интеграција, копија (админи)</string>
     <string name="section_peak_title">Шпиц сати</string>
     <string name="section_peak_about">Када људи гледају</string>
     <string name="section_runway_title">Резерва диска</string>

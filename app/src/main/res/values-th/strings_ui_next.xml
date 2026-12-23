@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">ยังไม่มีผู้ใช้ที่มีกิจกรรม JellyGlance จะแสดงรายชื่อที่นี่เมื่อซิงค์การเล่นของพวกเขาจาก Jellyfin แล้ว</string>
+    <string name="requests_step_approved">อนุมัติแล้ว</string>
+    <string name="requests_step_grabbed">ดึงไฟล์แล้ว</string>
+    <string name="activity_hide_short">ซ่อนที่สั้นกว่า 1 นาที</string>
+    <string name="admin_group_server">เซิร์ฟเวอร์</string>
+    <string name="admin_group_media">สื่อ</string>
+    <string name="admin_group_people">บุคคล</string>
+    <string name="admin_group_connections">การเชื่อมต่อ</string>
+    <string name="home_card_expand">แสดง %1$s</string>
+    <string name="home_card_collapse">ซ่อน %1$s</string>
+    <string name="section_actions_about_custom">ปุ่มทางลัดของคุณเอง (ผู้ดูแล)</string>
+    <string name="settings_widget_add_note_all">เพิ่มวิดเจ็ต JellyGlance จากตัวเลือกวิดเจ็ตของลอนเชอร์: ภาพรวม, กำลังเล่น, คำขอ, สถานะระบบและภาระเซิร์ฟเวอร์, เพิ่มล่าสุด, เร็วๆ นี้, ดาวน์โหลด, คืนนี้ และพื้นที่จัดเก็บ วิดเจ็ตจะอัปเดตเบื้องหลังพร้อมกับการแจ้งเตือนของคุณ</string>
+    <string name="request_pick_latest">ซีซันล่าสุด</string>
+    <string name="request_pick_upcoming">เฉพาะที่กำลังจะมา</string>
+    <string name="request_season_upcoming">ยังไม่ออกอากาศ</string>
+    <plurals name="request_seasons_count">
+        <item quantity="other">%d ซีซัน</item>
+    </plurals>
+    <string name="request_first_aired">ออกอากาศครั้งแรก %1$s</string>
+    <string name="request_released">เข้าฉาย %1$s</string>
+    <string name="request_open_in_seerr">เปิดใน Seerr</string>
+    <string name="detail_status">สถานะ</string>
+    <string name="detail_next_episode">ตอนถัดไป</string>
+    <string name="detail_network">เครือข่าย</string>
+    <string name="detail_created_by">สร้างโดย</string>
+    <string name="detail_directed_by">กำกับโดย</string>
+    <string name="detail_written_by">เขียนโดย</string>
+    <string name="detail_studio">สตูดิโอ</string>
+    <string name="detail_rated">เรต</string>
+    <string name="detail_collection">คอลเลกชัน</string>
+    <string name="detail_budget">งบประมาณ</string>
+    <string name="detail_box_office">รายได้</string>
+    <string name="detail_more_like_this">เรื่องที่คล้ายกัน</string>
+    <string name="detail_status_returning">ซีรีส์ที่ยังฉาย</string>
+    <string name="detail_status_ended">จบแล้ว</string>
+    <string name="detail_status_canceled">ยกเลิกแล้ว</string>
+    <string name="detail_status_in_production">กำลังผลิต</string>
+    <string name="detail_status_released">เข้าฉายแล้ว</string>
+    <string name="detail_status_post_production">หลังการถ่ายทำ</string>
+    <string name="detail_status_planned">วางแผนไว้</string>
+    <string name="person_read_more">อ่านเพิ่มเติม</string>
+    <string name="person_known_for">ผลงานเด่น</string>
+    <string name="person_behind_camera">เบื้องหลังกล้อง</string>
+    <string name="person_search_titles">ค้นหาผลงาน</string>
+    <string name="person_open_tmdb">เปิดใน TMDB</string>
+    <string name="person_born">เกิด %1$s (อายุ %2$d)</string>
+    <string name="person_born_died">%1$s ถึง %2$s (อายุ %3$d)</string>
+    <string name="person_dept_acting">นักแสดง</string>
+    <string name="person_dept_directing">ผู้กำกับ</string>
+    <string name="person_dept_writing">ผู้เขียนบท</string>
+    <string name="person_dept_production">ผู้อำนวยการสร้าง</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="other">แสดงการเล่นทั้งหมด %d ครั้ง</item>
+    </plurals>
+</resources>

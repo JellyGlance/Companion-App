@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Widget-Stil</string>
     <string name="settings_widget_style_you_note">Material You folgt den Farben deines Hintergrundbilds und dem hellen oder dunklen Modus des Telefons.</string>
     <string name="settings_widget_style_note">Gilt für alle JellyGlance-Widgets.</string>
-    <string name="settings_widget_add_note">Füge das JellyGlance-Widget über die Widget-Auswahl deines Launchers hinzu. Es aktualisiert sich im Hintergrund mit deinen Warnungen.</string>
     <string name="settings_app_updates">App-Updates</string>
     <string name="settings_your_server">Dein Server</string>
     <string name="settings_open_dashboard">JellyGlance-Dashboard öffnen</string>

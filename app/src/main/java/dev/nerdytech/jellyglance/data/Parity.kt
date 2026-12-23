@@ -98,7 +98,13 @@ class Parity(private val api: JellyGlanceApi, private val scope: () -> String = 
     }
 
     // --- Jellyfin scheduled tasks ---
-    suspend fun jellyfinJobs(): List<JellyfinJob> = (api.get("/api/server-management/status") as? Map<*, *>)?.maps("jellyfinTasks").orEmpty().map {
+    suspend fun jellyfinJobs(): List<JellyfinJob> = (api.get("/api/server-management/status") as? Map<*, *>).let { status ->
+        // Newer servers say why Jellyfin's task list couldn't be read, instead of an empty list.
+        val err = (status?.get("jellyfinTasksError") as? String).orEmpty()
+        val list = status?.maps("jellyfinTasks").orEmpty()
+        if (list.isEmpty() && err.isNotBlank()) throw ApiException(ApiException.Kind.HTTP, err)
+        list
+    }.map {
         val last = it.m("lastExecutionResult")
         val every = it.maps("triggers").firstOrNull { t -> t.s("Type") == "IntervalTrigger" }?.n("IntervalTicks")?.takeIf { t -> t > 0 }?.let { t -> t / 36_000_000_000.0 }
         JellyfinJob(it.s("id"), it.s("name"), it.s("description"), it.s("category"), it.s("state"), last.s("Status"), last.s("EndTimeUtc").ifBlank { null }, every)

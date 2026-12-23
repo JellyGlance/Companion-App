@@ -125,7 +125,6 @@
     <string name="settings_widget_style">ウィジェットのスタイル</string>
     <string name="settings_widget_style_you_note">Material You は壁紙の色と端末のライト・ダークモードに従います。</string>
     <string name="settings_widget_style_note">すべての JellyGlance ウィジェットに適用されます。</string>
-    <string name="settings_widget_add_note">ランチャーのウィジェット一覧から JellyGlance ウィジェットを追加してください。アラートと一緒にバックグラウンドで更新されます。</string>
 
     <string name="settings_app_updates">アプリのアップデート</string>
     <string name="settings_your_server">あなたのサーバー</string>

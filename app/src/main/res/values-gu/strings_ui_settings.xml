@@ -127,7 +127,6 @@
     <string name="settings_widget_style">વિજેટ સ્ટાઇલ</string>
     <string name="settings_widget_style_you_note">Material You તમારા વૉલપેપરના રંગો અને ફોનના લાઇટ કે ડાર્ક મોડને અનુસરે છે.</string>
     <string name="settings_widget_style_note">બધાં JellyGlance વિજેટ પર લાગુ થાય છે.</string>
-    <string name="settings_widget_add_note">તમારા લૉન્ચરના વિજેટ પિકરમાંથી JellyGlance વિજેટ ઉમેરો. તે તમારા અલર્ટ સાથે બેકગ્રાઉન્ડમાં અપડેટ થાય છે.</string>
 
     <string name="settings_app_updates">ઍપ અપડેટ</string>
     <string name="settings_your_server">તમારું સર્વર</string>

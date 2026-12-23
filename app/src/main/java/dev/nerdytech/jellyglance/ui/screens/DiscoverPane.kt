@@ -148,14 +148,14 @@ fun DiscoverPane(vm: AppViewModel, openMedia: (MediaItem) -> Unit, openList: (St
 fun PosterCard(m: MediaItem, width: androidx.compose.ui.unit.Dp = 108.dp, onClick: () -> Unit) {
     Column(Modifier.width(width).clickable(onClick = onClick)) {
         Box {
-            Poster(m.posterUrl, width)
+            Poster(m.posterUrl, width, title = m.title)
             m.badge?.let { b ->
                 // Solid so it stays readable on any poster.
                 Text(
                     discoverBadgeText(b), style = MaterialTheme.typography.labelSmall, color = androidx.compose.ui.graphics.Color.White, maxLines = 1,
                     overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, softWrap = false,
                     modifier = Modifier.align(Alignment.TopStart).padding(6.dp)
-                        .background(if (m.inLibrary) Good else MaterialTheme.colorScheme.primary, RoundedCornerShape(50))
+                        .background(discoverBadgeColor(m), RoundedCornerShape(50))
                         .padding(horizontal = 8.dp, vertical = 3.dp),
                 )
             }
@@ -182,7 +182,7 @@ private fun ResultRow(m: MediaItem, modifier: Modifier, onClick: () -> Unit) {
             )
             if (m.overview.isNotBlank()) Text(m.overview, style = MaterialTheme.typography.bodySmall, maxLines = 2, overflow = TextOverflow.Ellipsis, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        m.badge?.let { Spacer(Modifier.width(8.dp)); Pill(discoverBadgeText(it), if (m.inLibrary) Good else MaterialTheme.colorScheme.primary) }
+        m.badge?.let { Spacer(Modifier.width(8.dp)); Pill(discoverBadgeText(it), discoverBadgeColor(m)) }
     }
 }
 
@@ -191,6 +191,26 @@ private fun ResultRow(m: MediaItem, modifier: Modifier, onClick: () -> Unit) {
 internal fun requestsKindText(tv: Boolean): String = stringResource(if (tv) R.string.requests_kind_series else R.string.requests_kind_movie)
 
 /** Translates the English availability badge that [MediaItem.badge] produces. */
+/**
+ * A title's library/request badge colour, by meaning rather than the theme's accent (which can be red,
+ * and then everything looks like an error): in library green, partly teal, processing amber, requested blue-violet.
+ */
+internal fun discoverBadgeColor(m: MediaItem): androidx.compose.ui.graphics.Color = when {
+    m.inLibrary || m.badge == "In library" -> Good
+    m.badge == "Partly in library" -> StatusColors.Partly
+    m.badge == "Processing" -> StatusColors.Processing
+    else -> StatusColors.Requested
+}
+
+/** Fixed status colours that read the same in every theme. */
+internal object StatusColors {
+    val Partly = androidx.compose.ui.graphics.Color(0xFF14A39A)
+    /** A deeper amber than Warn, so white text on it stays readable. */
+    val Processing = androidx.compose.ui.graphics.Color(0xFFB7791F)
+    val Requested = androidx.compose.ui.graphics.Color(0xFF6D5BD0)
+    val Direct = androidx.compose.ui.graphics.Color(0xFF3B82F6)
+}
+
 @Composable
 internal fun discoverBadgeText(badge: String): String = when (badge) {
     "In library" -> stringResource(R.string.discover_badge_in_library)

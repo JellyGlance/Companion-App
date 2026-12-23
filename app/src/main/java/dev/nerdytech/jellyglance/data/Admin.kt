@@ -59,8 +59,15 @@ class Admin(private val api: JellyGlanceApi) {
         ServerTask("ClearStaleTasks", "Clear stale task logs", "Tidy old task runs"),
     )
 
-    suspend fun startTask(key: String) { api.get("/api/startTask?task=" + enc(key), lenient = true) }
-    suspend fun stopTask(key: String) { api.get("/api/stopTask?task=" + enc(key), lenient = true) }
+    // Newer servers take these as JSON POSTs (and answer JSON); older ones only have the GET forms.
+    suspend fun startTask(key: String) {
+        if (ServerCaps.has("actionPosts")) api.post("/api/startTask", JSONObject().put("task", key))
+        else api.get("/api/startTask?task=" + enc(key), lenient = true)
+    }
+    suspend fun stopTask(key: String) {
+        if (ServerCaps.has("actionPosts")) api.post("/api/stopTask", JSONObject().put("task", key))
+        else api.get("/api/stopTask?task=" + enc(key), lenient = true)
+    }
 
     suspend fun taskRuns(): List<TaskRun> = maps((api.get("/api/widgets/jobs") as? Map<*, *>)?.get("items")).map {
         TaskRun(it.s("name"), it.s("result"), it.s("duration"), it.s("ranAt").ifBlank { null })
@@ -133,7 +140,9 @@ class Admin(private val api: JellyGlanceApi) {
         BackupFile(it.s("name"), it.n("size"), it.s("datecreated").ifBlank { null })
     }.sortedByDescending { it.created ?: "" }
 
-    suspend fun backupNow() { api.get("/backup/beginBackup", lenient = true) }
+    suspend fun backupNow() {
+        if (ServerCaps.has("actionPosts")) api.post("/backup/beginBackup", JSONObject()) else api.get("/backup/beginBackup", lenient = true)
+    }
     suspend fun deleteBackup(name: String) { api.request("DELETE", "/backup/files/" + enc(name), null) }
 
     // ---- Wizarr

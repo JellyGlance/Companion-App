@@ -79,7 +79,6 @@
     <string name="section_today_title">Σήμερα</string>
     <string name="section_today_about">Αναπαραγωγές, θεατές και χρόνος προβολής</string>
     <string name="section_actions_title">Γρήγορες ενέργειες</string>
-    <string name="section_actions_about">Συγχρονισμός, έλεγχος ενσωματώσεων, αντίγραφο (διαχειριστές)</string>
     <string name="section_peak_title">Ώρες αιχμής</string>
     <string name="section_peak_about">Πότε βλέπει ο κόσμος</string>
     <string name="section_runway_title">Περιθώριο δίσκου</string>

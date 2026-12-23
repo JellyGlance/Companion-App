@@ -79,7 +79,6 @@
     <string name="section_today_title">आज</string>
     <string name="section_today_about">प्ले, प्रेक्षक आणि पाहण्याचा वेळ</string>
     <string name="section_actions_title">जलद क्रिया</string>
-    <string name="section_actions_about">सिंक, इंटिग्रेशन चाचणी, बॅकअप (प्रशासक)</string>
     <string name="section_peak_title">सर्वाधिक वेळ</string>
     <string name="section_peak_about">लोक कधी पाहतात</string>
     <string name="section_runway_title">डिस्क अवधी</string>

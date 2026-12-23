@@ -81,7 +81,6 @@
     <string name="section_today_title">आज</string>
     <string name="section_today_about">प्ले, दर्शक और देखने का समय</string>
     <string name="section_actions_title">झटपट कार्रवाइयां</string>
-    <string name="section_actions_about">सिंक, इंटीग्रेशन टेस्ट, बैकअप (एडमिन)</string>
     <string name="section_peak_title">पीक घंटे</string>
     <string name="section_peak_about">लोग कब देखते हैं</string>
     <string name="section_runway_title">डिस्क रनवे</string>

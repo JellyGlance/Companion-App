@@ -81,7 +81,6 @@
     <string name="section_today_title">આજે</string>
     <string name="section_today_about">પ્લે, દર્શકો અને જોવાનો સમય</string>
     <string name="section_actions_title">ઝડપી ક્રિયાઓ</string>
-    <string name="section_actions_about">સિંક, ઇન્ટિગ્રેશન ટેસ્ટ, બૅકઅપ (એડમિન)</string>
     <string name="section_peak_title">પીક કલાકો</string>
     <string name="section_peak_about">લોકો ક્યારે જુએ છે</string>
     <string name="section_runway_title">ડિસ્ક રનવે</string>

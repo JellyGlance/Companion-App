@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Στυλ widget</string>
     <string name="settings_widget_style_you_note">Το Material You ακολουθεί τα χρώματα της ταπετσαρίας και τη φωτεινή ή σκούρα λειτουργία του τηλεφώνου.</string>
     <string name="settings_widget_style_note">Ισχύει για όλα τα widget του JellyGlance.</string>
-    <string name="settings_widget_add_note">Προσθέστε το widget του JellyGlance από την επιλογή widget του launcher. Ενημερώνεται στο παρασκήνιο μαζί με τις ειδοποιήσεις σας.</string>
     <string name="settings_app_updates">Ενημερώσεις εφαρμογής</string>
     <string name="settings_your_server">Ο διακομιστής σας</string>
     <string name="settings_open_dashboard">Άνοιγμα του πίνακα JellyGlance</string>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Inga användare med aktivitet än. JellyGlance listar personer här när den har synkat deras uppspelningar från Jellyfin.</string>
+    <string name="requests_step_approved">Godkänd</string>
+    <string name="requests_step_grabbed">Hämtad</string>
+    <string name="activity_hide_short">Dölj under 1 min</string>
+    <string name="admin_group_server">Server</string>
+    <string name="admin_group_media">Media</string>
+    <string name="admin_group_people">Personer</string>
+    <string name="admin_group_connections">Anslutningar</string>
+    <string name="home_card_expand">Visa %1$s</string>
+    <string name="home_card_collapse">Dölj %1$s</string>
+    <string name="section_actions_about_custom">Dina egna genvägsknappar (administratörer)</string>
+    <string name="settings_widget_add_note_all">Lägg till JellyGlance-widgetar från startprogrammets widgetväljare: översikt, spelas nu, förfrågningar, serverhälsa och serverbelastning, nyligen tillagt, kommande, nedladdningar, i kväll och lagring. De uppdateras i bakgrunden tillsammans med dina aviseringar.</string>
+    <string name="request_pick_latest">Senaste säsongen</string>
+    <string name="request_pick_upcoming">Endast kommande</string>
+    <string name="request_season_upcoming">Inte sänd än</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d säsong</item>
+        <item quantity="other">%d säsonger</item>
+    </plurals>
+    <string name="request_first_aired">Första sändning %1$s</string>
+    <string name="request_released">Släppt %1$s</string>
+    <string name="request_open_in_seerr">Öppna i Seerr</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_next_episode">Nästa avsnitt</string>
+    <string name="detail_network">Kanal</string>
+    <string name="detail_created_by">Skapad av</string>
+    <string name="detail_directed_by">Regi</string>
+    <string name="detail_written_by">Manus</string>
+    <string name="detail_studio">Studio</string>
+    <string name="detail_rated">Åldersgräns</string>
+    <string name="detail_collection">Samling</string>
+    <string name="detail_budget">Budget</string>
+    <string name="detail_box_office">Intäkter</string>
+    <string name="detail_more_like_this">Mer som detta</string>
+    <string name="detail_status_returning">Fortsätter</string>
+    <string name="detail_status_ended">Avslutad</string>
+    <string name="detail_status_canceled">Inställd</string>
+    <string name="detail_status_in_production">I produktion</string>
+    <string name="detail_status_released">Släppt</string>
+    <string name="detail_status_post_production">Efterproduktion</string>
+    <string name="detail_status_planned">Planerad</string>
+    <string name="person_read_more">Läs mer</string>
+    <string name="person_known_for">Känd för</string>
+    <string name="person_behind_camera">Bakom kameran</string>
+    <string name="person_search_titles">Sök titlar</string>
+    <string name="person_open_tmdb">Öppna i TMDB</string>
+    <string name="person_born">Född %1$s (%2$d år)</string>
+    <string name="person_born_died">%1$s till %2$s (%3$d år)</string>
+    <string name="person_dept_acting">Skådespelare</string>
+    <string name="person_dept_directing">Regissör</string>
+    <string name="person_dept_writing">Manusförfattare</string>
+    <string name="person_dept_production">Producent</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Visa %d uppspelning</item>
+        <item quantity="other">Visa alla %d uppspelningar</item>
+    </plurals>
+</resources>

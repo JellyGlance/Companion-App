@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">还没有有活动的用户。JellyGlance 从 Jellyfin 同步他们的播放记录后，会在这里列出。</string>
+    <string name="requests_step_approved">已批准</string>
+    <string name="requests_step_grabbed">已抓取</string>
+    <string name="activity_hide_short">隐藏不足 1 分钟的</string>
+    <string name="admin_group_server">服务器</string>
+    <string name="admin_group_media">媒体</string>
+    <string name="admin_group_people">用户</string>
+    <string name="admin_group_connections">连接</string>
+    <string name="home_card_expand">显示%1$s</string>
+    <string name="home_card_collapse">隐藏%1$s</string>
+    <string name="section_actions_about_custom">你自己的快捷按钮（管理员）</string>
+    <string name="settings_widget_add_note_all">从启动器的小部件选择器添加 JellyGlance 小部件：概览、正在播放、请求、服务器运行状况和负载、最近添加、即将上线、下载、今晚和存储。它们会随你的提醒在后台更新。</string>
+    <string name="request_pick_latest">最新一季</string>
+    <string name="request_pick_upcoming">仅即将上线</string>
+    <string name="request_season_upcoming">尚未播出</string>
+    <plurals name="request_seasons_count">
+        <item quantity="other">%d 季</item>
+    </plurals>
+    <string name="request_first_aired">首播于 %1$s</string>
+    <string name="request_released">上映于 %1$s</string>
+    <string name="request_open_in_seerr">在 Seerr 中打开</string>
+    <string name="detail_status">状态</string>
+    <string name="detail_next_episode">下一集</string>
+    <string name="detail_network">播出平台</string>
+    <string name="detail_created_by">创作者</string>
+    <string name="detail_directed_by">导演</string>
+    <string name="detail_written_by">编剧</string>
+    <string name="detail_studio">制片公司</string>
+    <string name="detail_rated">分级</string>
+    <string name="detail_collection">系列</string>
+    <string name="detail_budget">预算</string>
+    <string name="detail_box_office">票房</string>
+    <string name="detail_more_like_this">更多类似内容</string>
+    <string name="detail_status_returning">连载中</string>
+    <string name="detail_status_ended">已完结</string>
+    <string name="detail_status_canceled">已取消</string>
+    <string name="detail_status_in_production">制作中</string>
+    <string name="detail_status_released">已上映</string>
+    <string name="detail_status_post_production">后期制作</string>
+    <string name="detail_status_planned">已计划</string>
+    <string name="person_read_more">阅读更多</string>
+    <string name="person_known_for">代表作</string>
+    <string name="person_behind_camera">幕后</string>
+    <string name="person_search_titles">搜索其作品</string>
+    <string name="person_open_tmdb">在 TMDB 中打开</string>
+    <string name="person_born">生于 %1$s（%2$d 岁）</string>
+    <string name="person_born_died">%1$s 至 %2$s（享年 %3$d 岁）</string>
+    <string name="person_dept_acting">演员</string>
+    <string name="person_dept_directing">导演</string>
+    <string name="person_dept_writing">编剧</string>
+    <string name="person_dept_production">制片人</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="other">显示全部 %d 次播放</item>
+    </plurals>
+</resources>

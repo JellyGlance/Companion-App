@@ -79,7 +79,6 @@
     <string name="section_today_title">আজ</string>
     <string name="section_today_about">প্লে, দর্শক ও দেখার সময়</string>
     <string name="section_actions_title">দ্রুত কাজ</string>
-    <string name="section_actions_about">সিঙ্ক, ইন্টিগ্রেশন পরীক্ষা, ব্যাকআপ (অ্যাডমিন)</string>
     <string name="section_peak_title">ব্যস্ত সময়</string>
     <string name="section_peak_about">লোকেরা কখন দেখে</string>
     <string name="section_runway_title">ডিস্কের সময়সীমা</string>

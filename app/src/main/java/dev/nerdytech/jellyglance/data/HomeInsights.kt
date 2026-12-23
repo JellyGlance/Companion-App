@@ -86,7 +86,9 @@ class HomeInsights(private val api: JellyGlanceApi) {
         AppHealth(it.s("name"), it["ok"] == true, it.s("version"), it.s("message"))
     }
 
-    suspend fun syncJellyfin() { api.get("/sync/beginSync", lenient = true) }
+    suspend fun syncJellyfin() {
+        if (ServerCaps.has("actionPosts")) api.post("/sync/beginSync", org.json.JSONObject()) else api.get("/sync/beginSync", lenient = true)
+    }
 
     companion object {
         private fun next(value: Double, steps: List<Int>) = steps.firstOrNull { value < it } ?: steps.last()

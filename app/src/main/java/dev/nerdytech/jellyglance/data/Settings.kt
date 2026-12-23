@@ -82,6 +82,8 @@ data class AppSettings(
     /** Notify when free disk space drops under [lowSpacePercent] (or the forecast says it fills within a month). */
     val lowSpaceAlert: Boolean = false,
     val lowSpacePercent: Int = 10,
+    /** Activity: leave out plays shorter than a minute (skips, test starts). */
+    val hideShortPlays: Boolean = false,
     /** The buttons on the home Quick actions card, in order: built-in keys, or "job:<id>|<name>" for a Jellyfin task. */
     val quickActions: List<String> = DEFAULT_QUICK_ACTIONS,
     /** Permissions JellyGlance reported for the signed-in account; null until it has said (see Access). */
@@ -166,6 +168,7 @@ class SettingsStore(context: Context) {
             readOnly = prefs.getBoolean("readOnly", false),
             lowSpaceAlert = prefs.getBoolean("lowSpaceAlert", false),
             lowSpacePercent = prefs.getInt("lowSpacePercent", 10),
+            hideShortPlays = prefs.getBoolean("hideShortPlays", false),
             quickActions = prefs.getString("quickActions", null)?.split('\n')?.filter { it.isNotBlank() } ?: DEFAULT_QUICK_ACTIONS,
             jellyfinDeviceId = prefs.getString("jellyfinDeviceId", null) ?: java.util.UUID.randomUUID().toString().also { prefs.edit().putString("jellyfinDeviceId", it).apply() },
             dismissed = (prefs.getStringSet("dismissed", emptySet()) ?: emptySet()).mapNotNull {
@@ -238,6 +241,7 @@ class SettingsStore(context: Context) {
             .putBoolean("readOnly", s.readOnly)
             .putBoolean("lowSpaceAlert", s.lowSpaceAlert)
             .putInt("lowSpacePercent", s.lowSpacePercent)
+            .putBoolean("hideShortPlays", s.hideShortPlays)
             .putString("quickActions", s.quickActions.joinToString("\n"))
             .also { e -> if (s.sessionPermissions == null) e.remove("sessionPermissions") else e.putStringSet("sessionPermissions", s.sessionPermissions) }
             .putStringSet("dismissed", s.dismissed.map { (k, v) -> "$k@$v" }.toSet())

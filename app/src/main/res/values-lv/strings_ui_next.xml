@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Vēl nav lietotāju ar aktivitāti. JellyGlance šeit parādīs cilvēkus, kad būs sinhronizējis viņu atskaņojumus no Jellyfin.</string>
+    <string name="requests_step_approved">Apstiprināts</string>
+    <string name="requests_step_grabbed">Paņemts</string>
+    <string name="activity_hide_short">Slēpt īsākus par 1 min</string>
+    <string name="admin_group_server">Serveris</string>
+    <string name="admin_group_media">Multivide</string>
+    <string name="admin_group_people">Cilvēki</string>
+    <string name="admin_group_connections">Savienojumi</string>
+    <string name="home_card_expand">Rādīt: %1$s</string>
+    <string name="home_card_collapse">Slēpt: %1$s</string>
+    <string name="section_actions_about_custom">Jūsu pašu īsinājumpogas (administratoriem)</string>
+    <string name="settings_widget_add_note_all">Pievienojiet JellyGlance logrīkus no palaidēja logrīku atlasītāja: īss pārskats, pašlaik atskaņo, pieprasījumi, servera stāvoklis un servera noslodze, nesen pievienots, gaidāmie, lejupielādes, šovakar un krātuve. Tie tiek atjaunināti fonā kopā ar jūsu brīdinājumiem.</string>
+    <string name="request_pick_latest">Jaunākā sezona</string>
+    <string name="request_pick_upcoming">Tikai gaidāmās</string>
+    <string name="request_season_upcoming">Vēl nav pārraidīta</string>
+    <plurals name="request_seasons_count">
+        <item quantity="zero">%d sezonu</item>
+        <item quantity="one">%d sezona</item>
+        <item quantity="other">%d sezonas</item>
+    </plurals>
+    <string name="request_first_aired">Pirmo reizi pārraidīts %1$s</string>
+    <string name="request_released">Izlaists %1$s</string>
+    <string name="request_open_in_seerr">Atvērt Seerr</string>
+    <string name="detail_status">Statuss</string>
+    <string name="detail_next_episode">Nākamā sērija</string>
+    <string name="detail_network">Kanāls</string>
+    <string name="detail_created_by">Veidotāji</string>
+    <string name="detail_directed_by">Režisors</string>
+    <string name="detail_written_by">Scenārijs</string>
+    <string name="detail_studio">Studija</string>
+    <string name="detail_rated">Vecuma ierobežojums</string>
+    <string name="detail_collection">Kolekcija</string>
+    <string name="detail_budget">Budžets</string>
+    <string name="detail_box_office">Ienākumi</string>
+    <string name="detail_more_like_this">Līdzīgi</string>
+    <string name="detail_status_returning">Turpinās</string>
+    <string name="detail_status_ended">Beidzies</string>
+    <string name="detail_status_canceled">Atcelts</string>
+    <string name="detail_status_in_production">Tiek veidots</string>
+    <string name="detail_status_released">Izlaists</string>
+    <string name="detail_status_post_production">Pēcapstrāde</string>
+    <string name="detail_status_planned">Plānots</string>
+    <string name="person_read_more">Lasīt vairāk</string>
+    <string name="person_known_for">Pazīstams ar</string>
+    <string name="person_behind_camera">Aiz kameras</string>
+    <string name="person_search_titles">Meklēt viņa darbus</string>
+    <string name="person_open_tmdb">Atvērt TMDB</string>
+    <string name="person_born">Dzimis %1$s (%2$d g.)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d g.)</string>
+    <string name="person_dept_acting">Aktieris</string>
+    <string name="person_dept_directing">Režisors</string>
+    <string name="person_dept_writing">Scenārists</string>
+    <string name="person_dept_production">Producents</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="zero">Rādīt visus %d atskaņojumus</item>
+        <item quantity="one">Rādīt %d atskaņojumu</item>
+        <item quantity="other">Rādīt visus %d atskaņojumus</item>
+    </plurals>
+</resources>

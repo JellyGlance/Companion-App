@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Још нема корисника са активношћу. JellyGlance ће овде приказати особе када синхронизује њихове репродукције из Jellyfin-а.</string>
+    <string name="requests_step_approved">Одобрено</string>
+    <string name="requests_step_grabbed">Преузето</string>
+    <string name="activity_hide_short">Сакриј испод 1 мин</string>
+    <string name="admin_group_server">Сервер</string>
+    <string name="admin_group_media">Медији</string>
+    <string name="admin_group_people">Особе</string>
+    <string name="admin_group_connections">Везе</string>
+    <string name="home_card_expand">Прикажи %1$s</string>
+    <string name="home_card_collapse">Сакриј %1$s</string>
+    <string name="section_actions_about_custom">Ваша сопствена дугмад пречица (администратори)</string>
+    <string name="settings_widget_add_note_all">Додајте JellyGlance виџете из бирача виџета у покретачу: на брзину, тренутно се репродукује, захтеви, стање и оптерећење сервера, недавно додато, ускоро, преузимања, вечерас и складиште. Ажурирају се у позадини заједно са вашим упозорењима.</string>
+    <string name="request_pick_latest">Најновија сезона</string>
+    <string name="request_pick_upcoming">Само предстојеће</string>
+    <string name="request_season_upcoming">Још није емитовано</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d сезона</item>
+        <item quantity="few">%d сезоне</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+    <string name="request_first_aired">Прво емитовање: %1$s</string>
+    <string name="request_released">Објављено: %1$s</string>
+    <string name="request_open_in_seerr">Отвори у Seerr-у</string>
+    <string name="detail_status">Статус</string>
+    <string name="detail_next_episode">Следећа епизода</string>
+    <string name="detail_network">Мрежа</string>
+    <string name="detail_created_by">Аутори</string>
+    <string name="detail_directed_by">Режија</string>
+    <string name="detail_written_by">Сценарио</string>
+    <string name="detail_studio">Студио</string>
+    <string name="detail_rated">Узраст</string>
+    <string name="detail_collection">Колекција</string>
+    <string name="detail_budget">Буџет</string>
+    <string name="detail_box_office">Зарада</string>
+    <string name="detail_more_like_this">Слични наслови</string>
+    <string name="detail_status_returning">Наставља се</string>
+    <string name="detail_status_ended">Завршена</string>
+    <string name="detail_status_canceled">Отказана</string>
+    <string name="detail_status_in_production">У продукцији</string>
+    <string name="detail_status_released">Објављено</string>
+    <string name="detail_status_post_production">Постпродукција</string>
+    <string name="detail_status_planned">Планирано</string>
+    <string name="person_read_more">Прочитај више</string>
+    <string name="person_known_for">Познат по</string>
+    <string name="person_behind_camera">Иза камере</string>
+    <string name="person_search_titles">Претражи наслове</string>
+    <string name="person_open_tmdb">Отвори на TMDB-у</string>
+    <string name="person_born">Рођен %1$s (%2$d год.)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d год.)</string>
+    <string name="person_dept_acting">Глумац</string>
+    <string name="person_dept_directing">Редитељ</string>
+    <string name="person_dept_writing">Сценариста</string>
+    <string name="person_dept_production">Продуцент</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Прикажи %d пуштање</item>
+        <item quantity="few">Прикажи сва %d пуштања</item>
+        <item quantity="other">Прикажи свих %d пуштања</item>
+    </plurals>
+</resources>

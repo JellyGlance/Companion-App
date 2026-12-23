@@ -116,7 +116,6 @@
     <string name="settings_widget_style">Kiểu tiện ích</string>
     <string name="settings_widget_style_you_note">Material You theo màu hình nền và chế độ sáng hoặc tối của điện thoại.</string>
     <string name="settings_widget_style_note">Áp dụng cho mọi tiện ích JellyGlance.</string>
-    <string name="settings_widget_add_note">Thêm tiện ích JellyGlance từ trình chọn tiện ích của launcher. Tiện ích cập nhật nền cùng với cảnh báo.</string>
     <string name="settings_app_updates">Cập nhật ứng dụng</string>
     <string name="settings_your_server">Máy chủ của bạn</string>
     <string name="settings_open_dashboard">Mở bảng điều khiển JellyGlance</string>

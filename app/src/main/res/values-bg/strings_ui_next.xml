@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Все още няма потребители с активност. JellyGlance показва хората тук, след като синхронизира възпроизвежданията им от Jellyfin.</string>
+    <string name="requests_step_approved">Одобрена</string>
+    <string name="requests_step_grabbed">Взета</string>
+    <string name="activity_hide_short">Скрий под 1 мин</string>
+    <string name="admin_group_server">Сървър</string>
+    <string name="admin_group_media">Медия</string>
+    <string name="admin_group_people">Хора</string>
+    <string name="admin_group_connections">Връзки</string>
+    <string name="home_card_expand">Покажи %1$s</string>
+    <string name="home_card_collapse">Скрий %1$s</string>
+    <string name="section_actions_about_custom">Ваши собствени бутони за бърз достъп (администратори)</string>
+    <string name="settings_widget_add_note_all">Добавете уиджети на JellyGlance от избора на уиджети в лаунчера: С един поглед, Пуска се сега, Чакащи заявки, Състояние на сървъра, Натоварване на сървъра, Наскоро добавени, Предстоящи, Изтегляния, Тази вечер и Хранилище. Те се обновяват на заден план заедно с известията ви.</string>
+    <string name="request_pick_latest">Последен сезон</string>
+    <string name="request_pick_upcoming">Само предстоящи</string>
+    <string name="request_season_upcoming">Още не е излъчен</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d сезон</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+    <string name="request_first_aired">Първо излъчване %1$s</string>
+    <string name="request_released">Излиза %1$s</string>
+    <string name="request_open_in_seerr">Отвори в Seerr</string>
+    <string name="detail_status">Статус</string>
+    <string name="detail_next_episode">Следващ епизод</string>
+    <string name="detail_network">Мрежа</string>
+    <string name="detail_created_by">Създаден от</string>
+    <string name="detail_directed_by">Режисьор</string>
+    <string name="detail_written_by">Сценарий</string>
+    <string name="detail_studio">Студио</string>
+    <string name="detail_rated">Рейтинг</string>
+    <string name="detail_collection">Колекция</string>
+    <string name="detail_budget">Бюджет</string>
+    <string name="detail_box_office">Боксофис</string>
+    <string name="detail_more_like_this">Подобни заглавия</string>
+    <string name="detail_status_returning">Продължава</string>
+    <string name="detail_status_ended">Приключил</string>
+    <string name="detail_status_canceled">Отменен</string>
+    <string name="detail_status_in_production">В производство</string>
+    <string name="detail_status_released">Издаден</string>
+    <string name="detail_status_post_production">Постпродукция</string>
+    <string name="detail_status_planned">Планиран</string>
+    <string name="person_read_more">Прочети още</string>
+    <string name="person_known_for">Известен с</string>
+    <string name="person_behind_camera">Зад камерата</string>
+    <string name="person_search_titles">Търси заглавията</string>
+    <string name="person_open_tmdb">Отвори в TMDB</string>
+    <string name="person_born">Роден %1$s (на %2$d г.)</string>
+    <string name="person_born_died">%1$s – %2$s (на %3$d г.)</string>
+    <string name="person_dept_acting">Актьор</string>
+    <string name="person_dept_directing">Режисьор</string>
+    <string name="person_dept_writing">Сценарист</string>
+    <string name="person_dept_production">Продуцент</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Покажи %d пускане</item>
+        <item quantity="other">Покажи всички %d пускания</item>
+    </plurals>
+</resources>

@@ -34,6 +34,7 @@ class LiveUpdates(private val settings: () -> AppSettings, private val repositor
             val builder = IO.Options.builder()
                 .setPath("$basePath/socket.io")
                 .setAuth(mapOf("token" to s.sessionToken))
+                .setExtraHeaders(mapOf("X-Client" to listOf(JellyGlanceApi.CLIENT_HEADER)))
                 .setTransports(arrayOf(io.socket.engineio.client.transports.WebSocket.NAME))
                 .setReconnection(true)
             // Same trust choice as the REST client: self-signed certificates only when the user allowed them.
