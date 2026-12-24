@@ -3,6 +3,12 @@ package dev.nerdytech.jellyglance.ui.screens
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.material.icons.rounded.ExpandLess
+import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -75,15 +81,31 @@ private fun hourLabel(h: Int) = when (h) {
 }
 
 @Composable
-private fun InsightCard(title: String, modifier: Modifier, trailing: String? = null, content: @Composable () -> Unit) {
+private fun InsightCard(title: String, modifier: Modifier, trailing: String? = null, collapseKey: String? = null, content: @Composable () -> Unit) {
+    // Cards with a [collapseKey] fold down to their header (and summary) with a tap, and stay that way.
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val prefs = remember { ctx.getSharedPreferences("home-cards", android.content.Context.MODE_PRIVATE) }
+    var collapsed by remember(collapseKey) { mutableStateOf(collapseKey != null && prefs.getBoolean(collapseKey, false)) }
     Card(modifier, shape = RoundedCornerShape(24.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
         Column(Modifier.padding(16.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+            Row(
+                Modifier.then(
+                    if (collapseKey != null) Modifier.clickable { collapsed = !collapsed; prefs.edit().putBoolean(collapseKey, collapsed).apply() } else Modifier,
+                ),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
                 Text(title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                 trailing?.let { Text(it, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                if (collapseKey != null) Icon(
+                    if (collapsed) Icons.Rounded.ExpandMore else Icons.Rounded.ExpandLess,
+                    stringResource(if (collapsed) R.string.home_card_expand else R.string.home_card_collapse, title),
+                    Modifier.padding(start = 6.dp).size(20.dp), tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
-            Spacer(Modifier.height(10.dp))
-            content()
+            if (!collapsed) {
+                Spacer(Modifier.height(10.dp))
+                content()
+            }
         }
     }
 }
@@ -103,7 +125,7 @@ fun LastPlaybackLine(last: LastPlay?) {
 fun PeakHoursCard(p: PeakHours, modifier: Modifier) {
     val brand = LocalBrand.current
     val empty = MaterialTheme.colorScheme.surfaceContainerHigh
-    InsightCard(stringResource(R.string.home_peak_hours), modifier, pluralStringResource(R.plurals.home_peak_hours_range, p.days, p.days, Fields.fmtNum(p.total.toDouble()))) {
+    InsightCard(stringResource(R.string.home_peak_hours), modifier, pluralStringResource(R.plurals.home_peak_hours_range, p.days, p.days, Fields.fmtNum(p.total.toDouble())), collapseKey = "peak") {
         Row {
             Column(Modifier.width(30.dp).padding(top = 2.dp), verticalArrangement = Arrangement.SpaceBetween) {
                 DAYS.forEach { Text(it, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.height(16.dp)) }
@@ -175,7 +197,7 @@ fun RunwayCard(r: Runway, modifier: Modifier) {
 fun HallOfFameCard(vm: AppViewModel, d: Dashboard, modifier: Modifier) {
     if (d.hallOfFame.isEmpty()) return
     val medals = listOf(Color(0xFFF5C542), Color(0xFFC9D1DB), Color(0xFFD08B4A))
-    InsightCard(stringResource(R.string.home_hall_of_fame), modifier, pluralStringResource(R.plurals.home_plays_and_hours, d.totalPlays, Fields.fmtNum(d.totalPlays.toDouble()), Fields.fmtNum(Math.floor(d.watchSeconds / 3600)))) {
+    InsightCard(stringResource(R.string.home_hall_of_fame), modifier, pluralStringResource(R.plurals.home_plays_and_hours, d.totalPlays, Fields.fmtNum(d.totalPlays.toDouble()), Fields.fmtNum(Math.floor(d.watchSeconds / 3600))), collapseKey = "fame") {
         d.hallOfFame.forEachIndexed { i, f ->
             Row(Modifier.fillMaxWidth().padding(vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("#${i + 1}", style = MaterialTheme.typography.labelLarge, color = medals.getOrNull(i) ?: MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.width(30.dp))
@@ -239,7 +261,7 @@ private fun Delta(label: String, value: String, delta: Int, modifier: Modifier, 
 
 @Composable
 fun MilestonesCard(list: List<Milestone>, modifier: Modifier) {
-    InsightCard(stringResource(R.string.home_milestones), modifier, stringResource(R.string.home_milestones_unlocked, list.count { it.unlocked }, list.size)) {
+    InsightCard(stringResource(R.string.home_milestones), modifier, stringResource(R.string.home_milestones_unlocked, list.count { it.unlocked }, list.size), collapseKey = "milestones") {
         list.forEach { m ->
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                 Icon(if (m.unlocked) Icons.Rounded.EmojiEvents else Icons.Rounded.Lock, null, tint = if (m.unlocked) Warn else MaterialTheme.colorScheme.outline, modifier = Modifier.size(22.dp))
@@ -266,7 +288,7 @@ fun WatchTonightRail(d: Dashboard, baseUrl: String, openItem: (String, String) -
         LazyRow(contentPadding = PaddingValues(vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             items(d.watchTonight) { t ->
                 Column(Modifier.width(104.dp).clickable { openItem(t.itemId, t.name) }) {
-                    Poster(Models.posterUrl(baseUrl, t.imageId, 240), 104.dp)
+                    Poster(Models.posterUrl(baseUrl, t.imageId, 240), 104.dp, title = t.name)
                     if (t.progress in 1..99) MiniProgress(t.progress / 100f, LocalBrand.current.primary, Modifier.padding(top = 4.dp))
                     Text(t.name, style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(top = 4.dp))
                     Text(t.users.joinToString(", ").ifBlank { t.reasons.firstOrNull().orEmpty() }, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
@@ -280,7 +302,7 @@ fun WatchTonightRail(d: Dashboard, baseUrl: String, openItem: (String, String) -
 fun AppHealthCard(apps: List<AppHealth>, modifier: Modifier) {
     if (apps.isEmpty()) return
     val failing = apps.count { !it.ok }
-    InsightCard(stringResource(R.string.home_connected_apps), modifier, if (failing == 0) pluralStringResource(R.plurals.home_apps_all_healthy, apps.size, apps.size) else stringResource(R.string.home_apps_failing, failing, apps.size)) {
+    InsightCard(stringResource(R.string.home_connected_apps), modifier, if (failing == 0) pluralStringResource(R.plurals.home_apps_all_healthy, apps.size, apps.size) else stringResource(R.string.home_apps_failing, failing, apps.size), collapseKey = "apps") {
         apps.sortedBy { it.ok }.forEach { a ->
             Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                 Icon(if (a.ok) Icons.Rounded.CheckCircle else Icons.Rounded.Error, null, tint = if (a.ok) Good else Alert, modifier = Modifier.size(18.dp))

@@ -79,7 +79,6 @@
     <string name="section_today_title">Heute</string>
     <string name="section_today_about">Wiedergaben, Zuschauer und Wiedergabezeit</string>
     <string name="section_actions_title">Schnellaktionen</string>
-    <string name="section_actions_about">Sync, Integrationen testen, Backup (Admins)</string>
     <string name="section_peak_title">Stoßzeiten</string>
     <string name="section_peak_about">Wann geschaut wird</string>
     <string name="section_runway_title">Speicherreserve</string>

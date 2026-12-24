@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Стиль віджета</string>
     <string name="settings_widget_style_you_note">Material You використовує кольори шпалер і світлий або темний режим телефона.</string>
     <string name="settings_widget_style_note">Застосовується до всіх віджетів JellyGlance.</string>
-    <string name="settings_widget_add_note">Додайте віджет JellyGlance через вибір віджетів у лаунчері. Він оновлюється у фоні разом зі сповіщеннями.</string>
     <string name="settings_app_updates">Оновлення застосунку</string>
     <string name="settings_your_server">Ваш сервер</string>
     <string name="settings_open_dashboard">Відкрити панель JellyGlance</string>

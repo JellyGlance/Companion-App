@@ -120,7 +120,6 @@
     <string name="settings_widget_style">Estilo do widget</string>
     <string name="settings_widget_style_you_note">O Material You segue as cores da imagem de fundo e o modo claro ou escuro do telemóvel.</string>
     <string name="settings_widget_style_note">Aplica-se a todos os widgets do JellyGlance.</string>
-    <string name="settings_widget_add_note">Adicione o widget do JellyGlance a partir do seletor de widgets do launcher. É atualizado em segundo plano com os alertas.</string>
     <string name="settings_app_updates">Atualizações da app</string>
     <string name="settings_your_server">O seu servidor</string>
     <string name="settings_open_dashboard">Abrir o painel do JellyGlance</string>

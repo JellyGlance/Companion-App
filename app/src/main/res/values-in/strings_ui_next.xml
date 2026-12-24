@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Belum ada pengguna dengan aktivitas. JellyGlance menampilkan orang di sini setelah menyinkronkan putaran mereka dari Jellyfin.</string>
+    <string name="requests_step_approved">Disetujui</string>
+    <string name="requests_step_grabbed">Diambil</string>
+    <string name="activity_hide_short">Sembunyikan di bawah 1 mnt</string>
+    <string name="admin_group_server">Server</string>
+    <string name="admin_group_media">Media</string>
+    <string name="admin_group_people">Orang</string>
+    <string name="admin_group_connections">Koneksi</string>
+    <string name="home_card_expand">Tampilkan %1$s</string>
+    <string name="home_card_collapse">Sembunyikan %1$s</string>
+    <string name="section_actions_about_custom">Tombol pintasan Anda sendiri (admin)</string>
+    <string name="settings_widget_add_note_all">Tambahkan widget JellyGlance dari pemilih widget launcher Anda: sekilas, sedang diputar, permintaan, kesehatan dan beban server, baru ditambahkan, mendatang, unduhan, malam ini, dan penyimpanan. Widget diperbarui di latar belakang bersama peringatan Anda.</string>
+    <string name="request_pick_latest">Musim terbaru</string>
+    <string name="request_pick_upcoming">Hanya yang mendatang</string>
+    <string name="request_season_upcoming">Belum tayang</string>
+    <plurals name="request_seasons_count">
+        <item quantity="other">%d musim</item>
+    </plurals>
+    <string name="request_first_aired">Pertama tayang %1$s</string>
+    <string name="request_released">Dirilis %1$s</string>
+    <string name="request_open_in_seerr">Buka di Seerr</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_next_episode">Episode berikutnya</string>
+    <string name="detail_network">Jaringan</string>
+    <string name="detail_created_by">Dibuat oleh</string>
+    <string name="detail_directed_by">Disutradarai</string>
+    <string name="detail_written_by">Ditulis oleh</string>
+    <string name="detail_studio">Studio</string>
+    <string name="detail_rated">Rating</string>
+    <string name="detail_collection">Koleksi</string>
+    <string name="detail_budget">Anggaran</string>
+    <string name="detail_box_office">Box office</string>
+    <string name="detail_more_like_this">Serupa dengan ini</string>
+    <string name="detail_status_returning">Serial berlanjut</string>
+    <string name="detail_status_ended">Berakhir</string>
+    <string name="detail_status_canceled">Dibatalkan</string>
+    <string name="detail_status_in_production">Dalam produksi</string>
+    <string name="detail_status_released">Dirilis</string>
+    <string name="detail_status_post_production">Pascaproduksi</string>
+    <string name="detail_status_planned">Direncanakan</string>
+    <string name="person_read_more">Baca selengkapnya</string>
+    <string name="person_known_for">Dikenal karena</string>
+    <string name="person_behind_camera">Di balik kamera</string>
+    <string name="person_search_titles">Cari judulnya</string>
+    <string name="person_open_tmdb">Buka di TMDB</string>
+    <string name="person_born">Lahir %1$s (usia %2$d)</string>
+    <string name="person_born_died">%1$s hingga %2$s (usia %3$d)</string>
+    <string name="person_dept_acting">Aktor</string>
+    <string name="person_dept_directing">Sutradara</string>
+    <string name="person_dept_writing">Penulis</string>
+    <string name="person_dept_production">Produser</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="other">Tampilkan semua %d pemutaran</item>
+    </plurals>
+    <string name="settings_server_notifications">Setelan notifikasi server</string>
+    <string name="settings_server_notifications_desc">Peringatan Discord, email, dan webhook yang dikirim %1$s. Terbuka di browser.</string>
+    <string name="setuplink_add_title">Tambahkan server ini?</string>
+    <string name="setuplink_add_text">Tautan ini untuk %1$s. Tambahkan di samping %2$s dan masuk di sana; Anda bisa beralih di menu server.</string>
+    <string name="setuplink_add">Tambah dan masuk</string>
+    <string name="setuplink_switch_title">Ganti server?</string>
+    <string name="setuplink_switch_text">Tautan ini untuk %1$s, yang sudah disimpan. Beralih ke sana dari %2$s?</string>
+    <string name="setuplink_switch">Ganti</string>
+    <string name="setuplink_prefilled_server">Server dari tautan penyiapan JellyGlance. Periksa lalu lanjutkan.</string>
+</resources>

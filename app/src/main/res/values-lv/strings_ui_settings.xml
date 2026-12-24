@@ -120,7 +120,6 @@
     <string name="settings_widget_style">Logrīka stils</string>
     <string name="settings_widget_style_you_note">Material You izmanto fona tapetes krāsas un tālruņa gaišo vai tumšo režīmu.</string>
     <string name="settings_widget_style_note">Attiecas uz visiem JellyGlance logrīkiem.</string>
-    <string name="settings_widget_add_note">Pievienojiet JellyGlance logrīku no palaidēja logrīku atlasītāja. Tas tiek atjaunināts fonā kopā ar jūsu brīdinājumiem.</string>
     <string name="settings_app_updates">Lietotnes atjauninājumi</string>
     <string name="settings_your_server">Jūsu serveris</string>
     <string name="settings_open_dashboard">Atvērt JellyGlance paneli</string>

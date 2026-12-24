@@ -55,6 +55,7 @@ import com.google.zxing.qrcode.QRCodeWriter
 import com.google.zxing.qrcode.decoder.ErrorCorrectionLevel
 import dev.nerdytech.jellyglance.R
 import dev.nerdytech.jellyglance.data.AppSettings
+import dev.nerdytech.jellyglance.data.Fields
 import dev.nerdytech.jellyglance.data.SettingsBackup
 import dev.nerdytech.jellyglance.ui.AppViewModel
 import dev.nerdytech.jellyglance.ui.theme.JellyGlanceTheme
@@ -162,6 +163,26 @@ fun SetupLinkPrompt(vm: AppViewModel, locked: Boolean) {
     val apply = rememberApplyPrefs(vm)
     val incoming = link ?: return
     if (locked || !settings.configured) return
+    val other = incoming.server?.takeIf { it.trimEnd('/').lowercase() != settings.baseUrl.trim().trimEnd('/').lowercase() }
+    if (other != null) {
+        val saved = vm.savedServer(other)
+        JellyGlanceTheme(settings.theme, settings.dynamicColor, ThemePresets.resolve(settings.themeName, settings.serverTheme)) {
+            AlertDialog(
+                onDismissRequest = { SettingsBackup.pending.value = null },
+                title = { Text(stringResource(if (saved != null) R.string.setuplink_switch_title else R.string.setuplink_add_title)) },
+                text = { Text(stringResource(if (saved != null) R.string.setuplink_switch_text else R.string.setuplink_add_text, Fields.displayHost(other), Fields.displayHost(settings.baseUrl))) },
+                confirmButton = {
+                    TextButton(onClick = {
+                        if (saved != null) { SettingsBackup.pending.value = null; vm.switchServer(saved) }
+                        // Setup opens for the new server and takes the link from there (prefilled, then sign in).
+                        else vm.addServer()
+                    }) { Text(stringResource(if (saved != null) R.string.setuplink_switch else R.string.setuplink_add)) }
+                },
+                dismissButton = { OutlinedButton(onClick = { SettingsBackup.pending.value = null }) { Text(stringResource(R.string.settings_cancel)) } },
+            )
+        }
+        return
+    }
     val changes = SettingsBackup.changes(settings, SettingsBackup.apply(settings, incoming.prefs))
     JellyGlanceTheme(settings.theme, settings.dynamicColor, ThemePresets.resolve(settings.themeName, settings.serverTheme)) {
         AlertDialog(

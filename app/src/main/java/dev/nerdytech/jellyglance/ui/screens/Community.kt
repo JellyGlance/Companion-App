@@ -322,9 +322,10 @@ fun AppIcon(size: androidx.compose.ui.unit.Dp) {
 @Composable
 fun BrandTitle(text: String) {
     Row(verticalAlignment = Alignment.CenterVertically) {
-        AppIcon(34.dp)
-        Spacer(Modifier.width(12.dp))
-        Text(text)
+        AppIcon(30.dp)
+        Spacer(Modifier.width(10.dp))
+        // A compact bar (no tall collapsing header), with the title a touch bolder than a plain one.
+        Text(text, style = MaterialTheme.typography.headlineSmall, fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
     }
 }
 

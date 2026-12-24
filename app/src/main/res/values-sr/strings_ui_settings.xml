@@ -120,7 +120,6 @@
     <string name="settings_widget_style">Стил виџета</string>
     <string name="settings_widget_style_you_note">Material You прати боје позадине и светли или тамни режим телефона.</string>
     <string name="settings_widget_style_note">Важи за све JellyGlance виџете.</string>
-    <string name="settings_widget_add_note">Додајте JellyGlance виџет из бирача виџета у покретачу. Ажурира се у позадини заједно са упозорењима.</string>
     <string name="settings_app_updates">Ажурирања апликације</string>
     <string name="settings_your_server">Ваш сервер</string>
     <string name="settings_open_dashboard">Отвори JellyGlance контролну таблу</string>

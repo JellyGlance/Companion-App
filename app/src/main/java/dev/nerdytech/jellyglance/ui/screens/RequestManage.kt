@@ -129,7 +129,8 @@ private fun Throwable.friendly(ctx: android.content.Context) = (this as? ApiExce
 internal fun requestsStatusText(label: String): String = when (label) {
     "All" -> stringResource(R.string.requests_all)
     "Pending" -> stringResource(R.string.requests_status_pending)
-    "Approved" -> stringResource(R.string.requests_status_approved)
+    // Approved but not in the library yet: the queue's cards call this "In progress", so everything does.
+    "Approved" -> stringResource(R.string.requests_status_in_progress)
     "Available" -> stringResource(R.string.available)
     "Failed" -> stringResource(R.string.requests_status_failed)
     "Declined" -> stringResource(R.string.requests_status_declined)
@@ -367,10 +368,11 @@ fun ManageRequestsPane(vm: AppViewModel, openItem: (String, String) -> Unit, ope
                             MenuChip(Icons.AutoMirrored.Rounded.Sort, sortText(sort), SORTS.map { it to sortText(it) }) { sort = it }
                             val everyoneLabel = stringResource(R.string.requests_everyone)
                             MenuChip(Icons.Rounded.Person, user.ifBlank { everyoneLabel }, listOf("" to everyoneLabel) + users.map { it to it }) { user = it }
-                            listOf("All", "Movies", "TV").forEach { t ->
-                                val n = when (t) { "Movies" -> all.count { it.mediaType == "movie" }; "TV" -> all.count { it.isTv }; else -> all.size }
-                                val typeLabel = when (t) { "Movies" -> stringResource(R.string.movies); "TV" -> stringResource(R.string.requests_type_tv); else -> stringResource(R.string.requests_all) }
-                                FilterChip(selected = type == t, onClick = { type = t }, label = { Text(stringResource(R.string.requests_filter_count, typeLabel, n)) })
+                            // Movies or TV toggle on and off; with neither, both show. "All" lives once, in the status row below.
+                            listOf("Movies", "TV").forEach { t ->
+                                val n = if (t == "Movies") all.count { it.mediaType == "movie" } else all.count { it.isTv }
+                                val typeLabel = if (t == "Movies") stringResource(R.string.movies) else stringResource(R.string.requests_type_tv)
+                                FilterChip(selected = type == t, onClick = { type = if (type == t) "All" else t }, label = { Text(stringResource(R.string.requests_filter_count, typeLabel, n)) })
                             }
                         }
                     }
@@ -610,13 +612,16 @@ private fun RequestSheet(
                     Spacer(Modifier.height(16.dp))
                     Text(stringResource(R.string.requests_progress), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.height(8.dp))
+                    // Jellyfin already has it: every step is done, whatever the request service's timeline still says.
+                    val inLibrary = r.available || r.availability.equals("Available", true)
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        r.timeline.forEachIndexed { i, s ->
-                            val c = when (s.state) { "complete" -> Good; "current" -> MaterialTheme.colorScheme.primary; "failed", "error" -> Alert; else -> MaterialTheme.colorScheme.outlineVariant }
+                        r.timeline.forEachIndexed { i, step ->
+                            val s = if (inLibrary) step.copy(state = "complete") else step
+                            val c = when (s.state) { "complete" -> Good; "current" -> Warn; "failed", "error" -> Alert; else -> MaterialTheme.colorScheme.outlineVariant }
                             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.weight(1f)) {
                                 Box(Modifier.size(14.dp).clip(RoundedCornerShape(50)).background(c))
                                 Spacer(Modifier.height(4.dp))
-                                Text(s.label, style = MaterialTheme.typography.labelSmall, maxLines = 1, color = if (s.state == "pending" || s.state.isBlank()) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface)
+                                Text(timelineStepText(s.label), style = MaterialTheme.typography.labelSmall, maxLines = 1, color = if (s.state == "pending" || s.state.isBlank()) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface)
                             }
                             if (i < r.timeline.lastIndex) Box(Modifier.weight(0.4f).height(2.dp).background(MaterialTheme.colorScheme.outlineVariant))
                         }
@@ -944,4 +949,14 @@ private fun NumberField(value: Int, suffix: String, enabled: Boolean, onChange: 
         suffix = { Text(suffix, style = MaterialTheme.typography.labelSmall) },
         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
     )
+}
+
+/** The request service's step names, in the app's language. */
+@Composable
+private fun timelineStepText(label: String): String = when (label.lowercase()) {
+    "requested" -> stringResource(R.string.requests_status_requested)
+    "approved" -> stringResource(R.string.requests_step_approved)
+    "grabbed", "downloading" -> stringResource(R.string.requests_step_grabbed)
+    "available" -> stringResource(R.string.available)
+    else -> label
 }

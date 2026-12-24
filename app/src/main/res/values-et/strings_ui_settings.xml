@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Vidina stiil</string>
     <string name="settings_widget_style_you_note">Material You järgib taustapildi värve ning telefoni heledat või tumedat režiimi.</string>
     <string name="settings_widget_style_note">Kehtib kõigile JellyGlance\'i vidinatele.</string>
-    <string name="settings_widget_add_note">Lisa JellyGlance\'i vidin oma käivitaja vidinavalijast. See uueneb taustal koos sinu hoiatustega.</string>
     <string name="settings_app_updates">Rakenduse värskendused</string>
     <string name="settings_your_server">Sinu server</string>
     <string name="settings_open_dashboard">Ava JellyGlance\'i juhtpaneel</string>

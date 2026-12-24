@@ -81,7 +81,6 @@
     <string name="section_today_title">Danes</string>
     <string name="section_today_about">Predvajanja, gledalci in čas gledanja</string>
     <string name="section_actions_title">Hitra dejanja</string>
-    <string name="section_actions_about">Sinhronizacija, preizkus integracij, kopija (skrbniki)</string>
     <string name="section_peak_title">Najbolj obiskane ure</string>
     <string name="section_peak_about">Kdaj ljudje gledajo</string>
     <string name="section_runway_title">Rezerva prostora</string>

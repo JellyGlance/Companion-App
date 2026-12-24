@@ -127,7 +127,6 @@
     <string name="settings_widget_style">Widgetin tyyli</string>
     <string name="settings_widget_style_you_note">Material You seuraa taustakuvasi värejä ja puhelimen vaaleaa tai tummaa tilaa.</string>
     <string name="settings_widget_style_note">Koskee kaikkia JellyGlance-widgetejä.</string>
-    <string name="settings_widget_add_note">Lisää JellyGlance-widget käynnistimesi widgetvalikosta. Se päivittyy taustalla hälytystesi mukana.</string>
 
     <string name="settings_app_updates">Sovelluspäivitykset</string>
     <string name="settings_your_server">Palvelimesi</string>

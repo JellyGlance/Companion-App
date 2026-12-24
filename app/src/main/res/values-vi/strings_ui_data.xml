@@ -81,7 +81,6 @@
     <string name="section_today_title">Hôm nay</string>
     <string name="section_today_about">Lượt phát, người xem và thời gian xem</string>
     <string name="section_actions_title">Thao tác nhanh</string>
-    <string name="section_actions_about">Đồng bộ, kiểm tra tích hợp, sao lưu (quản trị viên)</string>
     <string name="section_peak_title">Giờ cao điểm</string>
     <string name="section_peak_about">Khi mọi người xem</string>
     <string name="section_runway_title">Dung lượng còn lại</string>

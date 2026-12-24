@@ -26,6 +26,8 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
@@ -46,16 +48,34 @@ import dev.nerdytech.jellyglance.ui.theme.Warn
 
 /** 2:3 poster from JellyGlance's public image proxy, with a film icon while loading or missing. */
 @Composable
-fun Poster(url: String?, width: Dp, modifier: Modifier = Modifier) {
+fun Poster(url: String?, width: Dp, modifier: Modifier = Modifier, title: String? = null) {
+    // Shown until the picture arrives, and instead of it when the title has no artwork: the title itself
+    // when it's known (and the poster is big enough to read), otherwise a film icon.
+    var failed by androidx.compose.runtime.remember(url) { androidx.compose.runtime.mutableStateOf(url == null) }
+    // A Jellyfin item with no poster often still has a backdrop; try that before giving up.
+    var source by androidx.compose.runtime.remember(url) { androidx.compose.runtime.mutableStateOf(url) }
     Box(
         modifier.width(width).height(width * 1.5f).clip(RoundedCornerShape(10.dp)).background(MaterialTheme.colorScheme.surfaceContainerHighest),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(Icons.Rounded.Movie, null, tint = MaterialTheme.colorScheme.outline, modifier = Modifier.size(width / 2.5f))
-        if (url != null) {
+        if (failed && !title.isNullOrBlank() && width >= 56.dp) {
+            Text(
+                title, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = androidx.compose.ui.text.style.TextAlign.Center, maxLines = 4, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                modifier = Modifier.padding(8.dp),
+            )
+        } else {
+            Icon(Icons.Rounded.Movie, null, tint = MaterialTheme.colorScheme.outline, modifier = Modifier.size(width / 2.5f))
+        }
+        source?.let { src ->
             AsyncImage(
-                ImageRequest.Builder(LocalContext.current).data(url).crossfade(true).build(),
+                ImageRequest.Builder(LocalContext.current).data(src).crossfade(true).build(),
                 contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.matchParentSize(),
+                onError = {
+                    val backdrop = src.replace("/proxy/Items/Images/Primary?", "/proxy/Items/Images/Backdrop?")
+                    if (backdrop != src) source = backdrop else failed = true
+                },
+                onSuccess = { failed = false },
             )
         }
     }

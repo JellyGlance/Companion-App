@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Istilo ng widget</string>
     <string name="settings_widget_style_you_note">Sinusunod ng Material You ang mga kulay ng iyong wallpaper at ang light o dark mode ng phone.</string>
     <string name="settings_widget_style_note">Para sa lahat ng JellyGlance widget.</string>
-    <string name="settings_widget_add_note">Idagdag ang JellyGlance widget mula sa widget picker ng iyong launcher. Nag-a-update ito sa background kasabay ng iyong mga alerto.</string>
     <string name="settings_app_updates">Mga update ng app</string>
     <string name="settings_your_server">Ang iyong server</string>
     <string name="settings_open_dashboard">Buksan ang JellyGlance dashboard</string>

@@ -58,6 +58,11 @@ data class Access(val role: String, val permissions: Set<String>) {
         }
 
         /** Asks the server; null when it can't be reached or doesn't say. */
-        suspend fun load(api: JellyGlanceApi): Access? = runCatching { fromConfig(api.get("/api/getconfig")) }.getOrNull()
+        suspend fun load(api: JellyGlanceApi): Access? = runCatching {
+            val config = api.get("/api/getconfig")
+            // The same answer says what the server can do (newer servers).
+            ServerCaps.update(api.currentBaseUrl(), config)
+            fromConfig(config)
+        }.getOrNull()
     }
 }

@@ -79,7 +79,6 @@
     <string name="section_today_title">Šiandien</string>
     <string name="section_today_about">Atkūrimai, žiūrovai ir žiūrėjimo laikas</string>
     <string name="section_actions_title">Greiti veiksmai</string>
-    <string name="section_actions_about">Sinchronizavimas, integracijų testas, atsarginė kopija (administratoriai)</string>
     <string name="section_peak_title">Piko valandos</string>
     <string name="section_peak_about">Kada žiūrima</string>
     <string name="section_runway_title">Disko atsarga</string>

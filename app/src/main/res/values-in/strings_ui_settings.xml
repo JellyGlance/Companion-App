@@ -125,7 +125,6 @@
     <string name="settings_widget_style">Gaya widget</string>
     <string name="settings_widget_style_you_note">Material You mengikuti warna wallpaper dan mode terang atau gelap ponsel.</string>
     <string name="settings_widget_style_note">Berlaku untuk semua widget JellyGlance.</string>
-    <string name="settings_widget_add_note">Tambahkan widget JellyGlance dari pemilih widget launcher Anda. Widget diperbarui di latar belakang bersama peringatan Anda.</string>
 
     <string name="settings_app_updates">Pembaruan aplikasi</string>
     <string name="settings_your_server">Server Anda</string>

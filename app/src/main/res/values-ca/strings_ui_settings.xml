@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Estil del widget</string>
     <string name="settings_widget_style_you_note">Material You segueix els colors del fons de pantalla i el mode clar o fosc del telèfon.</string>
     <string name="settings_widget_style_note">S\'aplica a tots els widgets de JellyGlance.</string>
-    <string name="settings_widget_add_note">Afegeix el widget de JellyGlance des del selector de widgets del launcher. S\'actualitza en segon pla amb les teves alertes.</string>
     <string name="settings_app_updates">Actualitzacions de l\'app</string>
     <string name="settings_your_server">El teu servidor</string>
     <string name="settings_open_dashboard">Obre el tauler de JellyGlance</string>

@@ -79,7 +79,6 @@
     <string name="section_today_title">आज</string>
     <string name="section_today_about">प्ले, दर्शक र हेराइ समय</string>
     <string name="section_actions_title">द्रुत कदमहरू</string>
-    <string name="section_actions_about">सिंक, एकीकरण परीक्षण, ब्याकअप (प्रशासकहरू)</string>
     <string name="section_peak_title">व्यस्त घण्टाहरू</string>
     <string name="section_peak_about">मानिसहरू कहिले हेर्छन्</string>
     <string name="section_runway_title">डिस्क अवधि</string>

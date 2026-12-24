@@ -81,7 +81,6 @@
     <string name="section_today_title">Hoje</string>
     <string name="section_today_about">Reproduções, espetadores e tempo de visualização</string>
     <string name="section_actions_title">Ações rápidas</string>
-    <string name="section_actions_about">Sincronizar, testar integrações, cópia (administradores)</string>
     <string name="section_peak_title">Horas de ponta</string>
     <string name="section_peak_about">Quando as pessoas veem</string>
     <string name="section_runway_title">Autonomia do disco</string>

@@ -79,7 +79,6 @@
     <string name="section_today_title">Avui</string>
     <string name="section_today_about">Reproduccions, espectadors i temps vist</string>
     <string name="section_actions_title">Accions ràpides</string>
-    <string name="section_actions_about">Sincronitzar, provar integracions, còpia (admins)</string>
     <string name="section_peak_title">Hores punta</string>
     <string name="section_peak_about">Quan es mira contingut</string>
     <string name="section_runway_title">Marge de disc</string>

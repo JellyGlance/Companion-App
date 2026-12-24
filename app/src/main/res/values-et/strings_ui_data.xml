@@ -79,7 +79,6 @@
     <string name="section_today_title">Täna</string>
     <string name="section_today_about">Esitused, vaatajad ja vaatamisaeg</string>
     <string name="section_actions_title">Kiirtoimingud</string>
-    <string name="section_actions_about">Sünkrooni, testi integratsioone, varunda (adminid)</string>
     <string name="section_peak_title">Tipptunnid</string>
     <string name="section_peak_about">Millal vaadatakse</string>
     <string name="section_runway_title">Ketta varu</string>

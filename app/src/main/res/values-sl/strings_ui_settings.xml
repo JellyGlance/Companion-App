@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Slog pripomočka</string>
     <string name="settings_widget_style_you_note">Material You sledi barvam ozadja ter svetlemu ali temnemu načinu telefona.</string>
     <string name="settings_widget_style_note">Velja za vse pripomočke JellyGlance.</string>
-    <string name="settings_widget_add_note">Dodajte pripomoček JellyGlance iz izbirnika pripomočkov zaganjalnika. Posodablja se v ozadju skupaj z opozorili.</string>
     <string name="settings_app_updates">Posodobitve aplikacije</string>
     <string name="settings_your_server">Vaš strežnik</string>
     <string name="settings_open_dashboard">Odpri nadzorno ploščo JellyGlance</string>

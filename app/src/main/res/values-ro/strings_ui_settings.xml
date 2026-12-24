@@ -120,7 +120,6 @@
     <string name="settings_widget_style">Stil widget</string>
     <string name="settings_widget_style_you_note">Material You urmează culorile imaginii de fundal și modul luminos sau întunecat al telefonului.</string>
     <string name="settings_widget_style_note">Se aplică tuturor widgeturilor JellyGlance.</string>
-    <string name="settings_widget_add_note">Adaugă widgetul JellyGlance din selectorul de widgeturi al lansatorului. Se actualizează în fundal odată cu alertele.</string>
     <string name="settings_app_updates">Actualizări aplicație</string>
     <string name="settings_your_server">Serverul tău</string>
     <string name="settings_open_dashboard">Deschide panoul JellyGlance</string>

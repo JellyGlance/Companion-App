@@ -118,7 +118,6 @@
     <string name="settings_widget_style">উইজেটের স্টাইল</string>
     <string name="settings_widget_style_you_note">Material You আপনার ওয়ালপেপারের রং এবং ফোনের লাইট বা ডার্ক মোড অনুসরণ করে।</string>
     <string name="settings_widget_style_note">সব JellyGlance উইজেটে প্রযোজ্য।</string>
-    <string name="settings_widget_add_note">আপনার লঞ্চারের উইজেট পিকার থেকে JellyGlance উইজেট যোগ করুন। এটি আপনার সতর্কতার সাথে ব্যাকগ্রাউন্ডে আপডেট হয়।</string>
     <string name="settings_app_updates">অ্যাপ আপডেট</string>
     <string name="settings_your_server">আপনার সার্ভার</string>
     <string name="settings_open_dashboard">JellyGlance ড্যাশবোর্ড খুলুন</string>

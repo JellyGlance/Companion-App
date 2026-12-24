@@ -118,7 +118,6 @@
     <string name="settings_widget_style">വിജറ്റ് ശൈലി</string>
     <string name="settings_widget_style_you_note">Material You നിങ്ങളുടെ വാൾപേപ്പർ നിറങ്ങളും ഫോണിന്റെ ലൈറ്റ് അല്ലെങ്കിൽ ഡാർക്ക് മോഡും പിന്തുടരുന്നു.</string>
     <string name="settings_widget_style_note">എല്ലാ JellyGlance വിജറ്റുകൾക്കും ബാധകം.</string>
-    <string name="settings_widget_add_note">ലോഞ്ചറിന്റെ വിജറ്റ് പിക്കറിൽ നിന്ന് JellyGlance വിജറ്റ് ചേർക്കുക. ഇത് നിങ്ങളുടെ അലേർട്ടുകൾക്കൊപ്പം പശ്ചാത്തലത്തിൽ അപ്‌ഡേറ്റ് ആകും.</string>
     <string name="settings_app_updates">ആപ്പ് അപ്‌ഡേറ്റുകൾ</string>
     <string name="settings_your_server">നിങ്ങളുടെ സെർവർ</string>
     <string name="settings_open_dashboard">JellyGlance ഡാഷ്‌ബോർഡ് തുറക്കുക</string>

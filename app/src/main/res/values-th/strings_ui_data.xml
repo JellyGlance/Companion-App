@@ -81,7 +81,6 @@
     <string name="section_today_title">วันนี้</string>
     <string name="section_today_about">การเล่น ผู้ชม และเวลาที่ดู</string>
     <string name="section_actions_title">การทำงานด่วน</string>
-    <string name="section_actions_about">ซิงค์ ทดสอบการเชื่อมต่อ สำรองข้อมูล (ผู้ดูแล)</string>
     <string name="section_peak_title">ช่วงเวลายอดนิยม</string>
     <string name="section_peak_about">ช่วงที่ผู้คนดู</string>
     <string name="section_runway_title">พื้นที่ดิสก์คงเหลือ</string>

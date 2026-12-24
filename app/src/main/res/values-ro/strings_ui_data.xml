@@ -81,7 +81,6 @@
     <string name="section_today_title">Azi</string>
     <string name="section_today_about">Redări, spectatori și timp de vizionare</string>
     <string name="section_actions_title">Acțiuni rapide</string>
-    <string name="section_actions_about">Sincronizare, test integrări, backup (administratori)</string>
     <string name="section_peak_title">Ore de vârf</string>
     <string name="section_peak_about">Când se uită lumea</string>
     <string name="section_runway_title">Autonomie disc</string>

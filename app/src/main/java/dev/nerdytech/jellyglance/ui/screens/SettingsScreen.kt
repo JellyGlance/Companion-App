@@ -58,6 +58,8 @@ import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Notifications
+import dev.nerdytech.jellyglance.data.Fields
+import androidx.compose.material.icons.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Sync
@@ -73,7 +75,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.LargeTopAppBar
+import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -178,7 +180,7 @@ fun SettingsScreen(
     Scaffold(
         modifier = Modifier.nestedScroll(scroll.nestedScrollConnection),
         topBar = {
-            LargeTopAppBar(
+            TopAppBar(
                 title = { Text(PAGES.firstOrNull { it.key == page }?.let { stringResource(it.title) } ?: stringResource(R.string.tab_settings)) }, scrollBehavior = scroll,
                 navigationIcon = { onBack?.let { IconButton(onClick = it) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.settings_back)) } } },
             )
@@ -203,7 +205,7 @@ fun SettingsScreen(
                     item {
                         Group {
                             PageRow(Icons.Rounded.AdminPanelSettings, stringResource(R.string.settings_server_admin), stringResource(R.string.settings_server_admin_summary)) { onAdmin() }
-                            PageRow(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.settings_open_web_dashboard), settings.baseUrl.removePrefix("https://").removePrefix("http://")) {
+                            PageRow(Icons.AutoMirrored.Rounded.OpenInNew, stringResource(R.string.settings_open_web_dashboard), dev.nerdytech.jellyglance.data.Fields.displayHost(settings.baseUrl)) {
                                 runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(settings.baseUrl + "/"))) }
                             }
                         }
@@ -405,6 +407,13 @@ fun SettingsScreen(
                         }
                     }
                 }
+                // What the server itself sends (Discord, email, webhooks) is set up on its web page.
+                if (settings.signedIn && settings.access.adminTools) Group {
+                    PageRow(
+                        Icons.Rounded.OpenInNew, stringResource(R.string.settings_server_notifications),
+                        stringResource(R.string.settings_server_notifications_desc, Fields.displayHost(settings.baseUrl)),
+                    ) { dev.nerdytech.jellyglance.ui.Links.browser(ctx, settings.baseUrl.trim().trimEnd('/') + "/settings/notifications") }
+                }
             }
 
             if (page == "appearance") item {
@@ -588,7 +597,7 @@ fun SettingsScreen(
                     )
                 }
                 Text(
-                    stringResource(R.string.settings_widget_add_note),
+                    stringResource(R.string.settings_widget_add_note_all),
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(8.dp),
                 )
             }
@@ -745,7 +754,7 @@ private val PAGES = listOf(
     SettingsPage("account", R.string.settings_page_account, Icons.Rounded.Person) { r, s -> if (s.signedIn) r.getString(R.string.settings_summary_signed_in_as, s.sessionUser) else r.getString(R.string.settings_not_signed_in) },
     SettingsPage("connection", R.string.settings_page_connection, Icons.Rounded.Link) { r, s ->
         listOfNotNull(
-            s.baseUrl.removePrefix("https://").removePrefix("http://"),
+            dev.nerdytech.jellyglance.data.Fields.displayHost(s.baseUrl),
             if (PlainHttp.isPlain(s.baseUrl)) r.getString(R.string.settings_summary_not_encrypted) else null,
             r.getString(R.string.settings_summary_refresh, s.refreshSeconds),
             r.getString(if (s.apiKey.isNotBlank()) R.string.settings_summary_api_key_set else R.string.settings_summary_no_api_key),
@@ -815,7 +824,7 @@ private fun ProfileCard(vm: AppViewModel, s: dev.nerdytech.jellyglance.data.AppS
                 Column(Modifier.weight(1f)) {
                     Text(if (s.signedIn) s.sessionUser else stringResource(R.string.settings_not_signed_in), style = MaterialTheme.typography.titleLarge)
                     Text(
-                        if (s.signedIn) listOfNotNull(s.sessionRole.ifBlank { null }, s.baseUrl.removePrefix("https://").removePrefix("http://")).joinToString(" · ")
+                        if (s.signedIn) listOfNotNull(s.sessionRole.ifBlank { null }, dev.nerdytech.jellyglance.data.Fields.displayHost(s.baseUrl)).joinToString(" · ")
                         else stringResource(if (s.sessionExpired) R.string.settings_profile_session_ended else R.string.settings_profile_tap_sign_in),
                         style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

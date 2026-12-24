@@ -110,7 +110,10 @@ class Library(private val api: JellyGlanceApi) {
     fun forget(libraryId: String) { cache.remove(libraryId) }
 
     /** Starts one of JellyGlance's server tasks (JellyfinSync, PartialJellyfinSync, RefreshDashboardStats, ...). */
-    suspend fun startTask(task: String) { api.get("/api/startTask?task=" + java.net.URLEncoder.encode(task, "UTF-8"), lenient = true) }
+    suspend fun startTask(task: String) {
+        if (ServerCaps.has("actionPosts")) api.post("/api/startTask", JSONObject().put("task", task))
+        else api.get("/api/startTask?task=" + java.net.URLEncoder.encode(task, "UTF-8"), lenient = true)
+    }
 
     /**
      * The complete item list comes from /api/getLibraryItems. Play counts and sizes come from the

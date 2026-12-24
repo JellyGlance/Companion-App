@@ -84,7 +84,6 @@
     <string name="section_today_title">Today</string>
     <string name="section_today_about">Plays, viewers and watch time</string>
     <string name="section_actions_title">Quick actions</string>
-    <string name="section_actions_about">Sync, test integrations, backup (admins)</string>
     <string name="section_peak_title">Peak hours</string>
     <string name="section_peak_about">When people watch</string>
     <string name="section_runway_title">Disk runway</string>

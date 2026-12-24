@@ -15,6 +15,10 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
     override fun newImageLoader(): coil.ImageLoader = coil.ImageLoader.Builder(this)
         .components { add(coil.decode.SvgDecoder.Factory()) }
         .crossfade(true)
+        // Paced and retried (see ImageClient), with a disk cache so posters seen once don't count against the server's limit again.
+        .okHttpClient { dev.nerdytech.jellyglance.ui.components.ImageClient.build(this) }
+        .diskCache { coil.disk.DiskCache.Builder().directory(cacheDir.resolve("images")).maxSizeBytes(150L * 1024 * 1024).build() }
+        .respectCacheHeaders(false)
         .build()
 
     lateinit var settings: SettingsStore
@@ -55,6 +59,7 @@ class JellyGlanceApp : Application(), coil.ImageLoaderFactory {
         instance = this
         settings = SettingsStore(this)
         dev.nerdytech.jellyglance.data.CrashReporter.install(this) { settings.value }
+        dev.nerdytech.jellyglance.data.ServerCaps.install { settings.value.baseUrl }
         dev.nerdytech.jellyglance.data.PinnedTrust.install(settings)
         api = JellyGlanceApi({ settings.value }, onSessionRejected = {
             settings.update { it.copy(sessionToken = "", sessionExp = 0, sessionExpired = true) }

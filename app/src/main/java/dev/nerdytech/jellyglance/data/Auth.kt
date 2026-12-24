@@ -29,7 +29,7 @@ class Auth(private val api: JellyGlanceApi) {
 
     /** JellyGlance's own accounts (the owner set up at first run, or local users). */
     suspend fun local(baseUrl: String, username: String, password: String): Session =
-        session(api.auth("/auth/login", JSONObject().put("username", username).put("password", password), baseUrl))
+        session(api.auth("/auth/login", JSONObject().put("username", username).put("password", password).put("client", APP_CLIENT), baseUrl))
 
     /** Jellyfin username and password; JellyGlance passes them to Jellyfin and never stores the password. */
     suspend fun jellyfin(baseUrl: String, username: String, password: String): Session =

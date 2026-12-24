@@ -81,7 +81,6 @@
     <string name="section_today_title">Oggi</string>
     <string name="section_today_about">Riproduzioni, spettatori e tempo di visione</string>
     <string name="section_actions_title">Azioni rapide</string>
-    <string name="section_actions_about">Sincronizza, testa integrazioni, backup (admin)</string>
     <string name="section_peak_title">Ore di punta</string>
     <string name="section_peak_about">Quando si guarda</string>
     <string name="section_runway_title">Autonomia disco</string>

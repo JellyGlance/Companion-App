@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Пока нет пользователей с активностью. JellyGlance покажет здесь людей, когда синхронизирует их просмотры из Jellyfin.</string>
+    <string name="requests_step_approved">Одобрен</string>
+    <string name="requests_step_grabbed">Получен</string>
+    <string name="activity_hide_short">Скрыть короче 1 мин</string>
+    <string name="admin_group_server">Сервер</string>
+    <string name="admin_group_media">Медиа</string>
+    <string name="admin_group_people">Люди</string>
+    <string name="admin_group_connections">Подключения</string>
+    <string name="home_card_expand">Показать %1$s</string>
+    <string name="home_card_collapse">Скрыть %1$s</string>
+    <string name="section_actions_about_custom">Свои кнопки быстрого доступа (администраторы)</string>
+    <string name="settings_widget_add_note_all">Добавляйте виджеты JellyGlance из списка виджетов лаунчера: обзор, сейчас играет, запросы, состояние и нагрузка сервера, недавно добавленные, скоро, загрузки, сегодня вечером и хранилище. Они обновляются в фоне вместе с вашими оповещениями.</string>
+    <string name="request_pick_latest">Последний сезон</string>
+    <string name="request_pick_upcoming">Только предстоящие</string>
+    <string name="request_season_upcoming">Ещё не вышел</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d сезон</item>
+        <item quantity="few">%d сезона</item>
+        <item quantity="many">%d сезонов</item>
+        <item quantity="other">%d сезона</item>
+    </plurals>
+    <string name="request_first_aired">Премьера: %1$s</string>
+    <string name="request_released">Выпущено: %1$s</string>
+    <string name="request_open_in_seerr">Открыть в Seerr</string>
+    <string name="detail_status">Статус</string>
+    <string name="detail_next_episode">След. серия</string>
+    <string name="detail_network">Канал</string>
+    <string name="detail_created_by">Создатели</string>
+    <string name="detail_directed_by">Режиссёр</string>
+    <string name="detail_written_by">Сценарий</string>
+    <string name="detail_studio">Студия</string>
+    <string name="detail_rated">Рейтинг</string>
+    <string name="detail_collection">Коллекция</string>
+    <string name="detail_budget">Бюджет</string>
+    <string name="detail_box_office">Сборы</string>
+    <string name="detail_more_like_this">Похожее</string>
+    <string name="detail_status_returning">Продолжается</string>
+    <string name="detail_status_ended">Завершён</string>
+    <string name="detail_status_canceled">Отменён</string>
+    <string name="detail_status_in_production">В производстве</string>
+    <string name="detail_status_released">Вышел</string>
+    <string name="detail_status_post_production">Постпродакшн</string>
+    <string name="detail_status_planned">Запланирован</string>
+    <string name="person_read_more">Читать далее</string>
+    <string name="person_known_for">Известен по</string>
+    <string name="person_behind_camera">За кадром</string>
+    <string name="person_search_titles">Искать фильмы</string>
+    <string name="person_open_tmdb">Открыть в TMDB</string>
+    <string name="person_born">Род. %1$s (%2$d лет)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d лет)</string>
+    <string name="person_dept_acting">Актёр</string>
+    <string name="person_dept_directing">Режиссёр</string>
+    <string name="person_dept_writing">Сценарист</string>
+    <string name="person_dept_production">Продюсер</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Показать %d просмотр</item>
+        <item quantity="few">Показать все %d просмотра</item>
+        <item quantity="many">Показать все %d просмотров</item>
+        <item quantity="other">Показать все %d просмотра</item>
+    </plurals>
+    <string name="settings_server_notifications">Уведомления сервера</string>
+    <string name="settings_server_notifications_desc">Оповещения в Discord, по почте и через webhook, которые отправляет %1$s. Откроется в браузере.</string>
+    <string name="setuplink_add_title">Добавить этот сервер?</string>
+    <string name="setuplink_add_text">Эта ссылка для %1$s. Добавьте его рядом с %2$s и войдите там; переключаться между ними можно в меню серверов.</string>
+    <string name="setuplink_add">Добавить и войти</string>
+    <string name="setuplink_switch_title">Сменить сервер?</string>
+    <string name="setuplink_switch_text">Эта ссылка для %1$s, он уже сохранён. Переключиться на него с %2$s?</string>
+    <string name="setuplink_switch">Переключить</string>
+    <string name="setuplink_prefilled_server">Сервер из ссылки настройки JellyGlance. Проверьте его и продолжите.</string>
+</resources>

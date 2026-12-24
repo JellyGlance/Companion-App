@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Widgetstil</string>
     <string name="settings_widget_style_you_note">Material You følger farverne fra din baggrund og telefonens lyse eller mørke tilstand.</string>
     <string name="settings_widget_style_note">Gælder alle JellyGlance-widgets.</string>
-    <string name="settings_widget_add_note">Tilføj JellyGlance-widgetten fra din launchers widgetvælger. Den opdateres i baggrunden med dine advarsler.</string>
     <string name="settings_app_updates">Appopdateringer</string>
     <string name="settings_your_server">Din server</string>
     <string name="settings_open_dashboard">Åbn JellyGlance-dashboardet</string>

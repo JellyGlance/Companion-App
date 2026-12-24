@@ -236,7 +236,7 @@ private fun PosterRank(title: String, list: List<Ranked>, @androidx.annotation.P
             items(list) { r ->
                 Column(Modifier.width(92.dp).clickable { openItem(r.id, r.name) }) {
                     Box {
-                        Poster(Models.posterUrl(baseUrl, r.id, 240), 92.dp)
+                        Poster(Models.posterUrl(baseUrl, r.id, 240), 92.dp, title = r.name)
                         Text(
                             "#${list.indexOf(r) + 1}", style = MaterialTheme.typography.labelMedium, color = Color.White,
                             modifier = Modifier.padding(6.dp).background(Color.Black.copy(alpha = 0.6f), RoundedCornerShape(8.dp)).padding(horizontal = 6.dp, vertical = 2.dp),

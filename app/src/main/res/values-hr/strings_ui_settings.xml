@@ -129,7 +129,6 @@
     <string name="settings_widget_style">Stil widgeta</string>
     <string name="settings_widget_style_you_note">Material You prati boje pozadine i svijetli ili tamni način telefona.</string>
     <string name="settings_widget_style_note">Vrijedi za sve JellyGlance widgete.</string>
-    <string name="settings_widget_add_note">Dodajte JellyGlance widget iz izbornika widgeta pokretača. Ažurira se u pozadini zajedno s upozorenjima.</string>
 
     <string name="settings_app_updates">Ažuriranja aplikacije</string>
     <string name="settings_your_server">Vaš poslužitelj</string>

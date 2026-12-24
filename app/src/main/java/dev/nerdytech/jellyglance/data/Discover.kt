@@ -23,12 +23,34 @@ data class MediaItem(
 data class DiscoverRow(val key: String, val title: String, val kind: String, val mediaType: String)
 data class Chip(val id: String, val name: String)
 data class RowPage(val items: List<MediaItem>, val chips: List<Chip>, val hasMore: Boolean)
-data class CastMember(val name: String, val character: String, val imageUrl: String?)
-data class Season(val number: Int, val title: String, val episodes: Int)
+data class CastMember(val name: String, val character: String, val imageUrl: String?, val id: Int = 0)
+
+/** A person's page (newer servers): who they are and what they've been in, each with their role. */
+data class PersonDetail(
+    val id: Int, val name: String, val biography: String, val birthday: String, val deathday: String,
+    val placeOfBirth: String, val knownFor: String, val profileUrl: String?,
+    val cast: List<Pair<MediaItem, String>>, val crew: List<Pair<MediaItem, String>>,
+)
+
+/** Who to open on a person page: enough to show a header before (or without) the full lookup. */
+data class PersonRef(val sourceId: String, val id: Int, val name: String, val imageUrl: String?)
+data class Season(val number: Int, val title: String, val episodes: Int, val airDate: String? = null) {
+    /** "2026", or null when Seerr doesn't know. */
+    val year: String? get() = airDate?.take(4)?.takeIf { it.length == 4 && it.all(Char::isDigit) }
+    /** Hasn't aired yet (or has no date at all). */
+    val upcoming: Boolean get() = airDate?.let { runCatching { java.time.LocalDate.parse(it.take(10)).isAfter(java.time.LocalDate.now()) }.getOrDefault(false) } ?: false
+}
 
 data class MediaDetail(
     val title: String, val year: String, val overview: String, val genres: List<String>, val runtime: Int,
     val ratings: Map<String, Double>, val cast: List<CastMember>, val availability: String, val jellyfinItemId: String?,
+    val seasons: List<Season> = emptyList(), val releaseDate: String = "",
+    val imdbId: String? = null, val tvdbId: String? = null, val openUrl: String? = null,
+    // Newer servers only; empty otherwise.
+    val tagline: String = "", val status: String = "", val networks: List<String> = emptyList(), val studios: List<String> = emptyList(),
+    val creators: List<String> = emptyList(), val directors: List<String> = emptyList(), val writers: List<String> = emptyList(),
+    val contentRating: String = "", val budget: Double? = null, val revenue: Double? = null,
+    val nextAirDate: String = "", val lastAirDate: String = "", val keywords: List<String> = emptyList(), val collection: String = "",
 )
 
 data class Quota(val enabled: Boolean, val unlimited: Boolean, val movie: Use?, val tv: Use?) {
@@ -55,7 +77,7 @@ class Discover(private val api: JellyGlanceApi) {
     suspend fun seasons(title: String, mediaId: Int): List<Season> {
         val hit = ((api.get("/api/requests/search?query=" + enc(title)) as? Map<*, *>)?.maps("results") ?: emptyList())
             .firstOrNull { it.d("mediaId")?.toInt() == mediaId && it.s("mediaType") == "tv" } ?: return emptyList()
-        return hit.maps("seasons").map { Season(it.d("seasonNumber")?.toInt() ?: 0, it.s("title"), it.d("episodeCount")?.toInt() ?: 0) }
+        return hit.maps("seasons").map { Season(it.d("seasonNumber")?.toInt() ?: 0, it.s("title"), it.d("episodeCount")?.toInt() ?: 0, it.s("airDate").ifBlank { null }) }
             .filter { it.number > 0 }
     }
 
@@ -78,8 +100,40 @@ class Discover(private val api: JellyGlanceApi) {
         return MediaDetail(
             title = m.s("title"), year = m.s("year"), overview = m.s("overview"),
             genres = (m["genres"] as? List<*>)?.map { it.toString() } ?: emptyList(), runtime = m.d("runtime")?.toInt() ?: 0,
-            ratings = ratings, cast = m.maps("cast").map { CastMember(it.s("name"), it.s("character"), it.s("imageUrl").ifBlank { null }) },
+            ratings = ratings, cast = m.maps("cast").map { CastMember(it.s("name"), it.s("character"), it.s("imageUrl").ifBlank { null }, it.d("id")?.toInt() ?: 0) },
             availability = avail?.s("status").orEmpty(), jellyfinItemId = avail?.s("jellyfinItemId")?.ifBlank { null },
+            seasons = m.maps("seasons").map { Season(it.d("seasonNumber")?.toInt() ?: 0, it.s("title"), it.d("episodeCount")?.toInt() ?: 0, it.s("airDate").ifBlank { null }) }
+                .filter { it.number > 0 }.sortedBy { it.number },
+            releaseDate = m.s("releaseDate"),
+            imdbId = (m["externalIds"] as? Map<*, *>)?.s("imdbId")?.ifBlank { null },
+            tvdbId = (m["externalIds"] as? Map<*, *>)?.s("tvdbId")?.ifBlank { null },
+            openUrl = m.s("openUrl").ifBlank { null },
+            tagline = m.s("tagline"), status = m.s("status"), networks = m.strings("networks"), studios = m.strings("studios"),
+            creators = m.strings("creators"), directors = m.strings("directors"), writers = m.strings("writers"),
+            contentRating = m.s("contentRating"), budget = m.d("budget")?.takeIf { it > 0 }, revenue = m.d("revenue")?.takeIf { it > 0 },
+            nextAirDate = m.s("nextAirDate"), lastAirDate = m.s("lastAirDate"), keywords = m.strings("keywords"), collection = m.s("collection"),
+        )
+    }
+
+    private fun Map<*, *>.strings(k: String) = (this[k] as? List<*>)?.mapNotNull { (it as? String)?.takeIf(String::isNotBlank) } ?: emptyList()
+
+    /** Titles like this one. Empty on servers without the route. */
+    suspend fun recommendations(sourceId: String, mediaType: String, mediaId: Int): List<MediaItem> = if (ServerCaps.lacks("requestsRecommendations")) emptyList() else runCatching {
+        ((api.get("/api/requests/recommendations?sourceId=${enc(sourceId)}&mediaType=$mediaType&mediaId=$mediaId") as? Map<*, *>)?.maps("items") ?: emptyList()).map(::item)
+    }.getOrDefault(emptyList())
+
+    /** A person's page; null on servers that don't have the route yet. */
+    suspend fun person(sourceId: String, personId: Int): PersonDetail? {
+        if (ServerCaps.lacks("requestsPerson")) return null
+        val m = try {
+            api.get("/api/requests/person?sourceId=${enc(sourceId)}&personId=$personId") as? Map<*, *>
+        } catch (e: ApiException) {
+            if (e.kind == ApiException.Kind.MISSING) return null else throw e
+        } ?: return null
+        fun credits(k: String) = m.maps(k).map { item(it) to it.s("role") }.filter { it.first.mediaId > 0 }
+        return PersonDetail(
+            m.d("id")?.toInt() ?: personId, m.s("name"), m.s("biography"), m.s("birthday"), m.s("deathday"), m.s("placeOfBirth"),
+            m.s("knownFor"), m.s("profileUrl").ifBlank { null }, credits("cast"), credits("crew"),
         )
     }
 

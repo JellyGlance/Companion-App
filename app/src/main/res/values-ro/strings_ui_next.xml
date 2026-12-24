@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Încă nu există utilizatori cu activitate. JellyGlance afișează persoanele aici după ce le sincronizează redările din Jellyfin.</string>
+    <string name="requests_step_approved">Aprobat</string>
+    <string name="requests_step_grabbed">Preluat</string>
+    <string name="activity_hide_short">Ascunde sub 1 min</string>
+    <string name="admin_group_server">Server</string>
+    <string name="admin_group_media">Media</string>
+    <string name="admin_group_people">Persoane</string>
+    <string name="admin_group_connections">Conexiuni</string>
+    <string name="home_card_expand">Arată %1$s</string>
+    <string name="home_card_collapse">Ascunde %1$s</string>
+    <string name="section_actions_about_custom">Butoanele tale de comenzi rapide (administratori)</string>
+    <string name="settings_widget_add_note_all">Adaugă widgeturi JellyGlance din selectorul de widgeturi al launcherului: pe scurt, în redare, cereri, starea și încărcarea serverului, adăugate recent, în curând, descărcări, în seara asta și stocare. Se actualizează în fundal odată cu alertele tale.</string>
+    <string name="request_pick_latest">Cel mai recent sezon</string>
+    <string name="request_pick_upcoming">Doar cele viitoare</string>
+    <string name="request_season_upcoming">Nedifuzat încă</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d sezon</item>
+        <item quantity="few">%d sezoane</item>
+        <item quantity="other">%d de sezoane</item>
+    </plurals>
+    <string name="request_first_aired">Prima difuzare: %1$s</string>
+    <string name="request_released">Lansat: %1$s</string>
+    <string name="request_open_in_seerr">Deschide în Seerr</string>
+    <string name="detail_status">Stare</string>
+    <string name="detail_next_episode">Episodul următor</string>
+    <string name="detail_network">Rețea</string>
+    <string name="detail_created_by">Creat de</string>
+    <string name="detail_directed_by">Regia</string>
+    <string name="detail_written_by">Scenariul</string>
+    <string name="detail_studio">Studio</string>
+    <string name="detail_rated">Clasificare</string>
+    <string name="detail_collection">Colecție</string>
+    <string name="detail_budget">Buget</string>
+    <string name="detail_box_office">Încasări</string>
+    <string name="detail_more_like_this">Similare</string>
+    <string name="detail_status_returning">În desfășurare</string>
+    <string name="detail_status_ended">Încheiat</string>
+    <string name="detail_status_canceled">Anulat</string>
+    <string name="detail_status_in_production">În producție</string>
+    <string name="detail_status_released">Lansat</string>
+    <string name="detail_status_post_production">Postproducție</string>
+    <string name="detail_status_planned">Planificat</string>
+    <string name="person_read_more">Citește mai mult</string>
+    <string name="person_known_for">Cunoscut pentru</string>
+    <string name="person_behind_camera">În spatele camerei</string>
+    <string name="person_search_titles">Caută titlurile</string>
+    <string name="person_open_tmdb">Deschide în TMDB</string>
+    <string name="person_born">Născut %1$s (%2$d ani)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d ani)</string>
+    <string name="person_dept_acting">Actor</string>
+    <string name="person_dept_directing">Regizor</string>
+    <string name="person_dept_writing">Scenarist</string>
+    <string name="person_dept_production">Producător</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Afișează %d redare</item>
+        <item quantity="few">Afișează toate cele %d redări</item>
+        <item quantity="other">Afișează toate cele %d de redări</item>
+    </plurals>
+    <string name="settings_server_notifications">Setări de notificări ale serverului</string>
+    <string name="settings_server_notifications_desc">Alerte Discord, e-mail și webhook trimise de %1$s. Se deschide în browser.</string>
+    <string name="setuplink_add_title">Adaugi acest server?</string>
+    <string name="setuplink_add_text">Acest link este pentru %1$s. Adaugă-l lângă %2$s și conectează-te acolo; poți comuta între ele din meniul de servere.</string>
+    <string name="setuplink_add">Adaugă și conectează-te</string>
+    <string name="setuplink_switch_title">Schimbi serverul?</string>
+    <string name="setuplink_switch_text">Acest link este pentru %1$s, care este deja salvat. Comuți la el de pe %2$s?</string>
+    <string name="setuplink_switch">Comută</string>
+    <string name="setuplink_prefilled_server">Server dintr-un link de configurare JellyGlance. Verifică-l și continuă.</string>
+</resources>

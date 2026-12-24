@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Стил на уиджета</string>
     <string name="settings_widget_style_you_note">Material You следва цветовете на тапета и светлия или тъмния режим на телефона.</string>
     <string name="settings_widget_style_note">Важи за всички уиджети на JellyGlance.</string>
-    <string name="settings_widget_add_note">Добавете уиджета на JellyGlance от менюто с уиджети на лаунчъра. Обновява се във фонов режим заедно със сигналите ви.</string>
     <string name="settings_app_updates">Актуализации на приложението</string>
     <string name="settings_your_server">Вашият сървър</string>
     <string name="settings_open_dashboard">Отвори таблото на JellyGlance</string>

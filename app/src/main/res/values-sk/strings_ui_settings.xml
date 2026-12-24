@@ -122,7 +122,6 @@
     <string name="settings_widget_style">Štýl miniaplikácie</string>
     <string name="settings_widget_style_you_note">Material You sa riadi farbami tapety a svetlým alebo tmavým režimom telefónu.</string>
     <string name="settings_widget_style_note">Platí pre všetky miniaplikácie JellyGlance.</string>
-    <string name="settings_widget_add_note">Pridajte miniaplikáciu JellyGlance z výberu miniaplikácií spúšťača. Aktualizuje sa na pozadí spolu s upozorneniami.</string>
     <string name="settings_app_updates">Aktualizácie aplikácie</string>
     <string name="settings_your_server">Váš server</string>
     <string name="settings_open_dashboard">Otvoriť panel JellyGlance</string>

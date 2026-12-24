@@ -77,7 +77,10 @@ import kotlinx.coroutines.launch
 
 /** A library title: backdrop, poster, and what JellyGlance knows about it across Seerr, the Arrs and download clients. */
 @Composable
-fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: () -> Unit) {
+fun ItemScreen(
+    vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: () -> Unit,
+    openPerson: (dev.nerdytech.jellyglance.data.PersonRef) -> Unit = {}, openMedia: (dev.nerdytech.jellyglance.data.MediaItem) -> Unit = {},
+) {
     val settings by vm.settings.collectAsStateWithLifecycle()
     val routes by vm.routes.collectAsStateWithLifecycle()
     val route = "/api/item-glance/" + Uri.encode(itemId)
@@ -161,7 +164,7 @@ fun ItemScreen(vm: AppViewModel, itemId: String, fallbackTitle: String, onBack: 
                     Text(r.overview, style = MaterialTheme.typography.bodyMedium)
                 }
                 if (settings.signedIn) ItemLibrarySections(
-                    vm, itemId,
+                    vm, itemId, openPerson = openPerson, openMedia = openMedia,
                     jellyGlanceUrl = "$base/libraries/item/${Uri.encode(itemId)}",
                     onRefresh = {
                         scope.launch {

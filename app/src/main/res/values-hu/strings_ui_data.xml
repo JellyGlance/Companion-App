@@ -81,7 +81,6 @@
     <string name="section_today_title">Ma</string>
     <string name="section_today_about">Lejátszások, nézők és nézési idő</string>
     <string name="section_actions_title">Gyorsműveletek</string>
-    <string name="section_actions_about">Szinkronizálás, integrációk tesztje, mentés (adminok)</string>
     <string name="section_peak_title">Csúcsidő</string>
     <string name="section_peak_about">Mikor néznek az emberek</string>
     <string name="section_runway_title">Lemezkeret</string>

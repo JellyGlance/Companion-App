@@ -81,7 +81,6 @@
     <string name="section_today_title">இன்று</string>
     <string name="section_today_about">இயக்கங்கள், பார்வையாளர்கள் மற்றும் பார்வை நேரம்</string>
     <string name="section_actions_title">விரைவுச் செயல்கள்</string>
-    <string name="section_actions_about">ஒத்திசை, ஒருங்கிணைப்புகளைச் சோதி, காப்புப்பிரதி (நிர்வாகிகள்)</string>
     <string name="section_peak_title">உச்ச நேரங்கள்</string>
     <string name="section_peak_about">மக்கள் எப்போது பார்க்கிறார்கள்</string>
     <string name="section_runway_title">வட்டு மீதம்</string>

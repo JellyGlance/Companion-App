@@ -81,7 +81,6 @@
     <string name="section_today_title">Ngayong araw</string>
     <string name="section_today_about">Mga play, manonood at oras ng panonood</string>
     <string name="section_actions_title">Mabilisang aksyon</string>
-    <string name="section_actions_about">Sync, i-test ang integration, backup (admin)</string>
     <string name="section_peak_title">Peak hours</string>
     <string name="section_peak_about">Kailan nanonood ang mga tao</string>
     <string name="section_runway_title">Natitirang disk</string>

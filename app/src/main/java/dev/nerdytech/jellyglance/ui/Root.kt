@@ -263,8 +263,20 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                 composable("admin/{key}", arguments = listOf(navArgument("key") { type = NavType.StringType })) {
                     AdminSectionScreen(vm, it.arguments?.getString("key").orEmpty(), onBack = { nav.popBackStack() })
                 }
-                composable("media") {
-                    vm.selectedMedia?.let { m -> MediaScreen(vm, m, ::openItem, onBack = { nav.popBackStack() }) }
+                composable("media") { entry ->
+                    // Each title page keeps its own title, so a "more like this" or person hop and back works.
+                    val m = vm.mediaPages.getOrPut(entry.id) { vm.selectedMedia ?: return@composable }
+                    MediaScreen(
+                        vm, m, ::openItem, onBack = { nav.popBackStack() },
+                        openMedia = { next -> vm.selectedMedia = next; nav.navigate("media") },
+                        openPerson = { p -> vm.selectedPerson = p; nav.navigate("person") },
+                    )
+                }
+                composable("person") { entry ->
+                    val p = vm.personPages.getOrPut(entry.id) { vm.selectedPerson ?: return@composable }
+                    dev.nerdytech.jellyglance.ui.screens.PersonScreen(
+                        vm, p, openMedia = { next -> vm.selectedMedia = next; nav.navigate("media") }, onBack = { nav.popBackStack() },
+                    )
                 }
                 composable(
                     "discover-list?src={src}&key={key}&chip={chip}&title={title}",
@@ -319,7 +331,11 @@ private fun MainShell(vm: AppViewModel, startTab: TabRequest?) {
                     "item/{id}?title={title}",
                     arguments = listOf(navArgument("id") { type = NavType.StringType }, navArgument("title") { type = NavType.StringType; defaultValue = "" }),
                 ) {
-                    ItemScreen(vm, it.arguments?.getString("id").orEmpty(), it.arguments?.getString("title").orEmpty(), onBack = { nav.popBackStack() })
+                    ItemScreen(
+                        vm, it.arguments?.getString("id").orEmpty(), it.arguments?.getString("title").orEmpty(), onBack = { nav.popBackStack() },
+                        openPerson = { p -> vm.selectedPerson = p; nav.navigate("person") },
+                        openMedia = { m -> vm.selectedMedia = m; nav.navigate("media") },
+                    )
                 }
                 composable("widget/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) {
                     val id = it.arguments?.getString("id").orEmpty()

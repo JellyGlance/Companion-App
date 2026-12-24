@@ -1,0 +1,1 @@
+Cast and crew on every title, person pages, "More like this", richer request and library pages, a fixed season picker, reliable posters with a cache, and sign-out that also ends the session on the server. Needs JellyGlance Server 1.4.5 for person pages and suggestions.

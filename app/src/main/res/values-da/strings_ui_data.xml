@@ -79,7 +79,6 @@
     <string name="section_today_title">I dag</string>
     <string name="section_today_about">Afspilninger, seere og visningstid</string>
     <string name="section_actions_title">Hurtige handlinger</string>
-    <string name="section_actions_about">Synkronisér, test integrationer, backup (admins)</string>
     <string name="section_peak_title">Spidstimer</string>
     <string name="section_peak_about">Hvornår der bliver set</string>
     <string name="section_runway_title">Diskreserve</string>

@@ -79,7 +79,6 @@
     <string name="section_today_title">I dag</string>
     <string name="section_today_about">Avspillinger, seere og seertid</string>
     <string name="section_actions_title">Hurtighandlinger</string>
-    <string name="section_actions_about">Synkroniser, test integrasjoner, sikkerhetskopi (administratorer)</string>
     <string name="section_peak_title">Topptimer</string>
     <string name="section_peak_about">Når folk ser på</string>
     <string name="section_runway_title">Diskkapasitet</string>

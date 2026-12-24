@@ -81,7 +81,6 @@
     <string name="section_today_title">Idag</string>
     <string name="section_today_about">Uppspelningar, tittare och tittartid</string>
     <string name="section_actions_title">Snabbåtgärder</string>
-    <string name="section_actions_about">Synka, testa integrationer, säkerhetskopiera (admin)</string>
     <string name="section_peak_title">Rusningstimmar</string>
     <string name="section_peak_about">När folk tittar</string>
     <string name="section_runway_title">Diskutrymme kvar</string>

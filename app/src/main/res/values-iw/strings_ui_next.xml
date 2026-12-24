@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">עדיין אין משתמשים עם פעילות. JellyGlance יציג כאן אנשים אחרי שיסנכרן את ההשמעות שלהם מ-Jellyfin.</string>
+    <string name="requests_step_approved">אושרה</string>
+    <string name="requests_step_grabbed">נלקחה</string>
+    <string name="activity_hide_short">הסתרה מתחת לדקה</string>
+    <string name="admin_group_server">שרת</string>
+    <string name="admin_group_media">מדיה</string>
+    <string name="admin_group_people">אנשים</string>
+    <string name="admin_group_connections">חיבורים</string>
+    <string name="home_card_expand">הצגת %1$s</string>
+    <string name="home_card_collapse">הסתרת %1$s</string>
+    <string name="section_actions_about_custom">כפתורי קיצור משלך (מנהלים)</string>
+    <string name="settings_widget_add_note_all">אפשר להוסיף ווידג\'טים של JellyGlance מבורר הווידג\'טים של מסך הבית: במבט חטוף, מתנגן עכשיו, בקשות, תקינות ועומס השרת, נוספו לאחרונה, בקרוב, הורדות, הערב ואחסון. הם מתעדכנים ברקע יחד עם ההתראות שלך.</string>
+    <string name="request_pick_latest">העונה האחרונה</string>
+    <string name="request_pick_upcoming">רק עתידיות</string>
+    <string name="request_season_upcoming">טרם שודרה</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">עונה %d</item>
+        <item quantity="two">%d עונות</item>
+        <item quantity="other">%d עונות</item>
+    </plurals>
+    <string name="request_first_aired">שודרה לראשונה %1$s</string>
+    <string name="request_released">יצא ב־%1$s</string>
+    <string name="request_open_in_seerr">פתיחה ב־Seerr</string>
+    <string name="detail_status">סטטוס</string>
+    <string name="detail_next_episode">הפרק הבא</string>
+    <string name="detail_network">רשת</string>
+    <string name="detail_created_by">נוצר על ידי</string>
+    <string name="detail_directed_by">בימוי</string>
+    <string name="detail_written_by">תסריט</string>
+    <string name="detail_studio">אולפן</string>
+    <string name="detail_rated">דירוג גיל</string>
+    <string name="detail_collection">אוסף</string>
+    <string name="detail_budget">תקציב</string>
+    <string name="detail_box_office">קופות</string>
+    <string name="detail_more_like_this">עוד כאלה</string>
+    <string name="detail_status_returning">סדרה פעילה</string>
+    <string name="detail_status_ended">הסתיימה</string>
+    <string name="detail_status_canceled">בוטלה</string>
+    <string name="detail_status_in_production">בהפקה</string>
+    <string name="detail_status_released">יצא לאקרנים</string>
+    <string name="detail_status_post_production">פוסט-פרודקשן</string>
+    <string name="detail_status_planned">מתוכנן</string>
+    <string name="person_read_more">קרא עוד</string>
+    <string name="person_known_for">ידוע בזכות</string>
+    <string name="person_behind_camera">מאחורי המצלמה</string>
+    <string name="person_search_titles">חיפוש בכותרים</string>
+    <string name="person_open_tmdb">פתיחה ב-TMDB</string>
+    <string name="person_born">נולד %1$s (גיל %2$d)</string>
+    <string name="person_born_died">%1$s עד %2$s (בגיל %3$d)</string>
+    <string name="person_dept_acting">שחקן</string>
+    <string name="person_dept_directing">במאי</string>
+    <string name="person_dept_writing">תסריטאי</string>
+    <string name="person_dept_production">מפיק</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">הצג %d הפעלה</item>
+        <item quantity="two">הצג את %d ההפעלות</item>
+        <item quantity="other">הצג את כל %d ההפעלות</item>
+    </plurals>
+    <string name="settings_server_notifications">הגדרות התראות של השרת</string>
+    <string name="settings_server_notifications_desc">התראות Discord, דוא\"ל ו-webhook ש-%1$s שולח. נפתח בדפדפן.</string>
+    <string name="setuplink_add_title">להוסיף את השרת הזה?</string>
+    <string name="setuplink_add_text">הקישור הזה מיועד ל-%1$s. הוסיפו אותו לצד %2$s והתחברו שם; אפשר לעבור ביניהם בתפריט השרתים.</string>
+    <string name="setuplink_add">הוספה והתחברות</string>
+    <string name="setuplink_switch_title">להחליף שרת?</string>
+    <string name="setuplink_switch_text">הקישור הזה מיועד ל-%1$s, שכבר שמור. לעבור אליו מ-%2$s?</string>
+    <string name="setuplink_switch">החלפה</string>
+    <string name="setuplink_prefilled_server">שרת מקישור הגדרה של JellyGlance. בדקו אותו והמשיכו.</string>
+</resources>

@@ -113,6 +113,14 @@ import kotlinx.coroutines.launch
 
 private data class Section(val key: String, @StringRes val title: Int, @StringRes val about: Int, val icon: ImageVector)
 
+/** How the hub groups [SECTIONS], so the list reads as a few short blocks instead of one long one. */
+private val GROUPS = listOf(
+    R.string.admin_group_server to listOf("tasks", "jobs", "logs", "backups", "monitor"),
+    R.string.admin_group_media to listOf("downloads", "libraries", "repair", "issues"),
+    R.string.admin_group_people to listOf("invites", "devices"),
+    R.string.admin_group_connections to listOf("integrations", "webhooks", "plugins", "keys", "web"),
+)
+
 private val SECTIONS = listOf(
     Section("tasks", R.string.admin_section_tasks, R.string.admin_section_tasks_about, Icons.Rounded.Schedule),
     Section("downloads", R.string.downloads, R.string.admin_section_downloads_about, Icons.Rounded.Download),
@@ -146,7 +154,8 @@ fun AdminScreen(vm: AppViewModel, open: (String) -> Unit, onBack: (() -> Unit)?,
             contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp),
             horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.fillMaxSize().padding(top = pad.calculateTopPadding()),
         ) {
-            item { ProjectCard(vm, Modifier.widthIn(max = 640.dp).fillMaxWidth(), compact = true) }
+            // The slim strip from Home; the full project card (links, docs) is on About.
+            item { BrandStrip(vm, Modifier.widthIn(max = 640.dp).fillMaxWidth()) }
             item {
                 // Shortcuts to the other admin areas that live outside this hub.
                 Row(
@@ -169,19 +178,28 @@ fun AdminScreen(vm: AppViewModel, open: (String) -> Unit, onBack: (() -> Unit)?,
                     }
                 }
             }
-            items(SECTIONS, key = { it.key }) { s ->
-                Card(
-                    onClick = { open(s.key) }, modifier = Modifier.widthIn(max = 640.dp).fillMaxWidth(), shape = RoundedCornerShape(18.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
-                ) {
-                    Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Icon(s.icon, null, tint = MaterialTheme.colorScheme.primary)
-                        Spacer(Modifier.width(14.dp))
-                        Column(Modifier.weight(1f)) {
-                            Text(stringResource(s.title), style = MaterialTheme.typography.titleSmall)
-                            Text(stringResource(s.about), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            GROUPS.forEach { (title, keys) ->
+                val list = keys.mapNotNull { k -> SECTIONS.firstOrNull { it.key == k } }
+                item(key = "g-$title") {
+                    Column(Modifier.widthIn(max = 640.dp).fillMaxWidth()) {
+                        Text(
+                            stringResource(title).uppercase(), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(start = 4.dp, top = 8.dp, bottom = 6.dp),
+                        )
+                        Card(shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
+                            list.forEachIndexed { i, s ->
+                                if (i > 0) androidx.compose.material3.HorizontalDivider(Modifier.padding(start = 54.dp), color = MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.4f))
+                                Row(Modifier.fillMaxWidth().clickable { open(s.key) }.padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                                    Icon(s.icon, null, tint = MaterialTheme.colorScheme.primary)
+                                    Spacer(Modifier.width(14.dp))
+                                    Column(Modifier.weight(1f)) {
+                                        Text(stringResource(s.title), style = MaterialTheme.typography.titleSmall)
+                                        Text(stringResource(s.about), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                    }
+                                    Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
+                            }
                         }
-                        Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             }

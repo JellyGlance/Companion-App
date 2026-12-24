@@ -81,7 +81,6 @@
     <string name="section_today_title">Bugün</string>
     <string name="section_today_about">Oynatmalar, izleyiciler ve izleme süresi</string>
     <string name="section_actions_title">Hızlı işlemler</string>
-    <string name="section_actions_about">Eşitle, entegrasyonları test et, yedekle (yöneticiler)</string>
     <string name="section_peak_title">Yoğun saatler</string>
     <string name="section_peak_about">İnsanların izlediği zamanlar</string>
     <string name="section_runway_title">Disk ömrü</string>

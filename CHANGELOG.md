@@ -1,5 +1,33 @@
 # Changelog
 
+## v1.0.10
+
+Richer title pages with cast and crew, person pages, suggestions, and posters that always load. Person pages and "More like this" need JellyGlance Server 1.4.5.
+
+### Titles and requests
+
+- Request pages show the tagline, ratings, runtime, genres, studios and links, plus a cast row. Tap anyone to open their page with a photo, biography and what else they're in.
+- "More like this" suggests similar titles under each request.
+- The season picker on series requests works again, with quick picks for all, missing or latest seasons. Requests are listed newest first and show their progress.
+- Library title pages show the cast, tagline and ratings, and play history is trimmed to the last eight plays. Direct play is marked in blue.
+
+### Posters and screens
+
+- Posters load reliably: busy servers are retried, images are cached on the phone, and a title placeholder or backdrop fills in when there's no poster.
+- Headers are compact, with no empty space above them. Timeline keeps loading as you scroll.
+- Home cards can be collapsed; short plays can be hidden; admin tools are grouped.
+- Notifications are grouped by kind.
+
+### Sign-in and server
+
+- Signing out also ends the session on the server.
+- The app identifies itself to the server and uses its capabilities and error codes, so messages are clearer and older servers keep working.
+
+### Fixes
+
+- Dates, status colours and "In progress" wording are consistent; Home no longer says "0 users"; the duplicate "All" filter is gone.
+- New text is translated into all 53 languages.
+
 ## v1.0.9
 
 Redesigned notifications and widgets, six new widgets, more statistics, several servers in one app, read-only mode, offline mode, and the app in 54 languages.

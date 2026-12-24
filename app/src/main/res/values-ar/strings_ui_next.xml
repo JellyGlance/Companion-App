@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">لا يوجد مستخدمون لديهم نشاط بعد. يعرض JellyGlance الأشخاص هنا بعد مزامنة عمليات تشغيلهم من Jellyfin.</string>
+    <string name="requests_step_approved">تمت الموافقة</string>
+    <string name="requests_step_grabbed">تم الالتقاط</string>
+    <string name="activity_hide_short">إخفاء ما دون دقيقة</string>
+    <string name="admin_group_server">الخادم</string>
+    <string name="admin_group_media">الوسائط</string>
+    <string name="admin_group_people">الأشخاص</string>
+    <string name="admin_group_connections">الاتصالات</string>
+    <string name="home_card_expand">إظهار %1$s</string>
+    <string name="home_card_collapse">إخفاء %1$s</string>
+    <string name="section_actions_about_custom">أزرار الاختصار الخاصة بك (للمشرفين)</string>
+    <string name="settings_widget_add_note_all">أضف أدوات JellyGlance من منتقي الأدوات في المشغّل: نظرة سريعة، قيد التشغيل، الطلبات المعلّقة، حالة الخادم، حمل الخادم، أُضيف مؤخرًا، القادم، التنزيلات، الليلة والتخزين. تتحدّث في الخلفية مع تنبيهاتك.</string>
+    <string name="request_pick_latest">أحدث موسم</string>
+    <string name="request_pick_upcoming">القادمة فقط</string>
+    <string name="request_season_upcoming">لم يُعرض بعد</string>
+    <plurals name="request_seasons_count">
+        <item quantity="zero">%d موسم</item>
+        <item quantity="one">%d موسم</item>
+        <item quantity="two">%d موسمان</item>
+        <item quantity="few">%d مواسم</item>
+        <item quantity="many">%d موسمًا</item>
+        <item quantity="other">%d موسم</item>
+    </plurals>
+    <string name="request_first_aired">عُرض لأول مرة %1$s</string>
+    <string name="request_released">صدر %1$s</string>
+    <string name="request_open_in_seerr">فتح في Seerr</string>
+    <string name="detail_status">الحالة</string>
+    <string name="detail_next_episode">الحلقة التالية</string>
+    <string name="detail_network">الشبكة</string>
+    <string name="detail_created_by">من إنشاء</string>
+    <string name="detail_directed_by">إخراج</string>
+    <string name="detail_written_by">تأليف</string>
+    <string name="detail_studio">الاستوديو</string>
+    <string name="detail_rated">التصنيف العمري</string>
+    <string name="detail_collection">المجموعة</string>
+    <string name="detail_budget">الميزانية</string>
+    <string name="detail_box_office">الإيرادات</string>
+    <string name="detail_more_like_this">أعمال مشابهة</string>
+    <string name="detail_status_returning">مسلسل مستمر</string>
+    <string name="detail_status_ended">انتهى</string>
+    <string name="detail_status_canceled">أُلغي</string>
+    <string name="detail_status_in_production">قيد الإنتاج</string>
+    <string name="detail_status_released">صدر</string>
+    <string name="detail_status_post_production">ما بعد الإنتاج</string>
+    <string name="detail_status_planned">مخطط له</string>
+    <string name="person_read_more">اقرأ المزيد</string>
+    <string name="person_known_for">اشتهر بـ</string>
+    <string name="person_behind_camera">خلف الكاميرا</string>
+    <string name="person_search_titles">البحث في أعماله</string>
+    <string name="person_open_tmdb">فتح في TMDB</string>
+    <string name="person_born">وُلد %1$s (العمر %2$d)</string>
+    <string name="person_born_died">%1$s إلى %2$s (عن عمر %3$d)</string>
+    <string name="person_dept_acting">ممثل</string>
+    <string name="person_dept_directing">مخرج</string>
+    <string name="person_dept_writing">كاتب</string>
+    <string name="person_dept_production">منتج</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="zero">عرض كل مرات التشغيل (%d)</item>
+        <item quantity="one">عرض مرة التشغيل الواحدة (%d)</item>
+        <item quantity="two">عرض مرتي التشغيل (%d)</item>
+        <item quantity="few">عرض كل الـ %d مرات تشغيل</item>
+        <item quantity="many">عرض كل الـ %d مرة تشغيل</item>
+        <item quantity="other">عرض كل الـ %d مرة تشغيل</item>
+    </plurals>
+    <string name="settings_server_notifications">إعدادات إشعارات الخادم</string>
+    <string name="settings_server_notifications_desc">تنبيهات Discord والبريد الإلكتروني وwebhook التي يرسلها %1$s. تُفتح في المتصفح.</string>
+    <string name="setuplink_add_title">إضافة هذا الخادم؟</string>
+    <string name="setuplink_add_text">هذا الرابط لـ %1$s. أضفه بجانب %2$s وسجّل الدخول هناك؛ يمكنك التبديل بينهما من قائمة الخوادم.</string>
+    <string name="setuplink_add">إضافة وتسجيل الدخول</string>
+    <string name="setuplink_switch_title">تبديل الخادم؟</string>
+    <string name="setuplink_switch_text">هذا الرابط لـ %1$s، وهو محفوظ بالفعل. هل تريد التبديل إليه من %2$s؟</string>
+    <string name="setuplink_switch">تبديل</string>
+    <string name="setuplink_prefilled_server">الخادم من رابط إعداد JellyGlance. تحقق منه ثم تابع.</string>
+</resources>

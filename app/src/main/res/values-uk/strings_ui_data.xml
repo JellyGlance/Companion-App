@@ -81,7 +81,6 @@
     <string name="section_today_title">Сьогодні</string>
     <string name="section_today_about">Відтворення, глядачі та час перегляду</string>
     <string name="section_actions_title">Швидкі дії</string>
-    <string name="section_actions_about">Синхронізація, тест інтеграцій, резервна копія (адміни)</string>
     <string name="section_peak_title">Пікові години</string>
     <string name="section_peak_about">Коли люди дивляться</string>
     <string name="section_runway_title">Запас диска</string>

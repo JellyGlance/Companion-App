@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">अद्याप कोणत्याही वापरकर्त्याची क्रिया नाही. Jellyfin मधून त्यांचे प्ले सिंक झाल्यावर JellyGlance येथे लोक दाखवते.</string>
+    <string name="requests_step_approved">मंजूर</string>
+    <string name="requests_step_grabbed">मिळवले</string>
+    <string name="activity_hide_short">1 मिनिटापेक्षा कमी लपवा</string>
+    <string name="admin_group_server">सर्व्हर</string>
+    <string name="admin_group_media">मीडिया</string>
+    <string name="admin_group_people">लोक</string>
+    <string name="admin_group_connections">कनेक्शन्स</string>
+    <string name="home_card_expand">%1$s दाखवा</string>
+    <string name="home_card_collapse">%1$s लपवा</string>
+    <string name="section_actions_about_custom">तुमची स्वतःची शॉर्टकट बटणे (प्रशासक)</string>
+    <string name="settings_widget_add_note_all">तुमच्या लाँचरच्या विजेट निवडकातून JellyGlance विजेट जोडा: एका दृष्टीक्षेपात, आता प्ले होत आहे, विनंत्या, सर्व्हर स्थिती आणि सर्व्हर भार, अलीकडे जोडलेले, आगामी, डाउनलोड, आज रात्री आणि स्टोरेज. ते तुमच्या सूचनांसह पार्श्वभूमीत अपडेट होतात.</string>
+    <string name="request_pick_latest">नवीनतम सीझन</string>
+    <string name="request_pick_upcoming">फक्त आगामी</string>
+    <string name="request_season_upcoming">अद्याप प्रसारित नाही</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d सीझन</item>
+        <item quantity="other">%d सीझन</item>
+    </plurals>
+    <string name="request_first_aired">प्रथम प्रसारण %1$s</string>
+    <string name="request_released">प्रदर्शित %1$s</string>
+    <string name="request_open_in_seerr">Seerr मध्ये उघडा</string>
+    <string name="detail_status">स्थिती</string>
+    <string name="detail_next_episode">पुढील भाग</string>
+    <string name="detail_network">नेटवर्क</string>
+    <string name="detail_created_by">निर्मिती</string>
+    <string name="detail_directed_by">दिग्दर्शन</string>
+    <string name="detail_written_by">लेखन</string>
+    <string name="detail_studio">स्टुडिओ</string>
+    <string name="detail_rated">वयोमर्यादा</string>
+    <string name="detail_collection">संग्रह</string>
+    <string name="detail_budget">बजेट</string>
+    <string name="detail_box_office">कमाई</string>
+    <string name="detail_more_like_this">यासारखे आणखी</string>
+    <string name="detail_status_returning">सुरू असलेली मालिका</string>
+    <string name="detail_status_ended">संपली</string>
+    <string name="detail_status_canceled">रद्द</string>
+    <string name="detail_status_in_production">निर्मितीत</string>
+    <string name="detail_status_released">प्रदर्शित</string>
+    <string name="detail_status_post_production">पोस्ट प्रोडक्शन</string>
+    <string name="detail_status_planned">नियोजित</string>
+    <string name="person_read_more">अधिक वाचा</string>
+    <string name="person_known_for">प्रसिद्ध कलाकृती</string>
+    <string name="person_behind_camera">कॅमेऱ्यामागे</string>
+    <string name="person_search_titles">त्यांची शीर्षके शोधा</string>
+    <string name="person_open_tmdb">TMDB वर उघडा</string>
+    <string name="person_born">जन्म %1$s (वय %2$d)</string>
+    <string name="person_born_died">%1$s ते %2$s (वय %3$d)</string>
+    <string name="person_dept_acting">अभिनेता</string>
+    <string name="person_dept_directing">दिग्दर्शक</string>
+    <string name="person_dept_writing">लेखक</string>
+    <string name="person_dept_production">निर्माता</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">सर्व %d प्ले दाखवा</item>
+        <item quantity="other">सर्व %d प्ले दाखवा</item>
+    </plurals>
+    <string name="settings_server_notifications">सर्व्हर सूचना सेटिंग्ज</string>
+    <string name="settings_server_notifications_desc">%1$s पाठवणाऱ्या Discord, ईमेल आणि webhook सूचना. ब्राउझरमध्ये उघडते.</string>
+    <string name="setuplink_add_title">हा सर्व्हर जोडायचा?</string>
+    <string name="setuplink_add_text">ही लिंक %1$s साठी आहे. तो %2$s शेजारी जोडा आणि तिथे साइन इन करा; सर्व्हर मेनूमधून त्यांच्यात बदलू शकता.</string>
+    <string name="setuplink_add">जोडा आणि साइन इन करा</string>
+    <string name="setuplink_switch_title">सर्व्हर बदलायचा?</string>
+    <string name="setuplink_switch_text">ही लिंक आधीच जतन केलेल्या %1$s साठी आहे. %2$s वरून त्यावर बदलायचे?</string>
+    <string name="setuplink_switch">बदला</string>
+    <string name="setuplink_prefilled_server">JellyGlance सेटअप लिंकमधील सर्व्हर. तपासा आणि पुढे चला.</string>
+</resources>

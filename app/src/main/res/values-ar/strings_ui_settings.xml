@@ -126,7 +126,6 @@
     <string name="settings_widget_style">نمط الأداة</string>
     <string name="settings_widget_style_you_note">يتبع Material You ألوان خلفيتك والوضع الفاتح أو الداكن للهاتف.</string>
     <string name="settings_widget_style_note">ينطبق على كل أدوات JellyGlance.</string>
-    <string name="settings_widget_add_note">أضف أداة JellyGlance من منتقي الأدوات في المشغّل. تتحدّث في الخلفية مع تنبيهاتك.</string>
     <string name="settings_app_updates">تحديثات التطبيق</string>
     <string name="settings_your_server">خادمك</string>
     <string name="settings_open_dashboard">فتح لوحة JellyGlance</string>

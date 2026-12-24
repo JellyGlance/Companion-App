@@ -79,7 +79,6 @@
     <string name="section_today_title">Vandaag</string>
     <string name="section_today_about">Afspeelbeurten, kijkers en kijktijd</string>
     <string name="section_actions_title">Snelle acties</string>
-    <string name="section_actions_about">Synchroniseren, integraties testen, back-up (beheerders)</string>
     <string name="section_peak_title">Piekuren</string>
     <string name="section_peak_about">Wanneer er gekeken wordt</string>
     <string name="section_runway_title">Schijfruimte</string>

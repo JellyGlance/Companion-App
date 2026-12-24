@@ -11,7 +11,7 @@ object HomeLayout {
     val ALL = listOf(
         Section("nowplaying", "Now playing", "Live streams, or the last one", R.string.section_nowplaying_title, R.string.section_nowplaying_about),
         Section("today", "Today", "Plays, viewers and watch time", R.string.section_today_title, R.string.section_today_about),
-        Section("actions", "Quick actions", "Sync, test integrations, backup (admins)", R.string.section_actions_title, R.string.section_actions_about),
+        Section("actions", "Quick actions", "Sync, test integrations, backup (admins)", R.string.section_actions_title, R.string.section_actions_about_custom),
         Section("peak", "Peak hours", "When people watch", R.string.section_peak_title, R.string.section_peak_about),
         Section("runway", "Disk runway", "How long until storage fills", R.string.section_runway_title, R.string.section_runway_about),
         Section("insights", "Watch tonight & highlights", "Suggestions, this week, hall of fame, milestones", R.string.section_insights_title, R.string.section_insights_about),

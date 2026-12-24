@@ -127,7 +127,6 @@
     <string name="settings_widget_style">Widget stílusa</string>
     <string name="settings_widget_style_you_note">A Material You a háttérkép színeit és a telefon világos vagy sötét módját követi.</string>
     <string name="settings_widget_style_note">Minden JellyGlance-widgetre vonatkozik.</string>
-    <string name="settings_widget_add_note">Add hozzá a JellyGlance-widgetet az indítód widgetválasztójából. A háttérben frissül a riasztásaiddal együtt.</string>
 
     <string name="settings_app_updates">Alkalmazásfrissítések</string>
     <string name="settings_your_server">A szervered</string>

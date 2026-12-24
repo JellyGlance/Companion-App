@@ -81,7 +81,6 @@
     <string name="section_today_title">今日</string>
     <string name="section_today_about">播放次數、觀眾及觀看時間</string>
     <string name="section_actions_title">快速操作</string>
-    <string name="section_actions_about">同步、測試整合、備份（管理員）</string>
     <string name="section_peak_title">尖峰時段</string>
     <string name="section_peak_about">大家何時觀看</string>
     <string name="section_runway_title">磁碟餘量</string>

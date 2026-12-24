@@ -81,7 +81,6 @@
     <string name="section_today_title">היום</string>
     <string name="section_today_about">הפעלות, צופים וזמן צפייה</string>
     <string name="section_actions_title">פעולות מהירות</string>
-    <string name="section_actions_about">סנכרון, בדיקת שילובים, גיבוי (מנהלים)</string>
     <string name="section_peak_title">שעות שיא</string>
     <string name="section_peak_about">מתי צופים</string>
     <string name="section_runway_title">מרווח דיסק</string>

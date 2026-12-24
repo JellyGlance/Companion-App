@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Tegevusega kasutajaid veel pole. JellyGlance näitab inimesi siin, kui on nende esitused Jellyfinist sünkroonnud.</string>
+    <string name="requests_step_approved">Kinnitatud</string>
+    <string name="requests_step_grabbed">Haaratud</string>
+    <string name="activity_hide_short">Peida alla 1 min</string>
+    <string name="admin_group_server">Server</string>
+    <string name="admin_group_media">Meedia</string>
+    <string name="admin_group_people">Inimesed</string>
+    <string name="admin_group_connections">Ühendused</string>
+    <string name="home_card_expand">Näita: %1$s</string>
+    <string name="home_card_collapse">Peida: %1$s</string>
+    <string name="section_actions_about_custom">Sinu enda otseteenupud (adminid)</string>
+    <string name="settings_widget_add_note_all">Lisa JellyGlance\'i vidinaid oma käivitaja vidinavalijast: Ülevaade, Praegu mängib, Ootel taotlused, Serveri seisund, Serveri koormus, Hiljuti lisatud, Tulekul, Allalaadimised, Täna õhtul ja Salvestusruum. Need uuenevad taustal koos sinu teavitustega.</string>
+    <string name="request_pick_latest">Viimane hooaeg</string>
+    <string name="request_pick_upcoming">Ainult tulekul</string>
+    <string name="request_season_upcoming">Pole veel eetris olnud</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d hooaeg</item>
+        <item quantity="other">%d hooaega</item>
+    </plurals>
+    <string name="request_first_aired">Esmaeeter %1$s</string>
+    <string name="request_released">Ilmunud %1$s</string>
+    <string name="request_open_in_seerr">Ava Seerris</string>
+    <string name="detail_status">Olek</string>
+    <string name="detail_next_episode">Järgmine osa</string>
+    <string name="detail_network">Kanal</string>
+    <string name="detail_created_by">Looja</string>
+    <string name="detail_directed_by">Režissöör</string>
+    <string name="detail_written_by">Stsenarist</string>
+    <string name="detail_studio">Stuudio</string>
+    <string name="detail_rated">Vanusepiirang</string>
+    <string name="detail_collection">Kogumik</string>
+    <string name="detail_budget">Eelarve</string>
+    <string name="detail_box_office">Kassatulu</string>
+    <string name="detail_more_like_this">Sarnased pealkirjad</string>
+    <string name="detail_status_returning">Jätkub</string>
+    <string name="detail_status_ended">Lõppenud</string>
+    <string name="detail_status_canceled">Tühistatud</string>
+    <string name="detail_status_in_production">Tootmisel</string>
+    <string name="detail_status_released">Ilmunud</string>
+    <string name="detail_status_post_production">Järeltootmine</string>
+    <string name="detail_status_planned">Plaanitud</string>
+    <string name="person_read_more">Loe edasi</string>
+    <string name="person_known_for">Tuntud teosed</string>
+    <string name="person_behind_camera">Kaamera taga</string>
+    <string name="person_search_titles">Otsi teoseid</string>
+    <string name="person_open_tmdb">Ava TMDB-s</string>
+    <string name="person_born">Sündinud %1$s (%2$d a)</string>
+    <string name="person_born_died">%1$s – %2$s (%3$d-aastaselt)</string>
+    <string name="person_dept_acting">Näitleja</string>
+    <string name="person_dept_directing">Režissöör</string>
+    <string name="person_dept_writing">Stsenarist</string>
+    <string name="person_dept_production">Produtsent</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Näita %d esitust</item>
+        <item quantity="other">Näita kõiki %d esitust</item>
+    </plurals>
+    <string name="settings_server_notifications">Serveri teavituste seaded</string>
+    <string name="settings_server_notifications_desc">Discordi, e-posti ja webhooki teavitused, mida %1$s saadab. Avaneb brauseris.</string>
+    <string name="setuplink_add_title">Kas lisada see server?</string>
+    <string name="setuplink_add_text">See link on serverile %1$s. Lisa see %2$s kõrvale ja logi seal sisse; serverite menüüs saad nende vahel vahetada.</string>
+    <string name="setuplink_add">Lisa ja logi sisse</string>
+    <string name="setuplink_switch_title">Kas vahetada serverit?</string>
+    <string name="setuplink_switch_text">See link on serverile %1$s, mis on juba salvestatud. Kas vahetada %2$s pealt sellele?</string>
+    <string name="setuplink_switch">Vaheta</string>
+    <string name="setuplink_prefilled_server">Server JellyGlance\'i seadistuslingist. Kontrolli ja jätka.</string>
+</resources>

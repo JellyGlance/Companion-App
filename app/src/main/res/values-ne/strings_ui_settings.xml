@@ -118,7 +118,6 @@
     <string name="settings_widget_style">विजेट शैली</string>
     <string name="settings_widget_style_you_note">Material You ले तपाईंको वालपेपरका रङ र फोनको लाइट वा डार्क मोड पछ्याउँछ।</string>
     <string name="settings_widget_style_note">सबै JellyGlance विजेटमा लागू हुन्छ।</string>
-    <string name="settings_widget_add_note">लन्चरको विजेट पिकरबाट JellyGlance विजेट थप्नुहोस्। यो तपाईंका अलर्टहरूसँगै पृष्ठभूमिमा अपडेट हुन्छ।</string>
     <string name="settings_app_updates">एप अपडेटहरू</string>
     <string name="settings_your_server">तपाईंको सर्भर</string>
     <string name="settings_open_dashboard">JellyGlance ड्यासबोर्ड खोल्नुहोस्</string>

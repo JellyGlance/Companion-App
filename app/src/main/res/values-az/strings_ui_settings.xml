@@ -118,7 +118,6 @@
     <string name="settings_widget_style">Vidjet üslubu</string>
     <string name="settings_widget_style_you_note">Material You divar kağızınızın rənglərini və telefonun açıq və ya tünd rejimini izləyir.</string>
     <string name="settings_widget_style_note">Bütün JellyGlance vidjetlərinə aiddir.</string>
-    <string name="settings_widget_add_note">JellyGlance vidjetini başladıcınızın vidjet seçicisindən əlavə edin. O, fonda xəbərdarlıqlarınızla birlikdə yenilənir.</string>
     <string name="settings_app_updates">Tətbiq yeniləmələri</string>
     <string name="settings_your_server">Serveriniz</string>
     <string name="settings_open_dashboard">JellyGlance panelini aç</string>

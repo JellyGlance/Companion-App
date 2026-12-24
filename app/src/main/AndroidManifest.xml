@@ -58,7 +58,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:mimeType="text/plain" />
             </intent-filter>
-            <!-- "Set up another phone": the QR code in Settings > Connection opens jellyglance://setup?... -->
+            <!-- jellyglance://setup?server=...: "Set up another phone" in Settings > Connection, or "Set up the app" on the server's web page -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />

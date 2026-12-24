@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Chưa có người dùng nào có hoạt động. JellyGlance sẽ liệt kê mọi người ở đây sau khi đồng bộ lượt phát của họ từ Jellyfin.</string>
+    <string name="requests_step_approved">Đã duyệt</string>
+    <string name="requests_step_grabbed">Đã lấy về</string>
+    <string name="activity_hide_short">Ẩn dưới 1 phút</string>
+    <string name="admin_group_server">Máy chủ</string>
+    <string name="admin_group_media">Nội dung</string>
+    <string name="admin_group_people">Mọi người</string>
+    <string name="admin_group_connections">Kết nối</string>
+    <string name="home_card_expand">Hiện %1$s</string>
+    <string name="home_card_collapse">Ẩn %1$s</string>
+    <string name="section_actions_about_custom">Nút lối tắt của riêng bạn (quản trị viên)</string>
+    <string name="settings_widget_add_note_all">Thêm tiện ích JellyGlance từ bộ chọn tiện ích của trình chạy: tổng quan, đang phát, yêu cầu, tình trạng và tải máy chủ, mới thêm, sắp ra mắt, tải xuống, tối nay và lưu trữ. Chúng cập nhật trong nền cùng với cảnh báo của bạn.</string>
+    <string name="request_pick_latest">Mùa mới nhất</string>
+    <string name="request_pick_upcoming">Chỉ sắp ra mắt</string>
+    <string name="request_season_upcoming">Chưa phát sóng</string>
+    <plurals name="request_seasons_count">
+        <item quantity="other">%d mùa</item>
+    </plurals>
+    <string name="request_first_aired">Phát sóng lần đầu %1$s</string>
+    <string name="request_released">Phát hành %1$s</string>
+    <string name="request_open_in_seerr">Mở trong Seerr</string>
+    <string name="detail_status">Trạng thái</string>
+    <string name="detail_next_episode">Tập tiếp theo</string>
+    <string name="detail_network">Kênh</string>
+    <string name="detail_created_by">Tạo bởi</string>
+    <string name="detail_directed_by">Đạo diễn</string>
+    <string name="detail_written_by">Biên kịch</string>
+    <string name="detail_studio">Hãng phim</string>
+    <string name="detail_rated">Phân loại</string>
+    <string name="detail_collection">Bộ sưu tập</string>
+    <string name="detail_budget">Kinh phí</string>
+    <string name="detail_box_office">Doanh thu</string>
+    <string name="detail_more_like_this">Tương tự</string>
+    <string name="detail_status_returning">Đang tiếp tục</string>
+    <string name="detail_status_ended">Đã kết thúc</string>
+    <string name="detail_status_canceled">Đã hủy</string>
+    <string name="detail_status_in_production">Đang sản xuất</string>
+    <string name="detail_status_released">Đã phát hành</string>
+    <string name="detail_status_post_production">Hậu kỳ</string>
+    <string name="detail_status_planned">Dự kiến</string>
+    <string name="person_read_more">Đọc thêm</string>
+    <string name="person_known_for">Nổi bật với</string>
+    <string name="person_behind_camera">Sau máy quay</string>
+    <string name="person_search_titles">Tìm tác phẩm</string>
+    <string name="person_open_tmdb">Mở trên TMDB</string>
+    <string name="person_born">Sinh %1$s (%2$d tuổi)</string>
+    <string name="person_born_died">%1$s đến %2$s (%3$d tuổi)</string>
+    <string name="person_dept_acting">Diễn viên</string>
+    <string name="person_dept_directing">Đạo diễn</string>
+    <string name="person_dept_writing">Biên kịch</string>
+    <string name="person_dept_production">Nhà sản xuất</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="other">Hiện tất cả %d lượt phát</item>
+    </plurals>
+    <string name="settings_server_notifications">Cài đặt thông báo của máy chủ</string>
+    <string name="settings_server_notifications_desc">Cảnh báo Discord, email và webhook do %1$s gửi. Mở trong trình duyệt.</string>
+    <string name="setuplink_add_title">Thêm máy chủ này?</string>
+    <string name="setuplink_add_text">Liên kết này dành cho %1$s. Thêm nó bên cạnh %2$s và đăng nhập ở đó; bạn có thể chuyển giữa chúng trong menu máy chủ.</string>
+    <string name="setuplink_add">Thêm và đăng nhập</string>
+    <string name="setuplink_switch_title">Chuyển máy chủ?</string>
+    <string name="setuplink_switch_text">Liên kết này dành cho %1$s, đã được lưu. Chuyển sang đó từ %2$s?</string>
+    <string name="setuplink_switch">Chuyển</string>
+    <string name="setuplink_prefilled_server">Máy chủ từ liên kết thiết lập JellyGlance. Kiểm tra rồi tiếp tục.</string>
+</resources>

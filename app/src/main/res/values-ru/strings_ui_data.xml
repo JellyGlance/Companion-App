@@ -81,7 +81,6 @@
     <string name="section_today_title">Сегодня</string>
     <string name="section_today_about">Воспроизведения, зрители и время просмотра</string>
     <string name="section_actions_title">Быстрые действия</string>
-    <string name="section_actions_about">Синхронизация, проверка интеграций, бэкап (админы)</string>
     <string name="section_peak_title">Часы пик</string>
     <string name="section_peak_about">Когда люди смотрят</string>
     <string name="section_runway_title">Запас места</string>

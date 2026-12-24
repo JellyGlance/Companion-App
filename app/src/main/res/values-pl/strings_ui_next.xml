@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Brak użytkowników z aktywnością. JellyGlance pokaże tu osoby, gdy zsynchronizuje ich odtworzenia z Jellyfin.</string>
+    <string name="requests_step_approved">Zatwierdzone</string>
+    <string name="requests_step_grabbed">Pobierane</string>
+    <string name="activity_hide_short">Ukryj poniżej 1 min</string>
+    <string name="admin_group_server">Serwer</string>
+    <string name="admin_group_media">Media</string>
+    <string name="admin_group_people">Osoby</string>
+    <string name="admin_group_connections">Połączenia</string>
+    <string name="home_card_expand">Pokaż %1$s</string>
+    <string name="home_card_collapse">Ukryj %1$s</string>
+    <string name="section_actions_about_custom">Własne przyciski skrótów (administratorzy)</string>
+    <string name="settings_widget_add_note_all">Dodaj widżety JellyGlance z selektora widżetów launchera: w skrócie, teraz odtwarzane, prośby, stan i obciążenie serwera, ostatnio dodane, nadchodzące, pobierania, dziś wieczorem i pamięć. Aktualizują się w tle razem z alertami.</string>
+    <string name="request_pick_latest">Najnowszy sezon</string>
+    <string name="request_pick_upcoming">Tylko nadchodzące</string>
+    <string name="request_season_upcoming">Jeszcze nie wyemitowano</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d sezon</item>
+        <item quantity="few">%d sezony</item>
+        <item quantity="many">%d sezonów</item>
+        <item quantity="other">%d sezonu</item>
+    </plurals>
+    <string name="request_first_aired">Pierwsza emisja %1$s</string>
+    <string name="request_released">Premiera %1$s</string>
+    <string name="request_open_in_seerr">Otwórz w Seerr</string>
+    <string name="detail_status">Status</string>
+    <string name="detail_next_episode">Następny odcinek</string>
+    <string name="detail_network">Sieć</string>
+    <string name="detail_created_by">Twórcy</string>
+    <string name="detail_directed_by">Reżyseria</string>
+    <string name="detail_written_by">Scenariusz</string>
+    <string name="detail_studio">Studio</string>
+    <string name="detail_rated">Kategoria wiekowa</string>
+    <string name="detail_collection">Kolekcja</string>
+    <string name="detail_budget">Budżet</string>
+    <string name="detail_box_office">Box office</string>
+    <string name="detail_more_like_this">Podobne tytuły</string>
+    <string name="detail_status_returning">Kontynuowany</string>
+    <string name="detail_status_ended">Zakończony</string>
+    <string name="detail_status_canceled">Anulowany</string>
+    <string name="detail_status_in_production">W produkcji</string>
+    <string name="detail_status_released">Wydany</string>
+    <string name="detail_status_post_production">Postprodukcja</string>
+    <string name="detail_status_planned">Planowany</string>
+    <string name="person_read_more">Czytaj więcej</string>
+    <string name="person_known_for">Znany z</string>
+    <string name="person_behind_camera">Za kamerą</string>
+    <string name="person_search_titles">Szukaj tytułów</string>
+    <string name="person_open_tmdb">Otwórz w TMDB</string>
+    <string name="person_born">Data urodzenia: %1$s (wiek %2$d)</string>
+    <string name="person_born_died">%1$s – %2$s (wiek %3$d)</string>
+    <string name="person_dept_acting">Aktor</string>
+    <string name="person_dept_directing">Reżyser</string>
+    <string name="person_dept_writing">Scenarzysta</string>
+    <string name="person_dept_production">Producent</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Pokaż %d odtworzenie</item>
+        <item quantity="few">Pokaż wszystkie %d odtworzenia</item>
+        <item quantity="many">Pokaż wszystkie %d odtworzeń</item>
+        <item quantity="other">Pokaż wszystkie %d odtworzenia</item>
+    </plurals>
+    <string name="settings_server_notifications">Ustawienia powiadomień serwera</string>
+    <string name="settings_server_notifications_desc">Alerty Discord, e-mail i webhook wysyłane przez %1$s. Otwiera się w przeglądarce.</string>
+    <string name="setuplink_add_title">Dodać ten serwer?</string>
+    <string name="setuplink_add_text">Ten link jest dla %1$s. Dodaj go obok %2$s i zaloguj się tam; możesz przełączać się między nimi w menu serwerów.</string>
+    <string name="setuplink_add">Dodaj i zaloguj</string>
+    <string name="setuplink_switch_title">Zmienić serwer?</string>
+    <string name="setuplink_switch_text">Ten link jest dla %1$s, który jest już zapisany. Przełączyć się na niego z %2$s?</string>
+    <string name="setuplink_switch">Przełącz</string>
+    <string name="setuplink_prefilled_server">Serwer z linku konfiguracji JellyGlance. Sprawdź go i kontynuuj.</string>
+</resources>

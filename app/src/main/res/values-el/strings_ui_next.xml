@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings added for the next version. -->
+<resources>
+    <string name="timeline_no_users">Δεν υπάρχουν ακόμη χρήστες με δραστηριότητα. Το JellyGlance εμφανίζει εδώ άτομα μόλις συγχρονίσει τις αναπαραγωγές τους από το Jellyfin.</string>
+    <string name="requests_step_approved">Εγκρίθηκε</string>
+    <string name="requests_step_grabbed">Λήφθηκε</string>
+    <string name="activity_hide_short">Απόκρυψη κάτω από 1 λεπτό</string>
+    <string name="admin_group_server">Διακομιστής</string>
+    <string name="admin_group_media">Πολυμέσα</string>
+    <string name="admin_group_people">Άτομα</string>
+    <string name="admin_group_connections">Συνδέσεις</string>
+    <string name="home_card_expand">Εμφάνιση %1$s</string>
+    <string name="home_card_collapse">Απόκρυψη %1$s</string>
+    <string name="section_actions_about_custom">Δικά σας κουμπιά συντόμευσης (διαχειριστές)</string>
+    <string name="settings_widget_add_note_all">Προσθέστε widget του JellyGlance από την επιλογή widget του launcher σας: Με μια ματιά, Παίζει τώρα, Εκκρεμή αιτήματα, Κατάσταση διακομιστή, Φόρτος διακομιστή, Προστέθηκαν πρόσφατα, Προσεχώς, Λήψεις, Απόψε και Αποθηκευτικός χώρος. Ενημερώνονται στο παρασκήνιο μαζί με τις ειδοποιήσεις σας.</string>
+    <string name="request_pick_latest">Τελευταία σεζόν</string>
+    <string name="request_pick_upcoming">Μόνο προσεχείς</string>
+    <string name="request_season_upcoming">Δεν έχει προβληθεί ακόμα</string>
+    <plurals name="request_seasons_count">
+        <item quantity="one">%d σεζόν</item>
+        <item quantity="other">%d σεζόν</item>
+    </plurals>
+    <string name="request_first_aired">Πρώτη προβολή %1$s</string>
+    <string name="request_released">Κυκλοφορία %1$s</string>
+    <string name="request_open_in_seerr">Άνοιγμα στο Seerr</string>
+    <string name="detail_status">Κατάσταση</string>
+    <string name="detail_next_episode">Επόμενο επεισόδιο</string>
+    <string name="detail_network">Δίκτυο</string>
+    <string name="detail_created_by">Δημιουργία</string>
+    <string name="detail_directed_by">Σκηνοθεσία</string>
+    <string name="detail_written_by">Σενάριο</string>
+    <string name="detail_studio">Στούντιο</string>
+    <string name="detail_rated">Καταλληλότητα</string>
+    <string name="detail_collection">Συλλογή</string>
+    <string name="detail_budget">Προϋπολογισμός</string>
+    <string name="detail_box_office">Εισπράξεις</string>
+    <string name="detail_more_like_this">Παρόμοιοι τίτλοι</string>
+    <string name="detail_status_returning">Συνεχίζεται</string>
+    <string name="detail_status_ended">Ολοκληρώθηκε</string>
+    <string name="detail_status_canceled">Ακυρώθηκε</string>
+    <string name="detail_status_in_production">Σε παραγωγή</string>
+    <string name="detail_status_released">Κυκλοφόρησε</string>
+    <string name="detail_status_post_production">Μεταπαραγωγή</string>
+    <string name="detail_status_planned">Προγραμματισμένο</string>
+    <string name="person_read_more">Περισσότερα</string>
+    <string name="person_known_for">Γνωστός για</string>
+    <string name="person_behind_camera">Πίσω από την κάμερα</string>
+    <string name="person_search_titles">Αναζήτηση τίτλων</string>
+    <string name="person_open_tmdb">Άνοιγμα στο TMDB</string>
+    <string name="person_born">Γεννήθηκε %1$s (ηλικία %2$d)</string>
+    <string name="person_born_died">%1$s έως %2$s (σε ηλικία %3$d)</string>
+    <string name="person_dept_acting">Ηθοποιός</string>
+    <string name="person_dept_directing">Σκηνοθέτης</string>
+    <string name="person_dept_writing">Σεναριογράφος</string>
+    <string name="person_dept_production">Παραγωγός</string>
+    <plurals name="item_show_all_plays">
+        <item quantity="one">Εμφάνιση %d αναπαραγωγής</item>
+        <item quantity="other">Εμφάνιση όλων των %d αναπαραγωγών</item>
+    </plurals>
+    <string name="settings_server_notifications">Ρυθμίσεις ειδοποιήσεων διακομιστή</string>
+    <string name="settings_server_notifications_desc">Ειδοποιήσεις Discord, email και webhook που στέλνει ο %1$s. Ανοίγει στο πρόγραμμα περιήγησης.</string>
+    <string name="setuplink_add_title">Προσθήκη αυτού του διακομιστή;</string>
+    <string name="setuplink_add_text">Αυτός ο σύνδεσμος είναι για τον %1$s. Προσθέστε τον δίπλα στον %2$s και συνδεθείτε εκεί· μπορείτε να εναλλάσσεστε από το μενού διακομιστών.</string>
+    <string name="setuplink_add">Προσθήκη και σύνδεση</string>
+    <string name="setuplink_switch_title">Αλλαγή διακομιστή;</string>
+    <string name="setuplink_switch_text">Αυτός ο σύνδεσμος είναι για τον %1$s, που είναι ήδη αποθηκευμένος. Αλλαγή σε αυτόν από τον %2$s;</string>
+    <string name="setuplink_switch">Αλλαγή</string>
+    <string name="setuplink_prefilled_server">Διακομιστής από σύνδεσμο ρύθμισης JellyGlance. Ελέγξτε τον και συνεχίστε.</string>
+</resources>

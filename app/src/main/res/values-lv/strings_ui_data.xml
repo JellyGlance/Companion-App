@@ -79,7 +79,6 @@
     <string name="section_today_title">Šodien</string>
     <string name="section_today_about">Atskaņojumi, skatītāji un skatīšanās laiks</string>
     <string name="section_actions_title">Ātrās darbības</string>
-    <string name="section_actions_about">Sinhronizēt, testēt integrācijas, dublēt (administratori)</string>
     <string name="section_peak_title">Maksimuma stundas</string>
     <string name="section_peak_about">Kad cilvēki skatās</string>
     <string name="section_runway_title">Diska rezerve</string>
